@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-nakagawa-hanshin-fans-reaction.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T01:00:00+09:00</news:publication_date>
+      <news:title>「正式発表きたぁ！」阪神・中川圭太の獲得発表にファン歓喜　上林に続くFA補強第2弾</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-cubs-uniform-fit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T01:00:00+09:00</news:publication_date>
+      <news:title>カブス佐藤輝明、新ユニ姿が話題沸騰　「青でも違和感ゼロ」にファン驚き</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-sugitani-banana-ball-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T01:00:00+09:00</news:publication_date>
+      <news:title>元日本ハム・杉谷拳士、米「バナナボール」で2027年から現役復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-morishita-hawks-fa-decision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T01:00:00+09:00</news:publication_date>
+      <news:title>森下暢仁はホークスへ　4年総額20億円超の大型契約で、巨人・DeNAとの争奪戦に決着</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-cubs-2am-announcement-frenzy.html</loc>
     <news:news>
       <news:publication>

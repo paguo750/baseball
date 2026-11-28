@@ -222,3 +222,24 @@ footer.site a{color:#dbe5ef}
 .tag-more{margin-top:6px}
 .tag-more summary{display:inline-block;cursor:pointer;border:1px solid var(--line,#d8dee6);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--navy);background:#fff}
 .tag-more[open ] summary{margin-bottom:4px}
+
+/* 試合結果（2026-11-29 追加） */
+.score-nav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.score-nav a{
+  font-size:13px;font-weight:700;text-decoration:none;color:var(--navy);
+  border:1px solid #b9c7d4;border-radius:999px;padding:5px 14px;background:#fff;
+}
+.score-nav a:hover{background:var(--navy);color:#fff}
+.score-league{
+  font-size:12px;font-weight:700;letter-spacing:.14em;color:#7a8a99;
+  margin:16px 0 4px;
+}
+.score-card{
+  border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;
+  background:var(--card);padding:12px 16px;margin:10px 0;
+}
+.score-line{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.score-team{font-weight:600;font-size:1.02rem}
+.score-team.win{font-weight:800;color:var(--navy)}
+.score-nums{font-size:1.3rem;font-weight:800;letter-spacing:.05em;color:var(--ink)}
+.score-meta{margin:4px 0 0;font-size:.86rem;color:var(--muted)}

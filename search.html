@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="9AhHhT0UnI7qs_KqbIP6JUP1oXQpUo8PXdrkyM4_X3U" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サイト内検索 | 飼い主の野球コメントスタジアム</title>
+<meta name="description" content="飼い主の野球コメントスタジアムの記事を、キーワードで検索できるページです。見出し・タグ・要約を対象に、スペース区切りのAND検索ができます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="飼い主の野球コメントスタジアム">
+<meta property="og:title" content="サイト内検索 | 飼い主の野球コメントスタジアム">
+<meta property="og:description" content="飼い主の野球コメントスタジアムの記事を、キーワードで検索できるページです。見出し・タグ・要約を対象に、スペース区切りのAND検索ができます。">
+<meta property="og:url" content="https://baseball.pug-o.jp/search.html">
+<link rel="canonical" href="https://baseball.pug-o.jp/search.html">
+<link rel="alternate" type="application/rss+xml" title="飼い主の野球コメントスタジアム 新着ニュース" href="https://baseball.pug-o.jp/feed.xml">
+<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css?v=20261125d">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+<style>
+.search-form { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 4px; }
+.search-form input[type="search"] { flex: 1 1 220px; padding: 10px 12px; font-size: 1rem; border: 1px solid #ccc; border-radius: 8px; }
+.search-form button { padding: 10px 18px; font-size: 1rem; border: none; border-radius: 8px; background: #7a4a21; color: #fff; cursor: pointer; }
+#results li { margin-bottom: 14px; }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="inner">
+    <a class="brand" href="../">飼い主の野球コメントスタジアム<small>baseball.pug-o.jp（pug-o.jp 姉妹サイト）</small></a>
+    <nav class="site-nav">
+      <a href="../">トップ</a>
+      <a href="../news/">ニュース</a>
+      <a href="../scores.html">試合結果</a>
+      <a href="../transfers.html">移籍まとめ</a>
+      <a href="../teams.html">球団別</a>
+      <a href="../board.html">掲示板</a>
+      <a href="../search.html">検索</a>
+      <a href="../about.html">飼い主について</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <span class="badge">検索</span>
+    <h1>サイト内検索</h1>
+    <p>これまでの野球ニュースまとめを、キーワードで探せます。球団名や選手名、FA・移籍などの言葉で検索してみてください。</p>
+  </div>
+
+  <!-- 広告枠（上部）：AdSense は pug-o.jp 本体の審査通過後に有効化する。それまでは空枠 -->
+  <div class="ad-slot" data-ad-position="top" aria-hidden="true"></div>
+
+  <section class="card">
+    <form id="search-form" class="search-form" action="search.html" method="get">
+      <input type="search" id="q" name="q" placeholder="キーワード（例：巨人 FA）" aria-label="検索キーワード">
+      <button type="submit">検索する</button>
+    </form>
+    <p class="muted">スペースで区切ると、すべてのキーワードを含む記事だけを表示します（AND検索）。見出しに一致する記事が優先して表示されます。</p>
+    <p id="result-count" class="muted">読み込み中です…</p>
+    <ul class="archive-list" id="results"></ul>
+    <p><a href="news/">野球ニュースまとめの一覧へ →</a></p>
+  </section>
+
+  <!-- 広告枠（下部）：AdSense は pug-o.jp 本体の審査通過後に有効化する。それまでは空枠 -->
+  <div class="ad-slot" data-ad-position="bottom" aria-hidden="true"></div>
+</main>
+<footer class="site">
+  <div class="inner">
+    <div>baseball.pug-o.jp</div>
+    <div><a href="https://baseball.pug-o.jp/transfers.html">FA・移籍まとめ</a>／<a href="https://baseball.pug-o.jp/teams.html">球団別ニュース</a>／<a href="https://baseball.pug-o.jp/scores.html">試合結果</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a>／<a href="https://baseball.pug-o.jp/about.html">飼い主について</a>／<a href="https://baseball.pug-o.jp/board.html">みんなの掲示板</a>／<a href="https://baseball.pug-o.jp/privacy.html">プライバシーポリシー</a>／<a href="https://baseball.pug-o.jp/contact.html">お問い合わせ</a></div>
+    <div>姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ（ぱぐお）</a>／<a href="https://tools.pug-o.jp/">不動産三資格 一問一答ドリル</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a></div>
+    <div>© 2026 ぱぐお（ぱぐのしっぽ）</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var input = document.getElementById('q');
+  var form = document.getElementById('search-form');
+  var list = document.getElementById('results');
+  var count = document.getElementById('result-count');
+  var data = null;
+  function norm(s) { return (s || '').toLowerCase(); }
+  function terms(q) {
+    return q.split(/[\s\u3000]+/).filter(Boolean).map(norm);
+  }
+  function score(e, ts, phrase) {
+    var t = norm(e.t), s = norm(e.s), x = norm(e.x || '');
+    var g = (e.g || []).map(norm);
+    var sc = 0;
+    for (var i = 0; i < ts.length; i++) {
+      var term = ts[i], hit = false;
+      if (t.indexOf(term) >= 0) { sc += 10; hit = true; }
+      for (var j = 0; j < g.length; j++) {
+        if (g[j] === term) { sc += 6; hit = true; }
+        else if (g[j].indexOf(term) >= 0) { sc += 4; hit = true; }
+      }
+      if (s.indexOf(term) >= 0) { sc += 2; hit = true; }
+      if (x.indexOf(term) >= 0) { sc += 1; hit = true; }
+      if (!hit) return -1;
+    }
+    if (phrase && t.indexOf(norm(phrase)) >= 0) sc += 5;
+    return sc;
+  }
+  function render(q) {
+    list.innerHTML = '';
+    var ts = terms(q);
+    if (!ts.length) {
+      count.textContent = data ? '全' + data.length + '件の記事から検索できます。' : '';
+      return;
+    }
+    if (!data) { count.textContent = '読み込み中です…'; return; }
+    var hits = [];
+    data.forEach(function (e) {
+      var sc = score(e, ts, q.trim());
+      if (sc >= 0) hits.push({ e: e, sc: sc });
+    });
+    hits.sort(function (a, b) {
+      if (b.sc !== a.sc) return b.sc - a.sc;
+      return a.e.d < b.e.d ? 1 : (a.e.d > b.e.d ? -1 : 0);
+    });
+    count.textContent = hits.length
+      ? '「' + q + '」の検索結果：' + hits.length + '件'
+      : '「' + q + '」に一致する記事は見つかりませんでした。キーワードを変えてお試しください。';
+    hits.slice(0, 100).forEach(function (h) {
+      var e = h.e;
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = e.u;
+      a.textContent = e.t;
+      li.appendChild(a);
+      li.appendChild(document.createTextNode('（' + e.dl + '）'));
+      if (e.s) {
+        var ex = document.createElement('div');
+        ex.className = 'muted';
+        ex.textContent = e.s + '…';
+        li.appendChild(ex);
+      }
+      if (e.g && e.g.length) {
+        var tg = document.createElement('div');
+        e.g.forEach(function (tag) {
+          var chip = document.createElement('a');
+          chip.className = 'tag-chip';
+          chip.href = 'tags/' + tag + '.html';
+          chip.textContent = '#' + tag;
+          tg.appendChild(chip);
+          tg.appendChild(document.createTextNode(' '));
+        });
+        li.appendChild(tg);
+      }
+      list.appendChild(li);
+    });
+  }
+  fetch('search-index.json')
+    .then(function (r) { return r.json(); })
+    .then(function (j) { data = j; render(input.value); })
+    .catch(function () { count.textContent = '検索データの読み込みに失敗しました。'; });
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    render(input.value);
+    var url = new URL(window.location.href);
+    if (input.value) { url.searchParams.set('q', input.value); }
+    else { url.searchParams.delete('q'); }
+    window.history.replaceState(null, '', url);
+  });
+  input.addEventListener('input', function () { render(input.value); });
+  var q0 = new URLSearchParams(window.location.search).get('q');
+  if (q0) input.value = q0;
+})();
+</script>
+</body>
+</html>
