@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-28-ishikawa-alma-mater-special-class.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T22:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・石川雅規、閉校する母校で特別授業　後輩へ「感謝の言葉を忘れないで」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-28-lotte-yonezawa-provisional-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T22:00:00+09:00</news:publication_date>
+      <news:title>ロッテ1位・米沢友翔が仮契約　契約金1億円、目標は「新人王と10勝」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-28-bluejays-chisholm-fan-backlash.html</loc>
     <news:news>
       <news:publication>
