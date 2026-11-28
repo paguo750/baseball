@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-takahashi-diamondbacks-official-announcement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T08:00:00+09:00</news:publication_date>
+      <news:title>高橋光成、ダイヤモンドバックス入り正式決定　球団発表、公式SNSは日本語で「ようこそアリゾナへ！」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-whitesox-nick-martinez-murakami-teammate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T08:00:00+09:00</news:publication_date>
+      <news:title>ホワイトソックス、元日本ハム＆ソフトバンクのマルティネス獲得　2年70億円、村上宗隆の援軍に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-bluejays-morejon-record-relief-deal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T08:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ、救援左腕モレホンと5年183億円で合意　リリーフ史上最高額、平良・岡本の同僚に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-giants-dalbeck-cabbage-stay.html</loc>
     <news:news>
       <news:publication>
