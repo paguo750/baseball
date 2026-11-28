@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-seibu-takeuchi-yamada-tshirt-farewell.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T05:00:00+09:00</news:publication_date>
+      <news:title>西武・武内夏暉と山田陽翔、去りゆく2人の背番号Tシャツで門出を祝う　「ロッカーにポツンと置いてあったので」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-seibu-tsuge-takahashi-gunma-farewell.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T05:00:00+09:00</news:publication_date>
+      <news:title>西武・柘植世那、メジャーへ旅立つ群馬の先輩・高橋光成に「帰ってこないでほしい」　裏返しのエール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-nipponham-komoda-shinjo-board-130m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T05:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・ドラ1菰田陽生、「新庄ボード命中第1号」を狙う　130メートル先の111万円へ「当てられるよう努力」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-seibu-taira-takahashi-double-exit-innings.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T05:00:00+09:00</news:publication_date>
+      <news:title>西武、平良＆高橋光成のダブル流出なら総イニング22％が消える　西口監督「そりゃ大変ですよ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-rakuten-horioka-hayato-ikusei-kaiken.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T05:00:00+09:00</news:publication_date>
+      <news:title>楽天・堀岡隼人が育成契約で入団会見　巨人、DeNA経て3度目の支配下挑戦「パ・リーグの方が力を生かせる」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-cubs-of-listing.html</loc>
     <news:news>
       <news:publication>
