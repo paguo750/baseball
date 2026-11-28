@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-egawa-takumi-mlb-what-if.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T06:00:00+09:00</news:publication_date>
+      <news:title>江川卓氏、もしメジャーで投げていたら「心の中では10勝」　44年前の質問に今の答え</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-chunichi-mc-williams-signing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T06:00:00+09:00</news:publication_date>
+      <news:title>中日、201センチ右腕マクウィリアムズを獲得　米敏腕記者が報道、ドクターKの三振奪取力に期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-seibu-takeuchi-yamada-tshirt-farewell.html</loc>
     <news:news>
       <news:publication>
