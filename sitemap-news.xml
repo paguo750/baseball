@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-teruaki-cubs-number-8-possibility.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明、カブスでも背番号「8」の可能性　1桁台で唯一の空き番、「内外野兼任」で登録へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-nakagawa-keita-hanshin-deal-details.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:00:00+09:00</news:publication_date>
+      <news:title>阪神・中川圭太の合意の舞台裏　4年10億円規模、藤川監督の直電ラブコール実る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-kokubo-spring-camp-reform-feb9.html</loc>
     <news:news>
       <news:publication>
