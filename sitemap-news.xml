@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-iwashita-daiki-kbo-ssg.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:00:00+09:00</news:publication_date>
+      <news:title>元ロッテ・岩下大輝が韓国SSGと契約　独立リーグで2冠＆MVPからの再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-suzuki-seiya-five-year-offer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也に5年契約のオファー　総額1億5000万ドルも視野　FA市場の目玉に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-maeda-rookie-award-nervous-smile.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:00:00+09:00</news:publication_date>
+      <news:title>新人王・前田悠伍、堂々のスピーチの裏で手汗びっしょり　竹丸和幸と顔を見合わせ笑顔</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-wbc-manager-praises-maki-morishita.html</loc>
     <news:news>
       <news:publication>
