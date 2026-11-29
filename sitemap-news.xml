@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-sakakura-lotte-fa-decision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T01:00:00+09:00</news:publication_date>
+      <news:title>広島・坂倉将吾、ロッテ移籍を決断　森下に続き19年ぶりの同一年複数FA流出</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-kojima-hanshin-fa-decision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T01:00:00+09:00</news:publication_date>
+      <news:title>ロッテからFAの小島和哉、阪神入り決断　上林・中川に続き球団史上最多タイの3人同時獲得</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-imanaga-rangers-agreement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T01:00:00+09:00</news:publication_date>
+      <news:title>今永昇太、レンジャーズと3年契約で合意　FA市場の大物左腕、メジャー4年目はテキサスへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-30-shinjo-komoda-hair-dye.html</loc>
     <news:news>
       <news:publication>
