@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-matsuda-owner-morishita-regret-stay-hope.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:00:00+09:00</news:publication_date>
+      <news:title>広島・松田オーナー、森下のソフトバンク入りに「残念」　「残ってくれればいいなと思っていた」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-tokoda-hiroki-morishita-decision-still-undecided.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:00:00+09:00</news:publication_date>
+      <news:title>広島・床田寛樹、森下のソフトバンク入り決断に「話はしていた」　自身の去就は「まだです」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-ishikawa-takaya-second-negotiation-35m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:00:00+09:00</news:publication_date>
+      <news:title>中日・石川昂弥、2度目交渉で1200万円増の3500万円でサイン　来季は「20本塁打＆70打点」へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-maeda-yugo-rookie-stoic-life.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:00:00+09:00</news:publication_date>
+      <news:title>前田悠伍の新人王は「ストイックな日常」から　外食も優勝旅行も見送った21歳の1年</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-dena-kiguchi-eisho-provisional-contract.html</loc>
     <news:news>
       <news:publication>
