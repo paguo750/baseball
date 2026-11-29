@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-191oku-murakami-okamoto-reevaluation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明の191億円契約、背景に村上・岡本の1年目　米幹部が認めた「過小評価」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-ohtani-300th-homer-top-plays-19th.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T13:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の通算300号、MLB公式「今季トッププレー」で19位　昨季は4つ選出も今季は1つだけ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-teruaki-bulls-welcome-chicago.html</loc>
     <news:news>
       <news:publication>
