@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-yoshida-masataka-taira-reunion-al-east.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T14:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚、平良海馬との再戦を「楽しみ」　移籍組の早期決着に「運や流れある」と安堵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-morishita-hawks-compensation-consideration.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T14:00:00+09:00</news:publication_date>
+      <news:title>広島、森下暢仁のソフトバンク入りで人的補償を検討　プロテクト外からの獲得も視野に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-ohtani-two-way-comeback-plan-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T14:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、来季の二刀流へ「複数プラン」を明かす　10月に万全の状態で入ることが最優先</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-suzuki-seiya-padres-close-to-deal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T14:00:00+09:00</news:publication_date>
+      <news:title>「鈴木誠也はパドレスと契約間近」と米報道　5年総額215億円前後の大型契約か</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-191oku-murakami-okamoto-reevaluation.html</loc>
     <news:news>
       <news:publication>
