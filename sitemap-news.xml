@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-dena-kiguchi-eisho-provisional-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:00:00+09:00</news:publication_date>
+      <news:title>DeNAドラ5・木口永翔が仮契約　契約金3800万円・年俸800万円　憧れは石田裕、「ハマのエイトマン」も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-oikawa-masaki-status-quo-100m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:00:00+09:00</news:publication_date>
+      <news:title>阪神・及川雅貴が現状維持の1億円でサイン　登板数には手応え</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-kirishiki-takuma-pay-cut-78m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:00:00+09:00</news:publication_date>
+      <news:title>阪神・桐敷拓馬が700万円減の7800万円でサイン　2年連続減俸、来季は完走＆50試合登板が目標</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-ito-masashi-pay-cut-130m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T16:00:00+09:00</news:publication_date>
+      <news:title>阪神・伊藤将司が1000万円減の1億3000万円でサイン　プロ最少2勝に「納得していない」来季は2桁勝利へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-okabayashi-yuki-pay-cut-comeback.html</loc>
     <news:news>
       <news:publication>
