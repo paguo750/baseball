@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-teruaki-bulls-welcome-chicago.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:00:00+09:00</news:publication_date>
+      <news:title>カブス入りの佐藤輝明、シカゴでブルズの試合観戦　「SATO 1」の特製ユニホームに大歓声</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-suzuki-seiya-yankees-join-race.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也の争奪戦にヤンキースが新規参戦　パドレス最有力の見方も</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-hawks-pacheco-15yo-development-signing.html</loc>
     <news:news>
       <news:publication>
