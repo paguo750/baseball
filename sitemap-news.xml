@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-kokubo-spring-camp-reform-feb9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク小久保監督、来春キャンプ大変革　A組は異例の2月9日キャンプイン、前田悠伍は1日から</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-shinjo-komoda-fielder-expectation-shibata.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T19:00:00+09:00</news:publication_date>
+      <news:title>新庄監督、ドラ1菰田陽生に「野手に期待」　二刀流の先輩・柴田獅子にも言及</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-kozono-kaito-first-event-free-agent.html</loc>
     <news:news>
       <news:publication>
