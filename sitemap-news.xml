@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-kozono-kaito-first-event-free-agent.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T18:00:00+09:00</news:publication_date>
+      <news:title>自由契約の小園海斗、退団後初のサイン会で笑顔　「野球で恩返しができるように」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-shinjo-ito-taikai-cheer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T18:00:00+09:00</news:publication_date>
+      <news:title>新庄監督、カブス入りの伊藤大海へ「一番のファンで一番の味方」　温かいエール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-kakefu-sato-30hr-order.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T18:00:00+09:00</news:publication_date>
+      <news:title>阪神・掛布OB会長、カブス移籍の佐藤輝明に「30発指令」　「絶対クリアして」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-matsuda-owner-morishita-regret-stay-hope.html</loc>
     <news:news>
       <news:publication>
