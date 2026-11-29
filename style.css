@@ -118,6 +118,13 @@ footer.site a{color:#dbe5ef}
 .archive-list{margin:0;padding-left:20px}
 .archive-list a{font-weight:600}
 
+/* 次に読む（記事本文直下の軽い導線） */
+section.card.next-read{padding:14px 20px;margin-bottom:16px}
+section.card.next-read h2{font-size:15px;margin-bottom:8px}
+.next-list{margin:0;padding-left:18px}
+.next-list li{margin:4px 0;font-size:14.5px;line-height:1.5}
+.next-list a{font-weight:600}
+
 /* 広告枠：有効化するまで何も表示しない */
 .ad-slot{display:none}
 

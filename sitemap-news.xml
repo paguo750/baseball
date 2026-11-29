@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-uehara-on-four-japanese-mlb-challengers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:00:00+09:00</news:publication_date>
+      <news:title>上原浩治氏、MLB挑戦の4選手に言及　「カブスは2人取ったが…」「ナ・リーグ西地区は一番厳しい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-29-mlb-lockout-3-days-japanese-fa-trio.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウトまであと3日　FA市場に残る日本人選手は鈴木誠也・今永昇太・菅野智之の3人</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-29-sato-teruaki-cubs-number-8-possibility.html</loc>
     <news:news>
       <news:publication>
