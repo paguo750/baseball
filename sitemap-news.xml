@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-fujikawa-sato-cubs-taikoban.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川監督、佐藤輝明のカブス挑戦に太鼓判　「シカゴピザは分厚いぞ」古巣の先輩としてエール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-hiroshima-senryokugai-6-shinro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:00:00+09:00</news:publication_date>
+      <news:title>広島戦力外6選手の進路が見えてきた　松本竜也に複数オファー、中村貴浩は米独立リーグ挑戦を検討</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-takahashi-haruto-moko-kando-taisho.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、デイリー制定「猛虎感動大賞」を受賞　沢村賞に続く栄誉、来季は「全ての数字でキャリアハイ」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-taira-bluejays-press-conference.html</loc>
     <news:news>
       <news:publication>
