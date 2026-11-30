@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-nomura-daiki-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00+09:00</news:publication_date>
+      <news:title>西武・野村大樹、現状維持の1200万円で更改　捕手転向2年目は「開幕を1軍で」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-akiyama-shun-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00+09:00</news:publication_date>
+      <news:title>西武・秋山俊、50万円減の1150万円で更改　プロ初安打もフェニックス・リーグで好調</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-horikoshi-keita-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00+09:00</news:publication_date>
+      <news:title>西武・堀越啓太、50万円減の950万円で更改　フォーム改造で155キロへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-kuroda-masaya-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00+09:00</news:publication_date>
+      <news:title>西武・黒田将矢、770万円増の1500万円で更改　29試合登板のキャリアハイ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-wakabayashi-gakuto-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00+09:00</news:publication_date>
+      <news:title>西武・若林楽人、600万円減の2650万円で更改　肉離れで離脱、来季は正念場</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-chunichi-contract-renewal-fastest.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00+09:00</news:publication_date>
+      <news:title>中日、12球団最速で契約更改を終了　昨年より約1カ月早く全選手と合意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-yakult-yamada-ryusei-ikusei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、巨人戦力外の山田龍聖を育成で獲得　背番号「014」、まずは支配下登録を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-sugano-tomoyuki-free-agent-comment.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T17:00:00+09:00</news:publication_date>
+      <news:title>FA最後の1人・菅野智之、「与えられる場所で」　相模原で現役続行の思い語る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-30-orix-espinoza-machado-extension.html</loc>
     <news:news>
       <news:publication>
