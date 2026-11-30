@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-taira-bluejays-press-conference.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T05:00:00+09:00</news:publication_date>
+      <news:title>平良海馬、流暢な英語と「メルシー」でブルージェイズ入団会見　背番号61を披露</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-sato-cubs-press-conference.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T05:00:00+09:00</news:publication_date>
+      <news:title>「テルと呼んで」佐藤輝明、カブス入団会見で英語あいさつ　詰まりながらも笑顔で第一声</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-delacruz-npb-agreement-near.html</loc>
     <news:news>
       <news:publication>
