@@ -117,6 +117,11 @@ footer.site a{color:#dbe5ef}
 .news-item .src{font-size:13px;color:var(--muted);margin:0 0 10px}
 .archive-list{margin:0;padding-left:20px}
 .archive-list a{font-weight:600}
+.archive-list li{margin-bottom:14px}
+.archive-list .li-summary{display:block;font-size:14px;line-height:1.7;margin-top:4px}
+.archive-list .li-hitokoto{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.tag-intro{font-size:14px;line-height:1.8}
+.sub-head{font-size:17px;margin:22px 0 8px}
 
 /* 次に読む（記事本文直下の軽い導線） */
 section.card.next-read{padding:14px 20px;margin-bottom:16px}
