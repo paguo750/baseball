@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-fukuhara-inherits-number-22.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T09:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・ドラ3福原聖矢、高津前監督の背番号「22」を継承　「捕手の番号にしたい」と意気込み</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-30-yankees-arraez-three-year-deal.html</loc>
     <news:news>
       <news:publication>
