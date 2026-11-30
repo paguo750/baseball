@@ -235,6 +235,14 @@ section.card.next-read h2{font-size:15px;margin-bottom:8px}
 .tag-more summary{display:inline-block;cursor:pointer;border:1px solid var(--line,#d8dee6);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--navy);background:#fff}
 .tag-more[open ] summary{margin-bottom:4px}
 
+/* 一覧の開閉トグル（方式A, 2026-11-30 Ikedaルール）: 先頭5件＋残りは details で開閉 */
+.list-more{margin-top:6px}
+.list-more summary{display:inline-block;cursor:pointer;border:1px solid var(--line,#d8dee6);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--navy);background:#fff}
+.list-more[open ] summary{margin-bottom:8px}
+details.score-more{margin:0 0 18px}
+details.score-more>summary{font-size:.95rem;padding:8px 18px}
+details.score-more .card{margin-top:10px}
+
 /* 試合結果（2026-11-29 追加） */
 .score-nav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
 .score-nav a{

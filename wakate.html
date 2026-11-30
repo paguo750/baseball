@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://baseball.pug-o.jp/wakate.html">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261125d">
+<link rel="stylesheet" href="style.css?v=20261130b">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="飼い主の野球コメントスタジアム 新着ニュース" href="https://baseball.pug-o.jp/feed.xml">
@@ -34,8 +34,10 @@
     <nav class="site-nav">
       <a href="./">トップ</a>
       <a href="news/">ニュース</a>
+      <a href="scores.html">試合結果</a>
+      <a href="transfers.html">移籍まとめ</a>
+      <a href="teams.html">球団別</a>
       <a href="board.html">掲示板</a>
-      <a href="about.html">飼い主について</a>
     </nav>
   </div>
 </header>
@@ -104,11 +106,16 @@
       <li><a href="metrics/kbb.html"><strong>K/BB</strong></a>：四球1個あたり三振を何個取るか。3を超えると優秀、というのが大まかな目安。</li>
       <li><a href="metrics/whip.html"><strong>WHIP</strong></a>：1イニングあたり何人の走者を出すか（安打＋四球）。1.10前後なら一流クラス。</li>
       <li><a href="metrics/babip.html"><strong>被BABIP</strong></a>：インプレーになった打球のうち安打になった割合。運の要素が大きく、極端な数字は翌年以降に戻りやすい。</li>
+    </ul>
+    <details class="list-more">
+      <summary>残りの4件を表示／隠す</summary>
+      <ul>
       <li><a href="metrics/kminusbb.html"><strong>K−BB%</strong></a>：対戦打者に占める三振の割合から四球の割合を引いたもの。投手の「支配力」を1つの数字で見る、分析班好みの指標。</li>
       <li><a href="metrics/fip.html"><strong>FIP</strong></a>：守備の影響を受けない「三振・四球・被本塁打」だけで投手を評価する、防御率の改良版のような指標。防御率との差が大きいと、運や守備に助けられた（あるいは足を引っ張られた）可能性を示す。</li>
       <li><a href="metrics/woba.html"><strong>wOBA</strong></a>：単打・二塁打・本塁打・四球に「得点への貢献度」の重みをつけて合計した、打者の総合力の指標。OPSより実態に近いとされる。</li>
       <li><a href="metrics/iso.html"><strong>ISO</strong></a>：長打率から打率を引いた「純粋な長打力」。本塁打が多い打者ほど大きくなる。</li>
-    </ul>
+      </ul>
+    </details>
     <p class="muted">数字の出典：一軍成績はNPB公式の個人年度別成績とパ・リーグ.comの公表値、二軍成績はプロ野球年俸DBの集計（2026年9月23日時点）をもとにしています。K/9・K/BB・WHIP・K−BB%は当サイトで計算。FIPはNPBの公表値（被本塁打・与四死球・奪三振・投球回）から定数3.15で統一して計算した目安、wOBAはMLBで使われる重みで計算した目安です。サンプルの小さい数字は、その旨を本文に書いています。このページは実験的な特集で、内容は新しい成績が出るたびに見直します。</p>
   </section>
 </main>
