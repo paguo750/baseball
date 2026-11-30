@@ -65,7 +65,15 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
+    <loc>https://baseball.pug-o.jp/metrics/bsr.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/metrics/clutch.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/metrics/drs.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
@@ -74,6 +82,14 @@
   </url>
   <url>
     <loc>https://baseball.pug-o.jp/metrics/fip.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/metrics/gb.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/metrics/hardhit.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
@@ -117,7 +133,15 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
+    <loc>https://baseball.pug-o.jp/metrics/pythagorean.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/metrics/qs.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/metrics/rc.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
@@ -126,6 +150,10 @@
   </url>
   <url>
     <loc>https://baseball.pug-o.jp/metrics/slg.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/metrics/swstr.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
@@ -146,6 +174,10 @@
   </url>
   <url>
     <loc>https://baseball.pug-o.jp/metrics/wrc.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/metrics/xfip.html</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
