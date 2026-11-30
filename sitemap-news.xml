@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-dodgers-zero-fa-spending-encircled.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:00:00+09:00</news:publication_date>
+      <news:title>ドジャースは今オフFA投入資金「0」　ライバルが「包囲網」、パドレスは鈴木誠也ら積極補強</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-ohtani-2027-pitching-lockout-talks.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、2027年の投手調整は「まだ何も決まっていない」　ロックアウトの不透明さが影</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-kojima-triple-fa-compensation-risk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:00:00+09:00</news:publication_date>
+      <news:title>阪神、小島和哉で史上初トリプルFAも　人的補償で2人流出の現実味</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-kanno-last-japanese-fa-standing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:00:00+09:00</news:publication_date>
+      <news:title>日本人FAは残る菅野智之のみに　ロッキーズは先発再編、去就に影響か</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-30-padres-bieber-agreement.html</loc>
     <news:news>
       <news:publication>
