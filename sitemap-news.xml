@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-iguchi-sato-ito-cubs-yell.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン・井口監督、カブス移籍の佐藤輝明＆伊藤大海にエール「シカゴは非常に住みやすい街」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-dena-yoshino-mitsuki-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:00:00+09:00</news:publication_date>
+      <news:title>DeNA・吉野光樹、1000万円増の2100万円で更改　来季の目標は「50試合登板」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-helmig-ikusei-signing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:00:00+09:00</news:publication_date>
+      <news:title>西武、ドイツ出身のルー・ヘルミグと育成契約　WBC出場経験ある23歳外野手</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-giants-richard-leg-surgery.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・リチャードが左脚手術　復帰は「オープン戦までに」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-masaki-tomoya-no1-wish.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・正木智也「再来年以降は背番号1をつけたい」　来季のさらなる活躍を誓う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-lotte-saburo-sakakura-atsui-omoi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・サブロー監督、坂倉将吾への熱い思い「なんとしても来て欲しいと」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-hiroike-sakakura-miss.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T19:00:00+09:00</news:publication_date>
+      <news:title>西武・広池本部長、坂倉獲得ならず「仕方ない」　現有戦力の底上げに期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-30-asao-takuya-official-site-instagram.html</loc>
     <news:news>
       <news:publication>
