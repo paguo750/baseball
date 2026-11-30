@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-hirasawa-1700man-raise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:00+09:00</news:publication_date>
+      <news:title>西武・平沢大河、1700万円増の3100万円で更改　プロ11年目の飛躍、腰手術から復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-hamaya-500man-raise-no42.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:00+09:00</news:publication_date>
+      <news:title>西武・浜屋将太、500万円増の1250万円で更改　背番号90から「42」へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-sato-shunsuke-500man-raise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:00+09:00</news:publication_date>
+      <news:title>西武・佐藤隼輔、500万円増の4300万円で更改　「1球ホールド」2度、12月は渡米自主トレ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-matsumoto-wataru-pay-cut-3100man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:00+09:00</news:publication_date>
+      <news:title>西武・松本航、900万円減の3100万円で更改　4年連続ダウン、来季はリリーフ起用へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-seibu-mameda-3x-raise-2300man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:00+09:00</news:publication_date>
+      <news:title>西武・豆田泰志、約3倍増の2300万円で更改　緊急登板でチームを救った育成出身右腕</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-rakuten-higuchi-draft3-agreement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:00+09:00</news:publication_date>
+      <news:title>楽天ドラ3・樋口新、契約金6000万円で合意　最速151キロ左腕「息の長い選手に」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-dodgers-kelly-minor-league-deal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、救援右腕ケリーとマイナー契約　ブルペン再編へ補強第1弾</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-11-30-rakuten-nakajima-6000man-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:00+09:00</news:publication_date>
+      <news:title>楽天・中島大輔、1.6倍増の6000万円で更改　両膝手術からの復帰へ意欲</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-11-30-fighters-yamazaki-shindo-contracts.html</loc>
     <news:news>
       <news:publication>
