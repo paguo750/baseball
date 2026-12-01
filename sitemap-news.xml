@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-yonezawa-yuto-kanemaru-taiketsu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:00:00+09:00</news:publication_date>
+      <news:title>ロッテ1位・米沢友翔、金丸夢斗との対決心待ち　「意地でも勝ちたい」、先輩の金言「覚悟」を胸に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-shibata-ryutaku-renewal-35m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:00:00+09:00</news:publication_date>
+      <news:title>DeNA・柴田竜拓、500万円減の3500万円で更改　色紙に「リーグ優勝」、12年目へ決意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-mimori-daiki-renewal-52m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:00:00+09:00</news:publication_date>
+      <news:title>DeNA・三森大貴、200万円増の5200万円で更改　来季は中堅手で定位置狙い、目標は2ケタ本塁打</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-ishikawa-tatsuya-renewal-28m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:00:00+09:00</news:publication_date>
+      <news:title>巨人・石川達也、850万円減の2800万円で更改　「投げるのが嫌になった」苦悩を明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-iwaki-sora-renewal-25m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:00:00+09:00</news:publication_date>
+      <news:title>西武・岩城颯空、1250万円増の2500万円で更改　ルーキーで開幕クローザー、18セーブ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-shinohara-hibiki-6x-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:00:00+09:00</news:publication_date>
+      <news:title>西武・篠原響、年俸6倍の3600万円で更改　昇給率500%で松坂超え、球団史上最大に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-okadome-hideki-car-embezzlement-arrest.html</loc>
     <news:news>
       <news:publication>
