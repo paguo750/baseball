@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-fujinami-ichimen-jack-orix.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T23:00:00+09:00</news:publication_date>
+      <news:title>藤浪晋太郎、地元オリックスで「1面ジャック」宣言　森友哉との再バッテリーに意欲</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-gunji-ito-taikai-cubs-yell.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T23:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・郡司裕也、カブス合意の伊藤大海へ「もう帰ってこなくていいぞ」　同学年のエール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-rakuten-uniform-numbers-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T23:00:00+09:00</news:publication_date>
+      <news:title>楽天、佐藤直樹は「38」→「33」　大江竜聖は「61」、辛島航コーチは「98」に決定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-okada-sato-modottekunna.html</loc>
     <news:news>
       <news:publication>
