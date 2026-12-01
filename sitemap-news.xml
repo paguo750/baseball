@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-okada-sato-modottekunna.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明に岡田彰布「もう戻ってくんな」　カブス挑戦へ叱咤激励、成功のカギは「真っすぐを打つこと」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-oda-shoki-lockout-signing-freeze.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、MLB契約はロックアウト解除待ちに　国際アマチュアの契約期間が延期へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-yonezawa-yuto-kanemaru-taiketsu.html</loc>
     <news:news>
       <news:publication>
