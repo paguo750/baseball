@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-skubal-mets-presser-retire-a-met.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T04:00:00+09:00</news:publication_date>
+      <news:title>スクバル、涙のメッツ入団会見で「生涯メッツ」宣言　9年719億円、投手史上最高額</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-imanaga-shota-rangers-presser-cowboy-hat.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T04:00:00+09:00</news:publication_date>
+      <news:title>今永昇太、カウボーイハットでレンジャーズ入団会見　「この街に新しい保安官が来た」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-hanshin-fa-compensation-two-players.html</loc>
     <news:news>
       <news:publication>
