@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-hirooka-taishi-orix-holdout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T15:00:00+09:00</news:publication_date>
+      <news:title>オリックス・広岡大志、今オフの保留1号　「話し合いの時間をもう少し重ねたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-osera-daichi-hiroshima-relief.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T15:00:00+09:00</news:publication_date>
+      <news:title>広島・大瀬良大地、5000万円減の1.5億円で更改　来季はリリーフ一本で勝負</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-yamagata-fukushima-nipponham-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T15:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・山縣秀＆福島蓮、アップ更改　使い道はそろって「一人暮らしの初期費用」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-tokoda-hiroki-hiroshima-fa-stay.html</loc>
     <news:news>
       <news:publication>
