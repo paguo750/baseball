@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-tokoda-hiroki-hiroshima-fa-stay.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:00:00+09:00</news:publication_date>
+      <news:title>広島、床田寛樹の残留を正式発表　FA権行使で球団初の宣言残留、今季初の残留に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-takemaru-kazuyuki-giants-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・竹丸和幸、小学生と交流し「日本で一番いいピッチャーになる」と宣言　憧れは大谷翔平</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-yokoyama-kaede-orix-ikusei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:00:00+09:00</news:publication_date>
+      <news:title>オリックス・横山楓、育成契約で再出発　背番号は「123」に、トミー・ジョン手術から復帰目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-mizutani-shun-nipponham-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・水谷瞬、微減で更改　スーツの裏地に「晴れのち土砂降りのち快晴」、自主トレは沖縄へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-narama-daiki-nipponham-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・奈良間大己、アップ更改で第2子誕生も報告　来季目標は「3割、15本、レギュラー」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-kuribayashi-ryoji-hiroshima-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:00:00+09:00</news:publication_date>
+      <news:title>広島・栗林良吏、2000万円増の2億円で更改　先発転向1年目で7勝、6年連続の増額</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-sumida-chihiro-seibu-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:00:00+09:00</news:publication_date>
+      <news:title>西武・隅田知一郎、1億円増の2.6億円で更改　来季の開幕投手に内定、WBCにも出場</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-iwata-masaki-dena-renewal.html</loc>
     <news:news>
       <news:publication>
