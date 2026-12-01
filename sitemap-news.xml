@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-baba-takumi-provisional-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ2・馬場拓海、仮契約で「新人王は目標」　最速155キロのトルネード右腕</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-sakakura-shogo-farewell-apology.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:00:00+09:00</news:publication_date>
+      <news:title>ロッテ移籍の坂倉将吾、広島ファンに謝罪　「主力になってから優勝できなかった心残りが一番ある」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-takanashi-hironori-stay-43m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・高梨裕稔、現状維持の4300万円で更改　色紙に「規定投球回」「2ケタ勝利」「ケガしない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-hamachi-masumi-pay-rise-46m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:00:00+09:00</news:publication_date>
+      <news:title>DeNA・浜地真澄、1800万円増の4600万円で更改　色紙は「キャリアハイ」、古巣阪神戦の初勝利が評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-ishida-kenta-pay-cut-61m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:00:00+09:00</news:publication_date>
+      <news:title>DeNA・石田健大、1900万円減の6100万円で更改　減額制限に迫る大幅ダウン、来季は4年契約最終年</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-darvish-restricted-list-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:00:00+09:00</news:publication_date>
+      <news:title>パドレス・ダルビッシュ有、制限リストから復帰　右肘手術のリハビリ経て来季へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-sato-teruaki-bowden-praise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T01:00:00+09:00</news:publication_date>
+      <news:title>元GMボウデン氏、佐藤輝明の契約を大絶賛　「村上・岡本より遥かに優れている」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-chinen-taisei-shihai-return.html</loc>
     <news:news>
       <news:publication>
