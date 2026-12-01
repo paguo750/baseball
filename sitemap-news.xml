@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-kofukada-hiroto-rakuten-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T16:00:00+09:00</news:publication_date>
+      <news:title>楽天・小深田大翔、1300万円減の7200万円で更改　FA権行使せず残留「このチームで優勝したい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-oshiro-takumi-giants-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T16:00:00+09:00</news:publication_date>
+      <news:title>巨人・大城卓三、現状維持1.6億円で更改　復活の112試合から「数字を全部上げないと」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-hirooka-taishi-orix-holdout.html</loc>
     <news:news>
       <news:publication>
