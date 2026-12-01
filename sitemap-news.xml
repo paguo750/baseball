@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-ogasawara-shinnosuke-renewal-180m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・小笠原慎之介、現状維持の1億8000万円で更改　来季は180イニングを目標に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-uebayashi-51-hayakawa-57.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:00:00+09:00</news:publication_date>
+      <news:title>阪神・上林誠知の背番号は「51」に決定　早川太貴は「57」へ、2年で3度目の変更</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-yamase-shinnosuke-renewal-13m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・山瀬慎之助、一発サインで更改　300万円増の1300万円、来季は「1番手の捕手で走り切る」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-kadowaki-makoto-number38-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・門脇誠、400万円減の3600万円で更改　背番号「5」→「38」で出直し</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-fa-10-players-almost-settled.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:00:00+09:00</news:publication_date>
+      <news:title>FA宣言10人の去就がほぼ出揃う　阪神は史上最多3人同時獲得、未定は太田光のみ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-koga-yuto-renewal-110m.html</loc>
     <news:news>
       <news:publication>
