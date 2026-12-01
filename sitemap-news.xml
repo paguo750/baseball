@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-iwata-masaki-dena-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:00:00+09:00</news:publication_date>
+      <news:title>DeNA・岩田将貴、990万円増の1550万円で更改　キャリアハイの27試合登板、来季は「50試合登板」が目標</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-suzuki-shoten-rakuten-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:00:00+09:00</news:publication_date>
+      <news:title>楽天・鈴木翔天、440万円減の8360万円で更改　難病手術からの復帰シーズン振り返り来季は「勝負」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-taira-kaima-cy-young-goal.html</loc>
     <news:news>
       <news:publication>
