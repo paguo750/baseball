@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-hanshin-fa-compensation-two-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:00:00+09:00</news:publication_date>
+      <news:title>阪神、トリプルFAで2人放出の可能性　人的補償の人選は年明けにずれ込む例も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-sugano-tomoyuki-last-fa-cba-deadline.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T03:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の去就、期限は今日13時59分　日本人メジャー組で最後の未定に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-fujiwara-sota-160km-talkshow.html</loc>
     <news:news>
       <news:publication>
