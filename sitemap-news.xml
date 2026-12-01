@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-koga-yuto-renewal-110m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:00:00+09:00</news:publication_date>
+      <news:title>西武・古賀悠斗、4400万円増の1億1000万円で更改　正捕手として来季も扇の要に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-nomura-yuki-renewal-90m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・野村佑希、3200万円増の9000万円で更改　自己最多17本塁打も「まだまだ足りない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-maruyama-kazuto-renewal-25m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・丸山和郁、300万円増の2500万円で更改　来季の目標は143試合出場「クビ覚悟で臨む」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-ishida-yutaro-number18-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:00:00+09:00</news:publication_date>
+      <news:title>DeNA・石田裕太郎、背番号「18」継承で5000万円更改　三浦大輔氏のエース番号を受け継ぐ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-gunji-yuya-renewal-120m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・郡司裕也、1000万円増の1億2000万円で更改　来季は左腕の専属捕手に名乗り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-kitayama-koki-2oku-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・北山亘基、年俸2億円でサイン　最多勝と最高勝率の2冠を手に来季は沢村賞へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-inoue-haruhiro-giants-renewal.html</loc>
     <news:news>
       <news:publication>
