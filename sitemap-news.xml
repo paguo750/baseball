@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-taira-kaima-cy-young-goal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:00:00+09:00</news:publication_date>
+      <news:title>平良海馬、ブルージェイズ入団会見で「毎年サイ・ヤング賞争いに」　高い目標掲げる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-watanabe-shota-rakuten-ikusei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:00:00+09:00</news:publication_date>
+      <news:title>楽天・渡辺翔太が育成選手として再契約　「ルーキーくらいのガツガツした気持ちで」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-imanaga-shota-rangers-official.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:00:00+09:00</news:publication_date>
+      <news:title>今永昇太のレンジャーズ入りが正式発表　3年契約、日本語で「テキサスへようこそ！」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-01-sato-teruaki-contract-details.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明の191億円契約の内訳が判明　来季12.8億円から最終年38.3億円、トレード拒否権も</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-01-sato-teruaki-official-announcement-number.html</loc>
     <news:news>
       <news:publication>
