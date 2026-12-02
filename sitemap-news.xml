@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-dodgers-bullpen-lockout-no-reinforcement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、ブルペン補強なしでロックアウトへ　米メディア疑問視「リリーフ獲得の動き見せず」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-komura-ito-cubs-escon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T06:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・小村社長が伊藤大海を全面バックアップ　「エスコンは自由に使って」、年内の壮行会にも意欲</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-suzuki-seiya-padres-press-conference.html</loc>
     <news:news>
       <news:publication>
