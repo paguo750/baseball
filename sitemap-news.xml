@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-maeda-yugo-4500man-raise-5600man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T11:00:00+09:00</news:publication_date>
+      <news:title>前田悠伍、4500万円増の5600万円で契約更改　新人王左腕が5倍超の大幅アップ、来季は開幕投手狙う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-imanaga-rangers-contract-details.html</loc>
     <news:news>
       <news:publication>
