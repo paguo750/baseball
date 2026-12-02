@@ -1,6 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-urata-shunsuke-4100man-118-games.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>巨人・浦田俊輔、2800万円増の4100万円で更改　118試合出場の若手内野手が大幅アップ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-takahashi-kosei-dbacks-thanks-lions-fans.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>高橋光成、インスタで西武ファンに感謝　「ライオンズのユニホームを着て戦えたことは誇り」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-cubs-rizzo-revolving-door-japanese.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>カブスOBリゾ氏、佐藤輝明ら日本人選手の加入に「まるで回転ドア。最高だ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-dodgers-japan-fanclub-2027-perks.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>ドジャース日本公式ファンクラブ、2027年度特典を発表　試合前ブルペン見学や観戦ツアーも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-npb-reserved-list-early-lockout-3h59m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>NPBが保留者名簿の公示を5時間前倒し　ロックアウト突入前に「3時間59分」の交渉枠</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-rakuten-13-free-agents-ito-watanabe.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>楽天、伊藤光・渡辺翔太・石原彪ら13人が自由契約に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-chunichi-13-free-agents-fuku-bright.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>中日、ブライト健太・福敬登・宇佐見真吾ら13人が自由契約に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-yakult-12-free-agents-aoyagi-taguchi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、青柳晃洋・田口麗斗・茂木栄五郎ら12人が自由契約に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-imamiya-kenta-130m-shortstop-retire.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・今宮健太、7000万円減の1億3000万円で更改　「ショートがなくなったら引退」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-hada-shinnosuke-950man-down-10-10-10.html</loc>
     <news:news>
       <news:publication>
