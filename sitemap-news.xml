@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-sugano-tomoyuki-lockout-unsigned-freeze.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、ロックアウト突入で去就は凍結　日本人メジャー組で唯一の未定に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-noma-takayoshi-1000man-down-6000man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:00:00+09:00</news:publication_date>
+      <news:title>広島・野間峻祥、1000万円減の6000万円で更改　2年連続の減俸に危機感あらわ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-nishikawa-misho-100m-3rd-year-vice-captain.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・西川史礁、3年目で年俸1億円に到達　球団史上初、副キャプテン就任も発表</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-tajima-daiki-fa-stay-120m-2year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:00:00+09:00</news:publication_date>
+      <news:title>オリックス・田嶋大樹、FA権行使せず残留　1000万円増の1億2000万円で2年契約</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-nakayama-raito-300man-down-3500man-sakamoto-camp.html</loc>
     <news:news>
       <news:publication>
