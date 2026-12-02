@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-kobayashi-juto-350man-raise-1000man-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・小林樹斗、350万円増の1000万円で更改　2年連続戦力外から這い上がった23歳</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-ohtani-photo-disappears-mlb-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の顔写真がMLB公式サイトから消えた　ロックアウト突入で起きた異変</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-uezawa-naoyuki-status-quo-250m-4-goals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・上沢直之、現状維持の2億5000万円で更改　投手最年長が掲げた4つの目標</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-kojima-kazuya-hanshin-fa-triple-signing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:00:00+09:00</news:publication_date>
+      <news:title>阪神・小島和哉がFAで阪神入り正式発表　球団史上初のトリプル獲得が完成</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-sugano-tomoyuki-lockout-unsigned-freeze.html</loc>
     <news:news>
       <news:publication>
