@@ -29,7 +29,6 @@
 .poll-opt.voted { border-color: #d9a441; }
 .poll-total { color: #8a7a6a; font-size: .9rem; }
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="site">
@@ -40,18 +39,30 @@
       <a href="/board.html">掲示板</a>
     </nav>
   </div>
-  <nav class="corner-nav">
-    <span class="corner-group"><span class="corner-label">読む</span><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/transfers.html">移籍まとめ</a><a href="/teams.html">球団別</a></span>
-    <span class="corner-group"><span class="corner-label">調べる</span><a href="/records/">記録</a><a href="/metrics/">指標解説</a><a href="/players/">選手名鑑</a><a href="/players.html">選手一覧</a><a href="/wakate.html">期待の若手</a><a href="/cards/">カード</a><a href="/youtubers.html">YouTuber</a></span>
-    <span class="corner-group"><span class="corner-label">参加する</span><a href="/vote.html">投票</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a></span>
+  <nav class="corner-nav" aria-label="コーナー一覧">
+    <div class="corner-btns">
+      <button type="button" class="corner-btn" data-panel="yomu" aria-expanded="false">読む <span class="car">▼</span></button>
+      <button type="button" class="corner-btn" data-panel="shira" aria-expanded="false">調べる <span class="car">▼</span></button>
+      <button type="button" class="corner-btn" data-panel="sanka" aria-expanded="false">参加する <span class="car">▼</span></button>
+    </div>
+    <div class="corner-panel" id="cp-yomu" hidden><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/transfers.html">移籍まとめ</a><a href="/teams.html">球団別</a></div>
+    <div class="corner-panel" id="cp-shira" hidden><a href="/records/">記録</a><a href="/metrics/">指標解説</a><a href="/players/">選手名鑑</a><a href="/players.html">選手一覧</a><a href="/wakate.html">期待の若手</a><a href="/cards/">カード</a><a href="/youtubers.html">YouTuber</a></div>
+    <div class="corner-panel" id="cp-sanka" hidden><a href="/vote.html">投票</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a></div>
   </nav>
 <style>
-.corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px;display:flex;flex-wrap:wrap;gap:8px 18px}
-.corner-group{display:inline-flex;flex-wrap:wrap;gap:5px;align-items:center}
-.corner-label{font-size:11px;font-weight:700;letter-spacing:.1em;color:#e8d48a}
-.corner-nav a{font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
-.corner-nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+.corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px}
+.corner-btns{display:flex;gap:8px;flex-wrap:wrap}
+.corner-btn{font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;cursor:pointer}
+.corner-btn .car{font-size:10px;color:#e8d48a;display:inline-block}
+.corner-btn[aria-expanded="true"] .car{transform:rotate(180deg)}
+.corner-panel{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.corner-panel[hidden]{display:none}
+.corner-panel a{font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
+.corner-panel a:hover{background:rgba(255,255,255,.14);color:#fff}
 </style>
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('.corner-btn');if(!b)return;var nav=b.closest('.corner-nav');var p=nav.querySelector('#cp-'+b.getAttribute('data-panel'));var willOpen=p.hidden;nav.querySelectorAll('.corner-panel').forEach(function(x){x.hidden=true});nav.querySelectorAll('.corner-btn').forEach(function(x){x.setAttribute('aria-expanded','false')});if(willOpen){p.hidden=false;b.setAttribute('aria-expanded','true')}});
+</script>
 </header>
 <main>
   <div class="hero">
@@ -60,7 +71,7 @@
     <p>プロ野球の話題に、ワンタップで投票できるコーナーです。お一人さま1票、あとから変更もできます。結果はこのページとXで発表します。</p>
   </div>
 
-  <section class="card">
+  <section class="card poll" data-qid="morishita-2027-wins">
     <h2>いまの投票（2026年12月2日〜）</h2>
     <p><strong>来季、ホークスに加入する森下暢仁は何勝すると思う？</strong></p>
     <p>投票の締め切り：<strong>2026年12月9日（水）23:59</strong></p>
@@ -103,29 +114,31 @@
 <script>
 (function(){
   var API = 'https://paguo-waline.vercel.app/api/article';
-  var QID = 'morishita-2027-wins';
-  var KEY = 'baseball-poll-' + QID;
-  var opts = Array.prototype.slice.call(document.querySelectorAll('.poll-opt'));
-  function path(i){ return '/poll/' + QID + '-' + (i + 1); }
-  function myVote(){ try { var v = localStorage.getItem(KEY); return v === null ? -1 : parseInt(v, 10); } catch(e){ return -1; } }
-  function setMyVote(i){ try { if (i < 0) localStorage.removeItem(KEY); else localStorage.setItem(KEY, String(i)); } catch(e){} }
-  function paint(){ var mine = myVote(); opts.forEach(function(o, i){ o.classList.toggle('voted', mine === i); }); }
-  function post(i, action){
-    return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ path: path(i), type: 'time', action: action }) })
-      .then(function(r){ return r.json(); });
-  }
-  opts.forEach(function(o, i){
-    o.addEventListener('click', function(){
-      var mine = myVote();
-      opts.forEach(function(x){ x.disabled = true; });
-      var chain;
-      if (mine === i) chain = post(i, 'desc').then(function(){ setMyVote(-1); });
-      else if (mine >= 0) chain = post(mine, 'desc').then(function(){ return post(i, 'inc'); }).then(function(){ setMyVote(i); });
-      else chain = post(i, 'inc').then(function(){ setMyVote(i); });
-      chain.catch(function(){}).then(function(){ opts.forEach(function(x){ x.disabled = false; }); paint(); });
+  document.querySelectorAll('.poll').forEach(function(box){
+    var QID = box.getAttribute('data-qid');
+    var KEY = 'baseball-poll-' + QID;
+    var opts = Array.prototype.slice.call(box.querySelectorAll('.poll-opt'));
+    function path(i){ return '/poll/' + QID + '-' + (i + 1); }
+    function myVote(){ try { var v = localStorage.getItem(KEY); return v === null ? -1 : parseInt(v, 10); } catch(e){ return -1; } }
+    function setMyVote(i){ try { if (i < 0) localStorage.removeItem(KEY); else localStorage.setItem(KEY, String(i)); } catch(e){} }
+    function paint(){ var mine = myVote(); opts.forEach(function(o, i){ o.classList.toggle('voted', mine === i); }); }
+    function post(i, action){
+      return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ path: path(i), type: 'time', action: action }) })
+        .then(function(r){ return r.json(); });
+    }
+    opts.forEach(function(o, i){
+      o.addEventListener('click', function(){
+        var mine = myVote();
+        opts.forEach(function(x){ x.disabled = true; });
+        var chain;
+        if (mine === i) chain = post(i, 'desc').then(function(){ setMyVote(-1); });
+        else if (mine >= 0) chain = post(mine, 'desc').then(function(){ return post(i, 'inc'); }).then(function(){ setMyVote(i); });
+        else chain = post(i, 'inc').then(function(){ setMyVote(i); });
+        chain.catch(function(){}).then(function(){ opts.forEach(function(x){ x.disabled = false; }); paint(); });
+      });
     });
+    paint();
   });
-  paint();
 })();
 </script>
 </body>
