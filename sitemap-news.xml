@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-suzuki-seiya-padres-official-number27.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:00:00+09:00</news:publication_date>
+      <news:title>パドレス、鈴木誠也の獲得を正式発表　5年175億円、背番号は「27」のまま右翼へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-nishida-rikuu-rockies-trade.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:00:00+09:00</news:publication_date>
+      <news:title>西田陸浮、ロッキーズへトレード移籍　DFAの翌日に新天地決定、菅野智之がいた球団で再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-itoh-hiromi-cubs-official-deal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:00:00+09:00</news:publication_date>
+      <news:title>伊藤大海、カブスと単年総額12.8億円で正式契約　2年目は球団オプション、結果が問われる1年に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-nakamura-yuta-ikusei-recontract.html</loc>
     <news:news>
       <news:publication>
