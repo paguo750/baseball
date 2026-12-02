@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-nakamura-yuhei-150m-fukutsu-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・中村悠平、現状維持の1億5000万円で更改　右眼3度手術からの復活へ色紙に「不屈」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-giants-4-players-koshin-nishidate-izumi-takanashi-kobayashi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・小林誠司ら4人が契約更改　西舘勇陽は現状維持、泉圭輔は600万円減</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-mitsuhiro-hotaka-hiroshima-draft5-kari-keiyaku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:00:00+09:00</news:publication_date>
+      <news:title>広島ドラ5・光弘帆高が仮契約　契約金3500万円、年俸750万円　背番号は「45」、目標は宗山塁</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-namiki-hidetaka-1450man-haishui.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・並木秀尊、150万円減の1450万円で更改　盗塁王・岩田に「先を越された」7年目は背水の陣</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-kuwahara-masashi-200m-status-quo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:00:00+09:00</news:publication_date>
+      <news:title>西武・桑原将志、現状維持の2億円で更改　移籍1年目は3度の離脱で62試合「悔しいの一言に尽きます」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-richard-talkshow-2days-after-surgery.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・リチャード、手術2日後にトークショー出演　松井監督の金言明かし4番へ「来年中、どこかでどっしり座れるように」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-takeuchi-natsuki-8000man-11wins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:00:00+09:00</news:publication_date>
+      <news:title>西武・武内夏暉、大幅増の年俸8000万円で更改　11勝左腕が「全て勝ちます」と来季へ宣言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-nakamura-takeya-6000man-26th-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:00:00+09:00</news:publication_date>
+      <news:title>西武・中村剛也、1500万円減の6000万円で更改　現役最年長43歳は26年目へ「ホームラン王を目指して頑張ります」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-hanshin-toi-reiji-ybs-holdings-nyudan.html</loc>
     <news:news>
       <news:publication>
