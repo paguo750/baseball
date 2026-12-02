@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-matoba-riku-hanshin-draft5-kari-keiyaku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ5・的場吏玖が仮契約　契約金4000万円、年俸700万円　「やったるぞ」で新人王狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-japanese-mlb-600oku-kanno-last-undecided.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:00:00+09:00</news:publication_date>
+      <news:title>日本人メジャー6選手の今オフ契約総額600億円超　去就未定は菅野智之だけ、ロックアウトで凍結</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-masuda-riku-3000man-ishizuka-rivalry.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・増田陸、400万円増の3000万円で更改　24年ドラ1石塚に「譲ってはいけない」丸刈り宣言も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-sasahara-misaki-1300man-oikos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・笹原操希、700万円増の1300万円で更改　昇給分は「700万全部」オイコスに？</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-nintai-kokuji-iwasada-nishi-viciedo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T20:00:00+09:00</news:publication_date>
+      <news:title>NPBが任意引退を公示　阪神・岩貞祐太と西勇輝、DeNAビシエドら　外国人自由契約も一覧に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-matsuzaka-daisuke-oda-shoki-advice.html</loc>
     <news:news>
       <news:publication>
