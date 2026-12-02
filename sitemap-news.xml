@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-imanaga-rangers-contract-details.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:00:00+09:00</news:publication_date>
+      <news:title>今永昇太のレンジャーズ契約、3年総額81.6億円の内訳が判明　4年目は相互オプション付き</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-mlb-lockout-begins-december.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト突入が決定　コミッショナーが正式発表、史上5度目の業務停止へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-hanshin-nakagawa-yuto-free-agent.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:00:00+09:00</news:publication_date>
+      <news:title>阪神・中川勇斗が自由契約に　開幕スタメンを務めた22歳捕手、阪神からは12人が公示</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-npb-reserved-list-announced-hernandez.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:00:00+09:00</news:publication_date>
+      <news:title>NPB保留者名簿が公示　ソフトバンク・ヘルナンデスらが名簿外れ、去就が一気に動き出す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-orix-sean-jerry-departure.html</loc>
     <news:news>
       <news:publication>
