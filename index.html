@@ -30,16 +30,24 @@
 <body>
 <header class="site">
   <div class="inner">
-    <a class="brand" href="./">飼い主の野球コメントスタジアム<small>baseball.pug-o.jp</small></a>
+    <a class="brand" href="/">飼い主の野球コメントスタジアム<small>baseball.pug-o.jp</small></a>
     <nav class="site-nav">
-      <a href="./">トップ</a>
-      <a href="news/">ニュース</a>
-      <a href="scores.html">試合結果</a>
-      <a href="transfers.html">移籍まとめ</a>
-      <a href="teams.html">球団別</a>
-      <a href="board.html">掲示板</a>
+      <a href="/">トップ</a>
+      <a href="/board.html">掲示板</a>
     </nav>
   </div>
+  <nav class="corner-nav">
+    <span class="corner-group"><span class="corner-label">読む</span><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/transfers.html">移籍まとめ</a><a href="/teams.html">球団別</a></span>
+    <span class="corner-group"><span class="corner-label">調べる</span><a href="/records/">記録</a><a href="/metrics/">指標解説</a><a href="/players/">選手名鑑</a><a href="/players.html">選手一覧</a><a href="/wakate.html">期待の若手</a><a href="/cards/">カード</a><a href="/youtubers.html">YouTuber</a></span>
+    <span class="corner-group"><span class="corner-label">参加する</span><a href="/vote.html">投票</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a></span>
+  </nav>
+<style>
+.corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px;display:flex;flex-wrap:wrap;gap:8px 18px}
+.corner-group{display:inline-flex;flex-wrap:wrap;gap:5px;align-items:center}
+.corner-label{font-size:11px;font-weight:700;letter-spacing:.1em;color:#e8d48a}
+.corner-nav a{font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
+.corner-nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+</style>
 </header>
 <main>
   <div class="hero">
@@ -172,11 +180,11 @@
     </div>
     <div class="rank-panel" data-period="h24" data-team="阪神" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-fa-10-players-almost-settled.html">FA宣言10人の去就がほぼ出揃う　阪神は史上最多3人同時獲得、未定は太田光のみ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-okada-sato-modottekunna.html">佐藤輝明に岡田彰布「もう戻ってくんな」　カブス挑戦へ叱咤激励、成功のカギは「真っすぐを打つこと」</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-hanshin-gaikokujin-3-zanryu.html">阪神、ドリスら外国人3投手の残留を発表　今季所属の全外国人の去就が決定</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-takahashi-haruto-150m-raise-180m-sawamura.html">阪神・高橋遥人が1億5000万円増の1億8000万円で更改　沢村賞左腕が6倍アップ、「おいしいご飯を食べに行きたい」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-kudo-yasunari-650-percent-raise-6300man.html">阪神・工藤泰成が650％アップの6300万円で更改　163キロの新守護神、使い道は「最高級のプロテイン」</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-okada-sato-modottekunna.html">佐藤輝明に岡田彰布「もう戻ってくんな」　カブス挑戦へ叱咤激励、成功のカギは「真っすぐを打つこと」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-hanshin-gaikokujin-3-zanryu.html">阪神、ドリスら外国人3投手の残留を発表　今季所属の全外国人の去就が決定</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-02-takahashi-haruto-150m-raise-180m-sawamura.html">阪神・高橋遥人が1億5000万円増の1億8000万円で更改　沢村賞左腕が6倍アップ、「おいしいご飯を食べに行きたい」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-kudo-yasunari-650-percent-raise-6300man.html">阪神・工藤泰成が650％アップの6300万円で更改　163キロの新守護神、使い道は「最高級のプロテイン」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-hanshin-nakagawa-yuto-free-agent.html">阪神・中川勇斗が自由契約に　開幕スタメンを務めた22歳捕手、阪神からは12人が公示</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="h24" data-team="DeNA" hidden>
@@ -184,17 +192,17 @@
       <li><span class="rank-num rank-1">1</span><a href="news/2026-12-02-dena-fujinami-13-free-agents.html">DeNA、藤浪晋太郎ら13人が自由契約に　NPBが保留者名簿を公示</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-shibata-ryutaku-renewal-35m.html">DeNA・柴田竜拓、500万円減の3500万円で更改　色紙に「リーグ優勝」、12年目へ決意</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-mimori-daiki-renewal-52m.html">DeNA・三森大貴、200万円増の5200万円で更改　来季は中堅手で定位置狙い、目標は2ケタ本塁打</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-ishida-yutaro-number18-renewal.html">DeNA・石田裕太郎、背番号「18」継承で5000万円更改　三浦大輔氏のエース番号を受け継ぐ</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-furuichi-takeru-400man-raise-1200man.html">DeNA・古市尊が400万円増の1200万円で更改　人的補償加入で打率.359、CS・日本シリーズでマスク</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-furuichi-takeru-400man-raise-1200man.html">DeNA・古市尊が400万円増の1200万円で更改　人的補償加入で打率.359、CS・日本シリーズでマスク</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-hamachi-masumi-pay-rise-46m.html">DeNA・浜地真澄、1800万円増の4600万円で更改　色紙は「キャリアハイ」、古巣阪神戦の初勝利が評価</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="h24" data-team="広島" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-12-02-kikuchi-ryosuke-status-quo-170m.html">広島・菊池涼介が現状維持の1億7000万円プラス出来高で更改　「勝つためのピースに」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-tokoda-hiroki-hiroshima-fa-stay.html">広島、床田寛樹の残留を正式発表　FA権行使で球団初の宣言残留、今季初の残留に</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-02-sakakura-shogo-farewell-apology.html">ロッテ移籍の坂倉将吾、広島ファンに謝罪　「主力になってから優勝できなかった心残りが一番ある」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-hiroshima-fa-trio-outcome.html">広島FA3人の去就が判明　坂倉はロッテ、森下はソフトバンク、床田は球団初の宣言残留</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-hiroshima-senryokugai-6-shinro.html">広島戦力外6選手の進路が見えてきた　松本竜也に複数オファー、中村貴浩は米独立リーグ挑戦を検討</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-02-sakakura-shogo-farewell-apology.html">ロッテ移籍の坂倉将吾、広島ファンに謝罪　「主力になってから優勝できなかった心残りが一番ある」</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-hiroshima-fa-trio-outcome.html">広島FA3人の去就が判明　坂倉はロッテ、森下はソフトバンク、床田は球団初の宣言残留</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-hiroshima-senryokugai-6-shinro.html">広島戦力外6選手の進路が見えてきた　松本竜也に複数オファー、中村貴浩は米独立リーグ挑戦を検討</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-noma-takayoshi-1000man-down-6000man.html">広島・野間峻祥、1000万円減の6000万円で更改　2年連続の減俸に危機感あらわ</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="h24" data-team="ヤクルト" hidden>
@@ -224,19 +232,19 @@
     <div class="rank-panel" data-period="h24" data-team="日本ハム" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-gunji-ito-taikai-cubs-yell.html">日本ハム・郡司裕也、カブス合意の伊藤大海へ「もう帰ってこなくていいぞ」　同学年のエール</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-kitayama-koki-2oku-renewal.html">日本ハム・北山亘基、年俸2億円でサイン　最多勝と最高勝率の2冠を手に来季は沢村賞へ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-nomura-yuki-renewal-90m.html">日本ハム・野村佑希、3200万円増の9000万円で更改　自己最多17本塁打も「まだまだ足りない」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-narama-daiki-nipponham-renewal.html">日本ハム・奈良間大己、アップ更改で第2子誕生も報告　来季目標は「3割、15本、レギュラー」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-gunji-yuya-renewal-120m.html">日本ハム・郡司裕也、1000万円増の1億2000万円で更改　来季は左腕の専属捕手に名乗り</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-nomura-yuki-renewal-90m.html">日本ハム・野村佑希、3200万円増の9000万円で更改　自己最多17本塁打も「まだまだ足りない」</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-gunji-yuya-renewal-120m.html">日本ハム・郡司裕也、1000万円増の1億2000万円で更改　来季は左腕の専属捕手に名乗り</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-kitayama-koki-2oku-renewal.html">日本ハム・北山亘基、年俸2億円でサイン　最多勝と最高勝率の2冠を手に来季は沢村賞へ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-yamagata-fukushima-nipponham-renewal.html">日本ハム・山縣秀＆福島蓮、アップ更改　使い道はそろって「一人暮らしの初期費用」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="h24" data-team="楽天" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-suzuki-shoten-rakuten-renewal.html">楽天・鈴木翔天、440万円減の8360万円で更改　難病手術からの復帰シーズン振り返り来季は「勝負」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-kofukada-hiroto-rakuten-renewal.html">楽天・小深田大翔、1300万円減の7200万円で更改　FA権行使せず残留「このチームで優勝したい」</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-watanabe-shota-rakuten-ikusei.html">楽天・渡辺翔太が育成選手として再契約　「ルーキーくらいのガツガツした気持ちで」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-fujiwara-sota-160km-talkshow.html">楽天・藤原聡大、160キロへ意欲　トークショーで「1キロずつ刻んでいきたい」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-rakuten-uniform-numbers-2027.html">楽天、佐藤直樹は「38」→「33」　大江竜聖は「61」、辛島航コーチは「98」に決定</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-watanabe-shota-rakuten-ikusei.html">楽天・渡辺翔太が育成選手として再契約　「ルーキーくらいのガツガツした気持ちで」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-02-fujiwara-sota-160km-talkshow.html">楽天・藤原聡大、160キロへ意欲　トークショーで「1キロずつ刻んでいきたい」</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-rakuten-uniform-numbers-2027.html">楽天、佐藤直樹は「38」→「33」　大江竜聖は「61」、辛島航コーチは「98」に決定</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-rakuten-suketto-4-zanryu-voit-mccusker.html">楽天、ボイトら助っ人4選手の残留を発表　元メジャー本塁打王は肘手術から復活へ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-rakuten-13-free-agents-ito-watanabe.html">楽天、伊藤光・渡辺翔太・石原彪ら13人が自由契約に</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="h24" data-team="西武" hidden>
@@ -259,11 +267,11 @@
     </div>
     <div class="rank-panel" data-period="h24" data-team="オリックス" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-hirooka-taishi-orix-holdout.html">オリックス・広岡大志、今オフの保留1号　「話し合いの時間をもう少し重ねたい」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-nakagawa-keita-orix-farewell.html">阪神へFA移籍の中川圭太、オリックス納会で別れのあいさつ　3日にはファンへ直接メッセージ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-02-tajima-daiki-fa-stay-120m-2year.html">オリックス・田嶋大樹、FA権行使せず残留　1000万円増の1億2000万円で2年契約</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-iwasaki-sho-status-quo-6500man-20th-year.html">オリックス・岩崎翔が現状維持の6500万円で更改　来季20年目、「年齢にあらがっていきたい」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-takashima-taito-1600man-raise-4000man-dumbbell.html">オリックス・高島泰都が1600万円増の4000万円で更改　異例の要望は「京セラのダンベルを増やしてほしい」</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-nakagawa-keita-orix-farewell.html">阪神へFA移籍の中川圭太、オリックス納会で別れのあいさつ　3日にはファンへ直接メッセージ</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-02-tajima-daiki-fa-stay-120m-2year.html">オリックス・田嶋大樹、FA権行使せず残留　1000万円増の1億2000万円で2年契約</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-02-iwasaki-sho-status-quo-6500man-20th-year.html">オリックス・岩崎翔が現状維持の6500万円で更改　来季20年目、「年齢にあらがっていきたい」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-takashima-taito-1600man-raise-4000man-dumbbell.html">オリックス・高島泰都が1600万円増の4000万円で更改　異例の要望は「京セラのダンベルを増やしてほしい」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-yoshida-kosei-400man-raise-3200man-starter-return.html">オリックス・吉田輝星が400万円増の3200万円で更改　来季は先発再転向、「ローテーション守り切る」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="h24" data-team="MLB" hidden>
@@ -288,9 +296,9 @@
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-ohtani-oda-shoki-genkyu.html">大谷翔平、横浜高・織田翔希の進路に言及　「一概に同じ状況ではない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-oda-shoki-us-college-option.html">織田翔希、巨人でもメジャーでもない「第3の道」　米誌が大学進学の可能性を伝える</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-27-kyojin-togo-orita-shoki-comment.html">巨人・戸郷翔征、ドラ1織田翔希にエール　「来てくれたらうれしい」米挑戦も「勇気ある決断」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-oda-giants-55-shomen.html">巨人、織田翔希とドラフト後初の顔合わせ　背番号「55」提示、90ページの冊子で熱烈プレゼン</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-chinen-taisei-shihai-return.html">巨人・知念大成、長打に照準で支配下返り咲きへ　小学校訪問で「顔と名前を覚えてもらいたい」</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-02-chinen-taisei-shihai-return.html">巨人・知念大成、長打に照準で支配下返り咲きへ　小学校訪問で「顔と名前を覚えてもらいたい」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-27-nagashima-kazushige-orita-lockout.html">長嶋一茂、織田翔希の米挑戦に警鐘　「ロックアウト長引けば1年を棒に振る可能性」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-giants-17-free-agents-asano-hagio.html">巨人、球団別最多の17人が自由契約に　浅野翔吾、萩尾匡也らが名簿外れる</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d7" data-team="阪神" hidden>
@@ -298,8 +306,8 @@
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-hanshin-christopher-morel-agreement.html">阪神、メジャー通算75発のモレルと大筋合意　助っ人野手補強第1弾、内外野こなすユーティリティー</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-27-hanshin-fujikawa-shimomura-nishinomiya.html">阪神・藤川監督「佐藤はもういませんから。次は下村をど真ん中に」　西宮市民報告会で地元の右腕に期待</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-11-27-hanshin-sato-teruaki-breakthrough-moment.html">カブス合意の佐藤輝明が「殻を破った瞬間」　藤川監督が明かす秋季キャンプのノック秘話</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-fa-10-players-almost-settled.html">FA宣言10人の去就がほぼ出揃う　阪神は史上最多3人同時獲得、未定は太田光のみ</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-okada-sato-modottekunna.html">佐藤輝明に岡田彰布「もう戻ってくんな」　カブス挑戦へ叱咤激励、成功のカギは「真っすぐを打つこと」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d7" data-team="DeNA" hidden>
@@ -313,11 +321,11 @@
     </div>
     <div class="rank-panel" data-period="d7" data-team="広島" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-27-hiroshima-morishita-fa-decision-soon.html">広島・森下暢仁、FA去就は「近々答えを出せたら」　巨人・ソフトバンク・DeNAが獲得調査</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-fa-market-7-of-10-undecided.html">FA解禁2週間、去就決まったのは10人中3人だけ　広島の主力3人ら7人が決断待ち</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-morishita-senshukai-golf.html">森下暢仁、広島の選手会ゴルフに出席　ソフトバンク移籍の正式発表は「決まり次第、報告します」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-morishita-softbank-4yr-20oku.html">広島FA森下暢仁、ソフトバンク入り決断　4年総額20億円超の大型契約と報道</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-fa-market-7-of-10-undecided.html">FA解禁2週間、去就決まったのは10人中3人だけ　広島の主力3人ら7人が決断待ち</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-30-morishita-senshukai-golf.html">森下暢仁、広島の選手会ゴルフに出席　ソフトバンク移籍の正式発表は「決まり次第、報告します」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-morishita-softbank-4yr-20oku.html">広島FA森下暢仁、ソフトバンク入り決断　4年総額20億円超の大型契約と報道</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-matsuda-owner-morishita-regret-stay-hope.html">広島・松田オーナー、森下のソフトバンク入りに「残念」　「残ってくれればいいなと思っていた」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d7" data-team="ヤクルト" hidden>
@@ -333,9 +341,9 @@
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-30-asao-takuya-official-site-instagram.html">中日退団の浅尾拓也氏、公式サイトとインスタを開設　現役選手からも反応続々</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-yamamoto-yasuhiro-gengaku-zanryu.html">中日・山本泰寛、500万円減の3000万円で更改　FA権を行使せず残留を決断</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-abe-toshiki-double-salary-renewal.html">中日・阿部寿樹、倍増3000万円でサイン　4年ぶり復帰の「マスター」が勝負強さで評価される</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-ono-yudai-2oku1000man.html">中日・大野雄大、4000万円増の2億1000万円で更改　3年ぶりの2億円超え</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-abe-toshiki-double-salary-renewal.html">中日・阿部寿樹、倍増3000万円でサイン　4年ぶり復帰の「マスター」が勝負強さで評価される</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-takahashi-hiroto-pay-cut-190m.html">中日・高橋宏斗、1000万円減の1億9000万円で更改　来季の開幕投手に名乗り</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-28-muramatsu-kaito-contract-renewal-players-chairman.html">中日・村松開人、2400万円増の5200万円でサイン　来季から選手会長に就任</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d7" data-team="ソフトバンク" hidden>
@@ -350,19 +358,19 @@
     <div class="rank-panel" data-period="d7" data-team="日本ハム" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-imagawa-yuma-hold-explanation.html">日本ハム・今川優馬、保留の理由を自ら説明　「出場機会をくれとは言ってない」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-gunji-ito-taikai-cubs-yell.html">日本ハム・郡司裕也、カブス合意の伊藤大海へ「もう帰ってこなくていいぞ」　同学年のエール</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-kitayama-koki-2oku-renewal.html">日本ハム・北山亘基、年俸2億円でサイン　最多勝と最高勝率の2冠を手に来季は沢村賞へ</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-gunji-ito-taikai-cubs-yell.html">日本ハム・郡司裕也、カブス合意の伊藤大海へ「もう帰ってこなくていいぞ」　同学年のエール</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-ito-hiromi-cubs-agreement.html">伊藤大海、カブスと契約合意　佐藤輝明と投打で同僚に　ポスティング組3人全員決着</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-ikeda-kono-daifuku-down.html">日本ハム・池田隆英と河野竜生が大幅ダウン更改　「来年、取り返したい」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-fighters-yamazaki-shindo-contracts.html">日本ハム・山﨑福也は現状維持2.5億円で更改　進藤勇也は倍増の2400万円</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d7" data-team="楽天" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-rakuten-taira-ryuya-nenpo-sanbai.html">楽天・平良竜哉、年俸3倍でも「物欲ゼロ」　巨人・坂本との自主トレでさらなる飛躍へ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-tatsumi-gg-award-costume.html">辰己涼介、GG賞表彰式で今年もド派手衣装　6年連続受賞を“アーティスト風”で彩る</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-suzuki-shoten-rakuten-renewal.html">楽天・鈴木翔天、440万円減の8360万円で更改　難病手術からの復帰シーズン振り返り来季は「勝負」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-kofukada-hiroto-rakuten-renewal.html">楽天・小深田大翔、1300万円減の7200万円で更改　FA権行使せず残留「このチームで優勝したい」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-koja-itsuki.html">楽天・古謝樹、1350万円増の5300万円でサイン　最終登板の1安打14奪三振が評価に</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-koja-itsuki.html">楽天・古謝樹、1350万円増の5300万円でサイン　最終登板の1安打14奪三振が評価に</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-dena-ota-hikaru-fa-yonen.html">DeNA、FAの太田光に4年契約を提示　広島・楽天と三つ巴の争奪戦に</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-watanabe-shota-rakuten-ikusei.html">楽天・渡辺翔太が育成選手として再契約　「ルーキーくらいのガツガツした気持ちで」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-27-rakuten-watanabe-yoshiaki-salary-2600man.html">楽天・渡辺佳明、200万円減の2600万円で更改　来季は3割と規定打席到達へ</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d7" data-team="西武" hidden>
@@ -385,11 +393,11 @@
     </div>
     <div class="rank-panel" data-period="d7" data-team="オリックス" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-hirooka-taishi-orix-holdout.html">オリックス・広岡大志、今オフの保留1号　「話し合いの時間をもう少し重ねたい」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-tonmiya-knee-recovery-report.html">戦力外の頓宮裕真、右膝手術からの回復を報告　「骨が出来てきました」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-higashimatsu-kaisei-1100man.html">オリックス・東松快征、450万円増の1100万円で更改　来季は2桁勝利と新人王を宣言</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-tonmiya-knee-recovery-report.html">戦力外の頓宮裕真、右膝手術からの回復を報告　「骨が出来てきました」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-nakagawa-keita-orix-farewell.html">阪神へFA移籍の中川圭太、オリックス納会で別れのあいさつ　3日にはファンへ直接メッセージ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-orix-espinoza-machado-extension.html">オリックス、エスピノーザとマチャドの契約延長を発表　最多勝＆セーブ王の助っ人両輪が残留</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d7" data-team="MLB" hidden>
@@ -406,78 +414,78 @@
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-ohtani-oda-shoki-genkyu.html">大谷翔平、横浜高・織田翔希の進路に言及　「一概に同じ状況ではない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-30-asao-takuya-official-site-instagram.html">中日退団の浅尾拓也氏、公式サイトとインスタを開設　現役選手からも反応続々</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-yamamoto-yudai-number-2-inherit.html">ソフトバンク・山本祐大、来季から背番号「2」　城島CBOらが付けた栄光の番号を継承へ</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-sugano-tomoyuki-last-fa-cba-deadline.html">菅野智之の去就、期限は今日13時59分　日本人メジャー組で最後の未定に</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-suzuki-seiya-padres-five-years-pursuit.html">パドレス、鈴木誠也を5年前から狙っていた　米メディアが明かす大型契約の舞台裏</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-sugano-tomoyuki-last-fa-cba-deadline.html">菅野智之の去就、期限は今日13時59分　日本人メジャー組で最後の未定に</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="巨人" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-ohtani-oda-shoki-genkyu.html">大谷翔平、横浜高・織田翔希の進路に言及　「一概に同じ状況ではない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-oda-shoki-us-college-option.html">織田翔希、巨人でもメジャーでもない「第3の道」　米誌が大学進学の可能性を伝える</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-27-kyojin-togo-orita-shoki-comment.html">巨人・戸郷翔征、ドラ1織田翔希にエール　「来てくれたらうれしい」米挑戦も「勇気ある決断」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-oda-giants-55-shomen.html">巨人、織田翔希とドラフト後初の顔合わせ　背番号「55」提示、90ページの冊子で熱烈プレゼン</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-chinen-taisei-shihai-return.html">巨人・知念大成、長打に照準で支配下返り咲きへ　小学校訪問で「顔と名前を覚えてもらいたい」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-giants-kishida-pay-cut-6200man.html">巨人・岸田行倫、800万円減の6200万円で更改　主将2年目へ巻き返し誓う</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="阪神" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-hanshin-christopher-morel-agreement.html">阪神、メジャー通算75発のモレルと大筋合意　助っ人野手補強第1弾、内外野こなすユーティリティー</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-27-hanshin-fujikawa-shimomura-nishinomiya.html">阪神・藤川監督「佐藤はもういませんから。次は下村をど真ん中に」　西宮市民報告会で地元の右腕に期待</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-npb-awards-best-nine-sato-248.html">ベストナイン発表　佐藤輝明は満票にあと1票、満票は森下翔太だけ</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-27-hanshin-sato-teruaki-breakthrough-moment.html">カブス合意の佐藤輝明が「殻を破った瞬間」　藤川監督が明かす秋季キャンプのノック秘話</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-hanshin-maekawa-ukyo-3700man.html">阪神・前川右京、600万増の3700万円で更改　2度の骨折に泣いた1年から「ポスト・サトテル」へ</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-hanshin-christopher-morel-agreement.html">阪神、メジャー通算75発のモレルと大筋合意　助っ人野手補強第1弾、内外野こなすユーティリティー</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-27-hanshin-fujikawa-shimomura-nishinomiya.html">阪神・藤川監督「佐藤はもういませんから。次は下村をど真ん中に」　西宮市民報告会で地元の右腕に期待</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-npb-awards-best-nine-sato-248.html">ベストナイン発表　佐藤輝明は満票にあと1票、満票は森下翔太だけ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-27-hanshin-sato-teruaki-breakthrough-moment.html">カブス合意の佐藤輝明が「殻を破った瞬間」　藤川監督が明かす秋季キャンプのノック秘話</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="DeNA" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-ebina-tatsuo-alma-mater-championship-vow.html">DeNA・蝦名達夫、母校で来季の日本一を誓う　「納得がいかずに終わったシーズン」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-dena-fujinami-13-free-agents.html">DeNA、藤浪晋太郎ら13人が自由契約に　NPBが保留者名簿を公示</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-28-yokohama-stadium-giant-vision-2027.html">横浜スタジアムが国内最大級の巨大ビジョンへ　88メートル×12メートル、2027年3月完成</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-dena-reynolds-encarnacion-zanryu.html">DeNA、守護神レイノルズと4番エンカーナシオンが来季も残留　投打の柱がそろって契約</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-ebina-tatsuo-alma-mater-championship-vow.html">DeNA・蝦名達夫、母校で来季の日本一を誓う　「納得がいかずに終わったシーズン」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-dena-fujinami-13-free-agents.html">DeNA、藤浪晋太郎ら13人が自由契約に　NPBが保留者名簿を公示</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="広島" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-27-hiroshima-morishita-fa-decision-soon.html">広島・森下暢仁、FA去就は「近々答えを出せたら」　巨人・ソフトバンク・DeNAが獲得調査</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-fa-market-7-of-10-undecided.html">FA解禁2週間、去就決まったのは10人中3人だけ　広島の主力3人ら7人が決断待ち</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-morishita-senshukai-golf.html">森下暢仁、広島の選手会ゴルフに出席　ソフトバンク移籍の正式発表は「決まり次第、報告します」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-morishita-softbank-4yr-20oku.html">広島FA森下暢仁、ソフトバンク入り決断　4年総額20億円超の大型契約と報道</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-fa-market-7-of-10-undecided.html">FA解禁2週間、去就決まったのは10人中3人だけ　広島の主力3人ら7人が決断待ち</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-30-morishita-senshukai-golf.html">森下暢仁、広島の選手会ゴルフに出席　ソフトバンク移籍の正式発表は「決まり次第、報告します」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-morishita-softbank-4yr-20oku.html">広島FA森下暢仁、ソフトバンク入り決断　4年総額20億円超の大型契約と報道</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-matsuda-owner-morishita-regret-stay-hope.html">広島・松田オーナー、森下のソフトバンク入りに「残念」　「残ってくれればいいなと思っていた」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="ヤクルト" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-25-swallows-yamada-ryusei-chosa.html">ヤクルト、巨人戦力外の山田龍聖を獲得調査　先発も救援もこなす万能左腕、育成での獲得を検討か</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-swallows-quijada-liranzo-leave.html">ヤクルト、キハダとリランソが退団へ　救援陣を支えた助っ人2投手が1年で去る</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-30-fukuhara-inherits-number-22.html">ヤクルト・ドラ3福原聖矢、高津前監督の背番号「22」を継承　「捕手の番号にしたい」と意気込み</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-nakamura-yuhei-super-ultra-comeback.html">ヤクルト・中村悠平、右眼の大けがから「スーパーウルトラカムバックを目指して」　ファン感で元気な姿</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-mogi-eigoro-offer-machi.html">戦力外の茂木栄五郎、NPBでの現役続行へオファーを待つ　戸田で自主トレを継続</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-yakult-nakamura-management-deal.html">ヤクルト・中村悠平がマネジメント会社と契約　鈴木誠也らと同じ会社</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-swallows-quijada-liranzo-leave.html">ヤクルト、キハダとリランソが退団へ　救援陣を支えた助っ人2投手が1年で去る</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-fukuhara-inherits-number-22.html">ヤクルト・ドラ3福原聖矢、高津前監督の背番号「22」を継承　「捕手の番号にしたい」と意気込み</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-28-nakamura-yuhei-super-ultra-comeback.html">ヤクルト・中村悠平、右眼の大けがから「スーパーウルトラカムバックを目指して」　ファン感で元気な姿</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="中日" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-30-asao-takuya-official-site-instagram.html">中日退団の浅尾拓也氏、公式サイトとインスタを開設　現役選手からも反応続々</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-yamamoto-yasuhiro-gengaku-zanryu.html">中日・山本泰寛、500万円減の3000万円で更改　FA権を行使せず残留を決断</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
       <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-abe-toshiki-double-salary-renewal.html">中日・阿部寿樹、倍増3000万円でサイン　4年ぶり復帰の「マスター」が勝負強さで評価される</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-ono-yudai-2oku1000man.html">中日・大野雄大、4000万円増の2億1000万円で更改　3年ぶりの2億円超え</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-takahashi-hiroto-pay-cut-190m.html">中日・高橋宏斗、1000万円減の1億9000万円で更改　来季の開幕投手に名乗り</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="ソフトバンク" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-yamamoto-yudai-number-2-inherit.html">ソフトバンク・山本祐大、来季から背番号「2」　城島CBOらが付けた栄光の番号を継承へ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-02-yanagimachi-tatsuru-number-7-legend.html">ソフトバンク・柳町達、来季から背番号「7」　中村晃のレジェンドナンバーを受け継ぐ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-29-kokubo-spring-camp-reform-feb9.html">ソフトバンク小久保監督、来春キャンプ大変革　A組は異例の2月9日キャンプイン、前田悠伍は1日から</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-maeda-yugo-major-ichiban-mokuhyo.html">新人王・前田悠伍、メジャーは「一番の目標」　「プロに入ってから思いは強まっている」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-uehara-rookie-maeda-takemaru-rest-advice.html">上原浩治氏、新人王の前田悠伍と竹丸和幸に助言　「疲れを取らないと、私みたいにケガをする」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-softbank-son-sponsor-party-2026.html">ソフトバンク孫オーナー、2年連続日本一にご満悦　スポンサーパーティーで来季の頂点維持に期待</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-02-yanagimachi-tatsuru-number-7-legend.html">ソフトバンク・柳町達、来季から背番号「7」　中村晃のレジェンドナンバーを受け継ぐ</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-29-kokubo-spring-camp-reform-feb9.html">ソフトバンク小久保監督、来春キャンプ大変革　A組は異例の2月9日キャンプイン、前田悠伍は1日から</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-maeda-yugo-major-ichiban-mokuhyo.html">新人王・前田悠伍、メジャーは「一番の目標」　「プロに入ってから思いは強まっている」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="日本ハム" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-imagawa-yuma-hold-explanation.html">日本ハム・今川優馬、保留の理由を自ら説明　「出場機会をくれとは言ってない」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-nipponham-shibata-contract-2027.html">日本ハム・柴田獅子が増額更改　来季の目標は「先発で1勝」と「2桁本塁打」</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-fighters-hasegawa-takehiro-return.html">日本ハム、長谷川威展を育成で再獲得　ソフトバンク戦力外の左腕が4年ぶり古巣復帰</a></li>
       <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-gunji-ito-taikai-cubs-yell.html">日本ハム・郡司裕也、カブス合意の伊藤大海へ「もう帰ってこなくていいぞ」　同学年のエール</a></li>
       <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-ito-hiromi-fa-group-kigen-1shukan.html">伊藤大海の交渉期限はあと1週間　鈴木誠也、今永昇太ら日本人FA組も駆け込み決着か</a></li>
       </ol>
@@ -485,19 +493,19 @@
     <div class="rank-panel" data-period="d30" data-team="楽天" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-rakuten-taira-ryuya-nenpo-sanbai.html">楽天・平良竜哉、年俸3倍でも「物欲ゼロ」　巨人・坂本との自主トレでさらなる飛躍へ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-tatsumi-gg-award-costume.html">辰己涼介、GG賞表彰式で今年もド派手衣装　6年連続受賞を“アーティスト風”で彩る</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-suzuki-shoten-rakuten-renewal.html">楽天・鈴木翔天、440万円減の8360万円で更改　難病手術からの復帰シーズン振り返り来季は「勝負」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-rakuten-asamura-eito-down-koshin.html">楽天・浅村栄斗が減額制限超えのダウンで契約更改　プロ19年目へ「再スタート」を誓う</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-kofukada-hiroto-rakuten-renewal.html">楽天・小深田大翔、1300万円減の7200万円で更改　FA権行使せず残留「このチームで優勝したい」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-rakuten-asamura-eito-down-koshin.html">楽天・浅村栄斗が減額制限超えのダウンで契約更改　プロ19年目へ「再スタート」を誓う</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-24-rakuten-suzuki-daichi-pay-cut.html">楽天・鈴木大地が減額制限超えの大幅減俸で更改　来季16年目へ「挑戦者」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-koja-itsuki.html">楽天・古謝樹、1350万円増の5300万円でサイン　最終登板の1安打14奪三振が評価に</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-dena-ota-hikaru-fa-yonen.html">DeNA、FAの太田光に4年契約を提示　広島・楽天と三つ巴の争奪戦に</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="西武" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-takahashi-kosei-diamondbacks-one-year-deal.html">高橋光成、ダイヤモンドバックスと1年契約で合意　昨オフのリベンジ果たし悲願のメジャーへ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-seibu-takamatsu-wataru-down-koshin.html">西武・高松渡が100万円減の1050万円で契約更改　持ち味の足に打撃と外野守備の上積みを誓う</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-takizawa-4000man-zou.html">西武・滝沢夏央、4000万円増の7200万円で更改　3年で年俸約10倍、打率.279で躍動</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-ueda-taiga-11-to-48.html">西武・上田大河、背番号11から48に変更　50万円増で更改、今井達也の番号を託される</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-seibu-winance-ramirez-free-agent.html">西武、ワイナンスとラミレスを自由契約に　NPBが公示、助っ人2投手が去る</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-24-seibu-sumida-opening-day-starter.html">西武・隅田知一郎が来季の開幕投手に決定　6年目で初の大役、3月26日のロッテ戦</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-takahashi-kosei-diamondbacks-one-year-deal.html">高橋光成、ダイヤモンドバックスと1年契約で合意　昨オフのリベンジ果たし悲願のメジャーへ</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-seibu-takamatsu-wataru-down-koshin.html">西武・高松渡が100万円減の1050万円で契約更改　持ち味の足に打撃と外野守備の上積みを誓う</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-takizawa-4000man-zou.html">西武・滝沢夏央、4000万円増の7200万円で更改　3年で年俸約10倍、打率.279で躍動</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-ueda-taiga-11-to-48.html">西武・上田大河、背番号11から48に変更　50万円増で更改、今井達也の番号を託される</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="ロッテ" hidden>
@@ -505,17 +513,17 @@
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-30-lotte-saburo-sakakura-atsui-omoi.html">ロッテ・サブロー監督、坂倉将吾への熱い思い「なんとしても来て欲しいと」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-30-kojima-hanshin-fa-decision.html">ロッテからFAの小島和哉、阪神入り決断　上林・中川に続き球団史上最多タイの3人同時獲得</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-terachi-3000man-120anda.html">ロッテ・寺地隆成、800万円増の3000万円で更改　3年目の挫折を糧に来季目標は120安打</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-29-kojima-hanshin-triple-14.html">阪神・小島和哉の獲得濃厚に　背番号14を用意、4年10億円超　トリプル補強が現実味</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-mouri-kaita.html">ロッテ・毛利海大、400万円増の1600万円で更改　今オフはカブス今永昇太に弟子入り</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-24-lotte-msplash-graduation-2026.html">ロッテのチア「M☆Splash!!」9人が今季限りで卒業　ラストは12月26日の公演</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-kojima-hanshin-triple-14.html">阪神・小島和哉の獲得濃厚に　背番号14を用意、4年10億円超　トリプル補強が現実味</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="オリックス" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-hirooka-taishi-orix-holdout.html">オリックス・広岡大志、今オフの保留1号　「話し合いの時間をもう少し重ねたい」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-tonmiya-knee-recovery-report.html">戦力外の頓宮裕真、右膝手術からの回復を報告　「骨が出来てきました」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-higashimatsu-kaisei-1100man.html">オリックス・東松快征、450万円増の1100万円で更改　来季は2桁勝利と新人王を宣言</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-tonmiya-knee-recovery-report.html">戦力外の頓宮裕真、右膝手術からの回復を報告　「骨が出来てきました」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-nakagawa-keita-orix-farewell.html">阪神へFA移籍の中川圭太、オリックス納会で別れのあいさつ　3日にはファンへ直接メッセージ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-orix-espinoza-machado-extension.html">オリックス、エスピノーザとマチャドの契約延長を発表　最多勝＆セーブ王の助っ人両輪が残留</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="MLB" hidden>
@@ -532,78 +540,78 @@
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-ohtani-oda-shoki-genkyu.html">大谷翔平、横浜高・織田翔希の進路に言及　「一概に同じ状況ではない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-30-asao-takuya-official-site-instagram.html">中日退団の浅尾拓也氏、公式サイトとインスタを開設　現役選手からも反応続々</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-yamamoto-yudai-number-2-inherit.html">ソフトバンク・山本祐大、来季から背番号「2」　城島CBOらが付けた栄光の番号を継承へ</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-sugano-tomoyuki-last-fa-cba-deadline.html">菅野智之の去就、期限は今日13時59分　日本人メジャー組で最後の未定に</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-suzuki-seiya-padres-five-years-pursuit.html">パドレス、鈴木誠也を5年前から狙っていた　米メディアが明かす大型契約の舞台裏</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-sugano-tomoyuki-last-fa-cba-deadline.html">菅野智之の去就、期限は今日13時59分　日本人メジャー組で最後の未定に</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="巨人" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-ohtani-oda-shoki-genkyu.html">大谷翔平、横浜高・織田翔希の進路に言及　「一概に同じ状況ではない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-oda-shoki-us-college-option.html">織田翔希、巨人でもメジャーでもない「第3の道」　米誌が大学進学の可能性を伝える</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-27-kyojin-togo-orita-shoki-comment.html">巨人・戸郷翔征、ドラ1織田翔希にエール　「来てくれたらうれしい」米挑戦も「勇気ある決断」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-oda-giants-55-shomen.html">巨人、織田翔希とドラフト後初の顔合わせ　背番号「55」提示、90ページの冊子で熱烈プレゼン</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-chinen-taisei-shihai-return.html">巨人・知念大成、長打に照準で支配下返り咲きへ　小学校訪問で「顔と名前を覚えてもらいたい」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-giants-kishida-pay-cut-6200man.html">巨人・岸田行倫、800万円減の6200万円で更改　主将2年目へ巻き返し誓う</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="阪神" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-hanshin-christopher-morel-agreement.html">阪神、メジャー通算75発のモレルと大筋合意　助っ人野手補強第1弾、内外野こなすユーティリティー</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-27-hanshin-fujikawa-shimomura-nishinomiya.html">阪神・藤川監督「佐藤はもういませんから。次は下村をど真ん中に」　西宮市民報告会で地元の右腕に期待</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-npb-awards-best-nine-sato-248.html">ベストナイン発表　佐藤輝明は満票にあと1票、満票は森下翔太だけ</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-27-hanshin-sato-teruaki-breakthrough-moment.html">カブス合意の佐藤輝明が「殻を破った瞬間」　藤川監督が明かす秋季キャンプのノック秘話</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-hanshin-maekawa-ukyo-3700man.html">阪神・前川右京、600万増の3700万円で更改　2度の骨折に泣いた1年から「ポスト・サトテル」へ</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-hanshin-christopher-morel-agreement.html">阪神、メジャー通算75発のモレルと大筋合意　助っ人野手補強第1弾、内外野こなすユーティリティー</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-27-hanshin-fujikawa-shimomura-nishinomiya.html">阪神・藤川監督「佐藤はもういませんから。次は下村をど真ん中に」　西宮市民報告会で地元の右腕に期待</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-npb-awards-best-nine-sato-248.html">ベストナイン発表　佐藤輝明は満票にあと1票、満票は森下翔太だけ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-27-hanshin-sato-teruaki-breakthrough-moment.html">カブス合意の佐藤輝明が「殻を破った瞬間」　藤川監督が明かす秋季キャンプのノック秘話</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="DeNA" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-ebina-tatsuo-alma-mater-championship-vow.html">DeNA・蝦名達夫、母校で来季の日本一を誓う　「納得がいかずに終わったシーズン」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-dena-fujinami-13-free-agents.html">DeNA、藤浪晋太郎ら13人が自由契約に　NPBが保留者名簿を公示</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-28-yokohama-stadium-giant-vision-2027.html">横浜スタジアムが国内最大級の巨大ビジョンへ　88メートル×12メートル、2027年3月完成</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-dena-reynolds-encarnacion-zanryu.html">DeNA、守護神レイノルズと4番エンカーナシオンが来季も残留　投打の柱がそろって契約</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-ebina-tatsuo-alma-mater-championship-vow.html">DeNA・蝦名達夫、母校で来季の日本一を誓う　「納得がいかずに終わったシーズン」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-dena-fujinami-13-free-agents.html">DeNA、藤浪晋太郎ら13人が自由契約に　NPBが保留者名簿を公示</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="広島" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-27-hiroshima-morishita-fa-decision-soon.html">広島・森下暢仁、FA去就は「近々答えを出せたら」　巨人・ソフトバンク・DeNAが獲得調査</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-fa-market-7-of-10-undecided.html">FA解禁2週間、去就決まったのは10人中3人だけ　広島の主力3人ら7人が決断待ち</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-morishita-senshukai-golf.html">森下暢仁、広島の選手会ゴルフに出席　ソフトバンク移籍の正式発表は「決まり次第、報告します」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-morishita-softbank-4yr-20oku.html">広島FA森下暢仁、ソフトバンク入り決断　4年総額20億円超の大型契約と報道</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-fa-market-7-of-10-undecided.html">FA解禁2週間、去就決まったのは10人中3人だけ　広島の主力3人ら7人が決断待ち</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-30-morishita-senshukai-golf.html">森下暢仁、広島の選手会ゴルフに出席　ソフトバンク移籍の正式発表は「決まり次第、報告します」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-morishita-softbank-4yr-20oku.html">広島FA森下暢仁、ソフトバンク入り決断　4年総額20億円超の大型契約と報道</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-matsuda-owner-morishita-regret-stay-hope.html">広島・松田オーナー、森下のソフトバンク入りに「残念」　「残ってくれればいいなと思っていた」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="ヤクルト" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-25-swallows-yamada-ryusei-chosa.html">ヤクルト、巨人戦力外の山田龍聖を獲得調査　先発も救援もこなす万能左腕、育成での獲得を検討か</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-swallows-quijada-liranzo-leave.html">ヤクルト、キハダとリランソが退団へ　救援陣を支えた助っ人2投手が1年で去る</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-30-fukuhara-inherits-number-22.html">ヤクルト・ドラ3福原聖矢、高津前監督の背番号「22」を継承　「捕手の番号にしたい」と意気込み</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-nakamura-yuhei-super-ultra-comeback.html">ヤクルト・中村悠平、右眼の大けがから「スーパーウルトラカムバックを目指して」　ファン感で元気な姿</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-mogi-eigoro-offer-machi.html">戦力外の茂木栄五郎、NPBでの現役続行へオファーを待つ　戸田で自主トレを継続</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-yakult-nakamura-management-deal.html">ヤクルト・中村悠平がマネジメント会社と契約　鈴木誠也らと同じ会社</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-swallows-quijada-liranzo-leave.html">ヤクルト、キハダとリランソが退団へ　救援陣を支えた助っ人2投手が1年で去る</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-fukuhara-inherits-number-22.html">ヤクルト・ドラ3福原聖矢、高津前監督の背番号「22」を継承　「捕手の番号にしたい」と意気込み</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-28-nakamura-yuhei-super-ultra-comeback.html">ヤクルト・中村悠平、右眼の大けがから「スーパーウルトラカムバックを目指して」　ファン感で元気な姿</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="中日" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-30-asao-takuya-official-site-instagram.html">中日退団の浅尾拓也氏、公式サイトとインスタを開設　現役選手からも反応続々</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-yamamoto-yasuhiro-gengaku-zanryu.html">中日・山本泰寛、500万円減の3000万円で更改　FA権を行使せず残留を決断</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
       <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-abe-toshiki-double-salary-renewal.html">中日・阿部寿樹、倍増3000万円でサイン　4年ぶり復帰の「マスター」が勝負強さで評価される</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-ono-yudai-2oku1000man.html">中日・大野雄大、4000万円増の2億1000万円で更改　3年ぶりの2億円超え</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-takahashi-hiroto-pay-cut-190m.html">中日・高橋宏斗、1000万円減の1億9000万円で更改　来季の開幕投手に名乗り</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="ソフトバンク" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-yamamoto-yudai-number-2-inherit.html">ソフトバンク・山本祐大、来季から背番号「2」　城島CBOらが付けた栄光の番号を継承へ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-02-yanagimachi-tatsuru-number-7-legend.html">ソフトバンク・柳町達、来季から背番号「7」　中村晃のレジェンドナンバーを受け継ぐ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-29-kokubo-spring-camp-reform-feb9.html">ソフトバンク小久保監督、来春キャンプ大変革　A組は異例の2月9日キャンプイン、前田悠伍は1日から</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-maeda-yugo-major-ichiban-mokuhyo.html">新人王・前田悠伍、メジャーは「一番の目標」　「プロに入ってから思いは強まっている」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-uehara-rookie-maeda-takemaru-rest-advice.html">上原浩治氏、新人王の前田悠伍と竹丸和幸に助言　「疲れを取らないと、私みたいにケガをする」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-softbank-son-sponsor-party-2026.html">ソフトバンク孫オーナー、2年連続日本一にご満悦　スポンサーパーティーで来季の頂点維持に期待</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-02-yanagimachi-tatsuru-number-7-legend.html">ソフトバンク・柳町達、来季から背番号「7」　中村晃のレジェンドナンバーを受け継ぐ</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-29-kokubo-spring-camp-reform-feb9.html">ソフトバンク小久保監督、来春キャンプ大変革　A組は異例の2月9日キャンプイン、前田悠伍は1日から</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-maeda-yugo-major-ichiban-mokuhyo.html">新人王・前田悠伍、メジャーは「一番の目標」　「プロに入ってから思いは強まっている」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="日本ハム" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-imagawa-yuma-hold-explanation.html">日本ハム・今川優馬、保留の理由を自ら説明　「出場機会をくれとは言ってない」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-nipponham-shibata-contract-2027.html">日本ハム・柴田獅子が増額更改　来季の目標は「先発で1勝」と「2桁本塁打」</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-fighters-hasegawa-takehiro-return.html">日本ハム、長谷川威展を育成で再獲得　ソフトバンク戦力外の左腕が4年ぶり古巣復帰</a></li>
       <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-gunji-ito-taikai-cubs-yell.html">日本ハム・郡司裕也、カブス合意の伊藤大海へ「もう帰ってこなくていいぞ」　同学年のエール</a></li>
       <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-ito-hiromi-fa-group-kigen-1shukan.html">伊藤大海の交渉期限はあと1週間　鈴木誠也、今永昇太ら日本人FA組も駆け込み決着か</a></li>
       </ol>
@@ -611,19 +619,19 @@
     <div class="rank-panel" data-period="d365" data-team="楽天" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-rakuten-taira-ryuya-nenpo-sanbai.html">楽天・平良竜哉、年俸3倍でも「物欲ゼロ」　巨人・坂本との自主トレでさらなる飛躍へ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-tatsumi-gg-award-costume.html">辰己涼介、GG賞表彰式で今年もド派手衣装　6年連続受賞を“アーティスト風”で彩る</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-suzuki-shoten-rakuten-renewal.html">楽天・鈴木翔天、440万円減の8360万円で更改　難病手術からの復帰シーズン振り返り来季は「勝負」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-rakuten-asamura-eito-down-koshin.html">楽天・浅村栄斗が減額制限超えのダウンで契約更改　プロ19年目へ「再スタート」を誓う</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-kofukada-hiroto-rakuten-renewal.html">楽天・小深田大翔、1300万円減の7200万円で更改　FA権行使せず残留「このチームで優勝したい」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-rakuten-asamura-eito-down-koshin.html">楽天・浅村栄斗が減額制限超えのダウンで契約更改　プロ19年目へ「再スタート」を誓う</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-24-rakuten-suzuki-daichi-pay-cut.html">楽天・鈴木大地が減額制限超えの大幅減俸で更改　来季16年目へ「挑戦者」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-koja-itsuki.html">楽天・古謝樹、1350万円増の5300万円でサイン　最終登板の1安打14奪三振が評価に</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-dena-ota-hikaru-fa-yonen.html">DeNA、FAの太田光に4年契約を提示　広島・楽天と三つ巴の争奪戦に</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="西武" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-takahashi-kosei-diamondbacks-one-year-deal.html">高橋光成、ダイヤモンドバックスと1年契約で合意　昨オフのリベンジ果たし悲願のメジャーへ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-seibu-takamatsu-wataru-down-koshin.html">西武・高松渡が100万円減の1050万円で契約更改　持ち味の足に打撃と外野守備の上積みを誓う</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-takizawa-4000man-zou.html">西武・滝沢夏央、4000万円増の7200万円で更改　3年で年俸約10倍、打率.279で躍動</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-ueda-taiga-11-to-48.html">西武・上田大河、背番号11から48に変更　50万円増で更改、今井達也の番号を託される</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-seibu-winance-ramirez-free-agent.html">西武、ワイナンスとラミレスを自由契約に　NPBが公示、助っ人2投手が去る</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-24-seibu-sumida-opening-day-starter.html">西武・隅田知一郎が来季の開幕投手に決定　6年目で初の大役、3月26日のロッテ戦</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-takahashi-kosei-diamondbacks-one-year-deal.html">高橋光成、ダイヤモンドバックスと1年契約で合意　昨オフのリベンジ果たし悲願のメジャーへ</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-seibu-takamatsu-wataru-down-koshin.html">西武・高松渡が100万円減の1050万円で契約更改　持ち味の足に打撃と外野守備の上積みを誓う</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-takizawa-4000man-zou.html">西武・滝沢夏央、4000万円増の7200万円で更改　3年で年俸約10倍、打率.279で躍動</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-ueda-taiga-11-to-48.html">西武・上田大河、背番号11から48に変更　50万円増で更改、今井達也の番号を託される</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="ロッテ" hidden>
@@ -631,17 +639,17 @@
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-30-lotte-saburo-sakakura-atsui-omoi.html">ロッテ・サブロー監督、坂倉将吾への熱い思い「なんとしても来て欲しいと」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-30-kojima-hanshin-fa-decision.html">ロッテからFAの小島和哉、阪神入り決断　上林・中川に続き球団史上最多タイの3人同時獲得</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-terachi-3000man-120anda.html">ロッテ・寺地隆成、800万円増の3000万円で更改　3年目の挫折を糧に来季目標は120安打</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-29-kojima-hanshin-triple-14.html">阪神・小島和哉の獲得濃厚に　背番号14を用意、4年10億円超　トリプル補強が現実味</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-mouri-kaita.html">ロッテ・毛利海大、400万円増の1600万円で更改　今オフはカブス今永昇太に弟子入り</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-24-lotte-msplash-graduation-2026.html">ロッテのチア「M☆Splash!!」9人が今季限りで卒業　ラストは12月26日の公演</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-kojima-hanshin-triple-14.html">阪神・小島和哉の獲得濃厚に　背番号14を用意、4年10億円超　トリプル補強が現実味</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="オリックス" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-hirooka-taishi-orix-holdout.html">オリックス・広岡大志、今オフの保留1号　「話し合いの時間をもう少し重ねたい」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-tonmiya-knee-recovery-report.html">戦力外の頓宮裕真、右膝手術からの回復を報告　「骨が出来てきました」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-higashimatsu-kaisei-1100man.html">オリックス・東松快征、450万円増の1100万円で更改　来季は2桁勝利と新人王を宣言</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-tonmiya-knee-recovery-report.html">戦力外の頓宮裕真、右膝手術からの回復を報告　「骨が出来てきました」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-nakagawa-keita-orix-farewell.html">阪神へFA移籍の中川圭太、オリックス納会で別れのあいさつ　3日にはファンへ直接メッセージ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-orix-espinoza-machado-extension.html">オリックス、エスピノーザとマチャドの契約延長を発表　最多勝＆セーブ王の助っ人両輪が残留</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="MLB" hidden>
@@ -658,78 +666,78 @@
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-ohtani-oda-shoki-genkyu.html">大谷翔平、横浜高・織田翔希の進路に言及　「一概に同じ状況ではない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-30-asao-takuya-official-site-instagram.html">中日退団の浅尾拓也氏、公式サイトとインスタを開設　現役選手からも反応続々</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-yamamoto-yudai-number-2-inherit.html">ソフトバンク・山本祐大、来季から背番号「2」　城島CBOらが付けた栄光の番号を継承へ</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-sugano-tomoyuki-last-fa-cba-deadline.html">菅野智之の去就、期限は今日13時59分　日本人メジャー組で最後の未定に</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-suzuki-seiya-padres-five-years-pursuit.html">パドレス、鈴木誠也を5年前から狙っていた　米メディアが明かす大型契約の舞台裏</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-sugano-tomoyuki-last-fa-cba-deadline.html">菅野智之の去就、期限は今日13時59分　日本人メジャー組で最後の未定に</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="巨人" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-ohtani-oda-shoki-genkyu.html">大谷翔平、横浜高・織田翔希の進路に言及　「一概に同じ状況ではない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-oda-shoki-us-college-option.html">織田翔希、巨人でもメジャーでもない「第3の道」　米誌が大学進学の可能性を伝える</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-27-kyojin-togo-orita-shoki-comment.html">巨人・戸郷翔征、ドラ1織田翔希にエール　「来てくれたらうれしい」米挑戦も「勇気ある決断」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-oda-giants-55-shomen.html">巨人、織田翔希とドラフト後初の顔合わせ　背番号「55」提示、90ページの冊子で熱烈プレゼン</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-chinen-taisei-shihai-return.html">巨人・知念大成、長打に照準で支配下返り咲きへ　小学校訪問で「顔と名前を覚えてもらいたい」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-giants-kishida-pay-cut-6200man.html">巨人・岸田行倫、800万円減の6200万円で更改　主将2年目へ巻き返し誓う</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="阪神" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-hanshin-christopher-morel-agreement.html">阪神、メジャー通算75発のモレルと大筋合意　助っ人野手補強第1弾、内外野こなすユーティリティー</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-27-hanshin-fujikawa-shimomura-nishinomiya.html">阪神・藤川監督「佐藤はもういませんから。次は下村をど真ん中に」　西宮市民報告会で地元の右腕に期待</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-npb-awards-best-nine-sato-248.html">ベストナイン発表　佐藤輝明は満票にあと1票、満票は森下翔太だけ</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-27-hanshin-sato-teruaki-breakthrough-moment.html">カブス合意の佐藤輝明が「殻を破った瞬間」　藤川監督が明かす秋季キャンプのノック秘話</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-hanshin-maekawa-ukyo-3700man.html">阪神・前川右京、600万増の3700万円で更改　2度の骨折に泣いた1年から「ポスト・サトテル」へ</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-hanshin-christopher-morel-agreement.html">阪神、メジャー通算75発のモレルと大筋合意　助っ人野手補強第1弾、内外野こなすユーティリティー</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-27-hanshin-fujikawa-shimomura-nishinomiya.html">阪神・藤川監督「佐藤はもういませんから。次は下村をど真ん中に」　西宮市民報告会で地元の右腕に期待</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-npb-awards-best-nine-sato-248.html">ベストナイン発表　佐藤輝明は満票にあと1票、満票は森下翔太だけ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-27-hanshin-sato-teruaki-breakthrough-moment.html">カブス合意の佐藤輝明が「殻を破った瞬間」　藤川監督が明かす秋季キャンプのノック秘話</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="DeNA" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-25-morishita-fa-soudatsusen-3kyudan.html">FA森下暢仁をめぐりDeNA・巨人・ソフトバンクが争奪戦　「過大評価」との声も</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-ebina-tatsuo-alma-mater-championship-vow.html">DeNA・蝦名達夫、母校で来季の日本一を誓う　「納得がいかずに終わったシーズン」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-02-dena-fujinami-13-free-agents.html">DeNA、藤浪晋太郎ら13人が自由契約に　NPBが保留者名簿を公示</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-28-yokohama-stadium-giant-vision-2027.html">横浜スタジアムが国内最大級の巨大ビジョンへ　88メートル×12メートル、2027年3月完成</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-dena-reynolds-encarnacion-zanryu.html">DeNA、守護神レイノルズと4番エンカーナシオンが来季も残留　投打の柱がそろって契約</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-ebina-tatsuo-alma-mater-championship-vow.html">DeNA・蝦名達夫、母校で来季の日本一を誓う　「納得がいかずに終わったシーズン」</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-02-dena-fujinami-13-free-agents.html">DeNA、藤浪晋太郎ら13人が自由契約に　NPBが保留者名簿を公示</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="広島" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-27-hiroshima-morishita-fa-decision-soon.html">広島・森下暢仁、FA去就は「近々答えを出せたら」　巨人・ソフトバンク・DeNAが獲得調査</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-fa-market-7-of-10-undecided.html">FA解禁2週間、去就決まったのは10人中3人だけ　広島の主力3人ら7人が決断待ち</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-morishita-senshukai-golf.html">森下暢仁、広島の選手会ゴルフに出席　ソフトバンク移籍の正式発表は「決まり次第、報告します」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-morishita-softbank-4yr-20oku.html">広島FA森下暢仁、ソフトバンク入り決断　4年総額20億円超の大型契約と報道</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-fa-market-7-of-10-undecided.html">FA解禁2週間、去就決まったのは10人中3人だけ　広島の主力3人ら7人が決断待ち</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-30-morishita-senshukai-golf.html">森下暢仁、広島の選手会ゴルフに出席　ソフトバンク移籍の正式発表は「決まり次第、報告します」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-morishita-softbank-4yr-20oku.html">広島FA森下暢仁、ソフトバンク入り決断　4年総額20億円超の大型契約と報道</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-matsuda-owner-morishita-regret-stay-hope.html">広島・松田オーナー、森下のソフトバンク入りに「残念」　「残ってくれればいいなと思っていた」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="ヤクルト" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-25-swallows-yamada-ryusei-chosa.html">ヤクルト、巨人戦力外の山田龍聖を獲得調査　先発も救援もこなす万能左腕、育成での獲得を検討か</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-01-swallows-quijada-liranzo-leave.html">ヤクルト、キハダとリランソが退団へ　救援陣を支えた助っ人2投手が1年で去る</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-30-fukuhara-inherits-number-22.html">ヤクルト・ドラ3福原聖矢、高津前監督の背番号「22」を継承　「捕手の番号にしたい」と意気込み</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-nakamura-yuhei-super-ultra-comeback.html">ヤクルト・中村悠平、右眼の大けがから「スーパーウルトラカムバックを目指して」　ファン感で元気な姿</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-mogi-eigoro-offer-machi.html">戦力外の茂木栄五郎、NPBでの現役続行へオファーを待つ　戸田で自主トレを継続</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-yakult-nakamura-management-deal.html">ヤクルト・中村悠平がマネジメント会社と契約　鈴木誠也らと同じ会社</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-swallows-quijada-liranzo-leave.html">ヤクルト、キハダとリランソが退団へ　救援陣を支えた助っ人2投手が1年で去る</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-30-fukuhara-inherits-number-22.html">ヤクルト・ドラ3福原聖矢、高津前監督の背番号「22」を継承　「捕手の番号にしたい」と意気込み</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-28-nakamura-yuhei-super-ultra-comeback.html">ヤクルト・中村悠平、右眼の大けがから「スーパーウルトラカムバックを目指して」　ファン感で元気な姿</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="中日" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-30-asao-takuya-official-site-instagram.html">中日退団の浅尾拓也氏、公式サイトとインスタを開設　現役選手からも反応続々</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-yamamoto-yasuhiro-gengaku-zanryu.html">中日・山本泰寛、500万円減の3000万円で更改　FA権を行使せず残留を決断</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-28-tokoda-hiroki-fa-still-undecided.html">広島・床田寛樹、FA去就は「まだです」　マツダ訪問も次回交渉は未定</a></li>
       <li><span class="rank-num rank-4">4</span><a href="news/2026-11-28-abe-toshiki-double-salary-renewal.html">中日・阿部寿樹、倍増3000万円でサイン　4年ぶり復帰の「マスター」が勝負強さで評価される</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-ono-yudai-2oku1000man.html">中日・大野雄大、4000万円増の2億1000万円で更改　3年ぶりの2億円超え</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-takahashi-hiroto-pay-cut-190m.html">中日・高橋宏斗、1000万円減の1億9000万円で更改　来季の開幕投手に名乗り</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="ソフトバンク" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-yamamoto-yudai-number-2-inherit.html">ソフトバンク・山本祐大、来季から背番号「2」　城島CBOらが付けた栄光の番号を継承へ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-02-yanagimachi-tatsuru-number-7-legend.html">ソフトバンク・柳町達、来季から背番号「7」　中村晃のレジェンドナンバーを受け継ぐ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-29-kokubo-spring-camp-reform-feb9.html">ソフトバンク小久保監督、来春キャンプ大変革　A組は異例の2月9日キャンプイン、前田悠伍は1日から</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-maeda-yugo-major-ichiban-mokuhyo.html">新人王・前田悠伍、メジャーは「一番の目標」　「プロに入ってから思いは強まっている」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-uehara-rookie-maeda-takemaru-rest-advice.html">上原浩治氏、新人王の前田悠伍と竹丸和幸に助言　「疲れを取らないと、私みたいにケガをする」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-softbank-son-sponsor-party-2026.html">ソフトバンク孫オーナー、2年連続日本一にご満悦　スポンサーパーティーで来季の頂点維持に期待</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-02-yanagimachi-tatsuru-number-7-legend.html">ソフトバンク・柳町達、来季から背番号「7」　中村晃のレジェンドナンバーを受け継ぐ</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-29-kokubo-spring-camp-reform-feb9.html">ソフトバンク小久保監督、来春キャンプ大変革　A組は異例の2月9日キャンプイン、前田悠伍は1日から</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-maeda-yugo-major-ichiban-mokuhyo.html">新人王・前田悠伍、メジャーは「一番の目標」　「プロに入ってから思いは強まっている」</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="日本ハム" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-imagawa-yuma-hold-explanation.html">日本ハム・今川優馬、保留の理由を自ら説明　「出場機会をくれとは言ってない」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-24-nipponham-shibata-contract-2027.html">日本ハム・柴田獅子が増額更改　来季の目標は「先発で1勝」と「2桁本塁打」</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-fighters-hasegawa-takehiro-return.html">日本ハム、長谷川威展を育成で再獲得　ソフトバンク戦力外の左腕が4年ぶり古巣復帰</a></li>
       <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-gunji-ito-taikai-cubs-yell.html">日本ハム・郡司裕也、カブス合意の伊藤大海へ「もう帰ってこなくていいぞ」　同学年のエール</a></li>
       <li><span class="rank-num rank-5">5</span><a href="news/2026-11-25-ito-hiromi-fa-group-kigen-1shukan.html">伊藤大海の交渉期限はあと1週間　鈴木誠也、今永昇太ら日本人FA組も駆け込み決着か</a></li>
       </ol>
@@ -737,19 +745,19 @@
     <div class="rank-panel" data-period="all" data-team="楽天" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-26-rakuten-taira-ryuya-nenpo-sanbai.html">楽天・平良竜哉、年俸3倍でも「物欲ゼロ」　巨人・坂本との自主トレでさらなる飛躍へ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-tatsumi-gg-award-costume.html">辰己涼介、GG賞表彰式で今年もド派手衣装　6年連続受賞を“アーティスト風”で彩る</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-01-suzuki-shoten-rakuten-renewal.html">楽天・鈴木翔天、440万円減の8360万円で更改　難病手術からの復帰シーズン振り返り来季は「勝負」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-25-rakuten-asamura-eito-down-koshin.html">楽天・浅村栄斗が減額制限超えのダウンで契約更改　プロ19年目へ「再スタート」を誓う</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-01-kofukada-hiroto-rakuten-renewal.html">楽天・小深田大翔、1300万円減の7200万円で更改　FA権行使せず残留「このチームで優勝したい」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-rakuten-asamura-eito-down-koshin.html">楽天・浅村栄斗が減額制限超えのダウンで契約更改　プロ19年目へ「再スタート」を誓う</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-24-rakuten-suzuki-daichi-pay-cut.html">楽天・鈴木大地が減額制限超えの大幅減俸で更改　来季16年目へ「挑戦者」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-koja-itsuki.html">楽天・古謝樹、1350万円増の5300万円でサイン　最終登板の1安打14奪三振が評価に</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-dena-ota-hikaru-fa-yonen.html">DeNA、FAの太田光に4年契約を提示　広島・楽天と三つ巴の争奪戦に</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="西武" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-takahashi-kosei-diamondbacks-one-year-deal.html">高橋光成、ダイヤモンドバックスと1年契約で合意　昨オフのリベンジ果たし悲願のメジャーへ</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-seibu-takamatsu-wataru-down-koshin.html">西武・高松渡が100万円減の1050万円で契約更改　持ち味の足に打撃と外野守備の上積みを誓う</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-takizawa-4000man-zou.html">西武・滝沢夏央、4000万円増の7200万円で更改　3年で年俸約10倍、打率.279で躍動</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-ueda-taiga-11-to-48.html">西武・上田大河、背番号11から48に変更　50万円増で更改、今井達也の番号を託される</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-seibu-winance-ramirez-free-agent.html">西武、ワイナンスとラミレスを自由契約に　NPBが公示、助っ人2投手が去る</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-24-seibu-sumida-opening-day-starter.html">西武・隅田知一郎が来季の開幕投手に決定　6年目で初の大役、3月26日のロッテ戦</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-takahashi-kosei-diamondbacks-one-year-deal.html">高橋光成、ダイヤモンドバックスと1年契約で合意　昨オフのリベンジ果たし悲願のメジャーへ</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-25-seibu-takamatsu-wataru-down-koshin.html">西武・高松渡が100万円減の1050万円で契約更改　持ち味の足に打撃と外野守備の上積みを誓う</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-takizawa-4000man-zou.html">西武・滝沢夏央、4000万円増の7200万円で更改　3年で年俸約10倍、打率.279で躍動</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-ueda-taiga-11-to-48.html">西武・上田大河、背番号11から48に変更　50万円増で更改、今井達也の番号を託される</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="ロッテ" hidden>
@@ -757,17 +765,17 @@
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-30-lotte-saburo-sakakura-atsui-omoi.html">ロッテ・サブロー監督、坂倉将吾への熱い思い「なんとしても来て欲しいと」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-30-kojima-hanshin-fa-decision.html">ロッテからFAの小島和哉、阪神入り決断　上林・中川に続き球団史上最多タイの3人同時獲得</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-terachi-3000man-120anda.html">ロッテ・寺地隆成、800万円増の3000万円で更改　3年目の挫折を糧に来季目標は120安打</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-29-kojima-hanshin-triple-14.html">阪神・小島和哉の獲得濃厚に　背番号14を用意、4年10億円超　トリプル補強が現実味</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-mouri-kaita.html">ロッテ・毛利海大、400万円増の1600万円で更改　今オフはカブス今永昇太に弟子入り</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-24-lotte-msplash-graduation-2026.html">ロッテのチア「M☆Splash!!」9人が今季限りで卒業　ラストは12月26日の公演</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-29-kojima-hanshin-triple-14.html">阪神・小島和哉の獲得濃厚に　背番号14を用意、4年10億円超　トリプル補強が現実味</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="オリックス" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-01-hirooka-taishi-orix-holdout.html">オリックス・広岡大志、今オフの保留1号　「話し合いの時間をもう少し重ねたい」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-tonmiya-knee-recovery-report.html">戦力外の頓宮裕真、右膝手術からの回復を報告　「骨が出来てきました」</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-higashimatsu-kaisei-1100man.html">オリックス・東松快征、450万円増の1100万円で更改　来季は2桁勝利と新人王を宣言</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-hanshin-nakagawa-keita-fa-agreement.html">阪神、オリックスFA・中川圭太と合意　4年総額10億円超、上林に続く補強第2弾</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-11-26-mune-yuma-gg.html">DeNA移籍の宗佑磨、3年ぶり4度目のゴールデン・グラブ賞　オリックスで最後の勲章に感慨</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-11-26-tonmiya-knee-recovery-report.html">戦力外の頓宮裕真、右膝手術からの回復を報告　「骨が出来てきました」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-01-nakagawa-keita-orix-farewell.html">阪神へFA移籍の中川圭太、オリックス納会で別れのあいさつ　3日にはファンへ直接メッセージ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-30-orix-espinoza-machado-extension.html">オリックス、エスピノーザとマチャドの契約延長を発表　最多勝＆セーブ王の助っ人両輪が残留</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="MLB" hidden>
