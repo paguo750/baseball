@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-orix-sean-jerry-departure.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:00:00+09:00</news:publication_date>
+      <news:title>オリックス、213センチ右腕ジェリーが今季限りで退団へ　3勝10敗も援護に恵まれず</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-orix-nishikawa-ryoma-fujinami-support.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:00:00+09:00</news:publication_date>
+      <news:title>オリックス・西川龍馬、同級生・藤浪晋太郎の「助太刀」に名乗り　一日警察署長で地元凱旋</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-padres-five-deals-490-billion-one-day.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:00:00+09:00</news:publication_date>
+      <news:title>パドレス、1日で5選手・総額490億円の大型補強　鈴木誠也らFA5人と合意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-hanshin-uebayashi-wedding-announcement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T09:00:00+09:00</news:publication_date>
+      <news:title>阪神・上林誠知、入団会見で結婚をサプライズ発表　「奥さんに一番相談しました」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-suzuki-seiya-padres-official-number27.html</loc>
     <news:news>
       <news:publication>
