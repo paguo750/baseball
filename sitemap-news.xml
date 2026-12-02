@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-furuichi-takeru-400man-raise-1200man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:00:00+09:00</news:publication_date>
+      <news:title>DeNA・古市尊が400万円増の1200万円で更改　人的補償加入で打率.359、CS・日本シリーズでマスク</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-muneyama-rui-1200man-raise-5200man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:00:00+09:00</news:publication_date>
+      <news:title>楽天・宗山塁が1200万円増の5200万円で更改　侍ジャパンで大会MVP、来季は「最初から勝ちに貢献」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-takemaru-kazuyuki-2500man-raise-4100man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:00:00+09:00</news:publication_date>
+      <news:title>巨人・竹丸和幸が2500万円増の4100万円で更改　新人王左腕、来季は規定投球回と「貯金5」目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-kudo-yasunari-650-percent-raise-6300man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:00:00+09:00</news:publication_date>
+      <news:title>阪神・工藤泰成が650％アップの6300万円で更改　163キロの新守護神、使い道は「最高級のプロテイン」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-maeda-yugo-4500man-raise-5600man.html</loc>
     <news:news>
       <news:publication>
