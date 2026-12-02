@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-iwasaki-sho-status-quo-6500man-20th-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・岩崎翔が現状維持の6500万円で更改　来季20年目、「年齢にあらがっていきたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-kikuchi-ryosuke-status-quo-170m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:00:00+09:00</news:publication_date>
+      <news:title>広島・菊池涼介が現状維持の1億7000万円プラス出来高で更改　「勝つためのピースに」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-takashima-taito-1600man-raise-4000man-dumbbell.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・高島泰都が1600万円増の4000万円で更改　異例の要望は「京セラのダンベルを増やしてほしい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-morita-shunya-1400man-raise-2900man-marriage.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:00:00+09:00</news:publication_date>
+      <news:title>巨人・森田駿哉が1400万円増の2900万円で更改　年内の結婚も公表、増額分は「家族に還元したい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-yoshida-kosei-400man-raise-3200man-starter-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・吉田輝星が400万円増の3200万円で更改　来季は先発再転向、「ローテーション守り切る」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-muller-kyle-chunichi-stay-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:00:00+09:00</news:publication_date>
+      <news:title>中日・マラーが残留決定　ロックアウトで米復帰は時間切れ、来季3年目はローテの柱へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-furuichi-takeru-400man-raise-1200man.html</loc>
     <news:news>
       <news:publication>
