@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-nakayama-raito-300man-down-3500man-sakamoto-camp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・中山礼都が300万円ダウンの3500万円で更改　1月は坂本組自主トレへ「勇人さんの野球観を学びに」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-hiroshima-12-free-agents-ozono-yano-tamura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:00:00+09:00</news:publication_date>
+      <news:title>広島、小園海斗・矢野雅哉・田村俊介ら12人が自由契約に　NPBが保留者名簿を公示</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-takahashi-haruto-150m-raise-180m-sawamura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人が1億5000万円増の1億8000万円で更改　沢村賞左腕が6倍アップ、「おいしいご飯を食べに行きたい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-iwasaki-sho-status-quo-6500man-20th-year.html</loc>
     <news:news>
       <news:publication>
