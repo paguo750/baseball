@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-matsuzaka-daisuke-oda-shoki-advice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:00:00+09:00</news:publication_date>
+      <news:title>松坂大輔氏、後輩・織田翔希にエール　「メジャーでナンバーワンになれる方を選ぶと思う」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-02-oda-shoki-lockout-freeze-giants-college.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:00:00+09:00</news:publication_date>
+      <news:title>織田翔希のMLB移籍、ロックアウトで凍結へ　巨人入団か米大学進学か、進路は三つ巴に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-02-urata-shunsuke-4100man-118-games.html</loc>
     <news:news>
       <news:publication>
