@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-softbank-whitley-acquisition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T02:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンクがウィットリー獲得に乗り出す　巨人自由契約の160キロ右腕、森下暢仁に続く先発補強へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ota-hikaru-hiroshima-fa-first.html</loc>
     <news:news>
       <news:publication>
