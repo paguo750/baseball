@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-ohtani-10-year-deal-may-disappear.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T02:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平のような「10年契約」は消える？　MLB新協定案でFA契約は原則5年まで、山本由伸の12年契約も対象に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-mlb-site-ohtani-photo-removed-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T02:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平らの顔写真がMLB公式サイトから消滅　ロックアウトで肖像使用できず「いつもと違う」とお知らせ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-giants-chris-paddack-leading-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T02:00:00+09:00</news:publication_date>
+      <news:title>巨人、クリス・パダック獲得の最有力候補に　メジャー通算32勝右腕、松井監督の助っ人1号へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-okamoto-kazuma-sugano-first-duel.html</loc>
     <news:news>
       <news:publication>
