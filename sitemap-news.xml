@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-boras-camp-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T10:00:00+09:00</news:publication_date>
+      <news:title>ロックアウトでも止まらない　ボラス代理人が全米3か所で独自キャンプ、岡本和真ら日本人選手も参加の可能性</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-picture-book-oricon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T10:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の絵本『デコピンのとくべつないちにち』、オリコン年間スポーツ関連本で1位に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-koshien-daiginsan-7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T10:00:00+09:00</news:publication_date>
+      <news:title>甲子園の銀傘工事が3/4まで進行　照明塔は間もなく解体、来季は仮設照明で</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hiroshima-rookie-numbers.html</loc>
     <news:news>
       <news:publication>
