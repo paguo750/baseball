@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-imanaga-mlb-fits-cowboy-fashion.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:00:00+09:00</news:publication_date>
+      <news:title>今永昇太のカウボーイ姿がMLB公式ファッション特集の顔に　米ファンも「最高の補強」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-hidaka-atsumi-retirement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:00:00+09:00</news:publication_date>
+      <news:title>広島戦力外の日高暖己が現役引退を発表　22歳、人的補償で移籍も1軍登板なし</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-fujikawa-kyuji-muscle-ban.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川監督が若手に「マッチョ禁止令」　技術優先の体づくりを呼びかけ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-yamaguchi-koki-sayonara-award-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・山口航輝がサヨナラ賞年間大賞を初受賞　唐川引退試合のバックスクリーン直撃弾で</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-suzuki-seiya-padres-contract-value.html</loc>
     <news:news>
       <news:publication>
