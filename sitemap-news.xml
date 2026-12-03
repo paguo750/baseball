@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-maeda-yugo-imanaga-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T04:00:00+09:00</news:publication_date>
+      <news:title>前田悠伍、今永昇太に12月弟子入り　「今永塾」でケガしない体と長いイニングを学ぶ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-sato-teruaki-bregman-joint-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T04:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明、ブレグマンと2月に異例の合同自主トレ　カブス幹部「甲子園とリグリーは似ている」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-kozono-kaito-lotte-move.html</loc>
     <news:news>
       <news:publication>
