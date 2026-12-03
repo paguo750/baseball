@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-nakazo-yuta-renewal-750man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
+      <news:title>西武・仲三優太、100万円増の750万円で更改　2軍で20本塁打の左の大砲候補、1軍定着へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-softbank-matsumoto-haru-holdout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・松本晴が契約を保留　12勝左腕「数字に表しにくい部分の評価をもっと聞きたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-sugai-shinya-renewal-2000man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
+      <news:title>西武・菅井信也、600万円増の2000万円で更改　QS5度の安定感、来季はローテフル稼働へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-kojima-taiga-first-renewal-3600man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
+      <news:title>西武ドラ1・小島大河、初の契約更改は2000万円増の3600万円　「プロ野球は凄い」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-fa-2026-wrapup-9-moves-firsts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
+      <news:title>今オフのFA移籍は史上2番目に多い9人　「初」ずくめのFA市場、全10選手の去就が確定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-dena-hoshino-sena-provisional-1oku.html</loc>
     <news:news>
       <news:publication>
