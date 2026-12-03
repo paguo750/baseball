@@ -1,10 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>飼い主の野球コメントスタジアム</title>
+    <title>ぱぐスタ</title>
     <link>https://baseball.pug-o.jp/</link>
     <description>プロ野球ニュースを毎時更新。ニュースの先は、コメント欄で。</description>
     <language>ja</language>
+    <item>
+      <title>前田健太、母校PL学園の生徒募集中止に「めちゃくちゃさみしい」　現役OBは中川圭太と2人だけ</title>
+      <link>https://baseball.pug-o.jp/news/2026-12-04-maeda-kenta-pl-gakuen-boshu-chushi.html</link>
+      <guid isPermaLink="true">https://baseball.pug-o.jp/news/2026-12-04-maeda-kenta-pl-gakuen-boshu-chushi.html</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0900</pubDate>
+      <description>甲子園で春夏通算7度の優勝を誇るPL学園が、2028年度からの生徒募集を中止すると発表した。野球部は2016年夏限りで休部しており、現役プロのOBは阪神にFA移籍した中川圭太と楽天・前田健太の2人だけになった。3日に大阪でのトークイベントに出席した前田は「めちゃくちゃさみしいですね」と心境を吐露し、「PLの名前が若い子たちに残っていかないと思うので、覚えてもらえるように頑張りたい」と決意を口にした。桑田真澄氏が野球部の復活に尽力してきたことにも触れ、「復活する可能性を信じていたけど、やっぱりこうなったか」と複雑な思いも明かしている。</description>
+    </item>
+    <item>
+      <title>ロッテ来季オーダーは1～6番まで侍ジャパン　坂倉将吾と小園海斗加入で「超強力打線」へ</title>
+      <link>https://baseball.pug-o.jp/news/2026-12-04-lotte-2027-lineup-samurai-top6.html</link>
+      <guid isPermaLink="true">https://baseball.pug-o.jp/news/2026-12-04-lotte-2027-lineup-samurai-top6.html</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0900</pubDate>
+      <description>来季のロッテは、打線の1～6番が侍ジャパン経験者で並ぶ「超強力打線」になりそうだ。広島から戦力外通告を受けていた小園海斗内野手（26）のロッテ入団が3日に分かり、近日中に発表される見通しで、昨季セ・リーグ首位打者と最高出塁率の2冠に輝き、今年3月のWBCでは侍ジャパンにも出場した実力者が加わる。10月1日の戦力外通告後は複数球団が獲得に動いたが、サブロー監督の熱意に打たれる形となった。ロッテは11月30日に広島からFA権を行使した坂倉将吾捕手（28）の獲得を発表したばかりで、来季の予想オーダーは1番藤原恭大、2番小園海斗、3番西川史礁、4番山口航輝、5番坂倉将吾、6番佐藤都志也と並ぶ。</description>
+    </item>
     <item>
       <title>マートン氏の「帰国」2文字に虎党感動　「来日ではなく帰国」日本愛に「まじで泣く」の声</title>
       <link>https://baseball.pug-o.jp/news/2026-12-04-merton-kikoku-two-characters.html</link>
@@ -130,20 +144,6 @@
       <guid isPermaLink="true">https://baseball.pug-o.jp/news/2026-12-03-yoshida-masataka-lockout-first-time.html</guid>
       <pubDate>Thu, 03 Dec 2026 22:00:00 +0900</pubDate>
       <description>レッドソックスの吉田正尚外野手（33）が3日、都内で打撃特化の野球教室に出席し、イベント後に取材に応じた。MLBのロックアウトについて「シーズン中からうわさにはなっていた」と明かしつつ、「僕も初めてなので、どのような感じになるのか…。球団施設が使えないので、準備は逆算が難しい」と戸惑いを口にした。来季は5年契約の最終年。今季は87試合で打率.274、5本塁打、28打点で、8月の左太もも裏の肉離れでシーズン中の復帰はかなわなかった。「来年は何とか意地を見せられるように、このままでは終われないと思っている」と誓った。</description>
-    </item>
-    <item>
-      <title>オリックス19歳・佐藤龍月が台湾WLで5回無失点の無双投球　SNSも「えぐすぎる」と騒然</title>
-      <link>https://baseball.pug-o.jp/news/2026-12-03-sato-ryugetsu-awbl-dominant.html</link>
-      <guid isPermaLink="true">https://baseball.pug-o.jp/news/2026-12-03-sato-ryugetsu-awbl-dominant.html</guid>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 +0900</pubDate>
-      <description>台湾で開催中のアジア・ウインター・ベースボール・リーグで、オリックスの19歳左腕・佐藤龍月投手が圧巻の投球を見せた。2日のNPB選抜対中華民国大学スポーツ総会の一戦に先発し、5回を2安打4奪三振無失点。AWBLでは通算3試合で13回1失点（自責点0）と結果を残している。健大高崎高から2025年ドラフト3位で入団した左腕は、今季ファームでも6試合12イニング無失点と好投していた。</description>
-    </item>
-    <item>
-      <title>山本由伸、ロックアウト直前に豪雨のドジャースタジアム訪問　雨の中の1枚に米ファン「愛してる！」</title>
-      <link>https://baseball.pug-o.jp/news/2026-12-03-yamamoto-yoshinobu-dodger-stadium-rain.html</link>
-      <guid isPermaLink="true">https://baseball.pug-o.jp/news/2026-12-03-yamamoto-yoshinobu-dodger-stadium-rain.html</guid>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 +0900</pubDate>
-      <description>ドジャースの山本由伸投手が、ロックアウト突入直前の1日（日本時間2日）に本拠地ドジャースタジアムを訪れた様子を、自身のインスタグラムのストーリーズで公開した。雨に濡れたバックネット裏スタンドでの写真に傘の絵文字を3つ添えたもので、この日ロサンゼルスは記録的な豪雨に見舞われ、ダウンタウンでは約7.6センチの降水量を記録していた。ロックアウト中は球団施設が使えなくなるため、封鎖前の最後の訪問とみられている。</description>
     </item>
   </channel>
 </rss>

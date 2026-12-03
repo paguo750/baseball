@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-hawks-2020-draft-genzai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク2020年ドラフト組、13人中12人が退団　残るは大砲候補・笹川吉康だけ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-sato-teruaki-hanshin-shisetsu-kashidashi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T08:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明に阪神が救いの手　ロックアウトで練習場難なら甲子園・SGLを貸し出しへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-maeda-kenta-pl-gakuen-boshu-chushi.html</loc>
     <news:news>
       <news:publication>

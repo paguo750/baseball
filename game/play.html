@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>球団運営ゲーム（仮）試作 v5.4</title>
+<style>
+:root{--bg:#f4f6f2;--card:#ffffff;--ink:#243024;--sub:#5c6b5c;--acc:#2e7d32;--acc2:#1565c0;--line:#d8e0d4;--warn:#c62828;--gold:#b8860b}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.55}
+header{position:sticky;top:0;z-index:10;background:#1b3a1e;color:#fff;padding:8px 12px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+header .t1{font-weight:700;font-size:16px}
+header .t2{font-size:12px;opacity:.9}
+main{max-width:820px;margin:0 auto;padding:10px 10px 90px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px}
+.card h3{margin:0 0 8px;font-size:16px}
+.card h4{margin:10px 0 4px;font-size:14px}
+button{font:inherit;border:1px solid var(--acc);background:var(--acc);color:#fff;border-radius:9px;padding:8px 14px;cursor:pointer}
+button.sub{background:#fff;color:var(--acc)}
+button.blue{background:var(--acc2);border-color:var(--acc2)}
+button:disabled{opacity:.45;cursor:not-allowed}
+input[type=text],select{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;width:100%}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:4px 5px;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+.small{font-size:12px;color:var(--sub)}
+.good{color:var(--acc);font-weight:700}
+.bad{color:var(--warn);font-weight:700}
+.hl{background:#fff8e1;border-left:4px solid var(--gold);padding:6px 10px;margin:5px 0;border-radius:6px;font-size:14px}
+.log{font-size:13px;background:#f7f9f5;border:1px solid var(--line);border-radius:8px;padding:8px 10px;max-height:240px;overflow:auto;white-space:pre-wrap}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:10}
+.tabs button{flex:1;background:#fff;color:var(--sub);border:none;border-radius:0;padding:10px 2px;font-size:13px}
+.tabs button.on{color:var(--acc);font-weight:700;border-top:3px solid var(--acc)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.flex{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+textarea{width:100%;font:inherit;font-size:12px;border:1px solid var(--line);border-radius:8px;padding:8px}
+.tag{display:inline-block;background:#e8f3e8;color:var(--acc);border-radius:99px;padding:1px 9px;font-size:12px;font-weight:700}
+.tag.blue{background:#e3eefb;color:var(--acc2)}
+.tag.gray{background:#eee;color:var(--sub)}
+.prow{border:1px solid var(--line);border-radius:9px;padding:7px 9px;margin:5px 0;background:#fff}
+.prow.sel{border-color:var(--acc2);background:#eef5fd;box-shadow:0 0 0 2px #bcd8f7}
+.prow.inj{opacity:.55;background:#faf3f3}
+.mini{padding:3px 9px;font-size:12px;border-radius:7px}
+.rolebtn{background:#fff;color:var(--sub);border-color:var(--line);padding:3px 8px;font-size:12px;border-radius:7px}
+.rolebtn.on{background:var(--acc2);color:#fff;border-color:var(--acc2)}
+.mine{background:#fff8e1}
+/* ===== v5.1 視覚要素 ===== */
+header{background:var(--team,#1b3a1e)}
+.gauge{margin:7px 0}
+.gauge .glabel{font-size:12px;color:var(--sub);display:flex;justify-content:space-between}
+.gbar{background:#e6ece3;border-radius:99px;height:12px;overflow:hidden}
+.gfill{height:100%;border-radius:99px;background:var(--acc)}
+.gfill.gold{background:var(--gold)}
+.gfill.blue{background:var(--acc2)}
+.scoreboard{background:#22301f;color:#fff;border-radius:10px;padding:10px 12px;margin:8px 0}
+.scoreboard .sb-head{font-size:12px;opacity:.85;margin-bottom:2px}
+.sb-game{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.sb-game:last-child{border-bottom:none}
+.sb-team{flex:1;font-weight:700;font-size:14px}
+.sb-team.r{text-align:right}
+.sb-score{font-size:20px;font-weight:800;min-width:76px;text-align:center}
+.sb-chip{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.sb-res{font-weight:800;min-width:18px;text-align:center}
+.scoreboard .hl{background:rgba(255,248,225,.94)}
+.rankwrap{overflow-x:auto}
+.celebrate{position:relative;overflow:hidden}
+.confetti{position:absolute;top:-14px;width:8px;height:13px;border-radius:2px;opacity:.85;pointer-events:none;animation:cfall linear infinite}
+@keyframes cfall{to{transform:translateY(360px) rotate(560deg)}}
+.trophy{font-size:46px;text-align:center;line-height:1.2}
+.radar{float:right;margin:0 0 4px 8px}
+/* ===== v5.2 イラスト・視覚優先 ===== */
+.hero{width:100%;display:block;border-radius:10px;margin:0 0 10px;aspect-ratio:3/2;object-fit:cover;background:#dfe7da}
+.bigrank{font-size:32px;font-weight:800;line-height:1.1}
+.recentrow{margin:6px 0;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.rchip{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;background:var(--acc)}
+.rchip.l{background:#c3cdc0;color:#5c6b5c}
+.streak{font-weight:800;font-size:13px}
+.streak.hot{color:#e65100}
+.streak.cold{color:#1565c0}
+/* ===== v5.3 ホームボタン ===== */
+header{display:flex;align-items:center;gap:10px}
+.htxt{flex:1;min-width:0}
+.homebtn{flex:0 0 auto;min-height:44px;padding:8px 13px;font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.55);border-radius:10px;cursor:pointer}
+.homebtn:active{background:rgba(255,255,255,.35)}
+.homebtn:disabled{opacity:.38;cursor:default}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+<button id="homeBtn" class="homebtn" onclick="goHome()">🏠 ホーム</button>
+<div class="htxt">
+<div class="t1">⚾ 球団運営ゲーム（仮）試作 v5.4</div>
+<div class="t2" id="headInfo">読み込み中…</div>
+</div>
+</header>
+<main id="app"></main>
+<nav class="tabs" id="tabs"></nav>
+
+<script>
+/* メインビジュアル (インラインSVG): 夕方の球場 / 優勝セレブレーション ※v5.4で base64 画像を廃止し SVG 化（軽量化） */
+var SVG_STADIUM = '<svg class="hero" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="夕方の球場" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sk54" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25355c"/><stop offset=".55" stop-color="#c65f43"/><stop offset="1" stop-color="#f4a95c"/></linearGradient><linearGradient id="fl54" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#63a854"/><stop offset="1" stop-color="#2f6b33"/></linearGradient></defs><rect width="300" height="200" fill="url(#sk54)"/><circle cx="240" cy="36" r="13" fill="#ffedb5" opacity=".9"/><path d="M0 92 Q150 76 300 92 L300 118 L0 118 Z" fill="#2c3138"/><g fill="#f7d774" opacity=".85"><circle cx="30" cy="100" r="1.6"/><circle cx="58" cy="97" r="1.6"/><circle cx="86" cy="95" r="1.6"/><circle cx="114" cy="94" r="1.6"/><circle cx="142" cy="93" r="1.6"/><circle cx="170" cy="93" r="1.6"/><circle cx="198" cy="94" r="1.6"/><circle cx="226" cy="95" r="1.6"/><circle cx="254" cy="97" r="1.6"/><circle cx="280" cy="100" r="1.6"/><circle cx="44" cy="107" r="1.6"/><circle cx="100" cy="105" r="1.6"/><circle cx="156" cy="104" r="1.6"/><circle cx="212" cy="105" r="1.6"/><circle cx="268" cy="107" r="1.6"/></g><g fill="#20242a"><rect x="24" y="30" width="3" height="60"/><rect x="273" y="30" width="3" height="60"/><rect x="14" y="20" width="23" height="13" rx="2"/><rect x="263" y="20" width="23" height="13" rx="2"/></g><g fill="#fff3b0"><circle cx="19" cy="26" r="2.2"/><circle cx="25" cy="26" r="2.2"/><circle cx="31" cy="26" r="2.2"/><circle cx="268" cy="26" r="2.2"/><circle cx="274" cy="26" r="2.2"/><circle cx="280" cy="26" r="2.2"/></g><path d="M0 112 Q150 98 300 112 L300 200 L0 200 Z" fill="url(#fl54)"/><path d="M0 132 Q150 118 300 132 L300 200 L0 200 Z" fill="#ffffff" opacity=".06"/><path d="M150 197 L106 158 Q150 146 194 158 Z" fill="#b57a41"/><ellipse cx="150" cy="172" rx="15" ry="4.5" fill="#b57a41"/><path d="M150 197 L106 158 M150 197 L194 158" stroke="#f5f2e8" stroke-width="1.6"/><circle cx="150" cy="196" r="2.4" fill="#f5f2e8"/></svg>';
+var SVG_CHAMP = '<svg class="hero" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="優勝セレブレーション" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sk54c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131c38"/><stop offset="1" stop-color="#31497e"/></linearGradient></defs><rect width="300" height="200" fill="url(#sk54c)"/><g fill="#ffd94d"><circle cx="64" cy="46" r="3"/><circle cx="64" cy="24" r="2"/><circle cx="64" cy="68" r="2"/><circle cx="42" cy="46" r="2"/><circle cx="86" cy="46" r="2"/><circle cx="49" cy="31" r="1.7"/><circle cx="79" cy="31" r="1.7"/><circle cx="49" cy="61" r="1.7"/><circle cx="79" cy="61" r="1.7"/></g><g fill="#ff7eb0"><circle cx="232" cy="38" r="3"/><circle cx="232" cy="14" r="2"/><circle cx="232" cy="62" r="2"/><circle cx="208" cy="38" r="2"/><circle cx="256" cy="38" r="2"/><circle cx="215" cy="21" r="1.7"/><circle cx="249" cy="21" r="1.7"/><circle cx="215" cy="55" r="1.7"/><circle cx="249" cy="55" r="1.7"/></g><g fill="#7ee0f9"><circle cx="150" cy="26" r="2.4"/><circle cx="150" cy="8" r="1.6"/><circle cx="150" cy="44" r="1.6"/><circle cx="132" cy="26" r="1.6"/><circle cx="168" cy="26" r="1.6"/><circle cx="137" cy="13" r="1.4"/><circle cx="163" cy="13" r="1.4"/><circle cx="137" cy="39" r="1.4"/><circle cx="163" cy="39" r="1.4"/></g><g><rect x="30" y="86" width="7" height="3" fill="#e53935" transform="rotate(24 33 87)"/><rect x="90" y="70" width="7" height="3" fill="#fdd835" transform="rotate(-18 93 71)"/><rect x="196" y="78" width="7" height="3" fill="#43a047" transform="rotate(30 199 79)"/><rect x="252" y="92" width="7" height="3" fill="#1e88e5" transform="rotate(-24 255 93)"/><rect x="120" y="92" width="7" height="3" fill="#fb8c00" transform="rotate(12 123 93)"/><rect x="160" y="66" width="7" height="3" fill="#8e24aa" transform="rotate(-30 163 67)"/></g><path d="M0 168 Q150 156 300 168 L300 200 L0 200 Z" fill="#1d5c2e"/><g><path d="M132 116 h36 v8 c0 11 -8 18 -18 18 s-18 -7 -18 -18 z" fill="#f6c945" stroke="#d99a16" stroke-width="2"/><path d="M132 120 c-10 -2 -14 -8 -12 -14 c1 -4 7 -4 12 0 M168 120 c10 -2 14 -8 12 -14 c-1 -4 -7 -4 -12 0" fill="none" stroke="#d99a16" stroke-width="3"/><rect x="146" y="142" width="8" height="8" fill="#d99a16"/><rect x="136" y="150" width="28" height="6" rx="2" fill="#f6c945" stroke="#d99a16" stroke-width="1.5"/></g></svg>';
+</script>
+<script>
+/* ================================================================
+   球団運営ゲーム（仮）試作 v5.4
+   v5.4 の主な変更（実機FB）: base64 埋め込みイラストを全廃し、メインビジュアルをインラインSVG
+   （夕方の球場／優勝セレブレーション）に置き換えて軽量化（約200KB→約107KB）。視覚要素は維持
+   v5.3 の主な変更（実機FB）: イラストを軽量版に差し替えて読み込みを高速化（322KB→約199KB）、
+   全画面の左上に「🏠 ホーム」ボタンを常設（シーズン中は試合タブ＝ホームへ、ポスト/報告/オフは各画面の先頭へ）
+   v5.2 の主な変更（Ikeda 大原則「文字で読ませず、絵で視覚的に分かるように」）:
+   - 生成イラスト2点を base64 data URI で内蔵: 夕方の球場（球団作成・ホームのメインビジュアル）、
+     優勝セレブレーション（リーグ優勝・日本一の画面）
+   - ホーム（試合タブ）を視覚優先に再構成: 球場イラスト＋大きな順位表示＋直近成績チップ（○●）と
+     連勝/連敗の色・アイコン表示、人気/動員/資金ゲージに前カードからの増減（▲▼・色）を併記
+   - 球団作成・編成画面の長い説明文を最小限に短縮
+   v5.1 の主な変更（実機フィードバック対応）:
+   - 順位表の整合性: 他球団の結果を「全ペア総当たりの乱数付与」から「カード単位の対戦ペア生成」に置換。
+     各カード終了時点で全チームの消化試合数が自チームと一致し、Σ勝=Σ敗 を常に満たす
+   - 現実比較はレギュラーシーズン143試合のみ: ポストシーズンの試合はチーム勝敗・個人成績・
+     シーズン得点/失点に加算しないよう分離（シリーズ勝敗はシリーズ記録でのみ管理）
+   - 施設投資の拡大: 上限 Lv5→Lv10、価格は逓増式（Lv1→2:1.2億 … Lv9→10:24億）、効果も Lv10 まで延長。
+     球場定員は Lv10 で 40,000 人（22,000+1,800×Lv）
+   - 編成画面に今季成績と年齢を表示。自動選出は成績重視へ（消化試合数に応じて今季成績の比重 0→最大65%）
+   - 視覚要素: 順位推移グラフ（SVG）、能力レーダーチャート（表示レンジの帯のみ・実態値は描かない）、
+     スコアボード風カード結果、人気/動員/資金ゲージ、優勝・日本一の紙吹雪演出、チームカラーのテーマ反映
+   v5 の主な変更:
+   - 能力スケールを 100/500 に差し戻し（査定幅 S±3〜D±22、監督Lv幅 Lv1±22→Lv20±3）
+   - レンジ表示を刷新: 基準値は「見かけ能力」=ベース×(1+調子)×(コツ時1.15)、
+     下限=基準値−h×a / 上限=基準値＋h×b（a・bは選手ごとに固定の偏り、保存対象）
+   - 編成変更（スタメン・打順・ローテ・役割、タップ操作、セーブ/あいことば対応、ポストシーズン対応）
+   - 疲労（開示）: 先発の中○日を管理し補正（中6+ 100% / 中5 95% / 中4 85% / 中3 70% / 中2- 50%）
+   - 試合出場による微成長+1（基本0.7%/試合、練習施設Lvで×1.0〜×2.0、非通知）
+   - ドラフト: 最大6人・契約金（世間評価ベース）・候補分布（450帯0.1%/400帯1%/350帯5%/300帯20%/250帯60%/200帯14%）
+     ・総合力→5パラメータ振り分け生成・出身区分（高卒/大卒/社会人卒/高卒社会人卒）と年齢
+   - スカウトを施設からスタッフ化（査定ランク・年俸・オフ交代可、ドラフト候補のレンジと質を担当）
+   - 年俸の成績連動（オフに世間評価へ成績を反映、変動レポート表示）
+   - 生涯成長モデル: 平均+50〜100、成長ポテンシャル（非開示、大化け1.5%/伸びない7.5%）、加齢衰退
+   - 怪我時に50%でベース能力が恒常低下（非通知）
+   - 成績モデル: 打撃アンカー（パワー90→50本/ミート90→打率.350/走力90→盗塁50）、盗塁・奪三振・与四球の集計追加
+     投手成績は総合力主軸＋突出パラメータで奪三振増＋コントロール低で与四球増
+   - 初期資金50億円、観客動員2万〜4万人（人気は強さで増減）、収益=入場料（観客×価格）＋グッズ（来場者連動）
+   - 優勝マジック、月間MVP、シーズン表彰式、通算成績、引退・殿堂入り、記録接近ニュース
+   ================================================================ */
+"use strict";
+var SAVE_KEY = "baseballTeamGameV5";
+
+/* ===== 2025年 NPB 最終順位（公式発表で裏取り済み） ===== */
+var REAL_2025 = {
+  pacific: [
+    {name:"ソフトバンク", w:87, l:52, t:4, pct:.626, rs:3.38, ra:3.34},
+    {name:"日本ハム",     w:83, l:57, t:3, pct:.593, rs:3.38, ra:3.34},
+    {name:"オリックス",   w:74, l:66, t:3, pct:.529, rs:3.38, ra:3.34},
+    {name:"楽天",         w:67, l:74, t:2, pct:.475, rs:3.38, ra:3.34},
+    {name:"西武",         w:63, l:77, t:3, pct:.450, rs:3.38, ra:3.34},
+    {name:"ロッテ",       w:56, l:84, t:3, pct:.400, rs:3.38, ra:3.34}
+  ],
+  central: [
+    {name:"阪神",   w:85, l:54, t:4, pct:.612, rs:3.21, ra:3.26},
+    {name:"DeNA",   w:71, l:66, t:6, pct:.518, rs:3.21, ra:3.26},
+    {name:"巨人",   w:70, l:69, t:4, pct:.504, rs:3.21, ra:3.26},
+    {name:"中日",   w:63, l:78, t:2, pct:.447, rs:3.21, ra:3.26},
+    {name:"広島",   w:59, l:79, t:5, pct:.428, rs:3.21, ra:3.26},
+    {name:"ヤクルト", w:57, l:79, t:7, pct:.419, rs:3.21, ra:3.26}
+  ]
+};
+var SUR_A = ["佐藤","鈴木","高橋","田中","伊藤","渡辺","山本","中村","小林","加藤","吉田","山田","佐々木","山口","松本","井上","木村","林","斎藤","清水","森","池田","橋本","山崎","阿部","石川","中島","前田","藤田","後藤"];
+var SUR_B = ["青木","荒木","安藤","石井","石田","市川","今井","岩田","植田","上田","江藤","大野","岡田","小川","奥田","小野","柿沼","梶原","金子","亀井","河野","菊池","岸","北村","久保","熊谷","黒田","桑原","小池","小島"];
+var GIVEN = ["翔太","大輝","健太","悠真","颯太","蓮","陽翔","湊","樹","大和","悠斗","陸","空","海翔","翼","駿","涼","拓海","直樹","和也","達也","翔","圭","亮","誠","航","颯","仁","慧","蒼"];
+var CPU_NAMES_A = ["蒼空ホークス","北都ベアーズ","港南ウェーブス","京浜ライオンズ","山陽ブレーブス","東都タイガース"];
+var CPU_NAMES_B = ["西都スターズ","南海マリンズ","中京ドラゴンズ","越後スワローズ","筑紫ファルコンズ","蝦夷ウルブズ"];
+var POSITIONS = ["捕手","一塁手","二塁手","三塁手","遊撃手","左翼手","中堅手","右翼手"];
+var BATK = ["contact","power","speed","defense","mental"];
+var PITK = ["velo","ctrl","nobi","kire","mental"];
+var BAT_LABEL = {contact:"ミート", power:"パワー", speed:"走力", defense:"守備", mental:"メンタル"};
+var PIT_LABEL = {velo:"球速", ctrl:"コントロール", nobi:"ノビ", kire:"キレ", mental:"メンタル"};
+var TICKET_PRICES = [1500, 2000, 2500, 3000, 3800];
+var FAC_LABEL = {training:"練習施設", medical:"メディカル施設", stadium:"球場"};
+var FAC_MAX = 10;
+/* 施設の強化費（万円）: FAC_COSTS[現在Lv-1] = 次Lvへの費用。Lv1→2:1.2億 … Lv9→10:24億、1施設カンスト合計 約84億円 */
+var FAC_COSTS = [12000, 20000, 32000, 48000, 70000, 100000, 140000, 180000, 240000];
+var TEAM_COLORS = [
+  {name:"グリーン", v:"#2e7d32"}, {name:"ブルー", v:"#1565c0"}, {name:"レッド", v:"#c62828"},
+  {name:"オレンジ", v:"#ef6c00"}, {name:"パープル", v:"#6a1b9a"}, {name:"ネイビー", v:"#283593"}
+];
+var ASSESS_HALF = {S:3, A:6, B:10, C:15, D:22};
+var ASSESS_CORR = {S:0.70, A:0.80, B:0.90, C:1.00, D:1.10};
+var ASSESS_SALARY = {S:3200, A:2100, B:1300, C:800, D:450};
+/* ドラフト帯のスカウト倍率（基準=C）。450/400/350/300帯に適用し正規化、250/200帯は残り */
+var SCOUT_BAND_MULT = {
+  S:{450:3.0, 400:3.0, 350:2.0, 300:1.5},
+  A:{450:2.0, 400:2.0, 350:1.6, 300:1.25},
+  B:{450:1.5, 400:1.4, 350:1.3, 300:1.1},
+  C:{450:1.0, 400:1.0, 350:1.0, 300:1.0},
+  D:{450:0.5, 400:0.5, 350:0.6, 300:0.8}
+};
+var SCOUT_POOL = {S:12, A:11, B:10, C:9, D:8};
+var ORIGINS = [
+  {name:"高卒", w:40, age:function(){ return 18; }},
+  {name:"大卒", w:35, age:function(){ return 22; }},
+  {name:"高卒社会人卒", w:15, age:function(){ return randi(21,24); }},
+  {name:"社会人卒", w:10, age:function(){ return randi(24,28); }}
+];
+var RECORD_PRESET = {hr:{v:48,label:"本塁打"}, rbi:{v:131,label:"打点"}, h:{v:190,label:"安打"}, sb:{v:55,label:"盗塁"}, wins:{v:20,label:"勝利"}, so:{v:220,label:"奪三振"}};
+
+var S = null;
+var editSel = null; /* 編成編集の一時選択状態（保存しない） */
+var _uid = 1;
+function uid(){ return _uid++; }
+function rand(a,b){ return a + Math.random()*(b-a); }
+function randi(a,b){ return Math.floor(rand(a, b+1)); }
+function choice(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
+function clamp(v,a,b){ return Math.max(a, Math.min(b, v)); }
+function poisson(lam){ var L = Math.exp(-lam), k = 0, p = 1; do { k++; p *= Math.random(); } while (p > L); return k-1; }
+function shuffle(a){ for (var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function el(id){ return document.getElementById(id); }
+function fmtMoney(man){ if (Math.abs(man) >= 10000) return (man/10000).toFixed(2) + "億円"; return Math.round(man).toLocaleString() + "万円"; }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+function pctOf(w,l){ return (w+l) > 0 ? w/(w+l) : 0; }
+function pctStr(w,l){ return (w+l) > 0 ? pctOf(w,l).toFixed(3).replace(/^0/,"") : ".---"; }
+function gbStr(leader, team){ var d = ((leader.w - team.w) + (team.l - leader.l)) / 2; return d === 0 ? "―" : d.toFixed(1); }
+function rankMark(v){ return v>=90?"S":v>=80?"A":v>=70?"B":v>=60?"C":"D"; }
+function paramKeysOf(p){ return p.kind === "B" ? BATK : PITK; }
+function totalOf(p){ var ks = paramKeysOf(p), s = 0; for (var i=0;i<ks.length;i++) s += p[ks[i]]; return s; }
+function findPlayer(id){ if (!S) return null; for (var i=0;i<S.players.length;i++) if (S.players[i].id === id) return S.players[i]; return null; }
+
+/* ===== 状態 ===== */
+function newState(){
+  _uid = 1;
+  return {
+    phase:"create", year:1, tab:"game",
+    team:{name:"", short:"", league:"pacific", color:"#2e7d32"},
+    players:[], myIdx:0, leagueA:[], leagueB:[], rivalStars:[],
+    schedule:[], cardIdx:0, day:0, rotPtr:0, gamesPlayed:0,
+    money:500000, popularity:0.5,
+    facilities:{training:1, medical:1, stadium:1},
+    ticketLv:3, practicePts:0,
+    lastCard:null, log:[], post:null, report:null,
+    draftPool:[], faPool:[], drafted:0, offLog:[],
+    staff:null, staffPool:null, manager:{lv:1, exp:0},
+    lineupIds:null, rotationIds:null,
+    fin:{att:0, ticket:0, goods:0, expense:0},
+    seasonRuns:0, seasonAllow:0, homeGames:0,
+    lastMvp:null, hof:[], offReport:[],
+    records:null, recNotified:{},
+    rankHist:[], formHist:[], lastAtt:0
+  };
+}
+function freshRecords(){ var r = {}; for (var k in RECORD_PRESET) r[k] = {v:RECORD_PRESET[k].v, name:"歴代記録"}; return r; }
+
+/* ===== 選手生成 ===== */
+function zeroStats(){ return {g:0, ab:0, h:0, hr:0, rbi:0, sb:0, wins:0, losses:0, er:0, ip:0, so:0, bb:0}; }
+function zeroWin(){ return {h:0, hr:0, rbi:0, sb:0, wins:0, er:0, ip:0, so:0}; }
+function assignPotential(p, rookie){
+  var r = Math.random();
+  if (r < 0.075) p.potMult = 0;                    /* 全く伸びない: 7.5% */
+  else if (r < 0.09) p.potMult = rand(2.2, 2.8);   /* 大化け: 1.5% */
+  else p.potMult = rand(0.75, 1.25);
+  p.growPool = Math.round(rand(55, 95) * p.potMult);
+  var base = p.growth === "早熟" ? 25 : p.growth === "晩成" ? 32 : 28;
+  p.peakAge = base + randi(-1, 1);
+  if (rookie) p.peakAge = Math.max(p.peakAge, p.age + randi(2, 5));
+}
+function makePlayer(kind, params, age, rookie){
+  var p = { id: uid(), name: choice(SUR_A) + " " + choice(GIVEN), kind: kind, age: age,
+    growth: choice(["早熟","普通","普通","晩成"]), injured: 0, form: rand(-0.12, 0.12), knack: false,
+    lastDay: -99, origin: null, bias: {} };
+  var ks = paramKeysOf(p), i, k;
+  for (i=0;i<ks.length;i++){ p[ks[i]] = params[i]; p.bias[ks[i]] = [Math.random(), Math.random()]; }
+  if (kind === "B") p.pos = choice(POSITIONS); else p.role = "中継ぎ";
+  var st = zeroStats(); for (k in st) p[k] = st[k];
+  var wn = zeroWin(); p.w = {}; for (k in wn) p.w[k] = wn[k];
+  p.career = zeroStats();
+  assignPotential(p, !!rookie);
+  p.mkt = {}; for (i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(Math.round(p[ks[i]] * rand(0.82, 1.18)), 30, 100);
+  p.salary = calcSalary(p);
+  return p;
+}
+function paramsAround(avg){
+  var out = [];
+  for (var i=0;i<5;i++) out.push(clamp(Math.round(avg + rand(-8, 8)), 30, 100));
+  return out;
+}
+function genPlayer(kind, avgBase, age, rookie){ return makePlayer(kind, paramsAround(avgBase), age, rookie); }
+/* 総合力を5パラメータへ振り分け（合計を厳密に維持、下限フロア＋上限100クランプ再配分） */
+function distributeTotal(total){
+  var f = Math.min(45, Math.floor(total/5 * 0.75));
+  var vals = [f,f,f,f,f], R = total - 5*f, i;
+  var w = [], ws = 0;
+  for (i=0;i<5;i++){ w.push(rand(0.15, 1)); ws += w[i]; }
+  var added = 0;
+  for (i=0;i<5;i++){ var a = Math.floor(R * w[i] / ws); vals[i] += a; added += a; }
+  var rem = R - added, order = [0,1,2,3,4].sort(function(x,y){ return w[y]-w[x]; }), oi = 0;
+  while (rem > 0){ vals[order[oi % 5]]++; rem--; oi++; }
+  var guard = 0;
+  while (guard++ < 60){
+    var over = -1;
+    for (i=0;i<5;i++) if (vals[i] > 100){ over = i; break; }
+    if (over < 0) break;
+    var ex = vals[over] - 100; vals[over] = 100;
+    for (i=0;i<5 && ex>0;i++){ if (vals[i] < 100){ var can = Math.min(100 - vals[i], ex); vals[i] += can; ex -= can; } }
+    if (ex > 0) break;
+  }
+  var sum = 0; for (i=0;i<5;i++) sum += vals[i];
+  if (sum !== total){ var li = 0; for (i=0;i<5;i++) if (vals[i] > vals[li]) li = i; vals[li] += (total - sum); }
+  return vals;
+}
+function drawOrigin(){
+  var r = Math.random()*100, acc = 0;
+  for (var i=0;i<ORIGINS.length;i++){ acc += ORIGINS[i].w; if (r < acc) return ORIGINS[i]; }
+  return ORIGINS[0];
+}
+function genDraftCandidate(scoutRank){
+  var m = SCOUT_BAND_MULT[scoutRank] || SCOUT_BAND_MULT.C;
+  var total;
+  if (Math.random() < 0.001 * m[450]) total = 450 + randi(-10, 10);
+  else {
+    var bands = [[400, 1*m[400]], [350, 5*m[350]], [300, 20*m[300]], [250, 60], [200, 14]];
+    var ws = 0, i; for (i=0;i<bands.length;i++) ws += bands[i][1];
+    var r = Math.random()*ws, center = 250;
+    for (i=0;i<bands.length;i++){ r -= bands[i][1]; if (r <= 0){ center = bands[i][0]; break; } }
+    total = center + randi(-10, 10);
+  }
+  var kind = Math.random() < 0.55 ? "B" : "P";
+  var og = drawOrigin();
+  var p = makePlayer(kind, distributeTotal(total), og.age(), true);
+  p.origin = og.name; p.draftTotal = total;
+  if (kind === "P") p.role = Math.random() < 0.6 ? "先発" : "中継ぎ";
+  return p;
+}
+function perfScore(p){
+  var s, i;
+  if (p.kind === "B"){
+    if (p.ab < 80) return 0;
+    var avg = p.h / p.ab;
+    s = (avg - 0.250) * 600 + (p.hr - 14) * 1.1 + (p.rbi - 55) * 0.28 + (p.sb - 8) * 0.45;
+  } else {
+    if (p.ip < 40) return 0;
+    var era = p.er * 9 / p.ip, k9 = p.so * 9 / p.ip;
+    s = (3.70 - era) * 13 + (p.wins - 9) * 1.5 + (k9 - 7.2) * 1.1;
+  }
+  return clamp(s, -20, 26);
+}
+function genFA(){
+  var total = randi(290, 385);
+  var kind = Math.random() < 0.5 ? "B" : "P";
+  var p = makePlayer(kind, distributeTotal(total), randi(26, 33), false);
+  if (kind === "P") p.role = Math.random() < 0.5 ? "先発" : "中継ぎ";
+  if (kind === "B"){
+    p.g = randi(90, 140); p.ab = Math.round(p.g * rand(3.4, 4.1));
+    var avg = clamp(0.250 + (p.contact - 65) * 0.004 + rand(-0.02, 0.02), 0.18, 0.36);
+    p.h = Math.round(p.ab * avg); p.hr = Math.max(0, Math.round(p.ab * clamp(0.030 + (p.power-65)*0.00244, 0.002, 0.16) * rand(0.7, 1.3)));
+    p.rbi = Math.round(p.hr * rand(1.6, 2.6) + rand(5, 30)); p.sb = Math.max(0, Math.round(143 * clamp(0.08 + (p.speed-65)*0.0108, 0, 0.7) * rand(0.6, 1.3)));
+  } else {
+    p.ip = randi(60, 180); var era = clamp(3.7 - (totalOf(p)/5 - 65) * 0.09 + rand(-0.4, 0.4), 1.8, 5.6);
+    p.er = Math.round(p.ip * era / 9); p.wins = Math.max(0, Math.round(p.ip/14 + rand(-2, 3))); p.losses = Math.max(0, Math.round(p.ip/16 + rand(-2, 2)));
+    p.so = Math.round(p.ip * rand(0.75, 1.05)); p.bb = Math.round(p.ip * rand(0.28, 0.45));
+  }
+  var shift = Math.round(perfScore(p) * 0.6), ks = paramKeysOf(p);
+  for (var i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(p.mkt[ks[i]] + shift, 30, 100);
+  p.salary = calcSalary(p);
+  return p;
+}
+function genRoster(){
+  var players = [], i, p;
+  var tiersB = ["主力","主力","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","控え","控え","控え","控え"];
+  var tiersP = ["主力","主力","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","控え","控え","控え","控え"];
+  function avgFor(t){ return t === "主力" ? rand(72, 84) : t === "レギュラー" ? rand(62, 74) : rand(54, 64); }
+  for (i=0;i<tiersB.length;i++){ p = genPlayer("B", avgFor(tiersB[i]), randi(20, 34), false); players.push(p); }
+  for (i=0;i<tiersP.length;i++){ p = genPlayer("P", avgFor(tiersP[i]), randi(20, 34), false); p.role = i < 6 ? "先発" : (i === 11 ? "抑え" : "中継ぎ"); players.push(p); }
+  return players;
+}
+/* ===== スタッフ ===== */
+function genStaff(name){
+  var r = Math.random(), rank = r < 0.08 ? "S" : r < 0.30 ? "A" : r < 0.58 ? "B" : r < 0.84 ? "C" : "D";
+  return { name: name || (choice(SUR_A) + " " + choice(GIVEN)), rank: rank, salary: ASSESS_SALARY[rank] };
+}
+function genStaffSet(){ return { bat: genStaff(), pit: genStaff(), scout: genStaff() }; }
+function staffPayroll(){ if (!S.staff) return 0; return S.staff.bat.salary + S.staff.pit.salary + S.staff.scout.salary; }
+/* ===== 金額 ===== */
+function mktAvg(p){ var ks = paramKeysOf(p), s = 0; for (var i=0;i<ks.length;i++) s += p.mkt[ks[i]]; return s/ks.length; }
+function calcSalary(p){ return Math.round(Math.pow(mktAvg(p), 3) / 21) + (p.age >= 30 ? 1500 : 0); }
+function payroll(){ var s = 0; for (var i=0;i<S.players.length;i++) s += S.players[i].salary; return s; }
+function draftBonus(p, pickNo){ var f = 1.6 - (pickNo-1) * 0.12; return Math.round(Math.pow(mktAvg(p), 2.2) / 3 * f); }
+function facilityCost(key){ var lv = S.facilities[key]; return lv >= FAC_MAX ? 0 : FAC_COSTS[lv - 1]; }
+function stadiumCapacity(){ return Math.min(40000, 22000 + S.facilities.stadium * 1800); }
+/* ===== 査定レンジ（見かけ能力基準・ランダム下限/上限方式） ===== */
+function managerBaseHalf(){ return Math.max(3, 22 - (S.manager.lv - 1)); }
+function rangeHalf(kind){
+  var st = kind === "B" ? S.staff.bat : S.staff.pit;
+  return clamp(Math.round(managerBaseHalf() * ASSESS_CORR[st.rank]), 2, 40);
+}
+function draftRangeHalf(){ return ASSESS_HALF[S.staff.scout.rank]; }
+function apparentVal(p, k){ return p[k] * (1 + (p.form || 0)) * (p.knack ? 1.15 : 1); }
+function rangeOf(p, k, ctx){
+  var app = apparentVal(p, k);
+  var h = ctx === "draft" ? draftRangeHalf() : rangeHalf(p.kind);
+  var ab = p.bias[k] || [0.5, 0.5];
+  var lo = clamp(Math.round(app - h * ab[0]), 1, 100);
+  var hi = clamp(Math.round(app + h * ab[1]), 1, 100);
+  if (hi < lo) hi = lo;
+  return [lo, hi];
+}
+function rangeStr(p, k, ctx){ var r = rangeOf(p, k, ctx); return r[0] + "〜" + r[1]; }
+function totalRangeStr(p, ctx){
+  var ks = paramKeysOf(p), lo = 0, hi = 0;
+  for (var i=0;i<ks.length;i++){ var r = rangeOf(p, ks[i], ctx); lo += r[0]; hi += r[1]; }
+  return clamp(lo, 5, 500) + "〜" + clamp(hi, 5, 500);
+}
+function abilityRangeHTML(p, ctx){
+  var ks = paramKeysOf(p), labels = p.kind === "B" ? BAT_LABEL : PIT_LABEL, out = [];
+  for (var i=0;i<ks.length;i++) out.push(labels[ks[i]] + " " + rangeStr(p, ks[i], ctx));
+  return out.join(" ／ ");
+}
+/* ===== 今季成績ライン（編成画面用・開示情報のみ） ===== */
+function seasonLine(p){
+  if (p.kind === "B"){
+    var avg = p.ab ? (p.h / p.ab).toFixed(3).replace(/^0/, "") : ".---";
+    return "今季 " + p.g + "試合 打率" + avg + " " + p.hr + "本 " + p.rbi + "打点 " + p.sb + "盗塁";
+  }
+  var era = p.ip ? (p.er * 9 / p.ip).toFixed(2) : "-";
+  return "今季 " + p.g + "登板 " + p.wins + "勝" + p.losses + "敗 防御率" + era + " 奪三振" + p.so;
+}
+/* ===== 能力レーダーチャート（表示レンジの帯のみ。実態値は描かない） ===== */
+function radarSVG(p, ctx){
+  var ks = paramKeysOf(p), cx = 46, cy = 46, R = 34, i;
+  function pt(i, v){
+    var a = (-90 + i * 72) * Math.PI / 180, r = R * clamp(v, 0, 100) / 100;
+    return (cx + r * Math.cos(a)).toFixed(1) + "," + (cy + r * Math.sin(a)).toFixed(1);
+  }
+  var outer = [], inner = [], grid = [], grid50 = [], spokes = "";
+  for (i=0;i<5;i++){
+    var rg = rangeOf(p, ks[i], ctx);
+    outer.push(pt(i, rg[1])); inner.push(pt(i, rg[0]));
+    grid.push(pt(i, 100)); grid50.push(pt(i, 50));
+    var gp = pt(i, 100).split(",");
+    spokes += '<line x1="' + cx + '" y1="' + cy + '" x2="' + gp[0] + '" y2="' + gp[1] + '" stroke="#d8e0d4" stroke-width="1"/>';
+  }
+  var band = "M" + outer.join("L") + "Z M" + inner.join("L") + "Z";
+  return '<svg class="radar" width="92" height="92" viewBox="0 0 92 92" aria-hidden="true">' +
+    '<polygon points="' + grid.join(" ") + '" fill="none" stroke="#c9d4c5" stroke-width="1"/>' +
+    '<polygon points="' + grid50.join(" ") + '" fill="none" stroke="#e3e9df" stroke-width="1"/>' + spokes +
+    '<path d="' + band + '" fill="var(--acc)" fill-opacity="0.30" stroke="var(--acc)" stroke-width="1.2" fill-rule="evenodd"/></svg>';
+}
+/* ===== 増減表示（▲▼＋色） ===== */
+function deltaHTML(d, text){
+  if (!d) return "";
+  return ' <span class="' + (d > 0 ? "good" : "bad") + '">' + (d > 0 ? "▲" : "▼") + text + '</span>';
+}
+/* ===== 直近成績チップ（○●）と連勝/連敗 ===== */
+function recentChipsHTML(){
+  if (!S.formHist || !S.formHist.length) return "";
+  var last = S.formHist.slice(-10);
+  var chips = last.map(function(r){ return '<span class="rchip' + (r === "W" ? "" : " l") + '">' + (r === "W" ? "○" : "●") + '</span>'; }).join("");
+  var cur = S.formHist[S.formHist.length - 1], st = 0, i;
+  for (i = S.formHist.length - 1; i >= 0; i--){ if (S.formHist[i] === cur) st++; else break; }
+  var stTxt = st >= 2 ? (cur === "W" ? ' <span class="streak hot">🔥 ' + st + '連勝中</span>' : ' <span class="streak cold">❄ ' + st + '連敗中</span>') : "";
+  return '<div class="recentrow"><span class="small">直近</span>' + chips + stTxt + '</div>';
+}
+/* ===== ゲージ ===== */
+function gaugeHTML(label, val, max, text, cls){
+  var pct = clamp(val / max * 100, 0, 100);
+  return '<div class="gauge"><div class="glabel"><span>' + label + '</span><span>' + text + '</span></div>' +
+    '<div class="gbar"><div class="gfill ' + (cls || "") + '" style="width:' + pct.toFixed(1) + '%"></div></div></div>';
+}
+/* ===== 順位推移グラフ（SVG折れ線） ===== */
+function rankChartHTML(){
+  if (!S.rankHist || S.rankHist.length < 2) return "";
+  var W = 560, H = 118, padL = 24, padT = 8, padB = 12;
+  var iw = W - padL - 6, ih = H - padT - padB, n = S.rankHist.length, i;
+  var pts = S.rankHist.map(function(d, i){
+    var x = padL + iw * i / (n - 1), y = padT + ih * (d.rank - 1) / 5;
+    return x.toFixed(1) + "," + y.toFixed(1);
+  }).join(" ");
+  var grid = "";
+  for (i=1;i<=6;i++){
+    var y = padT + ih * (i - 1) / 5;
+    grid += '<line x1="' + padL + '" y1="' + y.toFixed(1) + '" x2="' + (W - 6) + '" y2="' + y.toFixed(1) + '" stroke="#d8e0d4" stroke-width="1"/>' +
+      '<text x="2" y="' + (y + 3).toFixed(1) + '" font-size="9" fill="#5c6b5c">' + i + '位</text>';
+  }
+  var last = S.rankHist[n - 1];
+  var ly = padT + ih * (last.rank - 1) / 5;
+  return '<div class="card"><h3>📈 順位推移</h3><div class="rankwrap"><svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '">' + grid +
+    '<polyline points="' + pts + '" fill="none" stroke="var(--acc)" stroke-width="2"/>' +
+    '<circle cx="' + (padL + iw) + '" cy="' + ly.toFixed(1) + '" r="3.5" fill="var(--acc)"/></svg></div>' +
+    '<p class="small">現在 ' + last.rank + '位（勝率 ' + last.pct.toFixed(3).replace(/^0/, "") + '）</p></div>';
+}
+/* ===== リーグ・ライバル選手 ===== */
+function newTeamRec(name, mine){ return { name:name, mine:!!mine, w:0, l:0, t:0, off: mine?65:rand(64,80), def: mine?65:rand(64,80) }; }
+function setupLeagues(){
+  var a = CPU_NAMES_A.slice(), b = CPU_NAMES_B.slice();
+  S.leagueA = a.map(function(n){ return newTeamRec(n, false); });
+  S.leagueB = b.map(function(n){ return newTeamRec(n, false); });
+  var mine = newTeamRec(S.team.name, true);
+  if (S.team.league === "pacific"){ S.myIdx = randi(0, 5); S.leagueA.splice(S.myIdx, 0, mine); S.leagueA.pop(); }
+  else { S.myIdx = randi(0, 5); S.leagueB.splice(S.myIdx, 0, mine); S.leagueB.pop(); }
+  genRivalStars();
+}
+function genRivalStars(){
+  S.rivalStars = [];
+  var teams = S.leagueA.concat(S.leagueB), i, j;
+  for (i=0;i<teams.length;i++){
+    if (teams[i].mine) continue;
+    for (j=0;j<2;j++){ var pb = genPlayer("B", rand(58, 80), randi(20, 34), false); pb.team = teams[i].name; S.rivalStars.push(pb); }
+    var pp = genPlayer("P", rand(58, 80), randi(20, 34), false); pp.team = teams[i].name; S.rivalStars.push(pp);
+  }
+}
+function myLeague(){ return S.team.league === "pacific" ? S.leagueA : S.leagueB; }
+function otherLeague(){ return S.team.league === "pacific" ? S.leagueB : S.leagueA; }
+function myRec(){ return myLeague()[S.myIdx]; }
+/* ===== セーブ ===== */
+function save(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(S)); } catch(e){} }
+/* v5.1 移行処理: 既存セーブ（baseballTeamGameV5）に新フィールドを補い、v5で膨らんだ他球団の勝敗を自チームの消化試合数に合わせて補正する */
+function migrateSave(){
+  if (!S) return;
+  if (!S.rankHist) S.rankHist = [];
+  if (!S.formHist) S.formHist = [];
+  if (S.lastAtt === undefined) S.lastAtt = 0;
+  if (S.team && !S.team.color) S.team.color = "#2e7d32";
+  /* JSON往復（セーブ読込・あいことば）で日程表の対戦相手が順位表レコードと別オブジェクトになるため、名前で再リンクする */
+  if (S.schedule && S.leagueA && S.leagueB){
+    var byName = {};
+    S.leagueA.concat(S.leagueB).forEach(function(t){ byName[t.name] = t; });
+    S.schedule = S.schedule.map(function(t){ return byName[t.name] || t; });
+  }
+  if (S.phase === "season" && S.gamesPlayed > 0 && S.leagueA && S.leagueB){
+    var fix = function(t){
+      if (t.mine) return;
+      var gp = t.w + t.l + t.t;
+      if (gp !== S.gamesPlayed && gp > 0){
+        var nw = Math.round(t.w * S.gamesPlayed / gp);
+        t.w = nw; t.l = S.gamesPlayed - nw; t.t = 0;
+      }
+    };
+    S.leagueA.forEach(fix); S.leagueB.forEach(fix);
+    /* 丸めで生じた Σ勝≠Σ敗 の残差を、消化試合数を変えずに1球団で吸収する */
+    var all = S.leagueA.concat(S.leagueB), sw = 0, sl = 0, i;
+    for (i=0;i<all.length;i++){ sw += all[i].w; sl += all[i].l; }
+    var diff = sw - sl;
+    if (diff !== 0){
+      for (i=0;i<all.length;i++){
+        var t = all[i]; if (t.mine) continue;
+        if (diff > 0 && t.w >= diff){ t.w -= diff; t.l += diff; diff = 0; break; }
+        if (diff < 0 && t.l >= -diff){ t.l += diff; t.w -= diff; diff = 0; break; }
+      }
+    }
+  }
+}
+function loadSave(){ try { var s = localStorage.getItem(SAVE_KEY); return s ? JSON.parse(s) : null; } catch(e){ return null; } }
+</script>
+
+<script>
+/* ===== 実効能力（メンタル発揮率 × 調子 × コツ × 疲労） ===== */
+function exertRate(p){ return 0.80 + p.mental * 0.004; }
+function effMult(p){ return exertRate(p) * (1 + (p.form || 0)) * (p.knack ? 1.15 : 1) * (p._gm || 1); }
+function effVal(p, k){ return p[k] * effMult(p); }
+function effTotal(p){ return totalOf(p) * effMult(p); }
+function playerAvg(p){ return totalOf(p) / 5; }
+function effPitAvg(p){ return effTotal(p) / 5; }
+function spikeOf(p){ var ks = paramKeysOf(p), mx = 0, i; for (i=0;i<ks.length;i++) mx = Math.max(mx, p[ks[i]]); return mx - playerAvg(p); }
+/* ===== 疲労（開示） ===== */
+function restDays(p){ if (p.lastDay === undefined || p.lastDay < 0) return 99; return S.day - p.lastDay - 1; }
+function fatigueMult(p){ var r = restDays(p); if (r >= 6) return 1; if (r === 5) return 0.95; if (r === 4) return 0.85; if (r === 3) return 0.70; return 0.50; }
+function fatigueLabel(p){ var r = restDays(p); if (r >= 99) return "十分休養（疲労補正100%）"; return "中" + r + "日（疲労補正" + Math.round(fatigueMult(p)*100) + "%）"; }
+/* ===== 出場時微成長（非通知） ===== */
+function microProb(){ return 0.007 * (0.75 + 0.25 * S.facilities.training); }
+function rollMicroGrowth(p){
+  if (Math.random() < microProb()){
+    var ks = paramKeysOf(p), k = choice(ks);
+    p[k] = clamp(p[k] + 1, 1, 100);
+    return true;
+  }
+  return false;
+}
+/* ===== 故障 ===== */
+function applyInjury(p, sev){
+  p.injured = sev;
+  if (S.lineupIds){ var ix = S.lineupIds.indexOf(p.id); if (ix >= 0) S.lineupIds.splice(ix, 1); }
+  if (S.rotationIds){ var jx = S.rotationIds.indexOf(p.id); if (jx >= 0) S.rotationIds.splice(jx, 1); }
+  if (Math.random() < 0.5){
+    var drop = clamp(Math.round(randi(2, 6) + sev * rand(0, 1.5)), 2, 10);
+    var pref = p.kind === "P" ? choice(["velo","nobi"]) : "speed";
+    var targets = [pref];
+    if (Math.random() < 0.6){ var other = choice(paramKeysOf(p)); if (targets.indexOf(other) < 0) targets.push(other); }
+    var per = Math.ceil(drop / targets.length);
+    for (var i=0;i<targets.length;i++) p[targets[i]] = Math.max(20, p[targets[i]] - per);
+  }
+}
+/* ===== 編成（手動/自動） ===== */
+/* 自動選出は成績重視（v5.1）: 序盤は能力（世間評価寄り）、消化試合が増えるほど今季成績の比重を上げる */
+function perfWeight(){ return clamp((S.gamesPlayed || 0) / 100, 0, 0.65); }
+function perfBatScore(p){
+  if (!p.ab || p.ab < 30) return null;
+  var avg = p.h / p.ab, hr100 = p.hr / p.ab * 100, sbG = p.g ? p.sb / p.g : 0;
+  return clamp(35 + (avg - 0.200) * 280 + hr100 * 2.2 + sbG * 25, 0, 110);
+}
+function perfPitScore(p){
+  if (!p.ip || p.ip < 20) return null;
+  var era = p.er * 9 / p.ip, k9 = p.so * 9 / p.ip;
+  return clamp(95 - (era - 2.0) * 16 + (k9 - 7) * 1.5, 0, 110);
+}
+function batSelectScore(p){
+  var base = batScoreEff(p), w = perfWeight(), perf = perfBatScore(p);
+  return perf === null ? base : base * (1 - w) + perf * w;
+}
+function pitSelectScore(p){
+  var base = effTotal(p) / 5, w = perfWeight(), perf = perfPitScore(p);
+  return perf === null ? base : base * (1 - w) + perf * w;
+}
+function healthyBatters(){ return S.players.filter(function(p){ return p.kind === "B" && p.injured <= 0; }).sort(function(a,b){ return batSelectScore(b) - batSelectScore(a); }); }
+function healthyPitchers(){ return S.players.filter(function(p){ return p.kind === "P" && p.injured <= 0; }).sort(function(a,b){ return pitSelectScore(b) - pitSelectScore(a); }); }
+function batScoreEff(p){ return (effVal(p,"contact") + effVal(p,"power")) / 2; }
+function lineup(){
+  if (S.lineupIds){
+    var arr = [], i, p;
+    for (i=0;i<S.lineupIds.length;i++){ p = findPlayer(S.lineupIds[i]); if (p && p.kind === "B" && p.injured <= 0 && arr.indexOf(p) < 0) arr.push(p); }
+    if (arr.length < 9){ var hb = healthyBatters(); for (i=0;i<hb.length && arr.length < 9;i++) if (arr.indexOf(hb[i]) < 0) arr.push(hb[i]); }
+    if (arr.length >= 9) return arr.slice(0, 9);
+  }
+  return healthyBatters().slice(0, 9);
+}
+function rotation(){
+  if (S.rotationIds){
+    var arr = [], i, p;
+    for (i=0;i<S.rotationIds.length;i++){ p = findPlayer(S.rotationIds[i]); if (p && p.kind === "P" && p.role === "先発" && p.injured <= 0 && arr.indexOf(p) < 0) arr.push(p); }
+    if (arr.length) return arr;
+  }
+  return healthyPitchers().filter(function(p){ return p.role === "先発"; }).slice(0, 6);
+}
+function ensureLineupManual(){ if (!S.lineupIds) S.lineupIds = lineup().map(function(p){ return p.id; }); }
+function ensureRotationManual(){ if (!S.rotationIds) S.rotationIds = rotation().map(function(p){ return p.id; }); }
+function editTap(side, id){
+  var p = findPlayer(id); if (!p) return "bad";
+  if ((side === "L" || side === "B") && p.injured > 0){ editSel = null; return "injured"; }
+  if (side === "R" && p.injured > 0){ editSel = null; return "injured"; }
+  if (!editSel){ editSel = {side: side, id: id}; return "selected"; }
+  if (editSel.id === id && editSel.side === side){ editSel = null; return "cleared"; }
+  var sel = editSel; editSel = null;
+  if ((sel.side === "L" && side === "B") || (sel.side === "B" && side === "L")){
+    ensureLineupManual();
+    var lineId = sel.side === "L" ? sel.id : id;
+    var ix = S.lineupIds.indexOf(lineId);
+    if (ix >= 0){ S.lineupIds[ix] = (sel.side === "B" ? sel.id : id); return "swapped"; }
+    return "bad";
+  }
+  if (sel.side === "L" && side === "L"){
+    ensureLineupManual();
+    var a = S.lineupIds.indexOf(sel.id), b = S.lineupIds.indexOf(id);
+    if (a >= 0 && b >= 0){ var t = S.lineupIds[a]; S.lineupIds[a] = S.lineupIds[b]; S.lineupIds[b] = t; return "reordered"; }
+    return "bad";
+  }
+  if (sel.side === "R" && side === "R"){
+    ensureRotationManual();
+    var c = S.rotationIds.indexOf(sel.id), d = S.rotationIds.indexOf(id);
+    if (c >= 0 && d >= 0){ var u = S.rotationIds[c]; S.rotationIds[c] = S.rotationIds[d]; S.rotationIds[d] = u; return "reordered"; }
+    return "bad";
+  }
+  editSel = {side: side, id: id};
+  return "selected";
+}
+function moveLineup(i, dir){
+  ensureLineupManual();
+  var j = i + dir; if (j < 0 || j >= S.lineupIds.length) return false;
+  var t = S.lineupIds[i]; S.lineupIds[i] = S.lineupIds[j]; S.lineupIds[j] = t; return true;
+}
+function moveRotation(i, dir){
+  ensureRotationManual();
+  var j = i + dir; if (j < 0 || j >= S.rotationIds.length) return false;
+  var t = S.rotationIds[i]; S.rotationIds[i] = S.rotationIds[j]; S.rotationIds[j] = t; return true;
+}
+function setRole(id, role){
+  var p = findPlayer(id); if (!p) return false;
+  if (role === "先発" && p.injured > 0) return false;
+  p.role = role;
+  if (S.rotationIds){
+    var ix = S.rotationIds.indexOf(id);
+    if (role === "先発" && ix < 0) S.rotationIds.push(id);
+    if (role !== "先発" && ix >= 0) S.rotationIds.splice(ix, 1);
+  }
+  return true;
+}
+function resetFormation(){ S.lineupIds = null; S.rotationIds = null; S.rotPtr = 0; editSel = null; }
+function pickStarter(){
+  var rot = rotation(); if (!rot.length) return null;
+  var idx = (S.rotPtr || 0) % rot.length;
+  var p = rot[idx]; S.rotPtr = idx + 1;
+  p._gm = fatigueMult(p); p.lastDay = S.day;
+  return p;
+}
+/* ===== チーム力 ===== */
+function myOff(){
+  var lu = lineup(); if (!lu.length) return 50;
+  var s = 0; for (var i=0;i<lu.length;i++) s += (effVal(lu[i],"contact")*0.55 + effVal(lu[i],"power")*0.45);
+  return s / lu.length;
+}
+function myDef(){
+  var rot = rotation(), s = 0, i;
+  if (rot.length){ for (i=0;i<rot.length;i++) s += effPitAvg(rot[i]); var pit = s / rot.length; }
+  else pit = 50;
+  var lu = lineup(), d = 0;
+  for (i=0;i<lu.length;i++) d += effVal(lu[i],"defense");
+  var defAvg = lu.length ? d / lu.length : 50;
+  return pit * 0.8 + defAvg * 0.2;
+}
+function syncMyStrength(){ var r = myRec(); r.off = Math.round(myOff()); r.def = Math.round(myDef()); }
+/* ===== 日程 ===== */
+function buildSchedule(){
+  var mine = myLeague(), others = mine.filter(function(t){ return !t.mine; });
+  var cards = [], i, j;
+  for (i=0;i<others.length;i++) for (j=0;j<5;j++) cards.push(others[i]);
+  var other = otherLeague();
+  for (i=0;i<other.length;i++) cards.push(other[i]);
+  shuffle(cards);
+  var totalGames = cards.length * 3, diff = 143 - totalGames;
+  while (diff > 0){ cards.push(choice(others)); diff -= 3; }
+  return cards;
+}
+/* ===== 個人成績シミュレーション ===== */
+function simBatterGameStats(p, mineFlag){
+  p.g++;
+  var ab = randi(3, 5); p.ab += ab;
+  var avgP = clamp(0.250 + (effVal(p, "contact") - 65) * 0.004, 0.05, 0.46);
+  var hrP = clamp(0.030 + (effVal(p, "power") - 65) * 0.00244, 0.002, 0.16);
+  var hits = 0, hrs = 0, i;
+  for (i=0;i<ab;i++){ var r = Math.random(); if (r < hrP){ hrs++; hits++; } else if (r < avgP){ hits++; } }
+  p.h += hits; p.hr += hrs;
+  var rbi = Math.round(hrs * 1.55 + (hits - hrs) * rand(0, 0.55));
+  p.rbi += rbi;
+  var sb = poisson(clamp(0.08 + (effVal(p, "speed") - 65) * 0.0108, 0, 0.7));
+  p.sb += sb;
+  p.w.h += hits; p.w.hr += hrs; p.w.rbi += rbi; p.w.sb += sb;
+  if (mineFlag) rollMicroGrowth(p);
+}
+function simPitcherStartStats(p, erVal){
+  var ip = p._ipToday || 7;
+  p.g++; p.ip += ip;
+  var k9 = clamp(7.0 + spikeOf(p) * 0.12, 4, 13);
+  var bb9 = clamp(3.2 + (65 - effVal(p, "ctrl")) * 0.09, 0.8, 8);
+  var so = Math.round(k9 * ip / 9 * rand(0.7, 1.3));
+  var bb = Math.round(bb9 * ip / 9 * rand(0.7, 1.3));
+  p.so += so; p.bb += bb;
+  p.w.so += so; p.w.ip += ip;
+  if (erVal === null || erVal === undefined){
+    var lam = 3.4 * Math.exp((65 - effTotal(p)/5) / 55);
+    erVal = poisson(lam * 0.9);
+  }
+  p.er += erVal; p.w.er += erVal;
+  return erVal;
+}
+/* ===== 試合シミュレーション ===== */
+function expectedRuns(off, def){ return 3.4 * Math.exp((off - def) / 55); }
+function pickBatter(lu, powerBias){
+  var total = 0, i;
+  var ws = lu.map(function(p){ var w = 30 + effVal(p,"power") * (powerBias ? 0.9 : 0.4) + effVal(p,"contact") * 0.3; total += w; return w; });
+  var r = Math.random() * total;
+  for (i=0;i<lu.length;i++){ r -= ws[i]; if (r <= 0) return lu[i]; }
+  return lu[lu.length-1];
+}
+function simGame(myR, oppR, mine, postSeason){
+  var highlights = [];
+  var myLam, opLam, starter = null;
+  if (mine){
+    starter = pickStarter();
+    var defG = starter ? effPitAvg(starter) * 0.8 + (function(){ var lu0 = lineup(), d = 0, i; for (i=0;i<lu0.length;i++) d += effVal(lu0[i],"defense"); return lu0.length ? d/lu0.length : 50; })() * 0.2 : myDef();
+    myLam = expectedRuns(myR.off, oppR.def);
+    opLam = expectedRuns(oppR.off, defG);
+  } else {
+    myLam = expectedRuns(myR.off, oppR.def);
+    opLam = expectedRuns(oppR.off, myR.def);
+  }
+  var myR2 = poisson(myLam), opR2 = poisson(opLam), inn = 0;
+  while (myR2 === opR2 && inn < 6){ myR2 += poisson(myLam/9); opR2 += poisson(opLam/9); inn++; }
+  if (myR2 === opR2){ if (Math.random() < 0.5) myR2++; else opR2++; }
+  var result = myR2 > opR2 ? "win" : "lose";
+  if (mine){
+    var lu = lineup(), i;
+    for (i=0;i<Math.min(myR2, 7);i++){
+      var scorer = pickBatter(lu, true);
+      if (effVal(scorer,"power") >= 78 && Math.random() < effVal(scorer,"power")/160) highlights.push("💥 " + scorer.name + " にホームラン！");
+      else highlights.push("⚾ " + scorer.name + " のタイムリーヒットで得点");
+    }
+    if (opR2 === 0 && starter) highlights.push("🔥 " + starter.name + " が完封勝利！");
+    else if (starter && effVal(starter,"kire") >= 78) highlights.push("🌀 " + starter.name + " のキレのある投球が光る");
+    /* ポストシーズンは現実比較の対象外: チーム勝敗・個人成績・シーズン得点には加算しない（v5.1） */
+    if (!postSeason){
+      lu.forEach(function(p){ simBatterGameStats(p, true); });
+      if (starter){
+        var e = Math.max(0, Math.round(opR2 * 0.78 + rand(-0.7, 0.7)));
+        starter._ipToday = choice([6,7,7,7,8]);
+        simPitcherStartStats(starter, e);
+        if (result === "win") starter.wins++; else starter.losses++;
+        delete starter._ipToday;
+        delete starter._gm;
+      }
+      var rels = healthyPitchers().filter(function(p){ return p !== starter && p.role !== "先発"; });
+      shuffle(rels);
+      for (i=0;i<Math.min(2, rels.length);i++){
+        var rp = rels[i]; rp.g++; rp.ip += 1;
+        var re = poisson(opR2 * 0.05); rp.er += re; rp.w.er += re;
+        rp.so += randi(0, 2); rp.w.ip += 1;
+        rollMicroGrowth(rp);
+      }
+      S.seasonRuns += myR2; S.seasonAllow += opR2;
+    } else if (starter){ delete starter._gm; }
+  }
+  if (!postSeason){
+    myR.w += result === "win" ? 1 : 0; myR.l += result === "win" ? 0 : 1;
+    oppR.w += result === "win" ? 0 : 1; oppR.l += result === "win" ? 1 : 0;
+  }
+  return { myRuns: myR2, opRuns: opR2, result: result, highlights: highlights, starterName: starter ? starter.name : null };
+}
+/* 他球団の結果生成（v5.1で置換）: 自チームのカードと同じ試合数だけ、残り10球団を対戦ペアにして同時生成する。
+   リーグ内カードでは同リーグ同士・他リーグ同士、交流戦カードでは他リーグとの対戦になるよう組む。
+   これにより各カード終了時点で全チームの消化試合数が一致し、Σ勝=Σ敗 が常に成り立つ */
+function simOthersForCard(gamesN, myOpp){
+  var mine = myRec();
+  var inMyLg = myLeague().indexOf(myOpp) >= 0;
+  var restMine = myLeague().filter(function(t){ return t !== mine && t !== myOpp; });
+  var restOther = otherLeague().filter(function(t){ return t !== myOpp; });
+  function rotated(arr, k){
+    if (arr.length < 2) return arr.slice();
+    var r = ((k % arr.length) + arr.length) % arr.length;
+    return arr.slice(r).concat(arr.slice(0, r));
+  }
+  var pairs = [], i, g;
+  if (inMyLg){
+    var a = rotated(restMine, S.cardIdx), b = rotated(restOther, S.cardIdx * 2 + 1);
+    for (i=0;i+1<a.length;i+=2) pairs.push([a[i], a[i+1]]);
+    for (i=0;i+1<b.length;i+=2) pairs.push([b[i], b[i+1]]);
+  } else {
+    var a2 = rotated(restMine, S.cardIdx), b2 = rotated(restOther, S.cardIdx * 3 + 1);
+    for (i=0;i<Math.min(a2.length, b2.length);i++) pairs.push([a2[i], b2[i]]);
+  }
+  for (i=0;i<pairs.length;i++) for (g=0; g<gamesN; g++) simGame(pairs[i][0], pairs[i][1], false, false);
+}
+function simRivalStarsCard(){
+  for (var i=0;i<S.rivalStars.length;i++){
+    var rs = S.rivalStars[i];
+    if (rs.kind === "B"){ for (var j=0;j<3;j++) simBatterGameStats(rs, false); }
+    else if (Math.random() < 0.6){
+      rs._ipToday = choice([6,7,7,7,8]);
+      var er = simPitcherStartStats(rs, null);
+      if (er <= 3 && Math.random() < 0.62) rs.wins++; else if (er >= 5 && Math.random() < 0.6) rs.losses++;
+      delete rs._ipToday;
+    }
+  }
+}
+/* ===== 経済 ===== */
+function updatePopularity(){
+  var r = myRec(), played = r.w + r.l + r.t;
+  if (played <= 0) return;
+  var wp = pctOf(r.w, r.l);
+  var target = clamp(0.10 + (wp - 0.28) * 1.7, 0.03, 1);
+  S.popularity = clamp(S.popularity + (target - S.popularity) * 0.22, 0, 1);
+}
+function attPerGame(){
+  var a = (19000 + S.popularity * 21000) * (1 + (3 - S.ticketLv) * 0.05) * rand(0.94, 1.04);
+  a = clamp(Math.round(a), 19000, 40000);
+  return Math.min(a, stadiumCapacity());
+}
+function cardEconomy(homeGames){
+  var att1 = homeGames > 0 ? attPerGame() : 0;
+  var price = TICKET_PRICES[S.ticketLv - 1];
+  var ticket = att1 * price / 10000 * homeGames;
+  var goods = att1 * 450 * (1 + 0.08 * (S.facilities.stadium - 1)) / 10000 * homeGames;
+  var facUp = (S.facilities.training + S.facilities.medical + S.facilities.stadium) * 100;
+  var expense = Math.round(payroll()/(S.schedule.length || 48)) + Math.round(staffPayroll()/(S.schedule.length || 48)) + facUp;
+  var income = Math.round(ticket + goods);
+  S.money += income - expense;
+  if (homeGames > 0){ S.homeGames += homeGames; S.fin.att += att1 * homeGames; }
+  S.fin.ticket += Math.round(ticket); S.fin.goods += Math.round(goods); S.fin.expense += expense;
+  return { income: income, expense: expense, att: att1, ticket: Math.round(ticket), goods: Math.round(goods) };
+}
+/* ===== カード進行 ===== */
+function doPlayCard(){
+  if (S.phase !== "season") return;
+  syncMyStrength();
+  var opp = S.schedule[S.cardIdx];
+  var gamesN = (S.cardIdx === S.schedule.length - 1) ? (143 - S.cardIdx * 3) : 3;
+  var games = [], wins = 0, losses = 0, homeGames = 0, formNew = [];
+  for (var g=0; g<gamesN; g++){
+    var isHome = (S.cardIdx + g) % 2 === 0;
+    if (isHome) homeGames++;
+    var res = simGame(myRec(), opp, true, false);
+    if (res.result === "win") wins++; else losses++;
+    formNew.push(res.result === "win" ? "W" : "L");
+    games.push({ opp: opp.name, myRuns: res.myRuns, opRuns: res.opRuns, result: res.result, highlights: res.highlights, starter: res.starterName });
+    S.day++; S.gamesPlayed++;
+  }
+  if (!S.formHist) S.formHist = [];
+  S.formHist = S.formHist.concat(formNew);
+  if (S.formHist.length > 30) S.formHist = S.formHist.slice(-30);
+  simOthersForCard(gamesN, opp);
+  simRivalStarsCard();
+  var prevPop = S.popularity;
+  updatePopularity();
+  var eco = cardEconomy(homeGames);
+  var attDelta = (eco.att > 0 && S.lastAtt > 0) ? eco.att - S.lastAtt : 0;
+  if (eco.att > 0) S.lastAtt = eco.att;
+  /* 故障回復と新規故障 */
+  S.players.forEach(function(p){ if (p.injured > 0) p.injured--; });
+  var injChance = clamp(0.030 - 0.0027 * S.facilities.medical, 0.003, 0.03);
+  var injuredNames = [];
+  S.players.forEach(function(p){
+    if (p.injured <= 0 && p.g >= 3 && Math.random() < injChance){
+      applyInjury(p, randi(1, 3));
+      injuredNames.push(p.name);
+    }
+  });
+  /* 監督経験値 */
+  S.manager.exp += 3 + wins * 2;
+  var leveled = false;
+  while (S.manager.lv < 20 && S.manager.exp >= 100 + (S.manager.lv - 1) * 60){ S.manager.exp -= 100 + (S.manager.lv - 1) * 60; S.manager.lv++; leveled = true; }
+  /* フォーム変動と覚醒抽選 */
+  S.players.forEach(function(p){
+    var vol = clamp(0.11 - p.mental * 0.0007, 0.04, 0.11);
+    p.form = clamp(p.form + rand(-vol, vol) + (0 - p.form) * 0.15, -0.25, 0.25);
+    if (!p.knack && S.players.filter(function(q){ return q.knack; }).length < 2 && Math.random() < 0.0011) p.knack = true;
+  });
+  S.cardIdx++;
+  S.day++;
+  S.practicePts += 2 + Math.floor(S.facilities.training / 2);
+  /* 月間MVP（8カードごと） */
+  var mvpNote = null;
+  if (S.cardIdx % 8 === 0) mvpNote = closeMvpWindow();
+  var summary = { card: S.cardIdx, opp: opp.name, wins: wins, losses: losses, games: games, eco: eco,
+    injured: injuredNames, leveled: leveled, mvpNote: mvpNote, recordNotes: checkRecords(),
+    popDelta: S.popularity - prevPop, attDelta: attDelta };
+  S.lastCard = summary;
+  S.log.unshift(S.year + "年目 第" + summary.card + "カード vs " + opp.name + "：" + wins + "勝" + losses + "敗（収入" + fmtMoney(eco.income) + "／支出" + fmtMoney(eco.expense) + "）");
+  if (S.log.length > 60) S.log.pop();
+  if (!S.rankHist) S.rankHist = [];
+  var myR = myRec();
+  S.rankHist.push({ c: S.cardIdx, rank: sortedStandings(myLeague()).indexOf(myR) + 1, pct: Math.round(pctOf(myR.w, myR.l) * 1000) / 1000 });
+  if (S.cardIdx >= S.schedule.length) finishRegularSeason();
+  save();
+}
+function closeMvpWindow(){
+  var cand = S.players.concat(S.rivalStars);
+  var bestB = null, bestP = null, i, p;
+  function bScore(p){ return p.w.hr * 3 + p.w.rbi + p.w.h * 0.5 + p.w.sb * 1.2; }
+  function pScore(p){ return p.w.wins * 4 - p.w.er * 0.7 + p.w.so * 0.3 + p.w.ip * 0.2; }
+  for (i=0;i<cand.length;i++){ p = cand[i];
+    if (p.kind === "B"){ if (!bestB || bScore(p) > bScore(bestB)) bestB = p; }
+    else { if (p.w.ip >= 12 && (!bestP || pScore(p) > pScore(bestP))) bestP = p; }
+  }
+  var period = S.cardIdx / 8;
+  S.lastMvp = { period: period,
+    bat: bestB ? { name: bestB.name, team: bestB.team || S.team.name, mine: !bestB.team, line: "安打" + bestB.w.h + " 本塁打" + bestB.w.hr + " 打点" + bestB.w.rbi + " 盗塁" + bestB.w.sb } : null,
+    pit: bestP ? { name: bestP.name, team: bestP.team || S.team.name, mine: !bestP.team, line: "勝利" + bestP.w.wins + " 防御率" + (bestP.w.ip ? (bestP.w.er*9/bestP.w.ip).toFixed(2) : "-") + " 奪三振" + bestP.w.so } : null };
+  for (i=0;i<cand.length;i++){ var wn = zeroWin(); for (var k in wn) cand[i].w[k] = wn[k]; }
+  return S.lastMvp;
+}
+function checkRecords(){
+  if (!S.records) S.records = freshRecords();
+  var notes = [], i, p;
+  var defs = [
+    { key:"hr", get:function(p){ return p.hr; }, who:"B" },
+    { key:"rbi", get:function(p){ return p.rbi; }, who:"B" },
+    { key:"h", get:function(p){ return p.h; }, who:"B" },
+    { key:"sb", get:function(p){ return p.sb; }, who:"B" },
+    { key:"wins", get:function(p){ return p.wins; }, who:"P" },
+    { key:"so", get:function(p){ return p.so; }, who:"P" }
+  ];
+  for (i=0;i<S.players.length;i++){ p = S.players[i];
+    for (var j=0;j<defs.length;j++){
+      var d = defs[j]; if (p.kind !== d.who) continue;
+      var v = d.get(p), rec = S.records[d.key];
+      if (v > rec.v){ notes.push("🎉 " + p.name + " がシーズン" + RECORD_PRESET[d.key].label + "の歴代記録を更新（" + v + "）！"); rec.v = v; rec.name = p.name; }
+      else if (v >= rec.v - 3 && v >= 10 && !S.recNotified[d.key + p.id]){
+        notes.push("📈 " + p.name + " のシーズン" + RECORD_PRESET[d.key].label + "は歴代記録（" + rec.v + "）にあと" + (rec.v - v));
+        S.recNotified[d.key + p.id] = 1;
+      }
+    }
+  }
+  return notes;
+}
+/* ===== レギュラーシーズン終了・ポストシーズン ===== */
+function sortedStandings(league){
+  return league.slice().sort(function(a,b){
+    var d = pctOf(b.w,b.l) - pctOf(a.w,a.l);
+    if (Math.abs(d) > 1e-9) return d;
+    return (b.w - b.l) - (a.w - a.l);
+  });
+}
+function magicNumber(league){
+  var st = sortedStandings(league);
+  if (st.length < 2) return null;
+  var lead = st[0], second = st[1];
+  var playedLead = lead.w + lead.l + lead.t, played2 = second.w + second.l + second.t;
+  if (playedLead < 100) return null;
+  var m = second.w + (143 - played2) - lead.w + 1;
+  var remLead = 143 - playedLead;
+  if (m > 0 && m <= remLead) return { team: lead.name, m: m };
+  return null;
+}
+function finishRegularSeason(){
+  var myRank = sortedStandings(myLeague()).indexOf(myRec()) + 1;
+  var champ = myRank === 1;
+  if (champ) S.manager.exp += 100; else if (myRank <= 3) S.manager.exp += 50;
+  while (S.manager.lv < 20 && S.manager.exp >= 100 + (S.manager.lv - 1) * 60){ S.manager.exp -= 100 + (S.manager.lv - 1) * 60; S.manager.lv++; }
+  S.manager.exp += 100;
+  var qualA = sortedStandings(S.leagueA).slice(0, 3), qualB = sortedStandings(S.leagueB).slice(0, 3);
+  S.post = { stage: champ ? "wait" : (myRank <= 3 ? "cs1" : "watch"), myRank: myRank, champ: champ,
+    cs1: { a: seriesState(qualA[1], qualA[2], 2), b: seriesState(qualB[1], qualB[2], 2) },
+    csf: { a: null, b: null }, js: null, log: [], done: false, champion: null };
+  S.phase = "post";
+  if (myRank > 3) S.post.log.push("レギュラーシーズン" + myRank + "位。CS進出ならず。他球団のポストシーズンを見守ります。");
+}
+function seriesState(t1, t2, need){ return { t1: t1, t2: t2, w1: 0, w2: 0, need: need, games: [] }; }
+function resolveSeriesAuto(sr){
+  var guard = 0;
+  while (sr.w1 < sr.need && sr.w2 < sr.need && guard++ < 12){
+    var lamA = expectedRuns(sr.t1.off, sr.t2.def), lamB = expectedRuns(sr.t2.off, sr.t1.def);
+    var ra = poisson(lamA), rb = poisson(lamB), inn = 0;
+    while (ra === rb && inn < 6){ ra += poisson(lamA/9); rb += poisson(lamB/9); inn++; }
+    if (ra === rb){ if (Math.random() < 0.5) ra++; else rb++; }
+    if (ra > rb) sr.w1++; else sr.w2++;
+    sr.games.push(sr.t1.name + " " + ra + " - " + rb + " " + sr.t2.name);
+  }
+  return sr.w1 >= sr.need ? sr.t1 : sr.t2;
+}
+function mySeries(){
+  var lg = S.team.league === "pacific" ? "a" : "b";
+  if (S.post.stage === "cs1") return S.post.cs1[lg];
+  if (S.post.stage === "csf") return S.post.csf[lg];
+  if (S.post.stage === "js") return S.post.js;
+  return null;
+}
+function doPlayPostGame(){
+  var P = S.post; if (!P || P.done) return;
+  var sr = mySeries();
+  if (!sr){ if (S.post.stage === "wait") prepareCsf(); else resolvePostAuto(); save(); return; }
+  syncMyStrength();
+  var mineIsT1 = sr.t1.mine;
+  var res = mineIsT1 ? simGame(sr.t1, sr.t2, true, true) : simGame(sr.t2, sr.t1, true, true);
+  S.day++;
+  var myWin = res.result === "win";
+  if (mineIsT1){ if (res.result === "win") sr.w1++; else sr.w2++; } else { if (res.result === "win") sr.w2++; else sr.w1++; }
+  sr.games.push((mineIsT1 ? sr.t1.name : sr.t2.name) + " " + (mineIsT1 ? res.myRuns : res.opRuns) + " - " + (mineIsT1 ? res.opRuns : res.myRuns) + " " + (mineIsT1 ? sr.t2.name : sr.t1.name) + (res.highlights.length ? "｜" + res.highlights[0] : ""));
+  S.manager.exp += 1 + (myWin ? 3 : 0);
+  advancePost();
+  save();
+}
+function seriesWinner(sr){ if (!sr) return null; return sr.w1 >= sr.need ? sr.t1 : (sr.w2 >= sr.need ? sr.t2 : null); }
+function prepareCsf(){
+  var P = S.post;
+  var winA = seriesWinner(P.cs1.a) || resolveSeriesAuto(P.cs1.a);
+  var winB = seriesWinner(P.cs1.b) || resolveSeriesAuto(P.cs1.b);
+  var champA = sortedStandings(S.leagueA)[0], champB = sortedStandings(S.leagueB)[0];
+  P.csf.a = seriesState(champA, winA, 4); P.csf.a.w1 = 1;
+  P.csf.b = seriesState(champB, winB, 4); P.csf.b.w1 = 1;
+  P.stage = "csf";
+  P.log.push("CSファイナルステージ進出チームが決定。");
+}
+function advancePost(){
+  var P = S.post, lg = S.team.league === "pacific" ? "a" : "b", og = lg === "a" ? "b" : "a";
+  if (P.stage === "cs1"){
+    if (seriesWinner(P.cs1[lg])){
+      var myWonCs1 = seriesWinner(P.cs1[lg]) === myRec();
+      prepareCsf();
+      if (!myWonCs1){ P.log.push("CSファーストステージ敗退。"); resolvePostAuto(); }
+    }
+  } else if (P.stage === "csf"){
+    if (seriesWinner(P.csf[lg])){
+      var wA = seriesWinner(P.csf.a) || resolveSeriesAuto(P.csf.a);
+      var wB = seriesWinner(P.csf.b) || resolveSeriesAuto(P.csf.b);
+      if (seriesWinner(P.csf[lg]) !== myRec()){ P.log.push("CSファイナルステージ敗退。"); P.js = seriesState(wA, wB, 4); resolvePostAuto(); return; }
+      P.managerBonus = true;
+      S.manager.exp += 100;
+      P.js = seriesState(wA, wB, 4);
+      P.stage = "js";
+    }
+  } else if (P.stage === "js"){
+    if (seriesWinner(P.js)){
+      var champ = seriesWinner(P.js);
+      P.champion = champ.name; P.done = true;
+      if (champ.mine){ S.manager.exp += 200; P.log.push("🎉 日本一達成！！"); }
+      else P.log.push("日本シリーズ敗退。優勝は " + champ.name + "。");
+      buildReport();
+    }
+  }
+}
+function resolvePostAuto(){
+  var P = S.post; if (!P || P.done) return;
+  if (P.stage === "watch" || P.stage === "wait" || P.stage === "cs1") prepareCsf();
+  if (P.stage === "csf"){
+    var wA2 = seriesWinner(P.csf.a) || resolveSeriesAuto(P.csf.a);
+    var wB2 = seriesWinner(P.csf.b) || resolveSeriesAuto(P.csf.b);
+    if (!P.js) P.js = seriesState(wA2, wB2, 4);
+    P.stage = "js";
+  }
+  if (P.stage === "js"){
+    var champ = seriesWinner(P.js) || resolveSeriesAuto(P.js);
+    P.champion = champ.name; P.done = true;
+    P.log.push("優勝は " + champ.name + " でした。");
+    buildReport();
+  }
+}
+function realRank(){
+  var table = S.team.league === "pacific" ? REAL_2025.pacific : REAL_2025.central;
+  var myPct = pctOf(myRec().w, myRec().l);
+  var rank = 1;
+  for (var i=0;i<table.length;i++) if (table[i].pct > myPct) rank++;
+  return { rank: rank, table: table, myPct: myPct };
+}
+function computeAwards(){
+  var cand = S.players.concat(S.rivalStars), i, p;
+  function batScore(p){ return p.h * 0.6 + p.hr * 4 + p.rbi * 1.2 + p.sb * 1.5; }
+  function pitScore(p){ return p.wins * 6 - p.er * 0.8 + p.so * 0.35 + p.ip * 0.15; }
+  function best(list, fn){ var b = null; for (var i=0;i<list.length;i++){ if (!b || fn(list[i]) > fn(b)) b = list[i]; } return b; }
+  function mk(title, p, detail){ return p ? { title: title, name: p.name, team: p.team || S.team.name, mine: !p.team, detail: detail } : null; }
+  var bats = cand.filter(function(p){ return p.kind === "B"; });
+  var pits = cand.filter(function(p){ return p.kind === "P"; });
+  var bestBat = best(bats, batScore), bestPit = best(pits, pitScore);
+  var mvpP = null;
+  if (bestBat && bestPit) mvpP = batScore(bestBat) >= pitScore(bestPit) * 1.35 ? bestBat : bestPit;
+  else mvpP = bestBat || bestPit;
+  var rookies = cand.filter(function(p){ return p.age <= 23; });
+  var bestRookie = best(rookies, function(p){ return p.kind === "B" ? batScore(p) : pitScore(p); });
+  var avgC = bats.filter(function(p){ return p.ab >= 250; });
+  var bestAvg = best(avgC, function(p){ return p.h / p.ab; });
+  var bestHr = best(bats, function(p){ return p.hr; });
+  var bestRbi = best(bats, function(p){ return p.rbi; });
+  var bestW = best(pits.filter(function(p){ return p.ip >= 50; }), function(p){ return p.wins; });
+  var eraC = pits.filter(function(p){ return p.ip >= 100; });
+  var bestEra = eraC.length ? eraC.reduce(function(a,b){ return (a.er*9/a.ip) < (b.er*9/b.ip) ? a : b; }) : null;
+  var bestSo = best(pits, function(p){ return p.so; });
+  var awards = [];
+  awards.push(mk("MVP", mvpP, mvpP ? (mvpP.kind === "B" ? "打率" + (mvpP.ab ? (mvpP.h/mvpP.ab).toFixed(3).replace(/^0/,"") : "-") + " 本塁打" + mvpP.hr + " 打点" + mvpP.rbi : "勝利" + mvpP.wins + " 奪三振" + mvpP.so) : ""));
+  awards.push(mk("新人王", bestRookie, bestRookie ? (bestRookie.kind === "B" ? "本塁打" + bestRookie.hr + " 打点" + bestRookie.rbi : "勝利" + bestRookie.wins + " 奪三振" + bestRookie.so) : ""));
+  awards.push(mk("首位打者", bestAvg, bestAvg ? "打率" + (bestAvg.h/bestAvg.ab).toFixed(3).replace(/^0/,"") : ""));
+  awards.push(mk("本塁打王", bestHr, bestHr ? bestHr.hr + "本" : ""));
+  awards.push(mk("打点王", bestRbi, bestRbi ? bestRbi.rbi + "打点" : ""));
+  awards.push(mk("最多勝", bestW, bestW ? bestW.wins + "勝" : ""));
+  awards.push(mk("最優秀防御率", bestEra, bestEra ? "防御率" + (bestEra.er*9/bestEra.ip).toFixed(2) : ""));
+  awards.push(mk("最多奪三振", bestSo, bestSo ? bestSo.so + "奪三振" : ""));
+  return awards.filter(function(a){ return a; });
+}
+function buildReport(){
+  var st = sortedStandings(myLeague());
+  var rank = st.indexOf(myRec()) + 1;
+  var rr = realRank();
+  S.report = { year: S.year, rank: rank, w: myRec().w, l: myRec().l, t: myRec().t,
+    runsPer: S.homeGames + (143 - S.homeGames) > 0 ? (S.seasonRuns / 143) : 0,
+    allowPer: S.seasonAllow / 143,
+    realRank: rr.rank, champion: S.post ? S.post.champion : null,
+    awards: computeAwards(),
+    fin: { att: S.fin.att, ticket: S.fin.ticket, goods: S.fin.goods, expense: S.fin.expense } };
+  S.phase = "report";
+}
+</script>
+
+<script>
+/* ===== オフシーズン ===== */
+function distributeDelta(p, total, sign){
+  var ks = paramKeysOf(p), applied = 0, guard = 0;
+  while (applied < total && guard++ < total * 6 + 20){
+    var k = choice(ks);
+    if (sign > 0 && p[k] >= 100) continue;
+    if (sign < 0 && p[k] <= 25) continue;
+    p[k] += sign; applied++;
+  }
+  return applied;
+}
+function playFactorOf(p){
+  if (p.kind === "B") return clamp(p.g / 120, 0.15, 1);
+  return clamp(p.ip / 160, 0.15, 1);
+}
+function applyOffseasonGrowth(p, playFactor){
+  if (p.age < p.peakAge && p.growPool > 0){
+    var facF = 0.85 + 0.09 * S.facilities.training;
+    var gain = Math.min(p.growPool, Math.max(0, Math.round(p.growPool * 0.22 * playFactor * facF * rand(0.7, 1.3))));
+    var applied = distributeDelta(p, gain, 1);
+    p.growPool -= applied;
+    return applied;
+  }
+  if (p.age > p.peakAge){
+    var tf = p.growth === "早熟" ? 1.3 : p.growth === "晩成" ? 0.7 : 1.0;
+    var dec = Math.min(12, Math.round((2 + (p.age - p.peakAge) * 0.9 + rand(0, 2)) * tf));
+    return -distributeDelta(p, dec, -1);
+  }
+  return 0;
+}
+function updateMarket(p){
+  var ks = paramKeysOf(p), i;
+  var exp01 = p.kind === "B" ? clamp(p.ab / 550, 0, 1) : clamp(p.ip / 180, 0, 1);
+  var pull = 0.25 + 0.55 * exp01;
+  for (i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(Math.round(p.mkt[ks[i]] + (p[ks[i]] - p.mkt[ks[i]]) * pull), 30, 100);
+  var shift = Math.round(perfScore(p) * (0.3 + 0.5 * exp01) * 0.55);
+  if (shift !== 0) for (i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(p.mkt[ks[i]] + shift, 30, 100);
+  p.salary = calcSalary(p);
+  return shift;
+}
+function statLine(p){
+  if (p.kind === "B") return "打率" + (p.ab ? (p.h/p.ab).toFixed(3).replace(/^0/,"") : ".---") + "・" + p.hr + "本塁打・" + p.rbi + "打点・" + p.sb + "盗塁";
+  return "防御率" + (p.ip ? (p.er*9/p.ip).toFixed(2) : "-") + "・" + p.wins + "勝・" + p.so + "奪三振";
+}
+function resolveKnack(p){
+  if (!p.knack) return;
+  p.knack = false;
+  if (Math.random() < 0.5){
+    var ks = paramKeysOf(p);
+    for (var i=0;i<ks.length;i++) p[ks[i]] = clamp(Math.round(p[ks[i]] * 1.10), 1, 100);
+  }
+}
+function enterOffseason(){
+  S.offLog = [];
+  /* 通算成績へ蓄積 */
+  var all = S.players.concat(S.rivalStars), i, p, k;
+  for (i=0;i<all.length;i++){ p = all[i]; var st = zeroStats(); for (k in st) p.career[k] += p[k]; }
+  for (i=0;i<S.players.length;i++) resolveKnack(S.players[i]);
+  /* 成長・衰退 → 年齢 → 世間評価/成績連動の年俸再計算 */
+  var movers = [];
+  for (i=0;i<S.players.length;i++){
+    p = S.players[i];
+    var before = p.salary;
+    applyOffseasonGrowth(p, playFactorOf(p));
+    p.age++;
+    var shift = updateMarket(p);
+    var delta = p.salary - before;
+    if (Math.abs(delta) >= 3000) movers.push({ name: p.name, before: before, after: p.salary, delta: delta, reason: statLine(p), perf: shift });
+  }
+  movers.sort(function(a,b){ return Math.abs(b.delta) - Math.abs(a.delta); });
+  S.offReport = movers.slice(0, 8);
+  /* 引退と殿堂入り */
+  var retired = [];
+  S.players = S.players.filter(function(p){
+    var retire = (p.age >= 38) || (p.age >= 35 && Math.random() < 0.35) || (p.age >= 33 && playerAvg(p) < 52 && Math.random() < 0.4);
+    if (retire){
+      retired.push(p.name + "（" + p.age + "歳）");
+      var hof = p.kind === "B" ? (p.career.hr >= 250 || p.career.h >= 1200 || p.career.rbi >= 800)
+                               : (p.career.wins >= 120 || p.career.so >= 1400);
+      if (hof){
+        S.hof.push({ name: p.name, kind: p.kind, age: p.age, year: S.year,
+          line: p.kind === "B" ? "通算 " + p.career.h + "安打 " + p.career.hr + "本塁打 " + p.career.rbi + "打点 " + p.career.sb + "盗塁"
+                               : "通算 " + p.career.wins + "勝 " + p.career.losses + "敗 奪三振" + p.career.so });
+        S.offLog.push("🏛 " + p.name + " が殿堂入りしました（" + (p.kind === "B" ? "通算" + p.career.hr + "本塁打" : "通算" + p.career.wins + "勝") + "）");
+      }
+      return false;
+    }
+    return true;
+  });
+  if (retired.length) S.offLog.push("引退: " + retired.join("、"));
+  for (i=0;i<S.rivalStars.length;i++){ S.rivalStars[i].age++; resolveKnack(S.rivalStars[i]); }
+  /* ドラフト候補（スカウト連動）・FA候補・スタッフ候補 */
+  var rank = S.staff.scout.rank, cnt = SCOUT_POOL[rank] || 9;
+  S.draftPool = [];
+  for (i=0;i<cnt;i++) S.draftPool.push(genDraftCandidate(rank));
+  S.faPool = [genFA(), genFA(), genFA()];
+  S.staffPool = { bat: [genStaff(), genStaff(), genStaff()], pit: [genStaff(), genStaff(), genStaff()], scout: [genStaff(), genStaff(), genStaff()] };
+  S.drafted = 0;
+  S.phase = "off";
+}
+function pickDraft(i){
+  if (S.drafted >= 6) return false;
+  var p = S.draftPool[i]; if (!p) return false;
+  var bonus = draftBonus(p, S.drafted + 1);
+  if (S.money < bonus) return false;
+  S.money -= bonus;
+  p._new = true;
+  S.players.push(p);
+  S.draftPool.splice(i, 1);
+  S.drafted++;
+  S.offLog.push("ドラフト第" + S.drafted + "指名: " + p.name + "（" + p.origin + "・" + p.age + "歳）契約金 " + fmtMoney(bonus));
+  save();
+  return true;
+}
+function signFA(i){
+  var p = S.faPool[i]; if (!p) return false;
+  var cost = p.salary * 2;
+  if (S.money < cost) return false;
+  S.money -= cost;
+  p._new = true;
+  S.players.push(p);
+  S.faPool.splice(i, 1);
+  S.offLog.push("FA獲得: " + p.name + "（契約金 " + fmtMoney(cost) + "／年俸 " + fmtMoney(p.salary) + "）");
+  save();
+  return true;
+}
+function hireStaff(role, i){
+  var cand = S.staffPool[role][i]; if (!cand) return false;
+  S.staff[role] = cand;
+  S.staffPool[role] = [];
+  S.offLog.push((role === "bat" ? "打撃コーチ" : role === "pit" ? "投手コーチ" : "スカウト") + "交代: " + cand.name + "（査定" + cand.rank + "）");
+  save();
+  return true;
+}
+function startNextSeason(){
+  /* ロスター調整（ドラフト指名選手は保護） */
+  while (S.players.length > 25){
+    var nonNew = S.players.filter(function(p){ return !p._new; });
+    var pool = nonNew.length ? nonNew : S.players;
+    var worst = pool[0];
+    for (var i=0;i<pool.length;i++) if (playerAvg(pool[i]) < playerAvg(worst)) worst = pool[i];
+    S.players.splice(S.players.indexOf(worst), 1);
+    S.offLog.push("ロスター調整: " + worst.name + " を放出");
+  }
+  while (S.players.length < 25){
+    var kind = S.players.filter(function(p){ return p.kind === "B"; }).length <= S.players.filter(function(p){ return p.kind === "P"; }).length ? "B" : "P";
+    var np = genPlayer(kind, rand(50, 58), randi(19, 24), true);
+    if (kind === "P") np.role = S.players.filter(function(p){ return p.kind === "P" && p.role === "先発"; }).length < 6 ? "先発" : "中継ぎ";
+    S.players.push(np);
+  }
+  S.players.forEach(function(p){ delete p._new; });
+  if (S.lineupIds) S.lineupIds = S.lineupIds.filter(function(id){ return !!findPlayer(id); });
+  if (S.rotationIds) S.rotationIds = S.rotationIds.filter(function(id){ return !!findPlayer(id); });
+  if (S.lineupIds && S.lineupIds.length < 5) S.lineupIds = null;
+  if (S.rotationIds && !S.rotationIds.length) S.rotationIds = null;
+  S.year++;
+  var all = S.leagueA.concat(S.leagueB);
+  all.forEach(function(t){ t.w = 0; t.l = 0; t.t = 0; if (!t.mine){ t.off = rand(64, 80); t.def = rand(64, 80); } });
+  var resetOne = function(p){
+    var st = zeroStats(); for (var k in st) p[k] = st[k];
+    var wn = zeroWin(); for (var k2 in wn) p.w[k2] = wn[k2];
+    p.injured = 0; p.knack = false; p.form = rand(-0.12, 0.12); p.lastDay = -99; delete p._gm; delete p.draftTotal;
+  };
+  S.players.forEach(resetOne);
+  S.rivalStars = S.rivalStars.filter(function(p){ return p.age <= 38; });
+  S.rivalStars.forEach(function(p){ resetOne(p); });
+  var teamsNow = S.leagueA.concat(S.leagueB).filter(function(t){ return !t.mine; });
+  teamsNow.forEach(function(t){
+    var have = S.rivalStars.filter(function(p){ return p.team === t.name; }).length;
+    while (have < 3){ var kind2 = have < 2 ? "B" : "P"; var rp = genPlayer(kind2, rand(58, 80), randi(20, 30), false); rp.team = t.name; S.rivalStars.push(rp); have++; }
+  });
+  S.schedule = buildSchedule();
+  S.cardIdx = 0; S.day = 0; S.rotPtr = 0; S.gamesPlayed = 0; S.post = null; S.report = null; S.lastCard = null;
+  S.fin = { att: 0, ticket: 0, goods: 0, expense: 0 };
+  S.seasonRuns = 0; S.seasonAllow = 0; S.homeGames = 0;
+  S.lastMvp = null; S.recNotified = {};
+  S.rankHist = []; S.formHist = []; S.lastAtt = 0;
+  S.phase = "season"; S.tab = "game";
+  syncMyStrength();
+}
+</script>
+
+<script>
+/* ===== UI ===== */
+function startGame(){
+var name = el("inName").value.trim(), short = el("inShort").value.trim(), league = el("inLeague").value;
+var colorEl = el("inColor");
+if (!name){ alert("球団名を入力してください"); return;}
+S = newState();
+S.team = { name: name, short: short || name.slice(0, 4), league: league, color: colorEl ? colorEl.value : "#2e7d32"};
+S.players = genRoster();
+S.staff = genStaffSet();
+setupLeagues();
+S.schedule = buildSchedule();
+S.records = freshRecords();
+S.phase = "season"; S.tab = "game";
+syncMyStrength();
+save(); render();
+}
+function continueGame(){
+S.tab = "game";
+document.documentElement.style.setProperty("--dummy", "1");
+save(); render();
+}
+function resetGame(){ if (confirm("データを消して最初から始めますか？")){ localStorage.removeItem(SAVE_KEY); S = newState(); render();}}
+function setTab(t){ S.tab = t; editSel = null; save(); render();}
+function goHome(){
+if (!S || S.phase === "create") return;
+editSel = null;
+if (S.phase === "season") S.tab = "game";
+save(); render();
+window.scrollTo(0, 0);
+}
+function doCard(){ doPlayCard(); render();}
+function doPost(){ doPlayPostGame(); render();}
+function doAutoPost(){ resolvePostAuto(); save(); render();}
+function toOff(){ enterOffseason(); save(); render();}
+function nextSeason(){ startNextSeason(); save(); render();}
+function setTicketLv(v){ S.ticketLv = parseInt(v, 10); save(); render();}
+function upgradeFacility(key){
+if (S.facilities[key] >= FAC_MAX) return;
+var cost = facilityCost(key);
+if (S.money < cost){ alert("資金が不足しています"); return;}
+S.money -= cost; S.facilities[key]++;
+save(); render();
+}
+function practiceUse(pid, ab){
+if (S.practicePts <= 0) return;
+var p = findPlayer(pid); if (!p) return;
+p[ab] = clamp(p[ab] + 1, 1, 100);
+S.practicePts--;
+save(); render();
+}
+function tapEdit(side, id){
+var r = editTap(side, id);
+if (r === "injured") alert("故障中の選手はスタメン・ローテーションに入れられません");
+save(); render();
+}
+function moveLineupUI(i, dir){ moveLineup(i, dir); save(); render();}
+function moveRotationUI(i, dir){ moveRotation(i, dir); save(); render();}
+function setRoleUI(id, role){ if (!setRole(id, role)) alert("故障中の選手は先発に入れられません"); save(); render();}
+function resetFormationUI(){ resetFormation(); save(); render();}
+function pickDraftUI(i){ if (!pickDraft(i)) alert("指名できません（資金不足または指名上限）"); render();}
+function signFAUI(i){ if (!signFA(i)) alert("資金が不足しています"); render();}
+function hireStaffUI(role, i){ hireStaff(role, i); render();}
+function exportCode(){
+var code = btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+el("codeBox").value = code;
+el("codeBox").select();
+}
+function importCode(){
+try {
+var obj = JSON.parse(decodeURIComponent(escape(atob(el("codeBox").value.trim()))));
+if (!obj ||!obj.team) throw new Error("bad");
+S = obj; editSel = null;
+migrateSave();
+alert("読み込みました");
+save(); render();
+} catch(e){ alert("あいことばが正しくありません");}
+}
+function shareX(){
+var txt;
+if (S.phase === "report" && S.report) txt = "" + S.report.year + "年目、" + S.team.name + " は " + S.report.rank + "位（" + S.report.w + "勝" + S.report.l + "敗）！現実の2025年NPBなら " + S.report.realRank + "位相当でした⚾";
+else txt = "" + S.team.name + " を運営中！" + S.year + "年目、現在 " + (sortedStandings(myLeague()).indexOf(myRec()) + 1) + "位⚾";
+window.open("https://twitter.com/intent/tweet?text=" + encodeURIComponent(txt), "_blank");
+}
+function headHTML(){
+if (!S || S.phase === "create") return "球団を作成してください";
+var rank = S.phase === "season" || S.phase === "post"? (sortedStandings(myLeague()).indexOf(myRec()) + 1) + "位 ": "";
+return esc(S.team.name) + " ｜ " + S.year + "年目 " + rank + "｜ 資金 " + fmtMoney(S.money) + " ｜ 監督Lv" + S.manager.lv;
+}
+function tabsHTML(){
+if (!S || S.phase === "create") return "";
+var tabs = [["game","試合"],["players","選手・編成"],["manage","経営"],["stand","順位表"],["data","データ"]];
+return tabs.map(function(t){ return '<button class="' + (S.tab === t[0]? "on": "") + '" onclick="setTab(\'' + t[0] + '\')">' + t[1] + "</button>";}).join("");
+}
+function render(){
+if (S && S.team && S.team.color){
+  document.documentElement.style.setProperty("--acc", S.team.color);
+  document.documentElement.style.setProperty("--team", S.team.color);
+}
+el("headInfo").textContent = headHTML();
+el("tabs").innerHTML = tabsHTML();
+var hb = el("homeBtn");
+if (hb){
+if (!S || S.phase === "create") hb.style.display = "none";
+else { hb.style.display = ""; hb.disabled = (S.phase === "season" && S.tab === "game"); }
+}
+var app = el("app");
+if (!S || S.phase === "create"){ app.innerHTML = renderCreate(); return;}
+if (S.phase === "report"){ app.innerHTML = renderReport(); return;}
+if (S.phase === "off"){ app.innerHTML = renderOff(); return;}
+if (S.phase === "post"){ app.innerHTML = renderPost(); return;}
+if (S.tab === "game") app.innerHTML = renderGameTab();
+else if (S.tab === "players") app.innerHTML = renderPlayersTab();
+else if (S.tab === "manage") app.innerHTML = renderManageTab();
+else if (S.tab === "stand") app.innerHTML = renderStandTab();
+else app.innerHTML = renderDataTab();
+}
+function renderCreate(){
+return '<div class="card">' + SVG_STADIUM + '' +
+'<h3>⚾ 球団を作成</h3>' +
+'<p class="small">架空リーグ・全143試合の球団運営ゲーム。能力はレンジ表示のみ ― 実態とのズレを見抜くのが腕の見せどころ。</p>' +
+'<p class="small">💰 初期資金50億円 ／ 👥 観客は強さで増減（2万〜4万人）／ 🔄 カードの合間に編成変更OK</p>' +
+'<label class="small">球団名</label><input type="text" id="inName" placeholder="例: 蒼空イーグルス">' +
+'<label class="small">略称（順位表用）</label><input type="text" id="inShort" placeholder="例: 蒼空">' +
+'<label class="small">所属リーグ</label><select id="inLeague"><option value="pacific">パ・リーグ相当（リーグA）</option><option value="central">セ・リーグ相当（リーグB）</option></select>' +
+'<label class="small">チームカラー</label><select id="inColor">' + TEAM_COLORS.map(function(c){ return '<option value="' + c.v + '">' + c.name + '</option>';}).join("") + '</select>' +
+'<p><button onclick="startGame()">この球団で始める</button></p></div>';
+}
+/* ===== 編成エディタ ===== */
+function renderFormation(){
+var lu = lineup();
+var luIds = lu.map(function(p){ return p.id;});
+var bench = S.players.filter(function(p){ return p.kind === "B" && luIds.indexOf(p.id) < 0;});
+var rot = rotation();
+var manual = S.lineupIds || S.rotationIds;
+var h = '<div class="card"><h3>編成（スタメン・ローテ）</h3>';
+h += '<p class="small">👆 タップで選択 → 入れ替え先をタップで交換（↑↓で順番移動）。帯グラフ＝見えている能力の範囲。自動選出は試合を消化するほど今季成績を重視。</p>';
+h += '<p><span class="tag ' + (manual? "blue": "gray") + '">' + (manual? "手動編成中": "自動選出中") + '</span> ';
+if (manual) h += '<button class="sub mini" onclick="resetFormationUI()">自動選出に戻す</button>';
+h += '</p><h4>スタメン（打順）</h4>';
+lu.forEach(function(p, i){
+var sel = editSel && editSel.side === "L" && editSel.id === p.id;
+h += '<div class="prow' + (sel? " sel": "") + '" onclick="tapEdit(\'L\',' + p.id + ')">' + radarSVG(p) + "<b>" + (i+1) + "番</b> " + esc(p.name) + "（" + p.pos + "・" + p.age + "歳）" +
+' <button class="sub mini" onclick="event.stopPropagation();moveLineupUI(' + i + ',-1)">↑</button>' +
+' <button class="sub mini" onclick="event.stopPropagation();moveLineupUI(' + i + ',1)">↓</button><br>' +
+'<span class="small"><b>' + seasonLine(p) + '</b><br>' + abilityRangeHTML(p) + " ／ 総合力 " + totalRangeStr(p) + " ／ 年俸 " + fmtMoney(p.salary) + "</span></div>";
+});
+h += '<h4>控え野手</h4>';
+if (!bench.length) h += '<p class="small">控えはいません</p>';
+bench.forEach(function(p){
+var sel = editSel && editSel.side === "B" && editSel.id === p.id;
+h += '<div class="prow' + (sel? " sel": "") + (p.injured > 0? " inj": "") + '" onclick="tapEdit(\'B\',' + p.id + ')">' + radarSVG(p) + esc(p.name) + "（" + p.pos + "・" + p.age + "歳）" +
+(p.injured > 0? ' <span class="bad">故障中（あと' + p.injured + "カード）</span>": "") + '<br>' +
+'<span class="small"><b>' + seasonLine(p) + '</b><br>' + abilityRangeHTML(p) + " ／ 総合力 " + totalRangeStr(p) + "</span></div>";
+});
+h += '<h4>先発ローテーション</h4>';
+rot.forEach(function(p, i){
+var sel = editSel && editSel.side === "R" && editSel.id === p.id;
+h += '<div class="prow' + (sel? " sel": "") + '" onclick="tapEdit(\'R\',' + p.id + ')">' + radarSVG(p) + "<b>" + (i+1) + "番手</b> " + esc(p.name) + "（" + p.age + "歳）" +
+' <button class="sub mini" onclick="event.stopPropagation();moveRotationUI(' + i + ',-1)">↑</button>' +
+' <button class="sub mini" onclick="event.stopPropagation();moveRotationUI(' + i + ',1)">↓</button><br>' +
+'<span class="small"><b>' + seasonLine(p) + '</b><br>' + fatigueLabel(p) + " ／ " + abilityRangeHTML(p) + " ／ 総合力 " + totalRangeStr(p) + "</span></div>";
+});
+h += '<h4>投手の役割</h4>';
+S.players.filter(function(p){ return p.kind === "P";}).forEach(function(p){
+h += '<div class="prow' + (p.injured > 0? " inj": "") + '">' + radarSVG(p) + esc(p.name) + "（" + p.age + "歳）" +
+(p.injured > 0? ' <span class="bad">故障中</span>': "") + '<br><span class="small"><b>' + seasonLine(p) + '</b><br>' +
+["先発","中継ぎ","抑え"].map(function(r){ return '<button class="rolebtn' + (p.role === r? " on": "") + '" onclick="setRoleUI(' + p.id + ',\'' + r + '\')">' + r + "</button>";}).join(" ") +
+(p.role === "先発"? " ／ " + fatigueLabel(p): "") + " ／ 総合力 " + totalRangeStr(p) + "</span></div>";
+});
+h += '</div>';
+return h;
+}
+/* ===== 試合タブ ===== */
+function renderGameTab(){
+var r = myRec(), h = "", lc = S.lastCard;
+var myRank = sortedStandings(myLeague()).indexOf(r) + 1;
+h += '<div class="card">' + SVG_STADIUM + '' +
+'<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span class="bigrank">' + myRank + '位</span>' +
+'<span><b>' + r.w + '勝' + r.l + '敗' + r.t + '分</b>（勝率 ' + pctStr(r.w, r.l) + '）<br>' +
+'<span class="small">' + S.year + '年目 ｜ 消化 ' + S.gamesPlayed + ' / 143試合</span></span></div>';
+h += recentChipsHTML();
+if (S.cardIdx < S.schedule.length){
+var opp = S.schedule[S.cardIdx];
+h += '<p style="font-size:17px;margin:8px 0 4px">次の対戦 ⚾ <b>vs ' + esc(opp.name) + '</b> <span class="small">（' + opp.w + '勝' + opp.l + '敗）</span></p>';
+h += '<p><button onclick="doCard()">▶ 3連戦を進める</button></p>';
+}
+var popD = lc ? Math.round((lc.popDelta || 0) * 100) : 0;
+h += gaugeHTML("🔥 チーム人気", S.popularity * 100, 100, Math.round(S.popularity * 100) + "%" + deltaHTML(popD, Math.abs(popD) + "%"), "gold");
+h += gaugeHTML("👥 動員目安（1試合）", attPerGame(), 40000, "約" + attPerGame().toLocaleString() + "人 / 定員" + stadiumCapacity().toLocaleString() + "人" + (lc ? deltaHTML(lc.attDelta, Math.abs(lc.attDelta || 0).toLocaleString() + "人") : ""), "blue");
+var net = lc ? lc.eco.income - lc.eco.expense : 0;
+h += gaugeHTML("💰 資金", S.money, 1000000, fmtMoney(S.money) + (lc ? ' <span class="' + (net >= 0 ? "good" : "bad") + '">（前カード ' + (net >= 0 ? "▲ +" : "▼ −") + fmtMoney(Math.abs(net)) + '）</span>' : ""), "");
+h += '</div>';
+h += rankChartHTML();
+if (S.lastMvp){
+h += '<div class="card"><h3>🌟 月間MVP（第' + S.lastMvp.period + '期）</h3>';
+if (S.lastMvp.bat) h += '<p>打者: <b>' + esc(S.lastMvp.bat.name) + '</b>（' + esc(S.lastMvp.bat.team) + (S.lastMvp.bat.mine? "・あなたの球団": "") + '）<br><span class="small">' + S.lastMvp.bat.line + '</span></p>';
+if (S.lastMvp.pit) h += '<p>投手: <b>' + esc(S.lastMvp.pit.name) + '</b>（' + esc(S.lastMvp.pit.team) + (S.lastMvp.pit.mine? "・あなたの球団": "") + '）<br><span class="small">' + S.lastMvp.pit.line + '</span></p>';
+h += '</div>';
+}
+if (S.lastCard){
+var c = S.lastCard;
+h += '<div class="card"><h3>第' + c.card + 'カード vs ' + esc(c.opp) + '：' + c.wins + '勝' + c.losses + '敗</h3>';
+var teamColor = (S.team && S.team.color) || "#2e7d32";
+h += '<div class="scoreboard"><div class="sb-head">🏟 スコアボード</div>';
+c.games.forEach(function(g){
+h += '<div class="sb-game"><span class="sb-res">' + (g.result === "win"? "○": "●") + '</span>' +
+'<span class="sb-team"><span class="sb-chip" style="background:' + teamColor + '"></span>' + esc(S.team.short || S.team.name) + '</span>' +
+'<span class="sb-score">' + g.myRuns + ' - ' + g.opRuns + '</span>' +
+'<span class="sb-team r">' + esc(c.opp) + '</span></div>';
+h += '<p class="small" style="color:#cfd8cc;margin:2px 0 4px">先発: ' + esc(g.starter || "-") + '</p>';
+g.highlights.forEach(function(x){ h += '<div class="hl">' + esc(x) + '</div>';});
+});
+h += '</div>';
+h += '<p class="small">収支: 収入 ' + fmtMoney(c.eco.income) + '（入場料 ' + fmtMoney(c.eco.ticket) + '／グッズ ' + fmtMoney(c.eco.goods) + (c.eco.att? '／動員 約' + c.eco.att.toLocaleString() + '人/試合': '') + '） ― 支出 ' + fmtMoney(c.eco.expense) + '</p>';
+if (c.injured.length) h += '<p class="bad">故障発生: ' + c.injured.map(esc).join("、") + '</p>';
+if (c.leveled) h += '<p class="good">🎓 監督レベルが ' + S.manager.lv + ' に上がりました！査定レンジが狭くなります。</p>';
+if (c.mvpNote) h += '<p class="good">🌟 月間MVPが発表されました（上部に表示）</p>';
+(c.recordNotes || []).forEach(function(n){ h += '<div class="hl">' + esc(n) + '</div>';});
+h += '</div>';
+}
+h += '<div class="card"><h3>球団ログ</h3><div class="log">' + (S.log.length? S.log.map(esc).join("\n"): "まだありません") + '</div></div>';
+return h;
+}
+/* ===== 選手タブ ===== */
+function careerLine(p){
+var c = p.career;
+if (p.kind === "B"){ if (!c.g) return "通算: まだ記録なし"; return "通算: " + c.g + "試合 " + c.h + "安打 " + c.hr + "本塁打 " + c.rbi + "打点 " + c.sb + "盗塁";}
+if (!c.g) return "通算: まだ記録なし";
+return "通算: " + c.wins + "勝 " + c.losses + "敗 防御率" + (c.ip? (c.er*9/c.ip).toFixed(2): "-") + " 奪三振" + c.so;
+}
+function renderPlayersTab(){
+var h = "";
+h += staffHTML();
+h += renderFormation();
+var bs = S.players.filter(function(p){ return p.kind === "B";});
+var ps = S.players.filter(function(p){ return p.kind === "P";});
+h += '<div class="card"><h3>野手（' + bs.length + '名）</h3><table><tr><th>名前</th><th>年齢</th><th>守備</th><th>試合</th><th>打率</th><th>本塁打</th><th>打点</th><th>盗塁</th><th>年俸</th></tr>';
+bs.forEach(function(p){
+h += '<tr' + (p.injured > 0? ' class="mine"': "") + '><td>' + esc(p.name) + (p.injured > 0? ' <span class="bad">故障中</span>': "") + '<br><span class="small">' + abilityRangeHTML(p) + '<br>総合力 ' + totalRangeStr(p) + '<br>' + careerLine(p) + '</span></td><td>' + p.age + '</td><td>' + p.pos + '</td><td>' + p.g + '</td><td>' + (p.ab? (p.h/p.ab).toFixed(3).replace(/^0/,""): ".---") + '</td><td>' + p.hr + '</td><td>' + p.rbi + '</td><td>' + p.sb + '</td><td>' + fmtMoney(p.salary) + '</td></tr>';
+});
+h += '</table></div>';
+h += '<div class="card"><h3>投手（' + ps.length + '名）</h3><table><tr><th>名前</th><th>年齢</th><th>役割</th><th>勝</th><th>敗</th><th>防御率</th><th>奪三振</th><th>与四球</th><th>年俸</th></tr>';
+ps.forEach(function(p){
+h += '<tr' + (p.injured > 0? ' class="mine"': "") + '><td>' + esc(p.name) + (p.injured > 0? ' <span class="bad">故障中</span>': "") + '<br><span class="small">' + abilityRangeHTML(p) + '<br>総合力 ' + totalRangeStr(p) + (p.role === "先発"? '<br>' + fatigueLabel(p): "") + '<br>' + careerLine(p) + '</span></td><td>' + p.age + '</td><td>' + p.role + '</td><td>' + p.wins + '</td><td>' + p.losses + '</td><td>' + (p.ip? (p.er*9/p.ip).toFixed(2): "-") + '</td><td>' + p.so + '</td><td>' + p.bb + '</td><td>' + fmtMoney(p.salary) + '</td></tr>';
+});
+h += '</table></div>';
+h += '<div class="card"><h3>練習ポイント（残り ' + S.practicePts + '）</h3><p class="small">カードを進めると貯まります。選手のパラメータを1つ選び +1 できます（最大100）。</p>';
+if (S.practicePts > 0){
+S.players.forEach(function(p){
+var ks = paramKeysOf(p), labels = p.kind === "B"? BAT_LABEL: PIT_LABEL;
+h += '<p class="small">' + esc(p.name) + ": " + ks.map(function(k){ return '<button class="sub mini" onclick="practiceUse(' + p.id + ',\'' + k + '\')">' + labels[k] + " " + rangeStr(p, k) + "</button>";}).join(" ") + "</p>";
+});
+}
+h += '</div>';
+return h;
+}
+function staffHTML(){
+var m = S.manager;
+var next = m.lv >= 20? "MAX": ("あと" + (100 + (m.lv - 1) * 60 - m.exp) + " exp");
+var h = '<div class="card"><h3>監督・スタッフ</h3>';
+h += '<p>監督（あなた）: <b>Lv' + m.lv + '</b> <span class="small">基礎の見え幅 ±' + managerBaseHalf() + '（次Lvまで ' + next + '）</span></p>';
+h += '<p class="small">打撃コーチ: ' + esc(S.staff.bat.name) + '（査定' + S.staff.bat.rank + '／年俸 ' + fmtMoney(S.staff.bat.salary) + '）→ 野手の見え幅 ±' + rangeHalf("B") + '<br>';
+h += '投手コーチ: ' + esc(S.staff.pit.name) + '（査定' + S.staff.pit.rank + '／年俸 ' + fmtMoney(S.staff.pit.salary) + '）→ 投手の見え幅 ±' + rangeHalf("P") + '<br>';
+h += 'スカウト: ' + esc(S.staff.scout.name) + '（査定' + S.staff.scout.rank + '／年俸 ' + fmtMoney(S.staff.scout.salary) + '）→ ドラフト候補の見え幅 ±' + draftRangeHalf() + '・候補 ' + (SCOUT_POOL[S.staff.scout.rank] || 9) + '名</p>';
+h += '<p class="small">年俸総額 ' + fmtMoney(payroll()) + ' ／ スタッフ年俸 ' + fmtMoney(staffPayroll()) + '</p></div>';
+return h;
+}
+/* ===== 経営タブ ===== */
+function renderManageTab(){
+var h = '<div class="card"><h3>経営</h3>';
+h += '<p>資金: <b>' + fmtMoney(S.money) + '</b> ｜ 年俸総額 ' + fmtMoney(payroll()) + ' ｜ スタッフ年俸 ' + fmtMoney(staffPayroll()) + '</p>';
+h += '<p class="small">今季累計: 来場者 ' + S.fin.att.toLocaleString() + '人 ／ 入場料 ' + fmtMoney(S.fin.ticket) + ' ／ グッズ ' + fmtMoney(S.fin.goods) + ' ／ 支出 ' + fmtMoney(S.fin.expense) + '</p>';
+h += '<label class="small">チケット価格</label><select onchange="setTicketLv(this.value)">' +
+TICKET_PRICES.map(function(pr, i){ return '<option value="' + (i+1) + '"' + (S.ticketLv === i+1? " selected": "") + '>' + pr.toLocaleString() + '円（Lv' + (i+1) + '）</option>';}).join("") + '</select>';
+h += '<p class="small">価格を下げると動員が増え、上げると減ります。動員はチームの強さ（人気）でも大きく変わります。</p></div>';
+h += '<div class="card"><h3>施設</h3>';
+for (var key in FAC_LABEL){
+var lv = S.facilities[key];
+var desc = key === "training"? "練習ポイントの貯まりやすさと、出場した選手の能力+1成長の確率が上がります（Lv1 ×1.0 → Lv10 ×3.25）"
+: key === "medical"? "故障の発生率が下がります（Lv1 約2.7%/カード → Lv10 約0.3%/カード）"
+: "スタジアムの定員が増えます（Lv1 23,800人 → Lv10 40,000人）";
+h += '<p><b>' + FAC_LABEL[key] + '</b> Lv' + lv + ' / ' + FAC_MAX + ' <span class="small">' + desc + '</span><br>';
+if (lv < FAC_MAX) h += '<button class="sub" onclick="upgradeFacility(\'' + key + '\')">Lv' + (lv+1) + 'に強化（' + fmtMoney(facilityCost(key)) + '）</button>';
+else h += '<span class="tag">MAX</span>';
+h += '</p>';
+}
+h += '<p class="small">スカウトは施設ではなくスタッフです（選手・編成タブのスタッフ欄、オフに交代可能）。</p></div>';
+return h;
+}
+/* ===== 順位表タブ ===== */
+function standingsTable(league, title){
+var st = sortedStandings(league);
+var magic = magicNumber(league);
+var h = '<div class="card"><h3>' + title + '</h3><table><tr><th>順位</th><th>球団</th><th>勝</th><th>敗</th><th>分</th><th>勝率</th><th>差</th></tr>';
+st.forEach(function(t, i){
+var isMagic = magic && magic.team === t.name;
+h += '<tr' + (t.mine? ' class="mine"': "") + '><td>' + (i+1) + '</td><td>' + esc(t.name) + (isMagic? ' <span class="tag">M' + magic.m + '</span>': "") + '</td><td>' + t.w + '</td><td>' + t.l + '</td><td>' + t.t + '</td><td>' + pctStr(t.w, t.l) + '</td><td>' + (i === 0? "―": gbStr(st[0], t)) + '</td></tr>';
+});
+return h + '</table></div>';
+}
+function renderStandTab(){
+var h = standingsTable(S.leagueA, "リーグA 順位表") + standingsTable(S.leagueB, "リーグB 順位表");
+h += '<div class="card"><h3>現実の2025年NPB順位（参考）</h3>';
+h += '<p class="small">パ・リーグ: ' + REAL_2025.pacific.map(function(t){ return t.name + " " + t.w + "勝";}).join(" ／ ") + '<br>セ・リーグ: ' + REAL_2025.central.map(function(t){ return t.name + " " + t.w + "勝";}).join(" ／ ") + '</p></div>';
+return h;
+}
+/* ===== データタブ ===== */
+function renderDataTab(){
+var h = '<div class="card"><h3>セーブデータ</h3>';
+h += '<p class="small">自動セーブ（この端末のみ）＋あいことばで引き継ぎできます。編成・選手の見え方の偏りも含めて保存されます。</p>';
+h += '<textarea id="codeBox" rows="4" placeholder="あいことばがここに表示されます"></textarea>';
+h += '<p class="flex"><button class="sub" onclick="exportCode()">あいことばを発行</button><button class="sub" onclick="importCode()">あいことばで読み込む</button></p>';
+h += '<p><button class="blue" onclick="shareX()">Xでシェア</button> <button class="sub" onclick="resetGame()">最初からやり直す</button> <button class="sub" onclick="continueGame()">画面を再表示</button></p></div>';
+h += '<div class="card"><h3>🏛 殿堂入り（' + S.hof.length + '名）</h3>';
+if (!S.hof.length) h += '<p class="small">まだ殿堂入り選手はいません。通算成績の大きい選手が引退すると殿堂入りします。</p>';
+S.hof.slice().reverse().forEach(function(x){
+h += '<p><b>' + esc(x.name) + '</b>（' + x.year + '年・' + x.age + '歳で引退）<br><span class="small">' + esc(x.line) + '</span></p>';
+});
+h += '</div>';
+if (S.records){
+h += '<div class="card"><h3>シーズン記録（歴代）</h3><p class="small">' +
+Object.keys(RECORD_PRESET).map(function(k){ return RECORD_PRESET[k].label + ": " + S.records[k].v + "（" + esc(S.records[k].name) + "）";}).join("<br>") + '</p></div>';
+}
+return h;
+}
+/* ===== ポストシーズン ===== */
+function renderPost(){
+var P = S.post, h = "";
+h += '<div class="card"><h3>ポストシーズン</h3>';
+h += '<p>レギュラーシーズン順位: <b>' + P.myRank + '位</b>' + (P.champ? ' <span class="tag">リーグ優勝</span>': "") + '</p>';
+h += '<p class="small">ステージ: ' + (P.stage === "cs1"? "CSファースト": P.stage === "csf"? "CSファイナル": P.stage === "js"? "日本シリーズ": "-") + '</p>';
+var sr = mySeries();
+if (sr &&!P.done){
+h += '<p>対戦: <b>' + esc(sr.t1.name) + ' ' + sr.w1 + ' - ' + sr.w2 + ' ' + esc(sr.t2.name) + '</b>（先に' + sr.need + '勝）</p>';
+h += '<p><button onclick="doPost()">▶ 次の試合を進める</button></p>';
+sr.games.forEach(function(g){ h += '<div class="hl">' + esc(g) + '</div>';});
+} else if (!P.done){
+    if (P.stage === "wait") h += '<p><button onclick="doPost()">▶ CSファイナルへ進む</button></p>';
+    else h += '<p><button onclick="doAutoPost()">▶ ポストシーズンを自動で進める</button></p>';
+}
+P.log.forEach(function(x){ h += '<div class="hl">' + esc(x) + '</div>';});
+if (P.done) h += (P.champion === S.team.name? '' + SVG_CHAMP + '<div class="trophy">🏆</div><p class="good" style="text-align:center">日本一達成！</p>': "") + '<p>優勝: <b>' + esc(P.champion || "") + '</b></p><p><button onclick="toOff()">シーズン報告へ</button></p>';
+h += '</div>';
+if (!P.done) h += renderFormation();
+return h;
+}
+/* ===== シーズン報告 ===== */
+function confettiHTML(){
+var colors = ["#e53935","#1e88e5","#fdd835","#43a047","#fb8c00","#8e24aa"], out = "";
+for (var i=0;i<26;i++){
+out += '<span class="confetti" style="left:' + ((i * 37) % 100) + '%;background:' + colors[i % colors.length] +
+';animation-duration:' + (2.6 + (i % 5) * 0.45).toFixed(2) + 's;animation-delay:' + ((i % 7) * 0.35).toFixed(2) + 's"></span>';
+}
+return out;
+}
+function renderReport(){
+var R = S.report, h = "";
+var celebrate = (R.rank === 1 || R.champion === S.team.name);
+h += '<div class="card' + (celebrate? " celebrate": "") + '">' + (celebrate? confettiHTML() + '' + SVG_CHAMP + '': "") + '<h3>' + R.year + '年目 シーズン報告</h3>';
+if (R.champion === S.team.name) h += '<div class="trophy">🏆</div><p class="good" style="text-align:center;font-size:17px">日本一おめでとうございます！</p>';
+else if (R.rank === 1) h += '<div class="trophy">🎉</div><p class="good" style="text-align:center;font-size:17px">リーグ優勝おめでとうございます！</p>';
+h += '<p>' + esc(S.team.name) + ': <b>' + R.rank + '位</b>（' + R.w + '勝' + R.l + '敗' + R.t + '分）<br><span class="small">※ 成績はレギュラーシーズン143試合の結果です（ポストシーズンは含みません）</span></p>';
+h += '<p>1試合平均得点 ' + R.runsPer.toFixed(2) + ' ／ 平均失点 ' + R.allowPer.toFixed(2) + '</p>';
+h += '<p>🏆 日本一: <b>' + esc(R.champion || "-") + '</b></p>';
+h += '<p class="good">現実の2025年NPBに当てはめると、あなたの球団は <b>' + R.realRank + '位</b> 相当でした。</p>';
+h += '<h4>今季の収支</h4><p class="small">来場者 ' + R.fin.att.toLocaleString() + '人 ／ 入場料 ' + fmtMoney(R.fin.ticket) + ' ／ グッズ ' + fmtMoney(R.fin.goods) + ' ／ 支出 ' + fmtMoney(R.fin.expense) + '</p>';
+h += '</div>';
+h += '<div class="card"><h3>🏅 シーズン表彰</h3>';
+(R.awards || []).forEach(function(a){
+h += '<p' + (a.mine? ' class="mine"': "") + '><b>' + a.title + '</b>: ' + esc(a.name) + '（' + esc(a.team) + (a.mine? "・あなたの球団": "") + '）<br><span class="small">' + esc(a.detail) + '</span></p>';
+});
+h += '</div>';
+h += '<div class="card"><h3>2025年NPB 最終順位との比較</h3>';
+var table = S.team.league === "pacific"? REAL_2025.pacific: REAL_2025.central;
+h += '<table><tr><th>順位</th><th>球団</th><th>勝</th><th>敗</th><th>分</th><th>勝率</th></tr>';
+var rows = table.map(function(t){ return { name: t.name, w: t.w, l: t.l, t: t.t, pct: t.pct, mine: false};});
+rows.push({ name: S.team.name, w: R.w, l: R.l, t: R.t, pct: pctOf(R.w, R.l), mine: true});
+rows.sort(function(a,b){ return b.pct - a.pct;});
+rows.forEach(function(t, i){ h += '<tr' + (t.mine? ' class="mine"': "") + '><td>' + (i+1) + '</td><td>' + esc(t.name) + '</td><td>' + t.w + '</td><td>' + t.l + '</td><td>' + t.t + '</td><td>' + t.pct.toFixed(3).replace(/^0/,"") + '</td></tr>';});
+h += '</table><p><button class="blue" onclick="shareX()">Xでシェア</button> <button onclick="toOff()">オフシーズンへ</button></p></div>';
+return h;
+}
+/* ===== オフ ===== */
+function renderOff(){
+var h = '<div class="card"><h3>' + S.year + '年目 オフシーズン</h3>';
+h += '<p>資金: <b>' + fmtMoney(S.money) + '</b> ｜ 現在のロスター ' + S.players.length + '名（開幕時に25名に調整）</p>';
+if (S.offLog.length) h += '<div class="log">' + S.offLog.map(esc).join("\n") + '</div>';
+h += '</div>';
+if (S.offReport && S.offReport.length){
+h += '<div class="card"><h3>年俸の主な変動（成績連動）</h3>';
+S.offReport.forEach(function(m){
+h += '<p>' + esc(m.name) + ': ' + fmtMoney(m.before) + ' → <b>' + fmtMoney(m.after) + '</b> <span class="' + (m.delta >= 0? "good": "bad") + '">(' + (m.delta >= 0? "+": "") + fmtMoney(m.delta) + ')</span><br><span class="small">今季成績: ' + esc(m.reason) + (m.perf > 8? " ― 好成績で評価アップ": m.perf < -8? " ― 不振で評価ダウン": "") + '</span></p>';
+});
+h += '</div>';
+}
+h += '<div class="card"><h3>ドラフト会議（最大6人・残り ' + (6 - S.drafted) + '人）</h3>';
+h += '<p class="small">スカウト: ' + esc(S.staff.scout.name) + '（査定' + S.staff.scout.rank + '）― 候補の見え幅 ±' + draftRangeHalf() + '。契約金は世間評価ベースです。</p>';
+if (!S.draftPool.length) h += '<p class="small">候補はもういません</p>';
+S.draftPool.forEach(function(p, i){
+var bonus = draftBonus(p, S.drafted + 1);
+var cant = S.money < bonus || S.drafted >= 6;
+h += '<div class="prow"><b>' + esc(p.name) + '</b>（' + (p.kind === "B"? "野手・" + p.pos: "投手・" + p.role) + '）<br>' +
+'<span class="small">' + esc(p.origin || "") + '・' + p.age + '歳 ／ ' + abilityRangeHTML(p, "draft") + ' ／ 総合力 ' + totalRangeStr(p, "draft") + '<br>契約金 ' + fmtMoney(bonus) + '</span><br>' +
+'<button ' + (cant? "disabled": "") + ' onclick="pickDraftUI(' + i + ')">指名する</button>' +
+(S.money < bonus? ' <span class="bad">資金不足</span>': "") + '</div>';
+});
+h += '</div>';
+h += '<div class="card"><h3>FA市場</h3>';
+if (!S.faPool.length) h += '<p class="small">候補はもういません</p>';
+S.faPool.forEach(function(p, i){
+var cost = p.salary * 2;
+h += '<div class="prow"><b>' + esc(p.name) + '</b>（' + (p.kind === "B"? "野手・" + p.pos: "投手・" + p.role) + '・' + p.age + '歳）<br>' +
+'<span class="small">' + abilityRangeHTML(p) + ' ／ 総合力 ' + totalRangeStr(p) + '<br>前年成績: ' + statLine(p) + '<br>年俸 ' + fmtMoney(p.salary) + ' ／ 契約金 ' + fmtMoney(cost) + '</span><br>' +
+'<button ' + (S.money < cost? "disabled": "") + ' onclick="signFAUI(' + i + ')">獲得する</button>' + (S.money < cost? ' <span class="bad">資金不足</span>': "") + '</div>';
+});
+h += '</div>';
+h += staffHireHTML();
+h += '<div class="card"><p><button onclick="nextSeason()">▶ 翌シーズン開幕</button></p><p class="small">開幕時にロスターは25名に自動調整されます（ドラフトで指名した選手は放出対象から保護されます）。</p></div>';
+return h;
+}
+function staffHireHTML(){
+var h = '<div class="card"><h3>スタッフ交代</h3>';
+var roles = [["bat","打撃コーチ"],["pit","投手コーチ"],["scout","スカウト"]];
+roles.forEach(function(r){
+var cur = S.staff[r[0]];
+h += '<h4>' + r[1] + '（現在: ' + esc(cur.name) + ' 査定' + cur.rank + '）</h4>';
+var pool = (S.staffPool && S.staffPool[r[0]]) || [];
+if (!pool.length) h += '<p class="small">候補なし（交代済み）</p>';
+pool.forEach(function(c, i){
+h += '<p class="small">' + esc(c.name) + '（査定' + c.rank + '／年俸 ' + fmtMoney(c.salary) + '） <button class="sub mini" onclick="hireStaffUI(\'' + r[0] + '\',' + i + ')">起用する</button></p>';
+});
+});
+return h + '</div>';
+}
+/* ===== 初期化 ===== */
+function init(){
+var saved = loadSave();
+if (saved && saved.team && saved.phase!== "create"){ S = saved; migrateSave();}
+else S = newState();
+render();
+}
+init();
+</script>
+</body>
+</html>
