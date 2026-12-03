@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-merton-kikoku-two-characters.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T05:00:00+09:00</news:publication_date>
+      <news:title>マートン氏の「帰国」2文字に虎党感動　「来日ではなく帰国」日本愛に「まじで泣く」の声</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-sugano-tomoyuki-fa-top56-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T05:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、米紙のFAトップ56で31位　ロックアウトで去就凍結、日本球団移籍の可能性も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-taira-kaima-transfer-fee-belluna-dome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T05:00:00+09:00</news:publication_date>
+      <news:title>平良海馬の譲渡金22億円でベルーナドームは変わるか　ファンが望む「完全ドーム化」と松坂マネーの前例</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-maeda-yugo-imanaga-training.html</loc>
     <news:news>
       <news:publication>
