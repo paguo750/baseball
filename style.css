@@ -263,3 +263,7 @@ details.score-more .card{margin-top:10px}
 .score-team.win{font-weight:800;color:var(--navy)}
 .score-nums{font-size:1.3rem;font-weight:800;letter-spacing:.05em;color:var(--ink)}
 .score-meta{margin:4px 0 0;font-size:.86rem;color:var(--muted)}
+
+.fav-chips { display:flex; flex-wrap:wrap; gap:8px; }
+.fav-chip { padding:6px 14px; border:1px solid #bbb; border-radius:999px; background:#fff; cursor:pointer; font-size:.95rem; }
+.fav-chip.active { background:#b03a2e; border-color:#b03a2e; color:#fff; font-weight:bold; }
