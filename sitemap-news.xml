@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-sato-ryugetsu-awbl-dominant.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:00:00+09:00</news:publication_date>
+      <news:title>オリックス19歳・佐藤龍月が台湾WLで5回無失点の無双投球　SNSも「えぐすぎる」と騒然</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-yamamoto-yoshinobu-dodger-stadium-rain.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:00:00+09:00</news:publication_date>
+      <news:title>山本由伸、ロックアウト直前に豪雨のドジャースタジアム訪問　雨の中の1枚に米ファン「愛してる！」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-darvish-kuriyama-hall-of-fame-party.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、栗山英樹氏の野球殿堂入りパーティーにVTRで祝福　ダルビッシュ有も登場、恩師へ「これに満足せず」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-imanaga-mlb-fits-cowboy-fashion.html</loc>
     <news:news>
       <news:publication>
