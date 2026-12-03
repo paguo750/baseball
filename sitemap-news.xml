@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-tonosaki-110m-stay.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
+      <news:title>西武・外崎修汰、7000万円減の1億1000万円で更改　FA権行使せず残留、来季は単年契約</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-hiroshima-tamamura-4600man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
+      <news:title>広島・玉村昇悟、1300万円増の4600万円で更改　防御率2点台も「2勝6敗」に悔しさ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-hiroike-kosei-yankees-stadium-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
+      <news:title>慶大・広池浩成、ヤンキースタジアム訪問を報告　「必ず選手として戻ってきます」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-hanshin-garcia-ikusei-131.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
+      <news:title>阪神、ガルシアと育成契約を締結　背番号は「131」に、今季は19試合で2本塁打</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-sakamoto-hayato-sayonara-award-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・坂本勇人、サヨナラ賞年間大賞を3年ぶり受賞　通算300号の逆転弾がファン投票で選出</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-hanshin-braylock-acquisition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
+      <news:title>阪神、最速159キロ右腕ブレイロック獲得を発表　新外国人補強第1弾、3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-fujihira-shoma-1oku5000man-rakuten.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
+      <news:title>楽天・藤平尚真、ほぼ倍増の1億5000万円で更改　30セーブの守護神「まだまだできる」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-two-way-2027-plan.html</loc>
     <news:news>
       <news:publication>
