@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-two-way-2027-plan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、来季の二刀流起用は「明確な計画はまだない」　米メディアが伝える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-asia-influential-100.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、アジア太平洋で最も影響力のある若者100人に選出　MLBからは一人だけ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-yakult-montel-1000man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・モンテル、倍増の1000万円で更改　「いままでの中で一番濃い野球人生」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-npb-reserve-freeagent-list-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
+      <news:title>NPBが契約保留・自由契約選手を公示　自由契約は143人、ソトや小園海斗ら</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-senga-mets-future-uncertain.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
+      <news:title>千賀滉大、メッツで去就不透明に　米メディア「先発復帰か救援かトレードか」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-chikamoto-5oku-hanshin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司、現状維持5億円で更改　死球骨折を乗り越えた5年契約2年目へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hagio-ikusei-giants.html</loc>
     <news:news>
       <news:publication>
