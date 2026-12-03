@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-maeda-kenta-ota-hikaru-carp-message.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:00:00+09:00</news:publication_date>
+      <news:title>前田健太、広島移籍の太田光へ「相棒をよろしく」　カープファンに異例のお願い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-lotte-joe-dillon-hitting-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、元巨人助っ人ジョー・ディロンを1軍打撃部門コーチに招聘　ナショナルズ世界一に貢献</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-otsu-ryosuke-double-salary-136m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク大津亮介、年俸2倍の1億3600万円で更改　初の規定投球回＆自己最多12勝</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-yanagita-yuki-sato-teruaki-yell-cubs.html</loc>
     <news:news>
       <news:publication>
