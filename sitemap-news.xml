@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-hagio-ikusei-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:00:00+09:00</news:publication_date>
+      <news:title>巨人・萩尾匡也、育成から出直し　「正木二世」を目標に、「野球をやるやらないも考えた」苦悩を告白</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-itohara-paycut-hanshin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:00:00+09:00</news:publication_date>
+      <news:title>阪神・糸原健斗、60％減の2200万円で更改　FA大型補強の裏で生え抜きベテランが大幅ダウン</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-morishita-compensation-yamakawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:00:00+09:00</news:publication_date>
+      <news:title>森下暢仁の人的補償、山川穂高の名前も　広島ファンは「宝の山」と熱視線</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-03-kanno-giants-return-rumor.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰の可能性が浮上　「日本に帰るなら巨人」の声、メジャー第1希望は変わらず</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-03-asano-ikusei-giants.html</loc>
     <news:news>
       <news:publication>
