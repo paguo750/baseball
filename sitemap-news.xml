@@ -1,10 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-maeda-kenta-pl-gakuen-boshu-chushi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:00:00+09:00</news:publication_date>
+      <news:title>前田健太、母校PL学園の生徒募集中止に「めちゃくちゃさみしい」　現役OBは中川圭太と2人だけ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-lotte-2027-lineup-samurai-top6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:00:00+09:00</news:publication_date>
+      <news:title>ロッテ来季オーダーは1～6番まで侍ジャパン　坂倉将吾と小園海斗加入で「超強力打線」へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-merton-kikoku-two-characters.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T05:00:00+09:00</news:publication_date>
@@ -15,7 +37,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-sugano-tomoyuki-fa-top56-lockout.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T05:00:00+09:00</news:publication_date>
@@ -26,7 +48,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-taira-kaima-transfer-fee-belluna-dome.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T05:00:00+09:00</news:publication_date>
@@ -37,7 +59,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-maeda-yugo-imanaga-training.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T04:00:00+09:00</news:publication_date>
@@ -48,7 +70,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-sato-teruaki-bregman-joint-training.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T04:00:00+09:00</news:publication_date>
@@ -59,7 +81,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-kozono-kaito-lotte-move.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T03:00:00+09:00</news:publication_date>
@@ -70,7 +92,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-ohtani-10-year-deal-may-disappear.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T02:00:00+09:00</news:publication_date>
@@ -81,7 +103,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-mlb-site-ohtani-photo-removed-lockout.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T02:00:00+09:00</news:publication_date>
@@ -92,7 +114,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-giants-chris-paddack-leading-candidate.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T02:00:00+09:00</news:publication_date>
@@ -103,7 +125,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-okamoto-kazuma-sugano-first-duel.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T01:00:00+09:00</news:publication_date>
@@ -114,7 +136,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-marton-sato-teruaki-cubs-blessing.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T01:00:00+09:00</news:publication_date>
@@ -125,7 +147,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-04-sato-teruaki-suzuki-seiya-cubs-advice.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T01:00:00+09:00</news:publication_date>
@@ -136,7 +158,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-okamoto-kazuma-karaage-kun-combini.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T23:00:00+09:00</news:publication_date>
@@ -147,7 +169,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-dodgers-four-free-agents-lockout-kike.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T23:00:00+09:00</news:publication_date>
@@ -158,7 +180,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-mlb-lockout-us-media-baseball-goes-dark.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T23:00:00+09:00</news:publication_date>
@@ -169,7 +191,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-oda-shoki-giants-dodgers-4years-blueprint.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T22:00:00+09:00</news:publication_date>
@@ -180,7 +202,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-yoshida-masataka-salary-cap-release-list.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T22:00:00+09:00</news:publication_date>
@@ -191,7 +213,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-yoshida-masataka-lockout-first-time.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T22:00:00+09:00</news:publication_date>
@@ -202,7 +224,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-sato-ryugetsu-awbl-dominant.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T21:00:00+09:00</news:publication_date>
@@ -213,7 +235,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-yamamoto-yoshinobu-dodger-stadium-rain.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T21:00:00+09:00</news:publication_date>
@@ -224,7 +246,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-darvish-kuriyama-hall-of-fame-party.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T21:00:00+09:00</news:publication_date>
@@ -235,7 +257,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-imanaga-mlb-fits-cowboy-fashion.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T20:00:00+09:00</news:publication_date>
@@ -246,7 +268,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hidaka-atsumi-retirement.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T20:00:00+09:00</news:publication_date>
@@ -257,7 +279,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-fujikawa-kyuji-muscle-ban.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T20:00:00+09:00</news:publication_date>
@@ -268,7 +290,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-yamaguchi-koki-sayonara-award-2026.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T20:00:00+09:00</news:publication_date>
@@ -279,7 +301,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-suzuki-seiya-padres-contract-value.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T19:00:00+09:00</news:publication_date>
@@ -290,7 +312,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-boardroom-influence-list-2026.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T19:00:00+09:00</news:publication_date>
@@ -301,7 +323,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-omusubi-person-2026.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T19:00:00+09:00</news:publication_date>
@@ -312,7 +334,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-posting-transfer-fees-sato-taira-itoh.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T19:00:00+09:00</news:publication_date>
@@ -323,7 +345,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-itoh-hiromi-cubs-official-announcement.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T19:00:00+09:00</news:publication_date>
@@ -334,7 +356,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-maeda-kenta-ota-hikaru-carp-message.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T18:00:00+09:00</news:publication_date>
@@ -345,7 +367,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-lotte-joe-dillon-hitting-coach.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T18:00:00+09:00</news:publication_date>
@@ -356,7 +378,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-otsu-ryosuke-double-salary-136m.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T18:00:00+09:00</news:publication_date>
@@ -367,7 +389,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-yanagita-yuki-sato-teruaki-yell-cubs.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T17:00:00+09:00</news:publication_date>
@@ -378,7 +400,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-yakult-okugawa-yasunobu-renewal-7000man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T17:00:00+09:00</news:publication_date>
@@ -389,7 +411,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-maeda-yugo-osaka-toin-taiketsu-23-1.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T17:00:00+09:00</news:publication_date>
@@ -400,7 +422,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-nakazo-yuta-renewal-750man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
@@ -411,7 +433,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-softbank-matsumoto-haru-holdout.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
@@ -422,7 +444,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-sugai-shinya-renewal-2000man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
@@ -433,7 +455,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-kojima-taiga-first-renewal-3600man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
@@ -444,7 +466,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-fa-2026-wrapup-9-moves-firsts.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T16:00:00+09:00</news:publication_date>
@@ -455,7 +477,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-dena-hoshino-sena-provisional-1oku.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T15:00:00+09:00</news:publication_date>
@@ -466,7 +488,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-kuroki-yuta-down-2300man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T15:00:00+09:00</news:publication_date>
@@ -477,7 +499,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-ishii-kazunari-1oku8000man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T15:00:00+09:00</news:publication_date>
@@ -488,7 +510,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hanshin-fukuda-shun-ikusei-125.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T15:00:00+09:00</news:publication_date>
@@ -499,7 +521,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hanshin-itokawa-ryota-ikusei-126.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T15:00:00+09:00</news:publication_date>
@@ -510,7 +532,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-orix-nakagawa-keita-farewell-presser.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T15:00:00+09:00</news:publication_date>
@@ -521,7 +543,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-giants-masuda-daiki-fa-stay-2800man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T15:00:00+09:00</news:publication_date>
@@ -532,7 +554,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-seibu-tonosaki-110m-stay.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
@@ -543,7 +565,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hiroshima-tamamura-4600man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
@@ -554,7 +576,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hiroike-kosei-yankees-stadium-visit.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
@@ -565,7 +587,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hanshin-garcia-ikusei-131.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
@@ -576,7 +598,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-sakamoto-hayato-sayonara-award-2026.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
@@ -587,7 +609,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hanshin-braylock-acquisition.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
@@ -598,7 +620,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-fujihira-shoma-1oku5000man-rakuten.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T14:00:00+09:00</news:publication_date>
@@ -609,7 +631,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-two-way-2027-plan.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
@@ -620,7 +642,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-asia-influential-100.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
@@ -631,7 +653,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-yakult-montel-1000man.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
@@ -642,7 +664,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-npb-reserve-freeagent-list-2026.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
@@ -653,7 +675,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-senga-mets-future-uncertain.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
@@ -664,7 +686,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-chikamoto-5oku-hanshin.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T13:00:00+09:00</news:publication_date>
@@ -675,7 +697,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hagio-ikusei-giants.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T12:00:00+09:00</news:publication_date>
@@ -686,7 +708,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-itohara-paycut-hanshin.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T12:00:00+09:00</news:publication_date>
@@ -697,7 +719,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-morishita-compensation-yamakawa.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T12:00:00+09:00</news:publication_date>
@@ -708,7 +730,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-kanno-giants-return-rumor.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T12:00:00+09:00</news:publication_date>
@@ -719,7 +741,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-asano-ikusei-giants.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T11:00:00+09:00</news:publication_date>
@@ -730,7 +752,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-mlb-official-site-notice.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T11:00:00+09:00</news:publication_date>
@@ -741,7 +763,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-sato-cubs-uniform-lockout.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T11:00:00+09:00</news:publication_date>
@@ -752,7 +774,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-boras-camp-lockout.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T10:00:00+09:00</news:publication_date>
@@ -763,7 +785,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-picture-book-oricon.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T10:00:00+09:00</news:publication_date>
@@ -774,7 +796,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-koshien-daiginsan-7.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T10:00:00+09:00</news:publication_date>
@@ -785,7 +807,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hiroshima-rookie-numbers.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T09:00:00+09:00</news:publication_date>
@@ -796,7 +818,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-mlbpa-lockout-criticism.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T09:00:00+09:00</news:publication_date>
@@ -807,7 +829,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ohtani-seiko-limited-watch.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T08:00:00+09:00</news:publication_date>
@@ -818,7 +840,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-mlb-lockout-opening-delay-sato.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T07:00:00+09:00</news:publication_date>
@@ -829,7 +851,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-sasaki-rintaro-fan-event-number3.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T07:00:00+09:00</news:publication_date>
@@ -840,7 +862,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-hanshin-nakagawa-yuto-ikusei-offer.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T07:00:00+09:00</news:publication_date>
@@ -851,7 +873,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-dodgers-bullpen-lockout-no-reinforcement.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T06:00:00+09:00</news:publication_date>
@@ -862,7 +884,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-komura-ito-cubs-escon.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T06:00:00+09:00</news:publication_date>
@@ -873,7 +895,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-suzuki-seiya-padres-press-conference.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T05:00:00+09:00</news:publication_date>
@@ -884,7 +906,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-softbank-whitley-acquisition.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T02:00:00+09:00</news:publication_date>
@@ -895,7 +917,7 @@
     <loc>https://baseball.pug-o.jp/news/2026-12-03-ota-hikaru-hiroshima-fa-first.html</loc>
     <news:news>
       <news:publication>
-        <news:name>飼い主の野球コメントスタジアム</news:name>
+        <news:name>ぱぐスタ</news:name>
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-03T01:00:00+09:00</news:publication_date>
