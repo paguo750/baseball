@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-kawaai-hall-of-fame-out.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:00:00+09:00</news:publication_date>
+      <news:title>川相昌弘氏、野球殿堂「プレーヤー表彰」のリスト外れ　533犠打の世界記録保持者、2票届かず資格満了</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-chunichi-rookies-miyahara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:00:00+09:00</news:publication_date>
+      <news:title>中日が新人8選手の入団発表　ドラ1宮原廉は背番号12「開幕ローテーションに入るのが目標」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-matsuhara-kai-retirement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:00:00+09:00</news:publication_date>
+      <news:title>阪神戦力外の松原快が現役引退を発表　「まだ僕の人生満開ではございません」、与田剛氏との秘話も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-ohtani-japanese-joint-camp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平ら日本人メジャーリーガーの「豪華合同キャンプ」実現か　ロックアウト長期化で番組が展望</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-suzuki-imanaga-best-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也＆今永昇太、米メディア選出の今オフFA「ベスト契約」に　本拠地との相性も太鼓判</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-seibu-sumida-takahashi-2shot.html</loc>
     <news:news>
       <news:publication>
