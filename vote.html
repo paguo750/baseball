@@ -30,6 +30,13 @@
 .poll-opt .pct { position: relative; float: right; font-weight: 700; color: #8a6a1f; display: none; }
 .poll-opt.showres .bar, .poll-opt.showres .pct { display: block; }
 .poll-opt.voted { border-color: #d9a441; }
+.poll-meta { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0 2px; }
+.poll-badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: .82rem; font-weight: 700; }
+.poll-badge.remain { background: #fdeeda; color: #8a5a12; border: 1px solid #e8c88a; }
+.poll-badge.remain.soon { background: #fde3e3; color: #93322b; border-color: #e8a49d; }
+.poll-badge.vstate { background: #d9a441; color: #fff; }
+.poll-badge.vstate.done { background: #eef0ee; color: #6b7a6b; border: 1px solid #cfd8cf; }
+@media (min-width: 900px) { .polls-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; } .polls-wrap .poll { margin: 0; } }
 .poll-total { color: #8a7a6a; font-size: .9rem; }
 </style>
 </head>
@@ -80,9 +87,10 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <p>プロ野球の話題に、ワンタップで投票できるコーナーです。お一人さま1票、あとから変更もできます。投票すると途中結果（割合のみ）がその場で見られて、最終結果は締め切り後にこのページとXで発表します。</p>
   </div>
 
-  <section class="card poll" data-qid="morishita-2027-wins">
+<div class="polls-wrap">  <section class="card poll" data-qid="morishita-2027-wins" data-deadline="2026-12-09T23:59:00+09:00">
     <h2>いまの投票（2026年12月2日〜）</h2>
     <p><strong>来季、ホークスに加入する森下暢仁は何勝すると思う？</strong></p>
+    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
     <p>投票の締め切り：<strong>2026年12月9日（水）23:59</strong></p>
     <p>広島からFAでホークスへの移籍が決まった森下暢仁（4年契約と報道）。来季の勝ち星を、ファンのみんなで予想してみてください。結果はこのページとXで発表します。</p>
     <div class="poll-opts">
@@ -109,9 +117,10 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     </div>
     <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
-  <section class="card poll" data-qid="oda-2027-dest">
+  <section class="card poll" data-qid="oda-2027-dest" data-deadline="2026-12-10T23:59:00+09:00">
     <h2>いまの投票（2026年12月2日〜）</h2>
     <p><strong>織田翔希、来季はどこに所属すると思う？</strong></p>
+    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
     <p>投票の締め切り：<strong>2026年12月10日（木）23:59</strong></p>
     <p>横浜高の最速157キロ右腕。巨人がドラフト1位で指名し、背番号55と約90ページの育成プラン、将来のポスティング移籍の容認を提示しました。一方で本人は高校卒業後の米挑戦を表明していて、アメリカの大学へ進む「第3の道」も報じられています。</p>
     <div class="poll-opts">
@@ -138,9 +147,10 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     </div>
     <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
-  <section class="card poll" data-qid="mlb-lockout-2027-opening">
+  <section class="card poll" data-qid="mlb-lockout-2027-opening" data-deadline="2026-12-10T23:59:00+09:00">
     <h2>いまの投票（2026年12月3日〜）</h2>
     <p><strong>MLBロックアウト、来季の開幕はどうなる？</strong></p>
+    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
     <p>投票の締め切り：<strong>2026年12月10日（木）23:59</strong></p>
     <p>MLBがロックアウトに突入し、来季は3月24日の開幕が予定されています。開幕の遅延が現実味を帯びてきたと報じられ、カブスと契約した佐藤輝明のメジャーデビューが先送りになる可能性も出ています。来季の開幕時期を予想してみてください。</p>
     <div class="poll-opts">
@@ -167,9 +177,10 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     </div>
     <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
-  <section class="card poll" data-qid="whitley-hawks-2027">
+  <section class="card poll" data-qid="whitley-hawks-2027" data-deadline="2026-12-10T23:59:00+09:00">
     <h2>いまの投票（2026年12月3日〜）</h2>
     <p><strong>ホークスが獲得に乗り出すウィットリー、来季はどうなる？</strong></p>
+    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
     <p>投票の締め切り：<strong>2026年12月10日（木）23:59</strong></p>
     <p>巨人を自由契約になった最速160キロの右腕ウィットリーに、ソフトバンクが獲得に乗り出すと報じられました。森下暢仁に続く先発補強として期待されていますが、来季のホークスでどんな働きをするでしょうか。</p>
     <div class="poll-opts">
@@ -196,9 +207,10 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     </div>
     <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
-  <section class="card poll" data-qid="sato-teruaki-cubs-2027-hr">
+  <section class="card poll" data-qid="sato-teruaki-cubs-2027-hr" data-deadline="2026-12-11T23:59:00+09:00">
     <h2>いまの投票（2026年12月4日〜）</h2>
     <p><strong>佐藤輝明、カブス1年目は何本塁打を打つと思う？</strong></p>
+    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
     <p>投票の締め切り：<strong>2026年12月11日（金）23:59</strong></p>
     <p>阪神からカブスへ移籍した佐藤輝明。今季はNPBで40本塁打を放った長打力が売りで、先輩の鈴木誠也から「カブスはいいよ」と後押しされたことも報じられています。2月にはブレグマンとの合同自主トレも予定され、メジャーデビューへの期待が高まっています。カブス1年目の本塁打数を予想してみてください。</p>
     <div class="poll-opts">
@@ -225,9 +237,10 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     </div>
     <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
-  <section class="card poll" data-qid="belluna-dome-full-roof">
+  <section class="card poll" data-qid="belluna-dome-full-roof" data-deadline="2026-12-11T23:59:00+09:00">
     <h2>いまの投票（2026年12月4日〜）</h2>
     <p><strong>ベルーナドーム、完全ドーム化すべきだと思う？</strong></p>
+    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
     <p>投票の締め切り：<strong>2026年12月11日（金）23:59</strong></p>
     <p>西武の平良海馬がメジャーへ移籍し、譲渡金は約22億円と報じられています。ファンの間ではベルーナドームの「完全ドーム化」を望む声が上がっていて、松坂大輔の譲渡金で施設が整備された前例もあります。ベルーナドームの未来について、ファンの意見を聞かせてください。</p>
     <div class="poll-opts">
@@ -254,7 +267,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     </div>
     <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
-
+</div>
   <section class="card">
     <h2>これまでの投票結果</h2>
     <p>締め切った投票の結果は、専用ページに蓄積しています。</p>
@@ -284,7 +297,20 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     function path(i){ return '/poll/' + QID + '-' + (i + 1); }
     function myVote(){ try { var v = localStorage.getItem(KEY); return v === null ? -1 : parseInt(v, 10); } catch(e){ return -1; } }
     function setMyVote(i){ try { if (i < 0) localStorage.removeItem(KEY); else localStorage.setItem(KEY, String(i)); } catch(e){} }
-    function paint(){ var mine = myVote(); opts.forEach(function(o, i){ o.classList.toggle('voted', mine === i); }); }
+    var vBadge = box.querySelector('.poll-badge.vstate');
+    var rBadge = box.querySelector('.poll-badge.remain');
+    function paintRemain(){
+      if (!rBadge) return;
+      var dl = box.getAttribute('data-deadline');
+      var ms = dl ? (new Date(dl).getTime() - Date.now()) : NaN;
+      if (isNaN(ms)) { rBadge.textContent = ''; return; }
+      if (ms < 0) { rBadge.textContent = '締切済み'; rBadge.classList.add('soon'); return; }
+      var days = Math.floor(ms / 86400000);
+      rBadge.textContent = days >= 1 ? ('締切まであと' + days + '日') : '本日締切';
+      if (days <= 1) rBadge.classList.add('soon');
+    }
+    function paint(){ var mine = myVote(); opts.forEach(function(o, i){ o.classList.toggle('voted', mine === i); });
+      if (vBadge) { if (mine >= 0) { vBadge.textContent = '✓ 投票済み'; vBadge.classList.add('done'); } else { vBadge.textContent = '未投票'; vBadge.classList.remove('done'); } } }
     function post(i, action){
       return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ path: path(i), type: 'time', action: action }) })
         .then(function(r){ return r.json(); });
@@ -322,6 +348,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       });
     });
     paint();
+    paintRemain();
     refreshResults();
   });
 })();
