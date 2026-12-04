@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-seibu-sumida-takahashi-2shot.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:00:00+09:00</news:publication_date>
+      <news:title>西武・隅田知一郎、渡米する高橋光成へ感謝の2ショット　「5年間お世話になりました」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-nipponham-spring-camp-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、来春キャンプは2月1日から名護で　2軍は国頭、24日まで</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-dena-miyashita-asahi-2100man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宮下朝陽、倍増超えの2100万円で更改　1年目8本塁打の22歳、来季は20本塁打を目標に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-chunichi-coach-sebangou.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:00:00+09:00</news:publication_date>
+      <news:title>中日、来季コーチ陣の背番号を発表　山崎武司打撃コーチは73、吉見一成投手コーチは91</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-yakyu-dendo-kouhosha-matsuzaka.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:00:00+09:00</news:publication_date>
+      <news:title>野球殿堂入り候補に松坂大輔ら4人　鳥谷敬・サファテ・バレンティンも、発表は来年1月20日</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-watanabe-yutaro-6800man-koukai.html</loc>
     <news:news>
       <news:publication>
