@@ -25,11 +25,13 @@
 <style>
 .poll-opts { display: grid; gap: 10px; margin: 14px 0; }
 .poll-opt { position: relative; text-align: left; border: 2px solid #e8ddd8; background: #fffdf8; border-radius: 12px; padding: 12px 14px; cursor: pointer; font-size: 1rem; overflow: hidden; width: 100%; }
-.poll-opt .lbl { position: relative; font-weight: 700; }
+.poll-opt .lbl { position: relative; font-weight: 700; color: #3a2f28; }
+.poll-opt .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: rgba(217,164,65,.20); display: none; }
+.poll-opt .pct { position: relative; float: right; font-weight: 700; color: #8a6a1f; display: none; }
+.poll-opt.showres .bar, .poll-opt.showres .pct { display: block; }
 .poll-opt.voted { border-color: #d9a441; }
 .poll-total { color: #8a7a6a; font-size: .9rem; }
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="site">
@@ -75,7 +77,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <div class="hero">
     <span class="badge">投票・アンケート</span>
     <h1>みんなの投票コーナー</h1>
-    <p>プロ野球の話題に、ワンタップで投票できるコーナーです。お一人さま1票、あとから変更もできます。結果はこのページとXで発表します。</p>
+    <p>プロ野球の話題に、ワンタップで投票できるコーナーです。お一人さま1票、あとから変更もできます。投票すると途中結果（割合のみ）がその場で見られて、最終結果は締め切り後にこのページとXで発表します。</p>
   </div>
 
   <section class="card poll" data-qid="morishita-2027-wins">
@@ -85,19 +87,27 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <p>広島からFAでホークスへの移籍が決まった森下暢仁（4年契約と報道）。来季の勝ち星を、ファンのみんなで予想してみてください。結果はこのページとXで発表します。</p>
     <div class="poll-opts">
     <button type="button" class="poll-opt" data-idx="0">
+      <span class="bar"></span>
       <span class="lbl">15勝以上</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="1">
+      <span class="bar"></span>
       <span class="lbl">10〜14勝</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="2">
+      <span class="bar"></span>
       <span class="lbl">5〜9勝</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="3">
+      <span class="bar"></span>
       <span class="lbl">5勝未満</span>
+      <span class="pct"></span>
     </button>
     </div>
-    <p class="poll-total">投票ありがとうございます。結果（票数と割合）は締め切り後に、このページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます。</p>
+    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
   <section class="card poll" data-qid="oda-2027-dest">
     <h2>いまの投票（2026年12月2日〜）</h2>
@@ -106,19 +116,27 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <p>横浜高の最速157キロ右腕。巨人がドラフト1位で指名し、背番号55と約90ページの育成プラン、将来のポスティング移籍の容認を提示しました。一方で本人は高校卒業後の米挑戦を表明していて、アメリカの大学へ進む「第3の道」も報じられています。</p>
     <div class="poll-opts">
     <button type="button" class="poll-opt" data-idx="0">
+      <span class="bar"></span>
       <span class="lbl">メジャー</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="1">
+      <span class="bar"></span>
       <span class="lbl">巨人</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="2">
+      <span class="bar"></span>
       <span class="lbl">アメリカの大学</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="3">
+      <span class="bar"></span>
       <span class="lbl">その他</span>
+      <span class="pct"></span>
     </button>
     </div>
-    <p class="poll-total">投票ありがとうございます。結果（票数と割合）は締め切り後に、このページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます。</p>
+    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
   <section class="card poll" data-qid="mlb-lockout-2027-opening">
     <h2>いまの投票（2026年12月3日〜）</h2>
@@ -127,19 +145,27 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <p>MLBがロックアウトに突入し、来季は3月24日の開幕が予定されています。開幕の遅延が現実味を帯びてきたと報じられ、カブスと契約した佐藤輝明のメジャーデビューが先送りになる可能性も出ています。来季の開幕時期を予想してみてください。</p>
     <div class="poll-opts">
     <button type="button" class="poll-opt" data-idx="0">
+      <span class="bar"></span>
       <span class="lbl">予定通り3月24日に開幕</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="1">
+      <span class="bar"></span>
       <span class="lbl">少し遅れて4月に開幕</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="2">
+      <span class="bar"></span>
       <span class="lbl">大幅に遅れて5月以降に開幕</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="3">
+      <span class="bar"></span>
       <span class="lbl">開幕時期は未定・シーズン短縮も</span>
+      <span class="pct"></span>
     </button>
     </div>
-    <p class="poll-total">投票ありがとうございます。結果（票数と割合）は締め切り後に、このページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます。</p>
+    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
   <section class="card poll" data-qid="whitley-hawks-2027">
     <h2>いまの投票（2026年12月3日〜）</h2>
@@ -148,19 +174,27 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <p>巨人を自由契約になった最速160キロの右腕ウィットリーに、ソフトバンクが獲得に乗り出すと報じられました。森下暢仁に続く先発補強として期待されていますが、来季のホークスでどんな働きをするでしょうか。</p>
     <div class="poll-opts">
     <button type="button" class="poll-opt" data-idx="0">
+      <span class="bar"></span>
       <span class="lbl">先発ローテーションに定着</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="1">
+      <span class="bar"></span>
       <span class="lbl">中継ぎ・抑えで活躍</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="2">
+      <span class="bar"></span>
       <span class="lbl">1軍で苦戦する</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="3">
+      <span class="bar"></span>
       <span class="lbl">ケガ・調整で出番は少なめ</span>
+      <span class="pct"></span>
     </button>
     </div>
-    <p class="poll-total">投票ありがとうございます。結果（票数と割合）は締め切り後に、このページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます。</p>
+    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
   <section class="card poll" data-qid="sato-teruaki-cubs-2027-hr">
     <h2>いまの投票（2026年12月4日〜）</h2>
@@ -169,19 +203,27 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <p>阪神からカブスへ移籍した佐藤輝明。今季はNPBで40本塁打を放った長打力が売りで、先輩の鈴木誠也から「カブスはいいよ」と後押しされたことも報じられています。2月にはブレグマンとの合同自主トレも予定され、メジャーデビューへの期待が高まっています。カブス1年目の本塁打数を予想してみてください。</p>
     <div class="poll-opts">
     <button type="button" class="poll-opt" data-idx="0">
+      <span class="bar"></span>
       <span class="lbl">30本以上</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="1">
+      <span class="bar"></span>
       <span class="lbl">20〜29本</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="2">
+      <span class="bar"></span>
       <span class="lbl">10〜19本</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="3">
+      <span class="bar"></span>
       <span class="lbl">10本未満</span>
+      <span class="pct"></span>
     </button>
     </div>
-    <p class="poll-total">投票ありがとうございます。結果（票数と割合）は締め切り後に、このページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます。</p>
+    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
   <section class="card poll" data-qid="belluna-dome-full-roof">
     <h2>いまの投票（2026年12月4日〜）</h2>
@@ -190,19 +232,27 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <p>西武の平良海馬がメジャーへ移籍し、譲渡金は約22億円と報じられています。ファンの間ではベルーナドームの「完全ドーム化」を望む声が上がっていて、松坂大輔の譲渡金で施設が整備された前例もあります。ベルーナドームの未来について、ファンの意見を聞かせてください。</p>
     <div class="poll-opts">
     <button type="button" class="poll-opt" data-idx="0">
+      <span class="bar"></span>
       <span class="lbl">完全ドーム化すべき</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="1">
+      <span class="bar"></span>
       <span class="lbl">屋根の改修だけで十分</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="2">
+      <span class="bar"></span>
       <span class="lbl">今のままでいい</span>
+      <span class="pct"></span>
     </button>
     <button type="button" class="poll-opt" data-idx="3">
+      <span class="bar"></span>
       <span class="lbl">どちらでもない・分からない</span>
+      <span class="pct"></span>
     </button>
     </div>
-    <p class="poll-total">投票ありがとうございます。結果（票数と割合）は締め切り後に、このページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます。</p>
+    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
 
   <section class="card">
@@ -239,6 +289,27 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ path: path(i), type: 'time', action: action }) })
         .then(function(r){ return r.json(); });
     }
+    function getCount(i){
+      return fetch(API + '?path=' + encodeURIComponent(path(i)))
+        .then(function(r){ return r.json(); })
+        .then(function(d){ var rows = (d && d.data) || []; return rows.length ? (rows[0].time || 0) : 0; })
+        .catch(function(){ return 0; });
+    }
+    function refreshResults(){
+      if (myVote() < 0) {
+        opts.forEach(function(o){ o.classList.remove('showres'); o.querySelector('.bar').style.width = '0'; o.querySelector('.pct').textContent = ''; });
+        return;
+      }
+      Promise.all(opts.map(function(_, i){ return getCount(i); })).then(function(counts){
+        var total = counts.reduce(function(a, b){ return a + b; }, 0);
+        opts.forEach(function(o, i){
+          var pct = total > 0 ? Math.round(counts[i] * 100 / total) : 0;
+          o.querySelector('.bar').style.width = pct + '%';
+          o.querySelector('.pct').textContent = pct + '%';
+          o.classList.add('showres');
+        });
+      });
+    }
     opts.forEach(function(o, i){
       o.addEventListener('click', function(){
         var mine = myVote();
@@ -247,10 +318,11 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
         if (mine === i) chain = post(i, 'desc').then(function(){ setMyVote(-1); });
         else if (mine >= 0) chain = post(mine, 'desc').then(function(){ return post(i, 'inc'); }).then(function(){ setMyVote(i); });
         else chain = post(i, 'inc').then(function(){ setMyVote(i); });
-        chain.catch(function(){}).then(function(){ opts.forEach(function(x){ x.disabled = false; }); paint(); });
+        chain.catch(function(){}).then(function(){ opts.forEach(function(x){ x.disabled = false; }); paint(); refreshResults(); });
       });
     });
     paint();
+    refreshResults();
   });
 })();
 </script>

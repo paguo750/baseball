@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-yoshida-masataka-trade-rumor-redsox.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T07:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚、レッドソックス残留も立場は微妙　ロックアウト解除後のトレード検討もと米メディア</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-ohtani-lockout-pitching-prep-hard.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T07:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、ロックアウトで投手調整が困難に　米メディア「開幕時期が分からないまま準備するのは難しい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-double-nishikawa-talkshow.html</loc>
     <news:news>
       <news:publication>
