@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-hanshin-ikusei-20-plus.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T23:00:00+09:00</news:publication_date>
+      <news:title>阪神の育成選手が20人超に急増へ　糸川亮太・福田俊の獲得発表、2軍運営の幅広げる狙い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-tanigawara-kenta-cap-2500man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・谷川原健太、300万円増の2500万円で更改　帽子の支給増を要望「洗濯でぺちゃんこ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-nagaoka-hideki-saki-8300man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T23:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・長岡秀樹、800万円増の8300万円で更改　色紙に「咲」、来季は「燕心満開」へ開花誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-nootbaar-japan-comeback-takahashi.html</loc>
     <news:news>
       <news:publication>
