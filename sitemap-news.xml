@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-yahoo-search-award-2026-baseball-absent.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T13:00:00+09:00</news:publication_date>
+      <news:title>Yahoo!検索大賞2026、アスリート部門に野球選手ゼロ　WBC開催年でもトップ3入りならず</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-dodgers-minor-deals-lockout-strategy.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T13:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、今オフは大型補強を見送りマイナー契約中心へ　ロックアウトの不透明さが背景に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-ishikawa-ryo-orix-zanryu-fa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・石川亮、150万円増の1650万円で更改　FA権を行使せず残留へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-tanaka-shunta-oishix-player-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T12:00:00+09:00</news:publication_date>
+      <news:title>元巨人・田中俊太、オイシックスで選手兼任コーチに　2027年から野手指導も担う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-sato-teruaki-kikoku-kaiken-koshien.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T12:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明が帰国会見「甲子園の歓声は一生忘れない」　ミジオロウスキーとの対戦にも闘志</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-ishikawa-takaya-sano-dominica-tatis.html</loc>
     <news:news>
       <news:publication>
