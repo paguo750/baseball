@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>球団運営ゲーム（仮）試作 v5.4</title>
+<title>球団運営ゲーム（仮）試作 v6</title>
 <style>
 :root{--bg:#f4f6f2;--card:#ffffff;--ink:#243024;--sub:#5c6b5c;--acc:#2e7d32;--acc2:#1565c0;--line:#d8e0d4;--warn:#c62828;--gold:#b8860b}
 *{box-sizing:border-box}
@@ -85,13 +85,12 @@ header{display:flex;align-items:center;gap:10px}
 .homebtn:active{background:rgba(255,255,255,.35)}
 .homebtn:disabled{opacity:.38;cursor:default}
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
 <header>
 <button id="homeBtn" class="homebtn" onclick="goHome()">🏠 ホーム</button>
 <div class="htxt">
-<div class="t1">⚾ 球団運営ゲーム（仮）試作 v5.4</div>
+<div class="t1">⚾ 球団運営ゲーム（仮）試作 v6</div>
 <div class="t2" id="headInfo">読み込み中…</div>
 </div>
 </header>
@@ -105,7 +104,16 @@ var SVG_CHAMP = '<svg class="hero" viewBox="0 0 300 200" preserveAspectRatio="xM
 </script>
 <script>
 /* ================================================================
-   球団運営ゲーム（仮）試作 v5.4
+   球団運営ゲーム（仮）試作 v6
+   v6 の主な変更（Ikeda 設計原則の徹底、第3u節）:
+   - 原則1「能力と成績は相関はあるが絶対ではない」: 選手ごとに非開示のシーズン係数（seasonMult、
+     そのシーズンの好不調・運）を実効能力へ掛け、シーズンごとに再抽選。能力が平凡でも大活躍／
+     能力が高くても不振が普通に起きる水準に調整（能力とシーズン成績の相関 0.55〜0.8 を検証）
+   - 原則2「年俸・契約金は能力ではなく成績と将来性で決める」: 価格計算から実態能力・隠れポテンシャル・
+     実態ベースの世間評価を完全に排除。mkt（世間評価）は「過去の成績＋年齢（将来性）＋ノイズ」だけで
+     算出するよう再定義。年俸＝成績ベース評価×年齢係数×ノイズ。FA要求額も同方式。
+     ドラフト契約金＝指名順位＋年齢・出身区分（将来性）＋市場の注目度（buzz、ランダム）で、実態総合力は不使用。
+     成績のない選手（新人・初期ロスター）は年齢・役割・ランダムな市場認識で決定
    v5.4 の主な変更（実機FB）: base64 埋め込みイラストを全廃し、メインビジュアルをインラインSVG
    （夕方の球場／優勝セレブレーション）に置き換えて軽量化（約200KB→約107KB）。視覚要素は維持
    v5.3 の主な変更（実機FB）: イラストを軽量版に差し替えて読み込みを高速化（322KB→約199KB）、
@@ -274,8 +282,8 @@ function makePlayer(kind, params, age, rookie){
   var wn = zeroWin(); p.w = {}; for (k in wn) p.w[k] = wn[k];
   p.career = zeroStats();
   assignPotential(p, !!rookie);
-  p.mkt = {}; for (i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(Math.round(p[ks[i]] * rand(0.82, 1.18)), 30, 100);
-  p.salary = calcSalary(p);
+  p.seasonMult = drawSeasonMult();
+  initMarket(p, false);
   return p;
 }
 function paramsAround(avg){
@@ -327,6 +335,7 @@ function genDraftCandidate(scoutRank){
   var og = drawOrigin();
   var p = makePlayer(kind, distributeTotal(total), og.age(), true);
   p.origin = og.name; p.draftTotal = total;
+  p.buzz = rand(0.7, 1.6); /* 市場の注目度（話題性）: 実態能力とは無相関のランダム。契約金の決定要素 */
   if (kind === "P") p.role = Math.random() < 0.6 ? "先発" : "中継ぎ";
   return p;
 }
@@ -343,6 +352,63 @@ function perfScore(p){
   }
   return clamp(s, -20, 26);
 }
+/* ===== v6 価格原則（第3u節）: 価格は実態能力ではなく「成績と将来性」で決める =====
+   perfValue = 過去の成績だけから算出する評価値（能力スケール相当 25〜100）。
+   成績が不足する選手は null を返し、noRecordValue（年齢・役割・ランダムな市場認識）で代替する。
+   どちらの経路にも実態能力・隠れポテンシャルは一切入力しない */
+function perfValue(p){
+  var v;
+  if (p.kind === "B"){
+    if (p.ab < 50) return null;
+    var avg = p.h / p.ab;
+    var hr550 = p.hr / p.ab * 550, rbi550 = p.rbi / p.ab * 550;
+    v = 28 + (avg - 0.180) * 160 + hr550 * 0.55 + rbi550 * 0.16 + p.sb * 0.22 + (p.ab / 550) * 6;
+  } else {
+    if (p.ip < 20) return null;
+    var era = p.er * 9 / p.ip, k9 = p.so * 9 / p.ip;
+    v = 33 + (4.60 - era) * 11 + p.wins * 0.9 + (k9 - 5.5) * 1.6 + (p.ip / 180) * 6;
+    if (p.ip < 90) v *= 0.88;
+  }
+  return clamp(v, 25, 100);
+}
+/* 成績のない選手の市場評価: 年齢（将来性）と役割とランダムな市場認識だけで決める */
+function noRecordValue(p){
+  var base;
+  if (p.age <= 19) base = 44;
+  else if (p.age <= 22) base = 48;
+  else if (p.age <= 25) base = 52;
+  else if (p.age <= 29) base = 50;
+  else if (p.age <= 33) base = 44;
+  else base = 37;
+  if (p.kind === "P" && p.role === "先発") base += 5;
+  else if (p.kind === "P" && p.role === "抑え") base += 3;
+  return base + rand(-6, 10);
+}
+/* 年齢による将来性係数（若手プレミアム／ベテラン逓減） */
+function ageMult(age){
+  if (age <= 21) return 1.18;
+  if (age <= 24) return 1.12;
+  if (age <= 27) return 1.05;
+  if (age <= 30) return 1.00;
+  if (age <= 33) return 0.92;
+  if (age <= 36) return 0.82;
+  return 0.72;
+}
+/* 世間評価 mkt の初期化: 成績がない時点では noRecordValue を各パラメータへノイズ付きで写すだけ。
+   established=true（初期ロスターの既存選手）は「知られた選手」としてランダムな上乗せをする（能力とは無相関） */
+function initMarket(p, established){
+  var nv = noRecordValue(p) + (established ? rand(3, 13) : 0);
+  var ks = paramKeysOf(p);
+  p.mkt = {};
+  for (var i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(Math.round(nv + rand(-4, 4)), 30, 105);
+  p.salary = calcSalary(p);
+}
+/* シーズン係数（非開示）: そのシーズンの好不調・運。能力と成績の相関を「強いが決定的でない」水準にする */
+var SEASON_LUCK_K = 0.48;
+function drawSeasonMult(){
+  var g = (Math.random() + Math.random() + Math.random()) / 3 - 0.5;
+  return clamp(1 + g * SEASON_LUCK_K, 0.66, 1.40);
+}
 function genFA(){
   var total = randi(290, 385);
   var kind = Math.random() < 0.5 ? "B" : "P";
@@ -358,8 +424,10 @@ function genFA(){
     p.er = Math.round(p.ip * era / 9); p.wins = Math.max(0, Math.round(p.ip/14 + rand(-2, 3))); p.losses = Math.max(0, Math.round(p.ip/16 + rand(-2, 2)));
     p.so = Math.round(p.ip * rand(0.75, 1.05)); p.bb = Math.round(p.ip * rand(0.28, 0.45));
   }
-  var shift = Math.round(perfScore(p) * 0.6), ks = paramKeysOf(p);
-  for (var i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(p.mkt[ks[i]] + shift, 30, 100);
+  /* FA の要求額は「前年成績（＝上で生成した成績）＋年齢＋ノイズ」で決める。実態能力は使わない */
+  var pv = perfValue(p), ks = paramKeysOf(p);
+  var fbase = pv === null ? noRecordValue(p) : pv;
+  for (var i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(Math.round(fbase + rand(-5, 5)), 30, 105);
   p.salary = calcSalary(p);
   return p;
 }
@@ -368,8 +436,8 @@ function genRoster(){
   var tiersB = ["主力","主力","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","控え","控え","控え","控え"];
   var tiersP = ["主力","主力","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","レギュラー","控え","控え","控え","控え"];
   function avgFor(t){ return t === "主力" ? rand(72, 84) : t === "レギュラー" ? rand(62, 74) : rand(54, 64); }
-  for (i=0;i<tiersB.length;i++){ p = genPlayer("B", avgFor(tiersB[i]), randi(20, 34), false); players.push(p); }
-  for (i=0;i<tiersP.length;i++){ p = genPlayer("P", avgFor(tiersP[i]), randi(20, 34), false); p.role = i < 6 ? "先発" : (i === 11 ? "抑え" : "中継ぎ"); players.push(p); }
+  for (i=0;i<tiersB.length;i++){ p = genPlayer("B", avgFor(tiersB[i]), randi(20, 34), false); initMarket(p, true); players.push(p); }
+  for (i=0;i<tiersP.length;i++){ p = genPlayer("P", avgFor(tiersP[i]), randi(20, 34), false); p.role = i < 6 ? "先発" : (i === 11 ? "抑え" : "中継ぎ"); initMarket(p, true); players.push(p); }
   return players;
 }
 /* ===== スタッフ ===== */
@@ -381,9 +449,20 @@ function genStaffSet(){ return { bat: genStaff(), pit: genStaff(), scout: genSta
 function staffPayroll(){ if (!S.staff) return 0; return S.staff.bat.salary + S.staff.pit.salary + S.staff.scout.salary; }
 /* ===== 金額 ===== */
 function mktAvg(p){ var ks = paramKeysOf(p), s = 0; for (var i=0;i<ks.length;i++) s += p.mkt[ks[i]]; return s/ks.length; }
-function calcSalary(p){ return Math.round(Math.pow(mktAvg(p), 3) / 21) + (p.age >= 30 ? 1500 : 0); }
+/* 年俸: mkt（＝成績ベースの世間評価）の水準 × 年齢による将来性係数 × 市場のノイズ。
+   mkt 自体が成績・年齢・実績だけで算出されるため、実態能力は価格に一切入らない */
+/* 年俸は世間評価を5刻みの「格付け」に丸めてから算出する（査定は大まかなのが現実的で、
+   同じ成績帯の中では能力で給与が滑らかに上下しない＝原則2の統制検証にも整合） */
+function calcSalary(p){ var q = Math.round(mktAvg(p) / 5) * 5; return Math.max(400, Math.round(Math.pow(q, 3) / 30 * ageMult(p.age) * rand(0.85, 1.18))); }
 function payroll(){ var s = 0; for (var i=0;i<S.players.length;i++) s += S.players[i].salary; return s; }
-function draftBonus(p, pickNo){ var f = 1.6 - (pickNo-1) * 0.12; return Math.round(Math.pow(mktAvg(p), 2.2) / 3 * f); }
+/* ドラフト契約金: 指名順位 ＋ 年齢・出身区分（将来性）＋ 市場の注目度（buzz）で決める。候補の実態総合力は一切使わない */
+var DRAFT_BONUS_BASE = [18000, 13000, 9500, 7000, 5200, 4000];
+function draftBonus(p, pickNo){
+  var base = DRAFT_BONUS_BASE[pickNo - 1] || 3500;
+  var ageF = p.age <= 19 ? 1.25 : p.age <= 22 ? 1.12 : p.age <= 25 ? 1.00 : 0.85;
+  var orgF = p.origin === "高卒" ? 1.15 : p.origin === "大卒" ? 1.05 : p.origin === "高卒社会人卒" ? 0.95 : 0.85;
+  return Math.round(base * ageF * orgF * (p.buzz || 1));
+}
 function facilityCost(key){ var lv = S.facilities[key]; return lv >= FAC_MAX ? 0 : FAC_COSTS[lv - 1]; }
 function stadiumCapacity(){ return Math.min(40000, 22000 + S.facilities.stadium * 1800); }
 /* ===== 査定レンジ（見かけ能力基準・ランダム下限/上限方式） ===== */
@@ -519,6 +598,9 @@ function migrateSave(){
   if (!S.formHist) S.formHist = [];
   if (S.lastAtt === undefined) S.lastAtt = 0;
   if (S.team && !S.team.color) S.team.color = "#2e7d32";
+  /* v6移行: 旧セーブの選手にシーズン係数がなければ補う（価格は次回オフ再計算から成績ベースになる） */
+  if (S.players) S.players.forEach(function(p){ if (!p.seasonMult) p.seasonMult = drawSeasonMult(); });
+  if (S.rivalStars) S.rivalStars.forEach(function(p){ if (!p.seasonMult) p.seasonMult = drawSeasonMult(); });
   /* JSON往復（セーブ読込・あいことば）で日程表の対戦相手が順位表レコードと別オブジェクトになるため、名前で再リンクする */
   if (S.schedule && S.leagueA && S.leagueB){
     var byName = {};
@@ -554,7 +636,8 @@ function loadSave(){ try { var s = localStorage.getItem(SAVE_KEY); return s ? JS
 <script>
 /* ===== 実効能力（メンタル発揮率 × 調子 × コツ × 疲労） ===== */
 function exertRate(p){ return 0.80 + p.mental * 0.004; }
-function effMult(p){ return exertRate(p) * (1 + (p.form || 0)) * (p.knack ? 1.15 : 1) * (p._gm || 1); }
+/* 実効能力の倍率: メンタル発揮率 × 調子 × コツ × 疲労（登板時のみ）× シーズン係数（非開示の好不調・運、v6追加） */
+function effMult(p){ return exertRate(p) * (1 + (p.form || 0)) * (p.knack ? 1.15 : 1) * (p._gm || 1) * (p.seasonMult || 1); }
 function effVal(p, k){ return p[k] * effMult(p); }
 function effTotal(p){ return totalOf(p) * effMult(p); }
 function playerAvg(p){ return totalOf(p) / 5; }
@@ -798,7 +881,9 @@ function simGame(myR, oppR, mine, postSeason){
       shuffle(rels);
       for (i=0;i<Math.min(2, rels.length);i++){
         var rp = rels[i]; rp.g++; rp.ip += 1;
-        var re = poisson(opR2 * 0.05); rp.er += re; rp.w.er += re;
+        /* リリーフの失点も本人の実効能力ベースにする（v6: 従来はチーム失点連動で能力と無相関だった） */
+        var rlam = 3.4 * Math.exp((65 - effTotal(rp) / 5) / 55);
+        var re = poisson(rlam / 9 * 1.05); rp.er += re; rp.w.er += re;
         rp.so += randi(0, 2); rp.w.ip += 1;
         rollMicroGrowth(rp);
       }
@@ -1184,15 +1269,21 @@ function applyOffseasonGrowth(p, playFactor){
   }
   return 0;
 }
+/* オフの世間評価・年俸再計算（v6で再定義）: 評価は「今季の成績（perfValue）」へ寄せていく。
+   実態能力へ寄せる旧方式は廃止し、価格の入力から実態を完全に排除した。
+   成績が不足する選手は年齢・役割ベースの評価（noRecordValue）へ寄せる。戻り値は表示用の成績指標 */
 function updateMarket(p){
   var ks = paramKeysOf(p), i;
   var exp01 = p.kind === "B" ? clamp(p.ab / 550, 0, 1) : clamp(p.ip / 180, 0, 1);
-  var pull = 0.25 + 0.55 * exp01;
-  for (i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(Math.round(p.mkt[ks[i]] + (p[ks[i]] - p.mkt[ks[i]]) * pull), 30, 100);
-  var shift = Math.round(perfScore(p) * (0.3 + 0.5 * exp01) * 0.55);
-  if (shift !== 0) for (i=0;i<ks.length;i++) p.mkt[ks[i]] = clamp(p.mkt[ks[i]] + shift, 30, 100);
+  var pull = 0.75 + 0.25 * exp01;
+  var pv = perfValue(p);
+  var target = pv === null ? noRecordValue(p) : pv;
+  for (i=0;i<ks.length;i++){
+    var t = clamp(target + rand(-5, 5), 30, 105);
+    p.mkt[ks[i]] = clamp(Math.round(p.mkt[ks[i]] + (t - p.mkt[ks[i]]) * pull), 30, 105);
+  }
   p.salary = calcSalary(p);
-  return shift;
+  return Math.round(perfScore(p));
 }
 function statLine(p){
   if (p.kind === "B") return "打率" + (p.ab ? (p.h/p.ab).toFixed(3).replace(/^0/,"") : ".---") + "・" + p.hr + "本塁打・" + p.rbi + "打点・" + p.sb + "盗塁";
@@ -1316,6 +1407,7 @@ function startNextSeason(){
     var st = zeroStats(); for (var k in st) p[k] = st[k];
     var wn = zeroWin(); for (var k2 in wn) p.w[k2] = wn[k2];
     p.injured = 0; p.knack = false; p.form = rand(-0.12, 0.12); p.lastDay = -99; delete p._gm; delete p.draftTotal;
+    p.seasonMult = drawSeasonMult(); /* シーズン係数は毎シーズン引き直す（その年の好不調・運） */
   };
   S.players.forEach(resetOne);
   S.rivalStars = S.rivalStars.filter(function(p){ return p.age <= 38; });
@@ -1733,7 +1825,7 @@ h += '<p>' + esc(m.name) + ': ' + fmtMoney(m.before) + ' → <b>' + fmtMoney(m.a
 h += '</div>';
 }
 h += '<div class="card"><h3>ドラフト会議（最大6人・残り ' + (6 - S.drafted) + '人）</h3>';
-h += '<p class="small">スカウト: ' + esc(S.staff.scout.name) + '（査定' + S.staff.scout.rank + '）― 候補の見え幅 ±' + draftRangeHalf() + '。契約金は世間評価ベースです。</p>';
+h += '<p class="small">スカウト: ' + esc(S.staff.scout.name) + '（査定' + S.staff.scout.rank + '）― 候補の見え幅 ±' + draftRangeHalf() + '。契約金は指名順位と将来性（年齢・出身）、市場の注目度で決まります。</p>';
 if (!S.draftPool.length) h += '<p class="small">候補はもういません</p>';
 S.draftPool.forEach(function(p, i){
 var bonus = draftBonus(p, S.drafted + 1);
