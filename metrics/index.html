@@ -24,7 +24,6 @@
   gtag('js', new Date());
   gtag('config', 'G-669BYPTSKL');
 </script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="site">
@@ -74,53 +73,77 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   </div>
 
   <section class="card">
+    <h2>まず押さえたい指標</h2>
+    <p>数が多いので、最初はこの3つから読むのがおすすめです。</p>
+    <ul>
+      <li><a href="war.html">WARとは</a> ― 打撃・走塁・守備のすべてを「チームの勝利を何勝分増やしたか」に換算した、最も総合的な指標です。打者と投手、内野手と外野手のように、ポジションも役割も違う選手同士を同じ物差しで比べるために生まれました。MVPの議論で引き合いに出される数字で、選手評価の出発点になります。</li>
+      <li><a href="ops.html">OPSとは</a> ― 出塁率と長打率を足した、打者の総合力を見る最も有名な指標です。テレビ中継でもよく使われる、打者評価の入口の数字です。</li>
+      <li><a href="fip.html">FIPとは</a> ― 三振・四球・被本塁打だけで作る「守備と運の影響を取り除いた防御率」です。防御率だけでは見えない、投手自身の力を見るための指標です。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>指標の選び方：何を知りたいときに、どの指標を見るか</h2>
+    <p>指標は「知りたいこと」から選ぶと迷いません。目的別の入口をまとめました。</p>
+    <ul>
+      <li><strong>打者の総合力をざっくり知りたい</strong> → <a href="ops.html">OPS</a>。もっと精密に見たいときは <a href="woba.html">wOBA</a> や <a href="wrc.html">wRC+</a>（球場や時代の補正つき）へ。</li>
+      <li><strong>投手の「本当の力」を知りたい</strong> → <a href="fip.html">FIP</a> と <a href="kminusbb.html">K−BB%</a>。防御率は守備や運に左右されるため、この2つと並べて読みます。</li>
+      <li><strong>選手をまるごと評価したい・MVP級かどうか知りたい</strong> → <a href="war.html">WAR</a>。打撃・守備・走塁を勝利数に換算した総合指標です。</li>
+      <li><strong>守備の上手さを知りたい</strong> → <a href="uzr.html">UZR</a> や <a href="drs.html">DRS</a>。エラーの少なさを表す<a href="fpct.html">守備率</a>とは、測っているものが違います。</li>
+      <li><strong>成績に運がどれだけ混ざっているか知りたい</strong> → <a href="babip.html">BABIP</a>（打球が安打になる割合）と <a href="lob.html">LOB%</a>（残塁率）。極端な数字は翌年に平均へ戻りやすいとされます。</li>
+      <li><strong>純粋な長打力や、三振を取る力など「一部分の力」を見たい</strong> → 長打力は <a href="iso.html">ISO</a>、奪三振の力は <a href="kpct.html">K%</a> や <a href="k9.html">奪三振率</a> が向いています。</li>
+      <li><strong>チームの実力を知りたい</strong> → <a href="pythagorean.html">ピタゴラス勝率</a>。得点と失点から「本来どのくらい勝てるはずだったか」を推定します。</li>
+    </ul>
+  </section>
+
+  <section class="card">
     <h2>打撃の指標</h2>
     <ul class="archive-list">
-      <li><a href="iso.html">ISOとは</a> ― ISO（あいえすおー）は、「純粋な長打力」を表す打者の指標です。長打率から打率を引い…</li>
-      <li><a href="re24.html">RE24とは</a> ― RE24（あーるいー・にじゅうよん）は、打席の結果が「得点の期待値」をどれだけ動かし…</li>
-      <li><a href="rc.html">RC（得点創造）とは</a> ― RCは、打者がどれだけ得点を生み出したかを推定する指標です。安打や四球で出塁すること…</li>
-      <li><a href="woba.html">wOBAとは</a> ― wOBA（うぉーば）は、打者のあらゆる結果（四球・単打・二塁打・三塁打・本塁打）に「…</li>
-      <li><a href="ops.html">OPSとは</a> ― OPS（おーぴーえす）は、出塁率と長打率を足した、打者の総合力を表す最も有名な指標で…</li>
+      <li><a href="iso.html">ISOとは</a> ― ISO（あいえすおー）は、「純粋な長打力」を表す打者の指標です。</li>
+      <li><a href="re24.html">RE24とは</a> ― RE24（あーるいー・にじゅうよん）は、打席の結果が「得点の期待値」をどれだけ動かしたかを積み上げた指標です。</li>
+      <li><a href="rc.html">RC（得点創造）とは</a> ― RCは、打者がどれだけ得点を生み出したかを推定する指標です。</li>
+      <li><a href="woba.html">wOBAとは</a> ― 四球から本塁打まで、打席の結果すべてに「得点への貢献度」の重みをつけた打撃の総合指標。OPSより精密な評価ができます。</li>
+      <li><a href="ops.html">OPSとは</a> ― 出塁率と長打率を足した、打者の総合力を見る最も有名な指標。まず打者を見るときはこれ、という入口の数字です。</li>
     </ul>
     <details class="list-more">
       <summary>残りの9件を表示／隠す</summary>
       <ul class="archive-list">
-      <li><a href="opsplus.html">OPS+とは</a> ― OPS+（おーぴーえす・ぷらす）は、OPSを「リーグ平均＝100」で表し直した指標で…</li>
-      <li><a href="bbpct.html">BB%（四球割合）とは</a> ― BB%（四球割合、びーびー・ぱーせんと）は、打席のうち四球で出塁した割合です。打者の…</li>
-      <li><a href="obp.html">出塁率とは</a> ― 出塁率（しゅつるいりつ）は、打席に立ったときに塁に出る割合です。安打だけでなく四球や…</li>
-      <li><a href="wrc.html">wRC+とは</a> ― wRC+（だぶりゅー・あーる・しー・ぷらす）は、打者の総合力を「リーグ平均＝100」…</li>
-      <li><a href="avg.html">打率とは</a> ― 打率（だりつ）は、打者の最も基本的な指標で、「打数のうち、何割が安打になったか」を表…</li>
-      <li><a href="slg.html">長打率とは</a> ― 長打率（ちょうだりつ）は、1打数あたり平均で何塁進めるかを表す打者の指標です。単打は…</li>
-      <li><a href="clutch.html">得点圏打率とは</a> ― 得点圏打率（とくてんけんだりつ）は、二塁以上に走者がいる場面（得点圏）に限った打率で…</li>
-      <li><a href="hardhit.html">ハードヒット率（Hard%）とは</a> ― ハードヒット率は、打者がどれだけ強い打球を打てているかを表す指標です。打ったボールの…</li>
-      <li><a href="babip.html">BABIPとは</a> ― BABIP（ばびっぷ）は、「インプレーになった打球（本塁打とファウルを除く）のうち、…</li>
+      <li><a href="opsplus.html">OPS+とは</a> ― OPS+（おーぴーえす・ぷらす）は、OPSを「リーグ平均＝100」で表し直した指標です。</li>
+      <li><a href="bbpct.html">BB%（四球割合）とは</a> ― BB%（四球割合、びーびー・ぱーせんと）は、打席のうち四球で出塁した割合です。</li>
+      <li><a href="obp.html">出塁率とは</a> ― 出塁率（しゅつるいりつ）は、打席に立ったときに塁に出る割合です。</li>
+      <li><a href="wrc.html">wRC+とは</a> ― 打者の総合力を「リーグ平均＝100」で表し、球場や時代の違いを補正して比べられる指標。違うチームの打者同士の比較に便利です。</li>
+      <li><a href="avg.html">打率とは</a> ― 打率（だりつ）は、打者の最も基本的な指標で、「打数のうち、何割が安打になったか」を表します。</li>
+      <li><a href="slg.html">長打率とは</a> ― 長打率（ちょうだりつ）は、1打数あたり平均で何塁進めるかを表す打者の指標です。</li>
+      <li><a href="clutch.html">得点圏打率とは</a> ― 得点圏打率（とくてんけんだりつ）は、二塁以上に走者がいる場面（得点圏）に限った打率です。</li>
+      <li><a href="hardhit.html">ハードヒット率（Hard%）とは</a> ― ハードヒット率は、打者がどれだけ強い打球を打てているかを表す指標です。</li>
+      <li><a href="babip.html">BABIPとは</a> ― 本塁打を除くインプレーの打球が安打になった割合。「運が味方したかどうか」を切り分けるために使います。</li>
       </ul>
     </details>
   </section>
   <section class="card">
     <h2>投球の指標</h2>
     <ul class="archive-list">
-      <li><a href="whip.html">WHIPとは</a> ― WHIP（うぃっぷ）は、「1イニングあたり、何人の走者を出したか」を表す投手の指標で…</li>
-      <li><a href="xfip.html">xFIPとは</a> ― xFIPは、FIPを発展させた投手の指標で、運や球場の影響をならして投手本来の力を測…</li>
-      <li><a href="engo.html">援護率とは</a> ― 援護率（えんごりつ）は、投手が登板している間に味方打線がどれだけ点を取ってくれたかを…</li>
-      <li><a href="qs.html">QS率とは</a> ― QS率（きゅーえすりつ）は、先発投手が「クオリティスタート（6回以上を投げて自責点3…</li>
-      <li><a href="swstr.html">空振り率（SwStr%）とは</a> ― 空振り率（SwStr%）は、投手が投げたすべての球のうち、空振りストライクになった球…</li>
+      <li><a href="whip.html">WHIPとは</a> ― 1イニングあたり何人の走者を出したかを表す投手の指標。「ランナーをためない投球」ができているかを見ます。</li>
+      <li><a href="xfip.html">xFIPとは</a> ― xFIPは、FIPを発展させた投手の指標で、運や球場の影響をならして投手本来の力を測ろうとする指標です。</li>
+      <li><a href="engo.html">援護率とは</a> ― 援護率（えんごりつ）は、投手が登板している間に味方打線がどれだけ点を取ってくれたかを、9イニングあたりに換算した指標です。</li>
+      <li><a href="qs.html">QS率とは</a> ― QS率（きゅーえすりつ）は、先発投手が「クオリティスタート（6回以上を投げて自責点3点以内）」をどれだけの割合で達成したかを表す指標です。</li>
+      <li><a href="swstr.html">空振り率（SwStr%）とは</a> ― 空振り率（SwStr%）は、投手が投げたすべての球のうち、空振りストライクになった球の割合を表す指標です。</li>
     </ul>
     <details class="list-more">
       <summary>残りの13件を表示／隠す</summary>
       <ul class="archive-list">
-      <li><a href="irs.html">IRS%（継承走者生還率）とは</a> ― IRS%（継承走者生還率）は、リリーフ投手が前の投手から引き継いだ走者（継承走者）の…</li>
-      <li><a href="kpct.html">K%（奪三振割合）とは</a> ― K%（けー・ぱーせんと）は、「対戦した打者のうち、何％を三振に取ったか」を表す投手の…</li>
-      <li><a href="kbb.html">K/BBとは</a> ― K/BB（けー・びー・びー）は、「四球1個に対して、三振を何個取ったか」を表す投手の…</li>
-      <li><a href="kminusbb.html">K−BB%（三振割合−四球割合）とは</a> ― K−BB%（けー・まいなす・びー・びー・ぱーせんと）は、K%（三振の割合）からBB%…</li>
-      <li><a href="gb.html">ゴロ率（GB%）とは</a> ― ゴロ率（GB%）は、インプレーになった打球のうち、ゴロになった打球の割合を表す指標で…</li>
-      <li><a href="lob.html">LOB%（残塁率）とは</a> ― LOB%（残塁率、エルオービー・ぱーせんと）は、出塁させた走者のうち、どれだけを塁に…</li>
-      <li><a href="siera.html">SIERAとは</a> ― SIERA（しえら）は、FIPをさらに発展させた投手の指標です。三振・四球に加えて、…</li>
-      <li><a href="k9.html">奪三振率（K/9）とは</a> ― 奪三振率（だつさんしんりつ、K/9とも書きます）は、「9イニング投げたら、三振を何個…</li>
-      <li><a href="hba.html">被打率とは</a> ― 被打率（ひだりつ）は、投手が打たれた打率です。被安打の数を、対戦打者の打数で割って計…</li>
-      <li><a href="fip.html">FIPとは</a> ― FIP（ふぃっぷ）は、投手の成績から「守備と運の影響」を取り除こうとする指標です。三…</li>
-      <li><a href="era.html">防御率とは</a> ― 防御率（ぼうぎょりつ）は、投手の最も基本的な指標で、「9イニング投げたら、平均何点取…</li>
-      <li><a href="bb9.html">与四球率（BB/9）とは</a> ― 与四球率（よしきゅうりつ、BB/9とも書きます）は、「9イニングあたり、四球を何個出…</li>
+      <li><a href="irs.html">IRS%（継承走者生還率）とは</a> ― IRS%（継承走者生還率）は、リリーフ投手が前の投手から引き継いだ走者（継承走者）のうち、何％を生還させてしまったかを表す指標です。</li>
+      <li><a href="kpct.html">K%（奪三振割合）とは</a> ― K%（けー・ぱーせんと）は、「対戦した打者のうち、何％を三振に取ったか」を表す投手の指標です。</li>
+      <li><a href="kbb.html">K/BBとは</a> ― 四球1個に対して三振を何個取ったか。三振を取る力と制球力の両方を一度に見られる投手の指標です。</li>
+      <li><a href="kminusbb.html">K−BB%（三振割合−四球割合）とは</a> ― K−BB%（けー・まいなす・びー・びー・ぱーせんと）は、K%（三振の割合）からBB%（四球の割合）を引いた指標です。</li>
+      <li><a href="gb.html">ゴロ率（GB%）とは</a> ― ゴロ率（GB%）は、インプレーになった打球のうち、ゴロになった打球の割合を表す指標です。</li>
+      <li><a href="lob.html">LOB%（残塁率）とは</a> ― LOB%（残塁率、エルオービー・ぱーせんと）は、出塁させた走者のうち、どれだけを塁に残したままイニングを終えたかを表す投手の指標です。</li>
+      <li><a href="siera.html">SIERAとは</a> ― SIERA（しえら）は、FIPをさらに発展させた投手の指標です。</li>
+      <li><a href="k9.html">奪三振率（K/9）とは</a> ― 奪三振率（だつさんしんりつ、K/9とも書きます）は、「9イニング投げたら、三振を何個取るか」を表す投手の指標です。</li>
+      <li><a href="hba.html">被打率とは</a> ― 被打率（ひだりつ）は、投手が打たれた打率です。</li>
+      <li><a href="fip.html">FIPとは</a> ― 三振・四球・被本塁打だけで作る「守備と運を除いた防御率」。投手自身の力を見るための指標です。</li>
+      <li><a href="era.html">防御率とは</a> ― 投手の最も基本的な指標。「9イニング投げたら平均何点取られるか」を表し、最優秀防御率のタイトルはこの数字で決まります。</li>
+      <li><a href="bb9.html">与四球率（BB/9）とは</a> ― 与四球率（よしきゅうりつ、BB/9とも書きます）は、「9イニングあたり、四球を何個出すか」を表す投手の指標です。</li>
       <li><a href="babip.html">被BABIPとは</a> ― 投手から見たBABIPは、打撃のBABIPのページで解説しています。</li>
       </ul>
     </details>
@@ -128,19 +151,19 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <section class="card">
     <h2>守備・走塁・総合の指標</h2>
     <ul class="archive-list">
-      <li><a href="war.html">WARとは</a> ― WAR（うぉー）は、その選手が「控えレベルの選手」と比べて、チームの勝利をどれだけ増…</li>
-      <li><a href="fpct.html">守備率とは</a> ― 守備率（しゅびりつ）は、守備の機会のうち、失策をしなかった割合を表す、最も基本的な守…</li>
-      <li><a href="drs.html">DRS（守備防御点）とは</a> ― DRS（守備防御点）は、平均的な同じポジションの選手と比べて、その選手が守備で何点分…</li>
-      <li><a href="sbpct.html">盗塁成功率とは</a> ― 盗塁成功率（とうるいせいこうりつ）は、盗塁を試みた回数のうち、成功した割合です。盗塁…</li>
-      <li><a href="cspct.html">盗塁阻止率とは</a> ― 盗塁阻止率（とうるいそしりつ）は、捕手が盗塁を試みた走者を送球でアウトにした割合です…</li>
+      <li><a href="war.html">WARとは</a> ― 打撃・走塁・守備のすべてを「チームの勝利を何勝分増やしたか」に換算した、最も総合的な指標。ポジションも役割も違う選手同士を同じ物差しで比べられます。MVPの議論で引き合いに出される数字です。</li>
+      <li><a href="fpct.html">守備率とは</a> ― 守備率（しゅびりつ）は、守備の機会のうち、失策をしなかった割合を表す、最も基本的な守備の指標です。</li>
+      <li><a href="drs.html">DRS（守備防御点）とは</a> ― DRS（守備防御点）は、平均的な同じポジションの選手と比べて、その選手が守備で何点分の失点を防いだかを表す指標です。</li>
+      <li><a href="sbpct.html">盗塁成功率とは</a> ― 盗塁成功率（とうるいせいこうりつ）は、盗塁を試みた回数のうち、成功した割合です。</li>
+      <li><a href="cspct.html">盗塁阻止率とは</a> ― 盗塁阻止率（とうるいそしりつ）は、捕手が盗塁を試みた走者を送球でアウトにした割合です。</li>
     </ul>
     <details class="list-more">
       <summary>残りの4件を表示／隠す</summary>
       <ul class="archive-list">
-      <li><a href="bsr.html">BsR（走塁評価）とは</a> ― BsRは、選手の走塁全体がチームの得点にどれだけ貢献したかを表す指標です。盗塁だけで…</li>
-      <li><a href="pythagorean.html">ピタゴラス勝率とは</a> ― ピタゴラス勝率は、チームの総得点と総失点から、本来どのくらい勝てるはずだったかを推定…</li>
-      <li><a href="framing.html">フレーミングとは</a> ― フレーミングは、捕手が際どいコースの球を「ストライクに見せる」捕球の技術と、それを数…</li>
-      <li><a href="uzr.html">UZRとは</a> ― UZR（ゆー・ぜっと・あーる）は、守備の総合指標です。同じポジションの平均的な選手と…</li>
+      <li><a href="bsr.html">BsR（走塁評価）とは</a> ― BsRは、選手の走塁全体がチームの得点にどれだけ貢献したかを表す指標です。</li>
+      <li><a href="pythagorean.html">ピタゴラス勝率とは</a> ― ピタゴラス勝率は、チームの総得点と総失点から、本来どのくらい勝てるはずだったかを推定する指標です。</li>
+      <li><a href="framing.html">フレーミングとは</a> ― フレーミングは、捕手が際どいコースの球を「ストライクに見せる」捕球の技術と、それを数字にした指標です。</li>
+      <li><a href="uzr.html">UZRとは</a> ― 同じポジションの平均的な選手と比べて、守備で何点分の失点を防いだかを表す守備の総合指標。</li>
       </ul>
     </details>
   </section>
