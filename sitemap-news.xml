@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-ishizuka-yusei-elementary-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T04:00:00+09:00</news:publication_date>
+      <news:title>巨人・石塚裕惺、小学生にレギュラー奪取を誓う　「ベンチにいるだけじゃテレビに映らない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-mlbpa-stipend-225k-2028.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T04:00:00+09:00</news:publication_date>
+      <news:title>MLB選手会、ロックアウト中の選手に最大3600万円支給へ　闘争資金は28年まで持つと説明</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-oda-shoki-yankees-no-offer.html</loc>
     <news:news>
       <news:publication>
