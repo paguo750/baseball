@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-yakult-fujisawa-rookie-of-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T19:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト1位・藤沢涼介が入団発表で「新人王」宣言　色紙には「チームの顔」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-takemaru-photo-exhibition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・竹丸和幸が野球報道写真展に登場　新人開幕戦勝利の1枚にサイン、5日から開催</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-kawaai-hall-of-fame-out.html</loc>
     <news:news>
       <news:publication>
