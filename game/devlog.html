@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>開発室（開発ログ）｜球団運営ゲーム | ぱぐスタ</title>
+<meta name="description" content="ぱぐスタの球団運営ゲームの開発ログ。プレイヤーの要望を取り入れて育てる「みんなの意見で育つゲーム」の、提案・採用・実装の記録です。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ぱぐスタ">
+<meta property="og:title" content="開発室（開発ログ）｜球団運営ゲーム | ぱぐスタ">
+<meta property="og:description" content="プレイヤーの要望を取り入れて育てるゲームの、提案・採用・実装の記録。">
+<meta property="og:url" content="https://baseball.pug-o.jp/game/devlog.html">
+<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css?v=20261125d">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="ぱぐスタ 新着ニュース" href="https://baseball.pug-o.jp/feed.xml">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-669BYPTSKL');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site">
+<div class="inner">
+<a class="brand" href="../">ぱぐスタ<small>PUG BASEBALL STADIUM</small></a>
+<nav class="site-nav">
+<a href="../">トップ</a>
+<a href="../board.html">掲示板</a>
+</nav>
+</div>
+<nav class="corner-nav" aria-label="コーナー一覧">
+<div class="corner-btns">
+<button type="button" class="corner-btn" data-panel="shiru" aria-expanded="false">知る <span class="car">▼</span></button>
+<button type="button" class="corner-btn" data-panel="shira" aria-expanded="false">調べる <span class="car">▼</span></button>
+<button type="button" class="corner-btn" data-panel="kataru" aria-expanded="false">語る <span class="car">▼</span></button>
+<button type="button" class="corner-btn" data-panel="asobu" aria-expanded="false">遊ぶ <span class="car">▼</span></button>
+<button type="button" class="corner-btn" data-panel="atsumeru" aria-expanded="false">集める <span class="car">▼</span></button>
+<button type="button" class="corner-btn" data-panel="ouen" aria-expanded="false">応援する <span class="car">▼</span></button>
+</div>
+<div class="corner-panel" id="cp-shiru" hidden><a href="../news/">ニュース</a><a href="../scores.html">試合結果</a><a href="../transfers.html">移籍まとめ</a><a href="../teams.html">球団別</a></div>
+<div class="corner-panel" id="cp-shira" hidden><a href="../records/">記録</a><a href="../metrics/">指標解説</a><a href="../players/">選手名鑑</a><a href="../players.html">選手一覧</a><a href="../wakate.html">期待の若手</a><a href="../youtubers.html">YouTuber</a><a href="../players/compare.html">成績比較</a><a href="../draft/">ドラフト</a></div>
+<div class="corner-panel" id="cp-kataru" hidden><a href="../board.html">掲示板</a><a href="../news/">記事コメント</a></div>
+<div class="corner-panel" id="cp-asobu" hidden><a href="../game/">球団運営ゲーム（試作）</a><a href="../game/board.html">ゲーム掲示板</a><a href="../yosou/">順位予想</a><a href="../quiz/">クイズ</a></div>
+<div class="corner-panel" id="cp-atsumeru" hidden><a href="../cards/">カード図鑑</a><a href="../cards/rookie.html">ルーキーカード</a><a href="../cards/calendar.html">発売カレンダー</a></div>
+<div class="corner-panel" id="cp-ouen" hidden><a href="../vote.html">投票</a><a href="../#fav-team-news">推し球団</a><a href="../tags/前田悠伍.html">前田悠伍</a><a href="../tags/柴田獅子.html">柴田獅子</a></div>
+</nav>
+<style>
+.corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px}
+.corner-btns{display:flex;gap:8px;flex-wrap:wrap}
+.corner-btn{font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;cursor:pointer}
+.corner-btn.car{font-size:10px;color:#e8d48a;display:inline-block}
+.corner-btn[aria-expanded="true"].car{transform:rotate(180deg)}
+.corner-panel{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.corner-panel[hidden]{display:none}
+.corner-panel a{font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
+.corner-panel a:hover{background:rgba(255,255,255,.14);color:#fff}
+.tag{display:inline-block;font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 10px;background:#e8f3e8;color:#2c6e2c}
+</style>
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('.corner-btn');if(!b)return;var nav=b.closest('.corner-nav');var p=nav.querySelector('#cp-'+b.getAttribute('data-panel'));var willOpen=p.hidden;nav.querySelectorAll('.corner-panel').forEach(function(x){x.hidden=true});nav.querySelectorAll('.corner-btn').forEach(function(x){x.setAttribute('aria-expanded','false')});if(willOpen){p.hidden=false;b.setAttribute('aria-expanded','true')}});
+</script>
+</header>
+<main>
+<section class="card">
+<h1 style="font-size:22px;margin:0 0 10px">開発室（開発ログ）</h1>
+<p>球団運営ゲームは、プレイヤーのみなさんの意見を取り入れて育てていく方針で作っています。このページは、その「提案 → 検討 → 採用 → 実装」の記録です。</p>
+<h2>仕組みとルール</h2>
+<ul>
+<li>要望は<a href="board.html">ゲーム掲示板</a>へ。と書いて投稿してください（書き方は掲示板に例があります）</li>
+<li>募集は月ごとにテーマを決めて行います。テーマ外の要望も歓迎ですが、採用はテーマに沿ったものを優先します</li>
+<li>採用の最終判断は運営が行います。ゲームの根幹に関わるものなど、見送る場合もあります。そのときは理由をこのページに書きます</li>
+<li>採用された要望は、提案者の名前（掲示板の名前）と一緒にこのページに記録します</li>
+<li>状態は「提案 → 検討中 → 採用（実装待ち） → 実装済み」の4段階で表示します</li>
+</ul>
+</section>
+<section class="card">
+<h2>開発ログ</h2>
+<h3>2026年12月4日：v12 を公開し、要望の募集を始めます</h3>
+<p>大型アップデート v12 を公開しました（くわしくは下の「第0回」の一覧へ）。あわせて、この日から「みんなの意見で育つゲーム」として要望の募集を開始します。</p>
+<p><strong>初回のテーマ：「新しいアイテムのアイデア」</strong>——こんなアイテムがあったら面白い、という案を<a href="board.html">ゲーム掲示板</a>で募集します。効果の強さはこちらで調整しますので、発想そのものを聞かせてください。</p>
+<h3>第0回：外部からいただいた改善意見の実装（v6〜v12） <span class="tag">実装済み</span></h3>
+<p>正式な募集を始める前に、外部の方からゲームへの改善意見（14項目）をいただき、その多くを実装しました。この方式が成り立つことを確認できたのが、今回の募集開始のきっかけです。実装した主なものは次のとおりです。</p>
+<ul>
+<li>選手の特殊能力（17種）</li>
+<li>ドラフト1位指名の抽選、育成フォーカス</li>
+<li>複数年契約とFA交渉、海外助っ人市場</li>
+<li>契約更改フェーズと選手枠30人、監督レベルの明示</li>
+<li>選手の顔（自動生成）と強化指定選手</li>
+<li>ミッションとアイテム（消耗品・装備品・監督アイテム）</li>
+<li>結果投稿ボタンとXシェア、名選手の引退ドラマ</li>
+<li>トレード、球団史の年表、育成型コーチ、ライバルエースの表示</li>
+</ul>
+<p>いただいた意見のうち「ユーザー間ランキング」と「オンライン対戦」は、仕組み上サーバーが必要なため、今後の検討課題として残しています。</p>
+</section>
+<section class="card">
+<h2>要望を出す</h2>
+<p>要望・感想・バグの報告は、ゲーム掲示板で受け付けています。</p>
+<p><a href="board.html" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:700;font-size:15px;border-radius:999px;padding:10px 28px;text-decoration:none">ゲーム掲示板へ</a>　<a href="./">ゲームの紹介ページへ</a>／<a href="play.html">ゲームで遊ぶ</a></p>
+</section>
+</main>
+<footer class="site">
+<div class="inner">
+<div>baseball.pug-o.jp</div>
+<div><a href="../about.html">飼い主について</a>／<a href="../board.html">みんなの掲示板</a>／<a href="../privacy.html">プライバシーポリシー</a>／<a href="../contact.html">お問い合わせ</a></div>
+<div>© 2026 ぱぐお（ぱぐのしっぽ）</div>
+</div>
+</footer>
+<script src="/mission-log.js" defer></script>
+</body>
+</html>
