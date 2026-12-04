@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-hiroshima-senryokugai-tamura-yano-maekawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:00:00+09:00</news:publication_date>
+      <news:title>広島戦力外の田村俊介はオイシックスと合意　矢野雅哉は韓国・台湾からもオファー、前川誠太は来週中に決断へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-rakuten-rookies-numbers-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:00:00+09:00</news:publication_date>
+      <news:title>楽天、新人10選手の背番号発表　ドラ1・渡部海は太田光から「2」継承、ドラ2・岡田啓吾は田中和基の「25」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-endo-atsushi-carp-5300man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:00:00+09:00</news:publication_date>
+      <news:title>広島・遠藤淳志が約3倍の5300万円で更改　自己最多60登板の苦労人が来季は30ホールドへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-speed-up-award-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:00:00+09:00</news:publication_date>
+      <news:title>スピードアップ賞は中日・マラーと楽天・早川隆久　打者は広島・菊池涼介と楽天・中島大輔、チームは巨人と西武</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-soya-ryuhei-ikusei-keiyaku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:00:00+09:00</news:publication_date>
+      <news:title>オリックス・曽谷龍平、TJ手術を経て育成契約へ　現状維持5500万円、28年春の完全復活を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-ohtani-lockout-biggest-beneficiary.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、ロックアウトで最も恩恵を受ける選手に　米メディア「短縮シーズンなら世界最高の地位を再確立」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-yahoo-search-award-2026-baseball-absent.html</loc>
     <news:news>
       <news:publication>
