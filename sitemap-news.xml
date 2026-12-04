@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-offseason-reunion-combos-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:00:00+09:00</news:publication_date>
+      <news:title>今オフは「再コンビ」結成が頻発　小園海斗と藤原恭大、藤浪晋太郎と森友哉ら旧バッテリー・同級生が再会</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-counsell-cubs-team-meeting-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:00:00+09:00</news:publication_date>
+      <news:title>カブス・カウンセル監督、ロックアウト前に全選手と面談　佐藤輝明と伊藤大海を「助け合って乗り越える」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-ito-hiromi-cubs-contract-option.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:00:00+09:00</news:publication_date>
+      <news:title>伊藤大海のカブス契約は「お買い得」　保証800万ドル＋2年目1100万ドルの球団オプション</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-suzuki-seiya-no-trade-clause.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T21:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也、パドレス契約に完全トレード拒否権　2028年までは本人の同意なしに放出不可</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-hoashi-kazuyuki-farm-coach.html</loc>
     <news:news>
       <news:publication>
