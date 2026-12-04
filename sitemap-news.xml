@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-cubs-convention-cancelled-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T09:00:00+09:00</news:publication_date>
+      <news:title>カブス、2027年1月のファン感謝祭を中止　ロックアウトで選手が出席できず、佐藤輝明・伊藤大海のお披露目も先送り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-kozono-kaito-lotte-official.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T09:00:00+09:00</news:publication_date>
+      <news:title>ロッテが小園海斗の獲得を正式発表　本人は「絶対に結果を」、サブロー監督「責任を持って指導」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-hawks-2020-draft-genzai.html</loc>
     <news:news>
       <news:publication>
