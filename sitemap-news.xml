@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-hoashi-kazuyuki-farm-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、帆足和幸氏のファーム投手コーチ就任を発表　背番号「024」、通算90勝の左腕が指導者に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-ogawa-ryusei-kozono-competition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・小川龍成、小園海斗加入に「層も厚く、チーム力も上がる」　GG賞受賞者も「競争に負けない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-shuto-yukyo-nagashima-award.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・周東佑京、「長嶋茂雄賞」リストアップに感謝　来季は「もうちょっと打てれば」打撃向上へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-unno-ryuji-number12-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・海野隆司、背番号「12」に変更　1000万円増の6500万円で更改、正捕手へ打撃向上誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-yakult-fujisawa-rookie-of-year.html</loc>
     <news:news>
       <news:publication>
