@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-cubs-offseason-grade-c-cbs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明・伊藤大海加入のカブス、米CBSの「オフの通信簿」はまさかのC　鈴木誠也・今永昇太らの流出響く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-ito-hiromi-doryo-yell-mizuno.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:00:00+09:00</news:publication_date>
+      <news:title>カブス移籍の伊藤大海へ日本ハムの同僚4人がエール　宮西尚生「ダルビッシュや大谷のように活躍し続けてくれたら」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-moto-kenta-900man-kessensho.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:00:00+09:00</news:publication_date>
+      <news:title>オリックス・元謙太、100万円減の900万円で更改　生死に関わる血栓症を乗り越え「不安ゼロに近い」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-kamichatani-taiga-6200man-baijo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・上茶谷大河、2度目の交渉で倍増6200万円でサイン　「便利屋」の査定基準を球団と話し合い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-chikamoto-koji-5oku-genjo-iji.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司、現状維持の5億円で更改　上林＆中川加入も「やることは変わらない」5年契約2年目へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-tokoda-hiroki-4nen-12oku-zanryu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:00:00+09:00</news:publication_date>
+      <news:title>広島・床田寛樹が4年総額12億円で契約更改　球団史上初のFA宣言残留、新井監督への報告はドッキリで</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-hiroshima-senryokugai-tamura-yano-maekawa.html</loc>
     <news:news>
       <news:publication>
