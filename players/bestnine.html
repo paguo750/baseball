@@ -89,7 +89,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
 <button type="button" id="bn-copy">打順テキストをコピー</button>
 <button type="button" id="bn-share">Xでシェア</button>
 </p>
-<p class="muted">成績は各選手の名鑑ページに載せている対象シーズンのものです。合計の打率は「合計安打÷合計打数」で計算しています。このツールは順位付けや優劣の判定をするものではありません。</p>
+<p class="muted">成績は各選手の名鑑ページに載せている対象シーズンのものです。野手合計の打率は、選んだ野手の打率の単純平均です。このツールは順位付けや優劣の判定をするものではありません。</p>
 <p><a href="compare.html">選手の成績比較ツール →</a>／<a href="index.html">選手名鑑のトップへ →</a></p>
 </section>
 <style>
@@ -204,7 +204,7 @@ return isNaN(n)? null: n;
 }
 function render() {
 var seen = {}, posSeen = {}, msgs = [];
-var ab = 0, hits = 0, hr = 0, rbi = 0, sb = 0, hasBat = false;
+var avgSum = 0, avgN = 0, hr = 0, rbi = 0, sb = 0, hasBat = false;
 var lines = [];
 rows.forEach(function (r, i) {
 var slug = r.player.value;
@@ -218,8 +218,8 @@ var st = p.stats || {};
 var tail = '';
 if (p.kind === 'batter') {
 hasBat = true;
-var a = num(st['打数']), h = num(st['安打']);
-if (a!== null && h!== null) { ab += a; hits += h;}
+var av = num(st['打率']);
+if (av!== null) { avgSum += av; avgN++;}
 if (num(st['本塁打'])!== null) { hr += num(st['本塁打']);}
 if (num(st['打点'])!== null) { rbi += num(st['打点']);}
 if (num(st['盗塁'])!== null) { sb += num(st['盗塁']);}
@@ -245,8 +245,8 @@ html += '<tr><td>' + parts[0] + '</td><td>' + (parts[1] || '') + '</td><td>' + p
 });
 html += '</tbody></table>';
 if (hasBat) {
-var avg = ab > 0? (hits / ab).toFixed(3).replace(/^0/, ''): '—';
-html += '<p>野手合計：打率' + avg + '（' + hits + '安打／' + ab + '打数）・' + hr + '本塁打・' + rbi + '打点・' + sb + '盗塁</p>';
+var avg = avgN > 0? (avgSum / avgN).toFixed(3).replace(/^0/, ''): '—';
+html += '<p>野手合計：打率' + avg + '（単純平均）・' + hr + '本塁打・' + rbi + '打点・' + sb + '盗塁</p>';
 }
 if (spLine) { html += '<p>' + spLine + '</p>';}
 html += '</div>';
@@ -284,11 +284,23 @@ save(); render();
 });
 document.getElementById('bn-random').addEventListener('click', function () {
 function shuffled(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t;} return a;}
-var bs = shuffled(batters), ps = shuffled(pitchers);
-var bi = 0, pi = 0;
+var ps = shuffled(pitchers);
+var used = {};
+function pickFrom(list) {
+for (var i = 0; i < list.length; i++) { if (!used[list[i].slug]) { used[list[i].slug] = true; return list[i].slug;}}
+return '';
+}
+var poolC = shuffled(batters.filter(function (p) { return p.position === '捕手';}));
+var poolIF = shuffled(batters.filter(function (p) { return p.position === '内野手';}));
+var poolOF = shuffled(batters.filter(function (p) { return p.position === '外野手';}));
+var poolAll = shuffled(batters);
 rows.forEach(function (r) {
-if (r.pos.value === '投') { r.player.value = ps[pi++]? ps[pi - 1].slug: '';}
-else { r.player.value = bs[bi++]? bs[bi - 1].slug: '';}
+var v = r.pos.value;
+if (v === '投') { r.player.value = pickFrom(ps);}
+else if (v === '捕') { r.player.value = pickFrom(poolC) || pickFrom(poolAll);}
+else if (v === '一' || v === '二' || v === '三' || v === '遊') { r.player.value = pickFrom(poolIF) || pickFrom(poolAll);}
+else if (v === '左' || v === '中' || v === '右') { r.player.value = pickFrom(poolOF) || pickFrom(poolAll);}
+else { r.player.value = pickFrom(poolAll);}
 });
 if (league() === 'pa' && ps.length) { spSel.value = ps[0].slug;}
 save(); render();
