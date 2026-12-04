@@ -9,12 +9,12 @@
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="球団運営ゲーム（試作版） | ぱぐスタ">
 <meta property="og:description" content="架空球団を経営して143試合を戦うシミュレーション（試作版）。">
-<meta property="og:url" content="https://baseball.pug-o.jp/board.html">
+<meta property="og:url" content="https://baseball.pug-o.jp/game/">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261125d">
-<link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css?v=20261125d">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="ぱぐスタ 新着ニュース" href="https://baseball.pug-o.jp/feed.xml">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
@@ -47,7 +47,7 @@
     <div class="corner-panel" id="cp-shiru" hidden><a href="../news/">ニュース</a><a href="../scores.html">試合結果</a><a href="../transfers.html">移籍まとめ</a><a href="../teams.html">球団別</a></div>
     <div class="corner-panel" id="cp-shira" hidden><a href="../records/">記録</a><a href="../metrics/">指標解説</a><a href="../players/">選手名鑑</a><a href="../players.html">選手一覧</a><a href="../wakate.html">期待の若手</a><a href="../youtubers.html">YouTuber</a><a href="../players/compare.html">成績比較</a><a href="../draft/">ドラフト</a></div>
     <div class="corner-panel" id="cp-kataru" hidden><a href="../board.html">掲示板</a><a href="../news/">記事コメント</a></div>
-    <div class="corner-panel" id="cp-asobu" hidden><a href="../game/">球団運営ゲーム（試作）</a><a href="../yosou/">順位予想</a><a href="../quiz/">クイズ</a></div>
+    <div class="corner-panel" id="cp-asobu" hidden><a href="../game/">球団運営ゲーム（試作）</a><a href="../game/board.html">ゲーム掲示板</a><a href="../yosou/">順位予想</a><a href="../quiz/">クイズ</a></div>
     <div class="corner-panel" id="cp-atsumeru" hidden><a href="../cards/">カード図鑑</a><a href="../cards/rookie.html">ルーキーカード</a><a href="../cards/calendar.html">発売カレンダー</a></div>
     <div class="corner-panel" id="cp-ouen" hidden><a href="../vote.html">投票</a><a href="../#fav-team-news">推し球団</a><a href="../tags/前田悠伍.html">前田悠伍</a><a href="../tags/柴田獅子.html">柴田獅子</a></div>
   </nav>
@@ -90,13 +90,19 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       <li>端末を変えるときは、ゲーム内の「あいことば」でセーブを移行できます</li>
     </ul>
   </section>
+  <section class="card">
+    <h2>プレイヤー掲示板</h2>
+    <p>シーズンの結果報告や、ゲームについての雑談は、専用掲示板へどうぞ。優勝報告も、現実比較で何位相当だったかも、自由に書き込めます。</p>
+    <p><a href="board.html" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:700;font-size:15px;border-radius:999px;padding:10px 28px;text-decoration:none">ゲーム掲示板へ</a></p>
+  </section>
 </main>
 <footer class="site">
   <div class="inner">
     <div>baseball.pug-o.jp</div>
-    <div><a href="about.html">飼い主について</a>／<a href="board.html">みんなの掲示板</a>／<a href="privacy.html">プライバシーポリシー</a>／<a href="contact.html">お問い合わせ</a></div>
+    <div><a href="../about.html">飼い主について</a>／<a href="../board.html">みんなの掲示板</a>／<a href="../privacy.html">プライバシーポリシー</a>／<a href="../contact.html">お問い合わせ</a></div>
     <div>© 2026 ぱぐお（ぱぐのしっぽ）</div>
   </div>
 </footer>
+<script src="/mission-log.js" defer></script>
 </body>
 </html>
