@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-oda-shoki-yankees-no-offer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T02:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、ヤンキース面談でオファー出ず　NY紙が舞台裏報道「獲得熱望も実現は低い」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-imanaga-shota-topps-cowboy-card.html</loc>
     <news:news>
       <news:publication>
