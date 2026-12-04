@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-watanabe-yutaro-6800man-koukai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:00:00+09:00</news:publication_date>
+      <news:title>西武・渡辺勇太朗、2500万円増の6800万円で更改　開幕投手も「悔しいシーズン」、右肘手術から復活へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-scherzer-praises-japanese-rush-deals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:00:00+09:00</news:publication_date>
+      <news:title>シャーザー、日本人4人の“駆け込み契約”を称賛　ロックアウトでも「躊躇なく目指してくれた」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-imanaga-shota-lockout-mizuno.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T16:00:00+09:00</news:publication_date>
+      <news:title>今永昇太、ロックアウトに「他人事じゃない」　レンジャーズ移籍後初の公の場で調整プラン語る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-cubs-offseason-grade-c-cbs.html</loc>
     <news:news>
       <news:publication>
