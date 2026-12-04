@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-nootbaar-japan-comeback-takahashi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:00:00+09:00</news:publication_date>
+      <news:title>ヌートバーが2年ぶり来日、高橋光成との同僚に「すごくうれしい」　ナ西に日本人8人集結で「ちょっとキツイ」と苦笑い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-yamazaki-saya-dh-batting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T22:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・山崎福也、セDH導入で「バット封印」へ　得意の打撃に未練も「気持ちとしては打ちたい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-offseason-reunion-combos-2026.html</loc>
     <news:news>
       <news:publication>
