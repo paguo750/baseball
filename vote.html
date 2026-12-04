@@ -306,8 +306,10 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       if (isNaN(ms)) { rBadge.textContent = ''; return; }
       if (ms < 0) { rBadge.textContent = '締切済み'; rBadge.classList.add('soon'); return; }
       var days = Math.floor(ms / 86400000);
-      rBadge.textContent = days >= 1 ? ('締切まであと' + days + '日') : '本日締切';
-      if (days <= 1) rBadge.classList.add('soon');
+      var hours = Math.floor(ms / 3600000);
+      if (days >= 1) rBadge.textContent = '締切まであと' + days + '日';
+      else if (hours >= 1) { rBadge.textContent = '締切まであと' + hours + '時間'; rBadge.classList.add('soon'); }
+      else { rBadge.textContent = '本日締切（まもなく）'; rBadge.classList.add('soon'); }
     }
     function paint(){ var mine = myVote(); opts.forEach(function(o, i){ o.classList.toggle('voted', mine === i); });
       if (vBadge) { if (mine >= 0) { vBadge.textContent = '✓ 投票済み'; vBadge.classList.add('done'); } else { vBadge.textContent = '未投票'; vBadge.classList.remove('done'); } } }
