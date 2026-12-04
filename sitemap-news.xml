@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-ishikawa-takaya-sano-dominica-tatis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:00:00+09:00</news:publication_date>
+      <news:title>石川昂弥の自主トレ写真に写り込んだ男が話題「タティスJr.に見える？」　サノーとドミニカで汗</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-hayakawa-takahisa-ota-hikaru-tateyomi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:00:00+09:00</news:publication_date>
+      <news:title>早川隆久、太田光へ縦読みの惜別メッセージ　6年バッテリーの別れにファン感動</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-04-kozono-kaito-lotte-keii-setsumei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・松本球団本部長が小園海斗獲得の経緯説明「彼の言葉を信じて決断」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-04-ohtani-lockout-fatigue-warning.html</loc>
     <news:news>
       <news:publication>
