@@ -154,7 +154,7 @@ var FRONT_DATA = {"ロッテ": {"ch": "ロ", "bg": "#333333", "fg": "#ffffff", "
   <!-- 広告枠（上部）：AdSense は pug-o.jp 本体の審査通過後に有効化する。それまでは空枠 -->
   <div class="ad-slot" data-ad-position="top" aria-hidden="true"></div>
   <nav aria-label="ページ内メニュー" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px;">
-    <a href="#top-board" style="padding:6px 12px;border:1px solid #ccc;border-radius:999px;text-decoration:none;">💬 掲示板</a>
+    <a href="board.html" style="padding:6px 12px;border:1px solid #ccc;border-radius:999px;text-decoration:none;">💬 掲示板</a>
     <a href="#top-vote" style="padding:6px 12px;border:1px solid #ccc;border-radius:999px;text-decoration:none;">🗳️ 投票</a>
     <a href="#top-news" style="padding:6px 12px;border:1px solid #ccc;border-radius:999px;text-decoration:none;">📰 ニュース</a>
     <a href="#top-scores" style="padding:6px 12px;border:1px solid #ccc;border-radius:999px;text-decoration:none;">🏟️ 試合結果</a>
@@ -162,41 +162,11 @@ var FRONT_DATA = {"ロッテ": {"ch": "ロ", "bg": "#333333", "fg": "#ffffff", "
     <a href="#top-features" style="padding:6px 12px;border:1px solid #ccc;border-radius:999px;text-decoration:none;">📚 特集・まとめ</a>
   </nav>
 
-  <section class="tiles6" aria-label="コーナー入口">
-    <h2 class="tiles6-title">野球を知る。語る。遊ぶ。もっと好きになる。</h2>
-    <div class="tiles6-grid">
-      <a class="tile6" href="news/"><span class="tile6-verb">知る</span><span class="tile6-sub">ニュース・速報</span></a>
-      <a class="tile6" href="players/"><span class="tile6-verb">調べる</span><span class="tile6-sub">選手・成績・記録</span></a>
-      <a class="tile6" href="board.html"><span class="tile6-verb">語る</span><span class="tile6-sub">掲示板・実況</span></a>
-      <a class="tile6" href="quiz/"><span class="tile6-verb">遊ぶ</span><span class="tile6-sub">ゲーム・クイズ</span></a>
-      <a class="tile6" href="cards/"><span class="tile6-verb">集める</span><span class="tile6-sub">カード・グッズ</span></a>
-      <a class="tile6" href="vote.html"><span class="tile6-verb">応援する</span><span class="tile6-sub">推し球団・選手</span></a>
-    </div>
-  </section>
-  <style>
-.tiles6{margin:14px 0 6px}
-.tiles6-title{font-size:19px;font-weight:800;text-align:center;color:#20303f;margin:0 0 12px}
-.tiles6-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.tile6{display:flex;flex-direction:column;align-items:center;gap:3px;background:#16283f;border-radius:14px;padding:18px 8px 15px;text-decoration:none}
-.tile6-verb{font-size:19px;font-weight:800;color:#ffffff}
-.tile6-sub{font-size:12px;color:#e8d48a}
-.tile6:active{opacity:.85}
-@media (max-width:560px){.tiles6-grid{grid-template-columns:repeat(2,1fr)}.tiles6-title{font-size:16.5px}}
-  </style>
-  <section class="card game-banner" style="background:#16283f;border-radius:14px;padding:20px 18px;margin:12px 0;text-align:center">
-    <p style="margin:0 0 6px"><span style="display:inline-block;background:#c9a227;color:#16283f;font-size:12px;font-weight:800;border-radius:999px;padding:2px 12px">試作版</span></p>
-    <h2 style="color:#ffffff;font-size:20px;margin:0 0 8px">球団運営ゲーム</h2>
-    <p style="color:#dbe6f2;font-size:14px;margin:0 0 14px">架空球団のオーナーになって143試合のシーズンを戦う経営シミュレーション。自分のチームの成績を、現実のプロ野球の順位と比べられます。</p>
-    <a href="game/" style="display:inline-block;background:#c9a227;color:#16283f;font-weight:800;border-radius:999px;padding:10px 28px;text-decoration:none">試作版で遊ぶ</a>
-  </section>
-  <section id="top-board" class="card" style="border:3px solid #c9a227; background:#fff8d6; text-align:center; padding:28px 18px;">
-    <h2 style="font-size:1.5rem; margin:0 0 10px;">💬 みんなの野球掲示板、オープン！</h2>
-    <p style="margin:0 0 16px; line-height:1.8;">球団不問・入力不要、そのまま書き込めます。<br />応援も感想もオフの雑談も、野球の話ならなんでも歓迎です。</p>
-    <a href="board.html" style="display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; font-size:1.1rem; padding:14px 42px; border-radius:999px; text-decoration:none;">掲示板に行く →</a>
-  </section>
+
+
 
   <!--VOTE_BANNER_START-->
-  <section class="card" style="border:3px solid #b03a2e; background:#fdeceb; text-align:center; padding:28px 18px;">
+  <section id="top-vote" class="card" style="border:3px solid #b03a2e; background:#fdeceb; text-align:center; padding:28px 18px;">
     <h2 style="font-size:1.5rem; margin:0 0 10px;">🗳️ 投票コーナー開催中！</h2>
     <p style="margin:0 0 6px; line-height:1.8; font-weight:bold;">来季、ホークスに加入する森下暢仁は何勝すると思う？</p>
     <p style="margin:0 0 6px; line-height:1.8; font-weight:bold;">織田翔希、来季はどこに所属すると思う？</p>
