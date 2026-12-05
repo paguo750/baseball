@@ -124,6 +124,9 @@ footer.site a{color:#dbe5ef}
 .tag-intro-table{border-collapse:collapse;margin:10px 0 14px;font-size:14px;line-height:1.6}
 .tag-intro-table th,.tag-intro-table td{border:1px solid #d8cfc0;padding:6px 10px;text-align:left}
 .tag-intro-table th{background:#12283f;color:#f5eeda}
+.col-table{border-collapse:collapse;margin:10px 0 14px;font-size:14px;line-height:1.6;width:100%}
+.col-table th,.col-table td{border:1px solid #d8cfc0;padding:6px 10px;text-align:left}
+.col-table th{background:#12283f;color:#f5eeda}
 .sub-head{font-size:17px;margin:22px 0 8px}
 
 /* 次に読む（記事本文直下の軽い導線） */
