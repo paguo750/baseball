@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-manami-tatsu-talkshow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T19:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・万波中正と達孝太がトークショー　来季開幕は達が先発・万波が4番、「完封」と「満塁弾」を約束</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-the-last-game-2026-result.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T19:00:00+09:00</news:publication_date>
+      <news:title>「THE LAST GAME 2026」はHOPESが7-4で勝利　3回の一挙6点で逆転、達川監督も代打で右前打</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-korea-japan-dream-players-game-2026-draw.html</loc>
     <news:news>
       <news:publication>
