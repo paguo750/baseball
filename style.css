@@ -308,3 +308,4 @@ footer.site nav a, footer.site .inner a { line-height: 2; }
 .fr-chip { display: inline-block; font-size: .72rem; background: #12283f; color: #e8d48a; border-radius: 999px; padding: 2px 9px; margin: 0 4px 4px 0; font-weight: 700; }
 .fr-latest-lab { font-size: .74rem; color: #5a6a78; margin: 0 0 2px; }
 .fr-latest { font-weight: 700; line-height: 1.6; }
+.today-strip .ts-title { font-weight: 800; letter-spacing: .06em; color: #ffd968; margin-right: .4rem; }
