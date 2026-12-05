@@ -1,6 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-ohtani-lockout-shortened-season-benefit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T12:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、ロックアウトで思わぬ「恩恵」も？　短縮ならベテラン勢の負担軽減と米メディア</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-ohtake-kotaro-sewayaku-koshin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T12:00:00+09:00</news:publication_date>
+      <news:title>阪神・大竹耕太郎が1億4500万円で更改　球団からの要望はFA加入の小島と上林の「お世話役」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-last-game-2026-kansai-debut.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T12:00:00+09:00</news:publication_date>
+      <news:title>引退選手の特別試合「THE LAST GAME 2026」が関西初上陸　豪華29人が尼崎に集結</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-tokoda-hiroki-fa-zanryu-12oku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T12:00:00+09:00</news:publication_date>
+      <news:title>広島・床田寛樹がFA残留、4年総額12億円　球団初の宣言残留に「仲間がすごい好きなので」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-kozono-kaito-lotte-dilemma-uzr.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T11:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、小園海斗獲得も「-8.9」の守備がジレンマ　昨季2冠の打撃と二遊間の守備力、どう両立</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-ohtani-deferred-deal-lockout-trigger.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T11:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の7億ドル契約がロックアウトの火種に　後払いスキームにオーナー側が反発と指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-mlb-lockout-big-leaguers-japan-1995.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T11:00:00+09:00</news:publication_date>
+      <news:title>ロックアウト長期化なら大物来日も？　95年は巨人に3割打者、ダイエーに元MVP…労使紛争が生んだ移籍</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-sasaki-chihaya-nicaragua.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T11:00:00+09:00</news:publication_date>
+      <news:title>戦力外の佐々木千隼、ニカラグアで再出発　ウインターリーグ初戦の先発に抜擢</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-chris-paddack-lotte-signing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T11:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、メジャー通算32勝パダック獲得　巨人最有力報道から一転、小園に続く連日の大物補強</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-maeda-yugo-tomishino-praise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T11:00:00+09:00</news:publication_date>
+      <news:title>鷹・前田悠伍、12勝1敗の新人王に笘篠氏も「文句なし」　クレバーな投球術を絶賛</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-morishita-shota-ohtani-wbc-talkshow.html</loc>
     <news:news>
       <news:publication>
