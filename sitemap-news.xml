@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-korea-japan-dream-players-game-2026-draw.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00+09:00</news:publication_date>
+      <news:title>日韓ドリームプレーヤーズゲームは6-6の引き分け　韓国6点リードも日本が追いつく、MVPは金泰均</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-senga-kodai-mets-rotation-fifth-spot.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:00:00+09:00</news:publication_date>
+      <news:title>千賀滉大、メッツのローテ5番手争いに名乗り　グリーン監督「活躍はまだ終わっていない」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-hiroike-kosei-yankees-x-uninstall-focus.html</loc>
     <news:news>
       <news:publication>
