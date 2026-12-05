@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-kudo-kimiyasu-dragons-rookies-presser.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T08:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督、新入団8人と初顔合わせ　「僕も1年目」最下位からの再建へ決意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-ozaki-kanta-yakult-ikusei-special.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T08:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト育成3位・尾崎完太、廃部乗り越え掴んだ特例指名　25歳の覚悟「猶予が違う」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-oyama-yusuke-did-award-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T08:00:00+09:00</news:publication_date>
+      <news:title>大山悠輔、DIDアワード年間大賞を受賞　9月21日の劇的サヨナラ弾、掛布氏も「今年一番の印象」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-hiroike-kosei-tampa-january-daily-news.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T08:00:00+09:00</news:publication_date>
+      <news:title>広池浩成、来年1月にタンパ始動へ　地元紙がヤンキースの日本市場戦略で「先駆者」と特集</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-yoshida-masataka-trade-rumor-redsox.html</loc>
     <news:news>
       <news:publication>
