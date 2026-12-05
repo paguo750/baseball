@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-dena-kimura-reinforcement-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:00:00+09:00</news:publication_date>
+      <news:title>DeNA・木村球団社長「補強はまだ終わっていない」　外国人補強はDHと投手が焦点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-mlb-lockout-worst-case-two-years.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト、最悪なら「2年間休止」の見方も　フルシーズンの再開は2029年か</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-oh-sadaharu-matsui-giants-obkai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:00:00+09:00</news:publication_date>
+      <news:title>王貞治氏が巨人OB会で松井新体制にエール　「大物だからこそ黙っちゃ困る」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-sato-teruaki-morishita-shota-talkshow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:00:00+09:00</news:publication_date>
+      <news:title>カブス佐藤輝明と阪神・森下翔太が大阪でトークショー　「2億ちょうだい！」に沸いた“アイブラック兄弟”</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-manami-tatsu-talkshow.html</loc>
     <news:news>
       <news:publication>
