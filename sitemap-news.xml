@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-chunichi-slogan-henkaku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:00:00+09:00</news:publication_date>
+      <news:title>中日、来季スローガンは「変革」に決定　工藤監督「全てにおいて今までとは違うドラゴンズを」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-ito-hiromi-michigan-fishing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:00:00+09:00</news:publication_date>
+      <news:title>カブス・伊藤大海、ミシガン湖の釣りに興味津々　「鹿部からシカゴ」で故郷と新天地つなぐ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-moritomo-fujinami-number-4.html</loc>
     <news:news>
       <news:publication>
