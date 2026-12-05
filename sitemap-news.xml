@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-morishita-shota-ohtani-wbc-talkshow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T10:00:00+09:00</news:publication_date>
+      <news:title>森下翔太、大谷翔平の「お前、まだまだやな」が飛躍のきっかけ　WBCのライブBPで完敗も闘志に火</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-trump-mlb-lockout-intervention.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T10:00:00+09:00</news:publication_date>
+      <news:title>トランプ大統領、MLBロックアウト介入を示唆　「しばらくは戦わせる」も適切な時期に協力へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-nash-walters-redsox-minor-deal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T10:00:00+09:00</news:publication_date>
+      <news:title>元ヤクルト守護神ウォルターズ、レッドソックスとマイナー契約　背番号「剥奪」から3週間で新天地</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-watanabe-kento-retirement-27.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T10:00:00+09:00</news:publication_date>
+      <news:title>元西武ドラ1「おかわり2世」渡部健人が27歳で引退　社会人野球でNPB復帰目指すも決断</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-taira-kaima-fangraphs-2027-projection.html</loc>
     <news:news>
       <news:publication>
