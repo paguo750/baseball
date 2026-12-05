@@ -267,3 +267,22 @@ details.score-more .card{margin-top:10px}
 .fav-chips { display:flex; flex-wrap:wrap; gap:8px; }
 .fav-chip { padding:6px 14px; border:1px solid #bbb; border-radius:999px; background:#fff; cursor:pointer; font-size:.95rem; }
 .fav-chip.active { background:#b03a2e; border-color:#b03a2e; color:#fff; font-weight:bold; }
+
+/* ===== polish layer 2026-12-05: UI質感の底上げ（共通デザイン底上げ） ===== */
+section.card, .card {
+  box-shadow: 0 1px 3px rgba(18, 40, 63, .08), 0 12px 30px rgba(18, 40, 63, .07);
+}
+.news-item { padding: 20px 6px 12px; }
+.news-item h3 { font-size: 17.5px; }
+.rank-tab {
+  padding: 12px 0; font-size: 14.5px; border: 1.5px solid #aebfd0;
+  box-shadow: 0 1px 3px rgba(18, 40, 63, .08);
+}
+.rank-tab.active { box-shadow: 0 4px 12px rgba(18, 40, 63, .25); }
+.rank-league-row .rank-tab { padding: 11px 0; font-size: 14px; }
+.rank-label { font-size: 12px; margin-bottom: 8px; }
+.rank-panel { padding: 6px 2px 2px; }
+footer.site .inner { padding-top: 36px; padding-bottom: 40px; }
+footer.site nav a, footer.site .inner a { line-height: 2; }
+.tile6 { box-shadow: 0 2px 6px rgba(10, 24, 40, .25), 0 14px 30px rgba(10, 24, 40, .18); }
+.corner-btn { box-shadow: 0 1px 3px rgba(18, 40, 63, .10); }

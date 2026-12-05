@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-taira-kaima-fangraphs-2027-projection.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:00:00+09:00</news:publication_date>
+      <news:title>平良海馬のメジャー1年目は防御率4.37と予測　ファングラフスが示す「3点悪化」の数字と2つのカギ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-yamazaki-soichiro-50games-100holds.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:00:00+09:00</news:publication_date>
+      <news:title>オリックス・山崎颯一郎、来季は2年連続50登板へ　通算100ホールドまで残り38、フル完走を誓う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-yakult-acton-garcia-new-foreign-pitchers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、守護神候補に新外国人2投手獲得へ　最速156キロのアクトンと3Aで66奪三振のガルシア</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-kudo-kimiyasu-dragons-rookies-presser.html</loc>
     <news:news>
       <news:publication>
