@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-dena-hoshino-sena-27-shinnyudan-kaiken.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:00:00+09:00</news:publication_date>
+      <news:title>DeNAドラ1・星野世那の背番号は「27」に決定　新入団会見で新人6人がユニホーム姿を披露</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-fighters-spring-camp-2027-nago-kunigami.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、2027年春季キャンプは2月1日から　1軍は名護、2軍は国頭で24日まで</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-okada-akinobu-morishita-yonban-dajun.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・岡田顧問が来季打順予想「森下に4番を」　3番は近本、1番にドラ1立石を指名</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-ohtani-lockout-shortened-season-benefit.html</loc>
     <news:news>
       <news:publication>
