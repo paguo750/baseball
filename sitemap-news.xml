@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-kakigi-ren-last-game.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T22:00:00+09:00</news:publication_date>
+      <news:title>元日本ハム柿木蓮、ラストゲームで1回無失点　保険の営業マンに転身、家族の前で最後の勇姿</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-fujinami-moritomo-battery-reunion.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T22:00:00+09:00</news:publication_date>
+      <news:title>オリックス藤浪晋太郎、森友哉と大阪桐蔭バッテリー再結成へ　「1度でも組めれば」14年ぶりの黄金コンビ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-nemoto-goki-rakuten-ikusei.html</loc>
     <news:news>
       <news:publication>
