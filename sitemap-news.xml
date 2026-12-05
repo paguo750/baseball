@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-moritomo-fujinami-number-4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T05:00:00+09:00</news:publication_date>
+      <news:title>オリックス・森友哉、藤浪晋太郎の背番号「4」希望に「どついたろうかな」　イベントで移籍後初共演</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-taira-kaima-number-interview.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T05:00:00+09:00</news:publication_date>
+      <news:title>平良海馬、メジャーで平均160キロ超えを目指す　Numberインタビューで明かす“思考法”とサイ・ヤング賞への目標</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-morel-hanshin-give-up.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T05:00:00+09:00</news:publication_date>
+      <news:title>阪神、モレル獲得を断念　条件面で折り合わず、オリックスらとの争奪戦で逃す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nakagawa-keita-number-8.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・中川圭太、佐藤輝明の背番号「8」を継承　片岡・福留ら強打者の系譜に名を連ねる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-yoshikawa-naoki-okamoto-defense.html</loc>
     <news:news>
       <news:publication>
