@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-ito-hiromi-return-first-comments.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:00:00+09:00</news:publication_date>
+      <news:title>カブス・伊藤大海、帰国後初の心境「かなりストレスがかかる時間だった」　移籍決定までの1カ月を振り返る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-suzuki-seiya-deferred-2050.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也の後払い金は2050年まで　パドレス契約の総額33.6億円、56歳で受け取り完了</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-navarro-116m-homer-winter-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:00:00+09:00</news:publication_date>
+      <news:title>元ロッテ・ナバーロ、39歳で116m弾　ドミニカのウインターリーグで快音、韓国メディアも仰天</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-honda-yuichi-dream-players-game-steal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:00:00+09:00</news:publication_date>
+      <news:title>42歳・本多雄一、日韓OB戦で今も盗塁成功　元同僚・川崎宗則も驚き「体型変わってないですねぇ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-05-dena-shinjin-hama-no-kyojin-kaburi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T14:00:00+09:00</news:publication_date>
+      <news:title>DeNA新人2人が「ハマの巨人」かぶり　新入団会見の自己紹介にファン爆笑「巨人だらけで草」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-05-dena-hoshino-sena-27-shinnyudan-kaiken.html</loc>
     <news:news>
       <news:publication>
