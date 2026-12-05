@@ -68,12 +68,59 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
 </script>
 </header>
 <main>
-  <div class="hero">
-    <span class="badge">ニュース更新中</span>
-    <h1>野球好きの、もうひとつの球場。</h1>
-    <p>ニュースも、データも、ゲームも、仲間も。野球の楽しさが、ここに集まる。プロ野球ニュースは毎時更新、気になるニュースにはコメントで感想をどうぞ。</p>
-    <img class="hero-paguo" src="images/paguo-ball-s.webp" alt="">
-  </div>
+  <!--FRONT_START-->
+  <section class="front" id="front">
+    <div class="front-band">今日の1面</div>
+    <div class="front-grid">
+      <div class="front-main">
+        <a class="front-feature" id="front-feature" href="news/2026-12-05-kozono-kaito-lotte-dilemma-uzr.html">
+          <span class="ff-visual" id="ff-visual" style="background:#333333;color:#ffffff">ロ</span>
+          <span class="ff-body">
+            <span class="ff-kicker">今日の最大の話題</span>
+            <span class="ff-head" id="ff-head">ロッテ、小園海斗獲得も「-8.9」の守備がジレンマ　昨季2冠の打撃と二遊間の守備力、どう両立</span>
+            <span class="ff-sum">ロッテが4日に獲得を発表した小園海斗内野手について、Full-Countが打撃と守備の両面から「ジレンマ」を指摘した。昨季セ・リーグ首位打者と最高出塁率の2冠に輝いた小園は、今季101試合で打率.257、出塁率.311と</span>
+            <span class="ff-meta">2026年12月5日（土） 11時</span>
+          </span>
+        </a>
+      <a class="front-sub" href="news/2026-12-05-ohtani-deferred-deal-lockout-trigger.html"><span class="fs-chip" style="background:#12283f;color:#ffffff">大</span><span class="fs-head">大谷翔平の7億ドル契約がロックアウトの火種に　後払いスキームにオーナー側が反発と指摘</span><span class="fs-meta">2026年12月5日（土） 11時</span></a>
+      <a class="front-sub" href="news/2026-12-05-mlb-lockout-big-leaguers-japan-1995.html"><span class="fs-chip" style="background:#ed6c00;color:#ffffff">巨</span><span class="fs-head">ロックアウト長期化なら大物来日も？　95年は巨人に3割打者、ダイエーに元MVP…労使紛争が生んだ移籍</span><span class="fs-meta">2026年12月5日（土） 11時</span></a>
+      </div>
+      <aside class="front-panel">
+        <h3>データパネル</h3>
+    <h4>セ・リーグ（2026最終順位）</h4>
+    <table class="stand-table"><tr><td>1</td><td>阪神</td><td>79-62</td></tr><tr><td>2</td><td>巨人</td><td>76-64</td></tr><tr><td>3</td><td>DeNA</td><td>71-69</td></tr><tr><td>4</td><td>広島</td><td>61-78</td></tr><tr><td>5</td><td>ヤクルト</td><td>61-80</td></tr><tr><td>6</td><td>中日</td><td>60-81</td></tr></table>
+    <h4>パ・リーグ（2026最終順位）</h4>
+    <table class="stand-table"><tr><td>1</td><td>ソフトバンク</td><td>91-49</td></tr><tr><td>2</td><td>西武</td><td>79-60</td></tr><tr><td>3</td><td>日本ハム</td><td>78-62</td></tr><tr><td>4</td><td>オリックス</td><td>65-76</td></tr><tr><td>5</td><td>ロッテ</td><td>63-77</td></tr><tr><td>6</td><td>楽天</td><td>58-84</td></tr></table>
+    <h4>首位打者（2026）</h4>
+        <p class="panel-line">セ：佐藤輝明（阪神）.306<br>パ：レイエス（日本ハム）.313</p>
+        <p class="panel-note">出典：スポーツナビ（2026年シーズン最終成績）。開幕後は最新の順位・成績に切り替わります。</p>
+        <a class="panel-cta" href="/yosou/">2027順位予想に参加する →</a>
+      </aside>
+    </div>
+  </section>
+  <script>
+  var FRONT_DATA = {"阪神": {"headline": "阪神の育成選手が20人超に急増へ　糸川亮太・福田俊の獲得発表、2軍運営の幅広げる狙い", "url": "news/2026-12-04-hanshin-ikusei-20-plus.html", "color": "#f5c400"}, "巨人": {"headline": "ロックアウト長期化なら大物来日も？　95年は巨人に3割打者、ダイエーに元MVP…労使紛争が生んだ移籍", "url": "news/2026-12-05-mlb-lockout-big-leaguers-japan-1995.html", "color": "#ed6c00"}, "DeNA": {"headline": "戦力外の佐々木千隼、ニカラグアで再出発　ウインターリーグ初戦の先発に抜擢", "url": "news/2026-12-05-sasaki-chihaya-nicaragua.html", "color": "#005baa"}, "広島": {"headline": "広島・床田寛樹が4年総額12億円で契約更改　球団史上初のFA宣言残留、新井監督への報告はドッキリで", "url": "news/2026-12-04-tokoda-hiroki-4nen-12oku-zanryu.html", "color": "#e60012"}, "ヤクルト": {"headline": "元ヤクルト守護神ウォルターズ、レッドソックスとマイナー契約　背番号「剥奪」から3週間で新天地", "url": "news/2026-12-05-nash-walters-redsox-minor-deal.html", "color": "#14295c"}, "中日": {"headline": "中日が新人8選手の入団発表　ドラ1宮原廉は背番号12「開幕ローテーションに入るのが目標」", "url": "news/2026-12-04-chunichi-rookies-miyahara.html", "color": "#005ca8"}, "ソフトバンク": {"headline": "ロックアウト長期化なら大物来日も？　95年は巨人に3割打者、ダイエーに元MVP…労使紛争が生んだ移籍", "url": "news/2026-12-05-mlb-lockout-big-leaguers-japan-1995.html", "color": "#f9d616"}, "西武": {"headline": "西武・隅田知一郎、渡米する高橋光成へ感謝の2ショット　「5年間お世話になりました」", "url": "news/2026-12-04-seibu-sumida-takahashi-2shot.html", "color": "#0b2a5b"}, "オリックス": {"headline": "“ダブル西川”がトークショーで認め合い　龍馬「将来首位打者を獲るんやろうなぁ」、史礁「天才的なバッティング」", "url": "news/2026-12-05-double-nishikawa-talkshow.html", "color": "#12284b"}, "楽天": {"headline": "楽天、新人10選手の背番号発表　ドラ1・渡部海は太田光から「2」継承、ドラ2・岡田啓吾は田中和基の「25」", "url": "news/2026-12-04-rakuten-rookies-numbers-2027.html", "color": "#990000"}, "ロッテ": {"headline": "ロッテ、小園海斗獲得も「-8.9」の守備がジレンマ　昨季2冠の打撃と二遊間の守備力、どう両立", "url": "news/2026-12-05-kozono-kaito-lotte-dilemma-uzr.html", "color": "#333333"}, "日本ハム": {"headline": "日本ハム・山崎福也、セDH導入で「バット封印」へ　得意の打撃に未練も「気持ちとしては打ちたい」", "url": "news/2026-12-04-yamazaki-saya-dh-batting.html", "color": "#0a4d8c"}};
+  (function () {
+    try {
+      var raw = localStorage.getItem('pagustan-mystadium-v1');
+      if (!raw) return;
+      var st = JSON.parse(raw);
+      var d = st && st.team && FRONT_DATA[st.team];
+      if (!d) return;
+      var f = document.getElementById('front');
+      f.classList.add('mine');
+      f.querySelector('.front-band').style.background = d.color;
+      f.querySelector('.front-band').textContent = 'あなたの推し球団の最新';
+      var a = document.getElementById('front-feature');
+      a.href = d.url;
+      document.getElementById('ff-head').textContent = d.headline;
+      var v = document.getElementById('ff-visual');
+      v.style.background = d.color;
+      v.textContent = st.team.charAt(0);
+    } catch (e) {}
+  })();
+  </script>
+<!--FRONT_END-->
 
   <!--TODAY_STRIP_START-->
   <div class="today-strip">
@@ -248,12 +295,12 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <section id="top-news" class="card">
     <h2>最新の野球ニュース</h2>
     <!--LATEST_NEWS_START-->
-    <ul class="archive-list">
-      <li><a href="news/2026-12-05-kozono-kaito-lotte-dilemma-uzr.html">ロッテ、小園海斗獲得も「-8.9」の守備がジレンマ　昨季2冠の打撃と二遊間の守備力、どう両立</a>（2026年12月5日（土） 11時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-kozono-kaito-lotte-dilemma-uzr.html">0</span>件</span>）</li>
-      <li><a href="news/2026-12-05-ohtani-deferred-deal-lockout-trigger.html">大谷翔平の7億ドル契約がロックアウトの火種に　後払いスキームにオーナー側が反発と指摘</a>（2026年12月5日（土） 11時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-ohtani-deferred-deal-lockout-trigger.html">0</span>件</span>）</li>
-      <li><a href="news/2026-12-05-mlb-lockout-big-leaguers-japan-1995.html">ロックアウト長期化なら大物来日も？　95年は巨人に3割打者、ダイエーに元MVP…労使紛争が生んだ移籍</a>（2026年12月5日（土） 11時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-mlb-lockout-big-leaguers-japan-1995.html">0</span>件</span>）</li>
-      <li><a href="news/2026-12-05-sasaki-chihaya-nicaragua.html">戦力外の佐々木千隼、ニカラグアで再出発　ウインターリーグ初戦の先発に抜擢</a>（2026年12月5日（土） 11時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-sasaki-chihaya-nicaragua.html">0</span>件</span>）</li>
-      <li><a href="news/2026-12-05-chris-paddack-lotte-signing.html">ロッテ、メジャー通算32勝パダック獲得　巨人最有力報道から一転、小園に続く連日の大物補強</a>（2026年12月5日（土） 11時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-chris-paddack-lotte-signing.html">0</span>件</span>）</li>
+    <ul class="tl-list">
+      <li class="tl-item"><span class="tl-time">11時</span><span class="tl-chip" style="background:#333333;color:#ffffff">ロ</span><span class="tl-body"><a href="news/2026-12-05-kozono-kaito-lotte-dilemma-uzr.html">ロッテ、小園海斗獲得も「-8.9」の守備がジレンマ　昨季2冠の打撃と二遊間の守備力、どう両立</a><span class="tl-meta">2026年12月5日（土）／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-kozono-kaito-lotte-dilemma-uzr.html">0</span>件</span></span></span></li>
+      <li class="tl-item"><span class="tl-time">11時</span><span class="tl-chip" style="background:#12283f;color:#ffffff">大</span><span class="tl-body"><a href="news/2026-12-05-ohtani-deferred-deal-lockout-trigger.html">大谷翔平の7億ドル契約がロックアウトの火種に　後払いスキームにオーナー側が反発と指摘</a><span class="tl-meta">2026年12月5日（土）／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-ohtani-deferred-deal-lockout-trigger.html">0</span>件</span></span></span></li>
+      <li class="tl-item"><span class="tl-time">11時</span><span class="tl-chip" style="background:#ed6c00;color:#ffffff">巨</span><span class="tl-body"><a href="news/2026-12-05-mlb-lockout-big-leaguers-japan-1995.html">ロックアウト長期化なら大物来日も？　95年は巨人に3割打者、ダイエーに元MVP…労使紛争が生んだ移籍</a><span class="tl-meta">2026年12月5日（土）／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-mlb-lockout-big-leaguers-japan-1995.html">0</span>件</span></span></span></li>
+      <li class="tl-item"><span class="tl-time">11時</span><span class="tl-chip" style="background:#005baa;color:#ffffff">De</span><span class="tl-body"><a href="news/2026-12-05-sasaki-chihaya-nicaragua.html">戦力外の佐々木千隼、ニカラグアで再出発　ウインターリーグ初戦の先発に抜擢</a><span class="tl-meta">2026年12月5日（土）／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-sasaki-chihaya-nicaragua.html">0</span>件</span></span></span></li>
+      <li class="tl-item"><span class="tl-time">11時</span><span class="tl-chip" style="background:#333333;color:#ffffff">ロ</span><span class="tl-body"><a href="news/2026-12-05-chris-paddack-lotte-signing.html">ロッテ、メジャー通算32勝パダック獲得　巨人最有力報道から一転、小園に続く連日の大物補強</a><span class="tl-meta">2026年12月5日（土）／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-05-chris-paddack-lotte-signing.html">0</span>件</span></span></span></li>
     </ul>
     <script type="module">
       import { commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
@@ -333,8 +380,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     </div>
     <div class="rank-panel" data-period="h24" data-team="巨人" hidden>
       <ol class="rank-list">
-      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-05-ishizuka-yusei-elementary-visit.html">巨人・石塚裕惺、小学生にレギュラー奪取を誓う　「ベンチにいるだけじゃテレビに映らない」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-05-oda-shoki-yankees-no-offer.html">織田翔希、ヤンキース面談でオファー出ず　NY紙が舞台裏報道「獲得熱望も実現は低い」</a></li>
+      <li><span class="rank-num rank-1">1</span><a href="news/2026-12-05-oda-shoki-yankees-no-offer.html">織田翔希、ヤンキース面談でオファー出ず　NY紙が舞台裏報道「獲得熱望も実現は低い」</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-05-ishizuka-yusei-elementary-visit.html">巨人・石塚裕惺、小学生にレギュラー奪取を誓う　「ベンチにいるだけじゃテレビに映らない」</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-12-04-tanaka-shunta-oishix-player-coach.html">元巨人・田中俊太、オイシックスで選手兼任コーチに　2027年から野手指導も担う</a></li>
       <li><span class="rank-num rank-4">4</span><a href="news/2026-12-04-takemaru-photo-exhibition.html">巨人・竹丸和幸が野球報道写真展に登場　新人開幕戦勝利の1枚にサイン、5日から開催</a></li>
       <li><span class="rank-num rank-5">5</span><a href="news/2026-12-04-kawaai-hall-of-fame-out.html">川相昌弘氏、野球殿堂「プレーヤー表彰」のリスト外れ　533犠打の世界記録保持者、2票届かず資格満了</a></li>
@@ -359,8 +406,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <div class="rank-panel" data-period="h24" data-team="広島" hidden>
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-12-04-kozono-kaito-lotte-keii-setsumei.html">ロッテ・松本球団本部長が小園海斗獲得の経緯説明「彼の言葉を信じて決断」</a></li>
-      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-04-tokoda-hiroki-4nen-12oku-zanryu.html">広島・床田寛樹が4年総額12億円で契約更改　球団史上初のFA宣言残留、新井監督への報告はドッキリで</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-04-hayakawa-takahisa-ota-hikaru-tateyomi.html">早川隆久、太田光へ縦読みの惜別メッセージ　6年バッテリーの別れにファン感動</a></li>
+      <li><span class="rank-num rank-2">2</span><a href="news/2026-12-04-hayakawa-takahisa-ota-hikaru-tateyomi.html">早川隆久、太田光へ縦読みの惜別メッセージ　6年バッテリーの別れにファン感動</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-04-tokoda-hiroki-4nen-12oku-zanryu.html">広島・床田寛樹が4年総額12億円で契約更改　球団史上初のFA宣言残留、新井監督への報告はドッキリで</a></li>
       <li><span class="rank-num rank-4">4</span><a href="news/2026-12-04-hiroshima-senryokugai-tamura-yano-maekawa.html">広島戦力外の田村俊介はオイシックスと合意　矢野雅哉は韓国・台湾からもオファー、前川誠太は来週中に決断へ</a></li>
       <li><span class="rank-num rank-5">5</span><a href="news/2026-12-04-endo-atsushi-carp-5300man.html">広島・遠藤淳志が約3倍の5300万円で更改　自己最多60登板の苦労人が来季は30ホールドへ</a></li>
       </ol>
@@ -432,9 +479,9 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       <ol class="rank-list">
       <li><span class="rank-num rank-1">1</span><a href="news/2026-12-04-ohtani-10-year-deal-may-disappear.html">大谷翔平のような「10年契約」は消える？　MLB新協定案でFA契約は原則5年まで、山本由伸の12年契約も対象に</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-12-04-ohtani-lockout-biggest-beneficiary.html">大谷翔平、ロックアウトで最も恩恵を受ける選手に　米メディア「短縮シーズンなら世界最高の地位を再確立」</a></li>
-      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-05-ohtani-prime-manfred-column.html">大谷翔平の全盛期を食いつぶせば「末代までの恥」　米敏腕記者がロックアウトの経営陣を痛烈批判</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-04-ohtani-japanese-joint-camp.html">大谷翔平ら日本人メジャーリーガーの「豪華合同キャンプ」実現か　ロックアウト長期化で番組が展望</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-04-ohtani-lockout-fatigue-warning.html">大谷翔平、ロックアウトで「無駄な疲労」を警戒　投手調整の難しさ語る、開幕時期不透明が吉か凶か</a></li>
+      <li><span class="rank-num rank-3">3</span><a href="news/2026-12-05-oda-shoki-yankees-no-offer.html">織田翔希、ヤンキース面談でオファー出ず　NY紙が舞台裏報道「獲得熱望も実現は低い」</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-12-05-ohtani-prime-manfred-column.html">大谷翔平の全盛期を食いつぶせば「末代までの恥」　米敏腕記者がロックアウトの経営陣を痛烈批判</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-12-04-ohtani-japanese-joint-camp.html">大谷翔平ら日本人メジャーリーガーの「豪華合同キャンプ」実現か　ロックアウト長期化で番組が展望</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d7" data-team="all" hidden>
@@ -640,8 +687,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-imagawa-yuma-hold-explanation.html">日本ハム・今川優馬、保留の理由を自ら説明　「出場機会をくれとは言ってない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-fighters-hasegawa-takehiro-return.html">日本ハム、長谷川威展を育成で再獲得　ソフトバンク戦力外の左腕が4年ぶり古巣復帰</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-11-24-nipponham-shibata-contract-2027.html">日本ハム・柴田獅子が増額更改　来季の目標は「先発で1勝」と「2桁本塁打」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d30" data-team="楽天" hidden>
@@ -766,8 +813,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-imagawa-yuma-hold-explanation.html">日本ハム・今川優馬、保留の理由を自ら説明　「出場機会をくれとは言ってない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-fighters-hasegawa-takehiro-return.html">日本ハム、長谷川威展を育成で再獲得　ソフトバンク戦力外の左腕が4年ぶり古巣復帰</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-11-24-nipponham-shibata-contract-2027.html">日本ハム・柴田獅子が増額更改　来季の目標は「先発で1勝」と「2桁本塁打」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="d365" data-team="楽天" hidden>
@@ -892,8 +939,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       <li><span class="rank-num rank-1">1</span><a href="news/2026-11-28-imagawa-yuma-hold-explanation.html">日本ハム・今川優馬、保留の理由を自ら説明　「出場機会をくれとは言ってない」</a></li>
       <li><span class="rank-num rank-2">2</span><a href="news/2026-11-25-fighters-hasegawa-takehiro-return.html">日本ハム、長谷川威展を育成で再獲得　ソフトバンク戦力外の左腕が4年ぶり古巣復帰</a></li>
       <li><span class="rank-num rank-3">3</span><a href="news/2026-11-24-nipponham-shibata-contract-2027.html">日本ハム・柴田獅子が増額更改　来季の目標は「先発で1勝」と「2桁本塁打」</a></li>
-      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
-      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
+      <li><span class="rank-num rank-4">4</span><a href="news/2026-11-27-nippon-ham-komoda-haruaki-escon-visit.html">日本ハム・ドラ1菰田陽生がエスコン初訪問　「オーラを感じた」二刀流の大器、29日に新入団会見へ</a></li>
+      <li><span class="rank-num rank-5">5</span><a href="news/2026-11-26-isobata-down-koushin-moyamoya.html">日本ハム・五十幡亮汰、ダウン提示で更改も「少し納得いかない」　俊足生かす出番増へ</a></li>
       </ol>
     </div>
     <div class="rank-panel" data-period="all" data-team="楽天" hidden>
