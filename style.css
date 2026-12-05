@@ -400,3 +400,4 @@ footer.site nav a, footer.site .inner a { line-height: 2; }
 .fv4-gb-name { display: block; font-size: 22px; font-weight: 900; color: #14232f; }
 .fv4-gb-desc { display: block; font-size: 14px; color: #5a6b7a; margin-top: 8px; line-height: 1.8; max-width: 640px; }
 .fv4-topstory { padding-top: 0; }
+.fv4-table td.fv4-r { color: #c9a227; }
