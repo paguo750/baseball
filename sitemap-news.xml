@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-oh-sadaharu-welcome-party-rookies-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク王貞治会長、新入団22選手に「プロ野球選手としての人生は決して長くありません」　ウェルカムパーティー中締めの言葉</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-kamichatani-taiga-opening-rotation-velocity.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T03:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク上茶谷大河、来季は開幕ローテ入りが「マスト」　平均球速150キロ突破へ自己最速155キロを目標に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-2011-draft-dokikai-kondo-uwasawa-matsumoto-ishikawa.html</loc>
     <news:news>
       <news:publication>
