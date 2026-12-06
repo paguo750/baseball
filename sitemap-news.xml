@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-sakakibara-nanato-betsu-menu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ1榊原七斗、施設見学のトレーニング指導で別メニュー調整　神宮大会で痛めた右足首を大事に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nakahata-imanaga-cowboy-kaiken.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:00:00+09:00</news:publication_date>
+      <news:title>中畑清氏、レンジャーズ移籍の今永昇太の会見絶賛「頭のいい子」　カウボーイハット姿に「やってやりましたね」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nakahata-sato-teruaki-norisugi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:00:00+09:00</news:publication_date>
+      <news:title>中畑清氏、カブス移籍の佐藤輝明に指摘「ちょっと乗りすぎているかな」　好スタートへの助言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-ochiai-hanshin-hokyo-sanrui.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:00:00+09:00</news:publication_date>
+      <news:title>落合博満氏、FA3人獲得の阪神に言及「三塁に誰を置くか」　投手は「何人いてもいい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-yoshida-fukui-hokoku.html</loc>
     <news:news>
       <news:publication>
