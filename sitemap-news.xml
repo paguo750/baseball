@@ -1,6 +1,171 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-geneki-draft-tatsumi-review.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフト前年度組の明暗　広島・辰見鴻之介は代走26盗塁の新記録、5人は自由契約に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nishida-riku-oda-shoki-advice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00+09:00</news:publication_date>
+      <news:title>ロッキーズ西田陸浮、織田翔希の進路に「好きな方に行ったらいい」　成功者と話せる場づくりを提言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-gunji-masaki-sasayaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00+09:00</news:publication_date>
+      <news:title>日本ハム郡司裕也、ソフトバンク正木智也攻略に「ささやき戦法」　慶大の後輩を精神面から崩す秘策</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-oh-kurihara-masaki-expectation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク栗原陵矢40本・正木智也28本に王会長エール　「自分でまいた種」来季の期待はさらに大きく</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-jojima-yamamoto-yudai-number2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク山本祐大に城島CBOが注文　背番号2継承へ「満足していない、3割打てる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-iijima-commissioner-dec7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00+09:00</news:publication_date>
+      <news:title>プロ野球新コミッショナー飯島彰己氏、7日に正式就任　第16代、経済界出身3代連続</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-iguchi-kozono-samurai-mikiwame.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00+09:00</news:publication_date>
+      <news:title>ロッテ小園海斗の侍ジャパン復帰は？　井口監督「しっかり見極めたい」来季成績で判断へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-iguchi-taiwan-full-member-30.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン井口監督、来年3月台湾戦は「フルメンバー」　プレミア12へ30人超招集、近藤・森下・牧ら候補</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nakata-sho-sugiya-bat-8man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00+09:00</news:publication_date>
+      <news:title>中田翔、杉谷拳士に現役最後のバットを贈呈も「これ8万円ね」　MLBx福岡へ向けた熱血指導の裏側</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nishida-riku-dfa-rockies.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00+09:00</news:publication_date>
+      <news:title>ロッキーズ西田陸浮、突然のDFAを回想「朝起きて携帯見たら…」　ホワイトソックスからトレード移籍</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-maeda-kenta-gahaku-meguri.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00+09:00</news:publication_date>
+      <news:title>楽天・前田健太「マエケン画伯」最新作を披露　ウェルネスブランドMEGURIとサポート契約</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-morel-hanshin-hadan-hyoban.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00+09:00</news:publication_date>
+      <news:title>モレル阪神破談の裏に「あまり良い評判を聞かない」　海外アナリストがデュプランティエの件と重ねて投稿</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-chikamoto-yashiro-trial-baseball.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司の母校・社高校で野球体験会　地元の小学生約200人が参加、秋山拓巳BAらが指導</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-yanagimachi-keio-baseball-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク柳町達、母校・慶大グラウンドで野球教室　「日吉に恩返し」小学生約50人と交流</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nomura-yuki-25-homer-iejima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・野村佑希、来季25本塁打を目標に　松本剛との自主トレ「伊江島賞」は30万円前後おねだりへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-talkshow-ryokin-urata.html</loc>
     <news:news>
       <news:publication>
