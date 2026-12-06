@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nootbaar-sato-teruaki-wrigley-advice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00+09:00</news:publication_date>
+      <news:title>ヌートバー、カブス佐藤輝明へ金言　リグレー外野守備は「とにかくボールから目を離さないこと」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-sakakibara-nanato-kanemoto-ironman.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ1榊原七斗、甲子園歴史館で金本知憲氏の展示に刺激　「息の長い選手になりたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-orix-kishida-mune-nakagawa-fa-support.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00+09:00</news:publication_date>
+      <news:title>オリックス岸田護監督、宗佑磨と中川圭太のFA移籍に「どこへ行っても応援します」　若手の台頭に期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hiroshima-ishihara-takanori-ohta-hikaru-100-games.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00+09:00</news:publication_date>
+      <news:title>広島・石原貴規、太田光のFA加入にも「やることは変わらない」　来季は先発マスク100試合を目標に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-takahashi-kona-hiragawa-kaima-first-mlb-prefecture.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T05:00:00+09:00</news:publication_date>
+      <news:title>高橋光成は群馬初、平良海馬は沖縄初のメジャーリーガー　西武から海を渡る2人の新記録</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-domestic-fa-shortening-2028.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T05:00:00+09:00</news:publication_date>
+      <news:title>国内FA権取得、1年短縮へ協議が進展　大卒6年・高卒7年案で2028年適用見込み</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-ito-hikaru-retirement-19years.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T05:00:00+09:00</news:publication_date>
+      <news:title>前楽天・伊藤光が現役引退を決断　オリックス・DeNA・楽天で19年、通算1085試合に別れ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-azuma-katsuki-dena-4year-2billion-offer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T05:00:00+09:00</news:publication_date>
+      <news:title>DeNA東克樹に4年総額20億円規模の大型契約提示　来季国内FA取得前に「生涯横浜」へ先手</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-kobayashi-seiji-ohshiro-takumi-machine-batting.html</loc>
     <news:news>
       <news:publication>
