@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-talkshow-ryokin-urata.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00+09:00</news:publication_date>
+      <news:title>プロ野球選手のトークショー料金、6万円超のイベントも　巨人・浦田俊輔の30人限定ファンミーティングは完売</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nakahata-mune-dena-hokyo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00+09:00</news:publication_date>
+      <news:title>中畑清氏、DeNAの宗佑磨獲得を高評価　三塁に宗、宮崎・筒香はDHで「使い勝手がよくなる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-kudo-charity-kids-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督、野球教室で子ども相手に本気の速球　春季キャンプへ「できない選手は時間作って頑張って」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nootbaar-koshien-mizuno.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00+09:00</news:publication_date>
+      <news:title>ヌートバー、甲子園にサプライズ登場　ミズノドリームカップで子どもたちとキャッチボール</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-hayashi-takuma-sushiro-half.html</loc>
     <news:news>
       <news:publication>
