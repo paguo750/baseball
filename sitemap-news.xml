@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-npb-selection-taiwan-winter-league-final-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:00:00+09:00</news:publication_date>
+      <news:title>NPB選抜、台湾WL決勝で2-3惜敗し準優勝　巨人・松井蓮太朗は大会打率.343、鈴木圭晋は無死満塁を火消し</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nishida-riku-los-angeles-olympics-2028.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:00:00+09:00</news:publication_date>
+      <news:title>ロッキーズ西田陸浮、2028年ロス五輪へ意欲　侍ジャパン初選出へ「NPBで自分よりうまい選手はいる」と謙虚に積み重ね</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-takatera-nozomu-number67-nakagawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・高寺望夢、背番号67を「自分の番号にしたい」　中川圭太のFA加入で譲る可能性も頭をよぎった</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-sugano-tomoyuki-number18-oyasumi-post.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、「18」入りロンTで「おやすみ！」投稿　巨人・大城卓三との布団2ショットに復帰期待の声</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-nootbaar-sato-teruaki-wrigley-advice.html</loc>
     <news:news>
       <news:publication>
