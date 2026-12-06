@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-yoshida-fukui-hokoku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚が地元・福井で後援会総会に出席　リハビリ順調、契約最終年の来季へ「ベスト尽くす」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-ochiai-sunmoni-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:00:00+09:00</news:publication_date>
+      <news:title>落合博満氏、MLBロックアウトは「どっちかが妥協しない限り永遠と続きそう」　サンモニで長期化を予想</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-kishida-obkai-mizugi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:00:00+09:00</news:publication_date>
+      <news:title>オリックス岸田護監督、来年のOB会50回目へ珍要望　優勝なら「ビールかけ」「水着でお越しください」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-hoshino-nobuyuki-ob-kaicho.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:00:00+09:00</news:publication_date>
+      <news:title>オリックスOB会の新会長に星野伸之氏　通算176勝のレジェンド、山田久志氏からバトン</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-oda-shoki-kato-advice.html</loc>
     <news:news>
       <news:publication>
