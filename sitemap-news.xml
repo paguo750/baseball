@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-hayashi-takuma-sushiro-half.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00+09:00</news:publication_date>
+      <news:title>DeNA林琢真、スシローでは赤身をシャリ半分で　体重70キロから80キロ、体脂肪対策を明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-calixte-ishikawa-takaya-dominica.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00+09:00</news:publication_date>
+      <news:title>中日退団のカリステ、石川昂弥とドミニカで再会　タティスJr.も参加の自主トレに笑顔の2ショット</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-moiseev-winter-league-321.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・モイセエフ、豪州ウィンターリーグで打率.321　20歳の大砲候補が連日マルチ安打</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-takemaru-talkshow-aircon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・竹丸和幸、トークショーで社会人時代を明かす　エアコン部品を作っていた新人王の素顔</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-hokyo-zero-sankyudan.html</loc>
     <news:news>
       <news:publication>
