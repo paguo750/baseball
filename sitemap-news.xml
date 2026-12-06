@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-takemaru-abe-gratitude.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・竹丸和幸、阿部慎之助前監督に感謝　開幕投手抜てき「最後までいろんな経験ができた」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-softbank-rookies-welcome-party.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク新入団22選手がウェルカムパーティー　城島CBO「引退会見ができる選手に」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-yamazaki-kato-20-wins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00+09:00</news:publication_date>
+      <news:title>日本ハム山崎福也・加藤貴之「さちたか」来季2人で20勝以上　初共演イベントで清宮フレンズの推しも披露</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-takahashi-kona-dbacks-hometown.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00+09:00</news:publication_date>
+      <news:title>高橋光成、Dバックス入団後初の報道対応　地元・沼田で「やっとスタートラインに立てる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-taira-kaima-npb-data-open.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00+09:00</news:publication_date>
+      <news:title>平良海馬、NPBへデータ公開を訴え　日本野球学会で講演「新しいことが生まれていく」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-ohtani-lockout-rest-dodgers-nation.html</loc>
     <news:news>
       <news:publication>
