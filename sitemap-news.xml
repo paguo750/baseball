@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-ochiai-sato-teruaki-kankyo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00+09:00</news:publication_date>
+      <news:title>落合博満氏、カブス佐藤輝明の活躍の鍵は「環境への適応」　サンモニで指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-morel-orix-kyufujo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00+09:00</news:publication_date>
+      <news:title>メジャー通算75発のモレル、オリックス移籍先に急浮上　阪神は獲得断念</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-abe-shinnosuke-matsui-kaishoku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00+09:00</news:publication_date>
+      <news:title>阿部慎之助前監督、松井秀喜新監督に初言及　会食で全面協力を約束「何でも聞いてください」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-sakakibara-nanato-betsu-menu.html</loc>
     <news:news>
       <news:publication>
