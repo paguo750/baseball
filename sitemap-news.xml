@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-2011-draft-dokikai-kondo-uwasawa-matsumoto-ishikawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00+09:00</news:publication_date>
+      <news:title>近藤健介・上沢直之・松本剛・石川慎吾、2011年ドラフト同期会トーク　日本ハム入団4人が各球団のおすすめ若手を紹介</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-mlb-lockout-contact-three-exceptions.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト、球団と選手の接触が許されるのは結婚式・葬儀・偶然の遭遇だけ　いずれも野球の話はNG</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-matsui-yuki-padres-opt-out-stay.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00+09:00</news:publication_date>
+      <news:title>パドレス松井裕樹、オプトアウト行使せず残留へ　今季54試合で防御率1.83、来季は5年契約の4年目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-kurebayashi-kotaro-number-6-orix.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00+09:00</news:publication_date>
+      <news:title>オリックス紅林弘太郎、背番号「6」への変更を本格検討　宗佑磨のDeNA移籍で空いた憧れの番号、新選手会長が継承へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-yakult-okabayashi-scout-senshu-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト岡林洋一スカウトが退団へ　母校・専大のコーチ就任、通算53勝の右腕が古豪復活に挑む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-yakult-kofu-baseball-clinic-nagaoka.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト長岡秀樹ら4選手、甲府で小学生69人を指導　「地味な練習が絶対自分を支えてくれる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-mlb-players-association-lockout-benefit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00+09:00</news:publication_date>
+      <news:title>MLB選手会、ロックアウトで全選手に最大約3600万円給付へ　大谷翔平ら日本人選手も対象、闘争資金は2028年まで</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-players-association-fund-charity-auction-2026.html</loc>
     <news:news>
       <news:publication>
