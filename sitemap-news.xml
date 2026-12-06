@@ -1,6 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-takahashi-yoshinobu-giants-opening-pitcher.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>巨人・高橋由伸ヘッドが語る来季開幕投手候補4人　竹丸和幸の2年連続なら球団67年ぶり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-egoshi-murton-koshien-reunion.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>元阪神・江越大賀氏が甲子園でマートン氏と再会　45歳の「伝説の助っ人」の変わらぬ姿に反響</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-maeda-kenta-10-wins-declaration.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>楽天・前田健太、来季10勝を宣言「間違いなくやります」　NPBでは2015年以来の2桁勝利へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-yamamoto-takumi-mayn-dressing-room.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>日本ハム山本拓実、歌手May'nの楽屋にサプライズ登場　サイン入りユニホーム贈呈に「愛じゃん」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-murata-shinichi-saito-11-complete-games.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>村田真一氏が絶賛する斎藤雅樹の11試合連続完投勝利　「100年後まで誰も抜けない記録」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-nishida-riku-defense-coach-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>ロッキーズ西田陸浮、内野守備専門コーチと自主トレ公開　新天地で「目に見える成果を」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-kikuchi-yusei-salad-chicken-muscle.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星が語る日米の筋肉量差「サラダチキン150枚違う」　トラウトの体脂肪率は6〜7％</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-kikuchi-yusei-savings-zero.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>エンゼルス菊池雄星「結婚した時に貯金ゼロだった」　低年俸時代から運転手雇い往復3時間で英語勉強</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-iguchi-pitch-clock-welcome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン井口監督、NPBピッチクロック試験導入を歓迎　「合宿で改めてやる手間が省ける」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-geneki-draft-tatsumi-review.html</loc>
     <news:news>
       <news:publication>
