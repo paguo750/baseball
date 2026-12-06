@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-kobayashi-seiji-ohshiro-takumi-machine-batting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:00:00+09:00</news:publication_date>
+      <news:title>巨人・小林誠司と大城卓三、並んでマシン打撃　ベテラン捕手2人がジャイアンツ球場で自主トレ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nagano-hisayoshi-sugano-tomoyuki-radio-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:00:00+09:00</news:publication_date>
+      <news:title>巨人・長野久義氏、42歳誕生日に菅野智之とラジオ公開収録　ロッキーズFAの菅野がスペシャルゲストで登場</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-oh-sadaharu-welcome-party-rookies-2026.html</loc>
     <news:news>
       <news:publication>
