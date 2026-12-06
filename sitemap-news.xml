@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-ohtani-lockout-rest-dodgers-nation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平はロックアウトで「世界最高の地位を再び確立できる」　ドジャース専門メディアが休養の効用を指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-enns-mets-minor-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00+09:00</news:publication_date>
+      <news:title>元西武エンス、メッツとマイナー契約　2022年に10勝の左腕が35歳で新天地へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-yoshida-masataka-last-chance-nakahata.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚は契約最終年で「ラストチャンス」　中畑清氏がレッドソックスでの来季に厳しい見立て</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-shoji-yudai-imamiya-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク庄子雄大、来年も今宮健太に弟子入り自主トレ　「まずは開幕遊撃手」143試合出場へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-lotte-rookies-zozo-marine-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00+09:00</news:publication_date>
+      <news:title>ロッテ新入団9選手がZOZOマリン見学　ドラ1米沢友翔「一日でも早くこのマウンドに」ドラ2前田侑大は強風対策誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-takahashi-yoshinobu-giants-opening-pitcher.html</loc>
     <news:news>
       <news:publication>
