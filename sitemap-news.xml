@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-okamoto-33-homer-analysis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:00:00+09:00</news:publication_date>
+      <news:title>岡本和真はなぜメジャー1年目から33本塁打を放てたのか　156試合出場を支えた自己管理と球団のサポート</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-imanaga-murakami-50-homer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:00:00+09:00</news:publication_date>
+      <news:title>今永昇太、村上宗隆に「40発、50発打てる」太鼓判　打撃練習の打球速度110マイルに衝撃</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-murakami-extension-gm.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆の契約延長交渉、ロックアウトで中断　ホワイトソックスGM「伝えられる情報はそこまで」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-iguchi-samurai-lockout-hakushi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン井口監督、メジャー選手との意見交換が白紙に　ロックアウトで来年2月の渡米計画が消滅</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-06-kudo-hashirikomi-nakao-ob.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T08:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤監督の走り込みにOB中尾氏が太鼓判　「何で走らされるんだ」の不満こそ改革の第一歩</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-06-chunichi-slogan-henkaku.html</loc>
     <news:news>
       <news:publication>
