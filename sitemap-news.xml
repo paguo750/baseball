@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-giants-chono-oshiro-palau-jica-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00+09:00</news:publication_date>
+      <news:title>巨人・長野久義氏と大城卓三、12月9日からパラオ訪問へ　JICA連携協定を2031年まで延長</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-jpbpa-mori-tadahito-retirement-kato-satoshi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00+09:00</news:publication_date>
+      <news:title>プロ野球選手会・森忠仁事務局長が退任、後任は加藤諭氏　2015年から務めた要職が交代</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-jpbpa-statement-mlbpa-lockout-solidarity.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00+09:00</news:publication_date>
+      <news:title>日本プロ野球選手会、ロックアウト中のMLB選手会へ連帯声明　「仲間たちと共にあります」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hasegawa-takehiro-nippon-ham-developmental-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、前ソフトバンク長谷川威展と育成契約　現役ドラフトで離れた左腕が4年ぶりに古巣復帰</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-lotte-rookies-2026-numbers-yonezawa-11-maeda-28.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、新入団9選手の背番号を発表　ドラ1米沢友翔は「11」、ドラ2前田侑大は「28」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-chen-mu-heng-orix-contract-600-rotation.html</loc>
     <news:news>
       <news:publication>
