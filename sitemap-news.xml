@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-giants-taiwan-winter-league-return-aida-100-points.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・台湾ウィンターリーグ参加組が帰国　会田有志2軍監督「全員が100点満点の力を発揮した」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-matsuyama-masayuki-toyama-thunderbirds-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:00:00+09:00</news:publication_date>
+      <news:title>元オリックス松山真之、富山GRNサンダーバーズへ復帰　一度は引退もトライアウト最速152キロで再挑戦</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-mlb-japanese-players-record-19-darvish-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:00:00+09:00</news:publication_date>
+      <news:title>来季メジャー日本人は過去最多19人に現実味　佐藤輝明・平良海馬ら4人が駆け込み契約、ダルビッシュ有の復活が鍵</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-uno-shinjiro-imamiya-deshiiri.html</loc>
     <news:news>
       <news:publication>
