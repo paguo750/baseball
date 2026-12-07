@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-sugiya-kenshi-takahashi-yoshinobu-talk-show-mc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:00:00+09:00</news:publication_date>
+      <news:title>杉谷拳士氏、巨人・高橋由伸ヘッドコーチのトークショーでMC　2ショット公開し「ぜいたくな時間」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-jpbpa-donation-ronald-mcdonald-house-42-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:00:00+09:00</news:publication_date>
+      <news:title>プロ野球選手会、闘病中の子ども支援へ42選手で計980万円を寄付　近藤健介・森下翔太ら参加</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-rookies-fan-meeting-sakakibara-first-salary.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:00:00+09:00</news:publication_date>
+      <news:title>阪神新人9選手がファンミーティング参加　ドラ1榊原七斗の初給料は「貯金して車を買いたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-watanabe-yutaro-net-throw-left-handed-practice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:00:00+09:00</news:publication_date>
+      <news:title>西武・渡辺勇太朗、右肘手術後初のネットスロー再開　左投げ練習にも「かなりハマっている」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-orix-mae-yuito-contract-2026.html</loc>
     <news:news>
       <news:publication>
