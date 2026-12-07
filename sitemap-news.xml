@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-uno-shinjiro-imamiya-deshiiri.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:00:00+09:00</news:publication_date>
+      <news:title>宇野真仁朗、今宮健太に弟子入りして3年目の勝負へ　2度の手術を乗り越え一軍100試合出場が目標</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-ishimi-soma-520man-knee.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:00:00+09:00</news:publication_date>
+      <news:title>石見颯真、10万円増の520万円で契約更改　2軍65試合で打率.244、右膝手術のリハビリから3年目へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-jonathan-moreno-cuba-ikusei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:00:00+09:00</news:publication_date>
+      <news:title>ジョナサン・モレノとは？キューバ出身のソフトバンク育成遊撃手・背番号174　U-18W杯で最優秀守備賞、支配下登録を目指す19歳</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-tsukayama-kenshiro-154km-ikusei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:00:00+09:00</news:publication_date>
+      <news:title>津嘉山憲志郎とは？ソフトバンク育成右腕が最速154キロ　トミー・ジョン手術を乗り越え支配下登録を目指す背番号137</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-iijima-masami-npb-commissioner-inauguration.html</loc>
     <news:news>
       <news:publication>
