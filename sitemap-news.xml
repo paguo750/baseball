@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-dodgers-rotation-ohtani-yamamoto-sasaki-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00+09:00</news:publication_date>
+      <news:title>ドジャース来季開幕ローテ予想、大谷翔平・山本由伸・佐々木朗希の日本人3投手がそろい踏み　米誌が布陣を分析</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-softbank-sugata-hyuga-oda-generation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク育成2位・管田彪翔「この世代は織田より管田と言われたい」　巨人ドラ1織田翔希への対抗心を口に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-lotte-yonezawa-yuto-number11-rookie-goal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00+09:00</news:publication_date>
+      <news:title>ロッテドラ1米沢友翔、背番号11で「10勝・新人王」宣言　母校・関大の永久欠番を背負い「11番は米沢と言われたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nipponham-shinjo-coaches-thanks-instagram.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、コーチ陣に「最強の助っ人」と感謝　内容は「100パー言えませんが」と明かさず</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-kudo-yasunari-ultra-first-appearance.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00+09:00</news:publication_date>
+      <news:title>阪神・工藤泰成が「超プロ野球ULTRA」に初参戦　12球団24選手が大阪城ホールに集結、放送は来年1月10日</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-morishita-shota-ubayashi-mentor-fujikawa.html</loc>
     <news:news>
       <news:publication>
