@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-orix-mae-yuito-contract-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00+09:00</news:publication_date>
+      <news:title>オリックス前佑囲斗、現状維持500万円で契約更改　2年連続の右肘手術から支配下復帰を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-ito-hiromi-escon-training-cubs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00+09:00</news:publication_date>
+      <news:title>カブス伊藤大海、古巣エスコンで自主トレ開始　背番号17に決定し「向かうべき場所ができた」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-jpbpa-pitch-clock-trial-approval.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00+09:00</news:publication_date>
+      <news:title>プロ野球選手会、ピッチクロック試行を定期大会で確認　無走者18秒・走者あり23秒、罰則なしでも球審の指摘を要望へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-slogan-2027-kodo-kiwamu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00+09:00</news:publication_date>
+      <news:title>阪神、2027年スローガンは「虎道極（こどうきわむ）」　藤川球児監督「極めにいくしかない」リーグ3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-yakult-jared-shuster-signing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、前カージナルス左腕ジャレッド・シュースターを獲得　背番号34、MLB通算67登板の190センチ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-giants-chono-oshiro-palau-jica-visit.html</loc>
     <news:news>
       <news:publication>
