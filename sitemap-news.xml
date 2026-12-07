@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-morishita-shota-ubayashi-mentor-fujikawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T21:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太に「教育係」上林誠知　藤川球児監督がFA加入選手へ異例のお願い、3連覇へリーダー育成が鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-iijima-commissioner-baseball-lottery-funding.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T21:00:00+09:00</news:publication_date>
+      <news:title>NPB飯島彰己コミッショナー、野球振興くじは財源確保の「ひとつの選択肢」　導入には慎重姿勢も示す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-giants-taiwan-winter-league-return-aida-100-points.html</loc>
     <news:news>
       <news:publication>
