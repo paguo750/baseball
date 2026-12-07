@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-chen-mu-heng-orix-contract-600-rotation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:00:00+09:00</news:publication_date>
+      <news:title>オリックス陳睦衡、現状維持600万円で来季契約に合意　台湾出身20歳右腕、来季は先発ローテ入り期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-fuku-hiroto-gifu-independent-league-player-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:00:00+09:00</news:publication_date>
+      <news:title>前中日・福敬登、独立リーグ岐阜に選手兼任コーチで入団　2027年日本海リーグ参入の新球団へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-sinclair-joseph-orix-developmental-acquisition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:00:00+09:00</news:publication_date>
+      <news:title>オリックス、前西武のシンクレア・ジョセフ孝ノ助を育成で獲得　193センチ長身左腕が背番号129で再挑戦</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-ohno-yudai-chunichi-five-complete-games-dh.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:00:00+09:00</news:publication_date>
+      <news:title>中日・大野雄大、来季目標は5完投　セ・リーグ指名打者制導入で「イニングは伸びると思う」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-udagawa-yuki-orix-contract-2200-tommy-john-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:00:00+09:00</news:publication_date>
+      <news:title>オリックス宇田川優希、600万円減の2200万円で契約更改　右肘手術からの復活へ「春季キャンプから全力でいくだけ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-rookies-rookie-of-year-declaration-ishii-koki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:00:00+09:00</news:publication_date>
+      <news:title>阪神新入団9選手、うち5人が新人王宣言　ドラ7石井康輝は「藤川球児監督のような選手になりたい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-okamoto-kazuma-ohtani-shohei-sweeper-first-matchup.html</loc>
     <news:news>
       <news:publication>
