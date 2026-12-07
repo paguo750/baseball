@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-softbank-nakagawa-taiga-stolen-base-935.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンクドラ7中川大雅、目標は盗塁王　大学公式戦の盗塁成功率9割3分5厘、俊足ぞろいのチームで輝けるか</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-softbank-watanabe-kazuhiro-shoulder-recovery.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンクドラ3渡辺和大、左肩肉離れは順調回復　背番号29に驚き、同期の体の大きさに「まず鍛えないと」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-lotte-shinjo-fuga-vivant-shinchan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:00:00+09:00</news:publication_date>
+      <news:title>ロッテドラ5新城楓雅、背番号59で「しんちゃんと呼ばれたい」　人気ドラマVIVANTにちなんだ愛称希望で笑い誘う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-softbank-arima-kaku-rookie-of-the-year-goal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンクドラ2有馬伽久、目標は新人王　明治神宮大会10者連続奪三振の左腕が背番号27で「プロでも三振取る投手に」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-carp-ota-hikaru-fa-first-signing-arai.html</loc>
     <news:news>
       <news:publication>
