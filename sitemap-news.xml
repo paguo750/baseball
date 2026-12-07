@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-ohtani-shohei-kirin-plasma-cm-father.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T04:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、新CMで子ども服見つめる父親の顔　「自分の体調が自分だけのものじゃない」と家族への思い語る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-softbank-sato-genei-absent-nagayama-declines.html</loc>
     <news:news>
       <news:publication>
