@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-softbank-sato-genei-absent-nagayama-declines.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク新入団22選手を発表　ドラ9佐藤幻瑛は入団未定で不在、育成9位長山武蔵は辞退</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-hanshin-morishita-remaining-five-contracts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太ら主力5人の契約更改が残る　村上頌樹・才木浩人・中野拓夢らタイトルホルダーの年俸査定に注目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-softbank-nakagawa-taiga-stolen-base-935.html</loc>
     <news:news>
       <news:publication>
