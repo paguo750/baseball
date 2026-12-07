@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-ohtani-shohei-dodgers-two-way-workload.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T11:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の二刀流起用、ドジャースは負担管理を再検討　ロックアウトで協議は保留に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nippon-ham-2018-draft-dokikai-nabatame.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T11:00:00+09:00</news:publication_date>
+      <news:title>日本ハム2018年ドラフト同期会、生田目翼が報告　万波中正・野村佑希・田宮裕涼ら集まり福田俊の送別も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-suga-hiroto-oisix-niigata-orix.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T11:00:00+09:00</news:publication_date>
+      <news:title>オリックス戦力外・寿賀弘都、オイシックス新潟へ　21歳左腕がトライアウトを経て新天地</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-yamasaki-yasuaki-dena-contract-250-saves.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T11:00:00+09:00</news:publication_date>
+      <news:title>DeNA山崎康晃、現状維持3億円で契約更改　250セーブまであと4、来季は6年契約5年目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-kurihara-ryoya-oya-evaluation-mvp.html</loc>
     <news:news>
       <news:publication>
