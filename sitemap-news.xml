@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-iijima-masami-amateur-players-overseas-npb-environment.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:00:00+09:00</news:publication_date>
+      <news:title>NPB飯島彰己コミッショナー、アマ選手の海外流出に持論　「日本のリーグを選択してくれる環境を作る」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-seibu-nakata-keisuke-no-rest-training-lower-body.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:00:00+09:00</news:publication_date>
+      <news:title>西武・仲田慶介、年内“無休トレ”宣言でレギュラー奪取へ　下半身の爆発力強化に集中</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-carp-arai-takahiro-basketball-free-throw-fourth-try.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:00:00+09:00</news:publication_date>
+      <news:title>広島・新井貴浩監督、バスケ始球式は4度目もフリースロー失敗　「期待を裏切らないところ見せてしまった」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-hanshin-movie-neppa-sakamoto-oyama-stage-greeting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T05:00:00+09:00</news:publication_date>
+      <news:title>阪神公式映画「熱覇の記憶」、坂本誠志郎・大山悠輔が12月24日に舞台あいさつ　ナレーションは段田安則・山本彩</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-ohtani-shohei-kirin-plasma-cm-father.html</loc>
     <news:news>
       <news:publication>
