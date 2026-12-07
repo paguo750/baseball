@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-carp-ota-hikaru-fa-first-signing-arai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00+09:00</news:publication_date>
+      <news:title>広島・太田光のFA加入は球団史上初　新井貴浩監督が球団トップに直訴して実現、捕手補強が歴史の転換点になるか</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-chunichi-neo-akira-hometown-hida-event.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00+09:00</news:publication_date>
+      <news:title>中日・根尾昂、地元・岐阜県飛驒市でプロ入り後初の凱旋イベント　トークショーに約500人、野球教室では約70人の子どもを指導</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-lotte-maeda-yudai-flexibility-160km.html</loc>
     <news:news>
       <news:publication>
