@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-kurihara-ryoya-oya-evaluation-mvp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク栗原陵矢のパ・リーグMVPを大矢明彦氏が評価　「4番を安心して任せられた」40本塁打118打点のシーズン</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-ohama-yuto-rivalry-takemaru.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00+09:00</news:publication_date>
+      <news:title>巨人・小浜佑斗、同期同学年の新人王・竹丸和幸に対抗心　「ドカーンといっちゃったので、負けないぐらい活躍したい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-tanaka-eito-funasako-talk-show-goals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00+09:00</news:publication_date>
+      <news:title>巨人・田中瑛斗は来季「100試合登板」宣言、船迫大雅は防御率1点台へ　タイトルホルダー救援コンビがトークショー</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-baker-bochy-hall-of-fame-unanimous.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00+09:00</news:publication_date>
+      <news:title>MLB野球殿堂、ベーカー氏とボウチー氏が満票で殿堂入り　イチロー氏の恩師ピネラ氏は7票で届かず</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-nishimura-kentaro-giants-third-team-coach.html</loc>
     <news:news>
       <news:publication>
