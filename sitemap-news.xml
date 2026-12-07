@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nogami-tatsuya-padres-minor-contract-junkoshiki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00+09:00</news:publication_date>
+      <news:title>大産大・野上龍哉、準硬式からパドレスとマイナー契約　190センチ右腕が決意表明、8日に記者会見</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-ogita-atsuya-orix-contract-1800-elbow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス小木田敦也、500万円減の年俸1800万円で契約更改　右肘手術を重ね支配下復帰へ「戻れる自信ある」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-rakuten-academy-coach-shiomi-nishimaki-maeda-ginji.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00+09:00</news:publication_date>
+      <news:title>楽天、塩見貴洋氏・西巻賢二氏・前田銀治氏のアカデミーコーチ就任を発表　前田銀は23歳で現役引退へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-suzuki-seiya-padres-tatis-bogaerts-position.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也のパドレス右翼起用でタティスJr.遊撃復帰案、ボガーツは二塁転向か　米記者「歓迎しないだろう」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-ochiai-hiromitsu-yoshida-masataka-contract-final-year.html</loc>
     <news:news>
       <news:publication>
