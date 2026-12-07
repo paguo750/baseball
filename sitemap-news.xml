@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-iijima-masami-npb-commissioner-inauguration.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:00:00+09:00</news:publication_date>
+      <news:title>NPB飯島彰己新コミッショナーが就任会見　「メーク・エブリバディ・ハッピー」を掲げ現場重視を宣言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-yamazaki-sachiya-hospital-visit-200-innings-promise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:00:00+09:00</news:publication_date>
+      <news:title>日本ハム山崎福也、北大病院で入院中の子どもたちと交流　来季200イニングを約束「頑張るしかない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-softbank-rookies-uniform-numbers-suzuki-taisei-14.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、新入団22選手の背番号を発表　ドラ1鈴木泰成は「14」で「負けないエースに」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-shibata-leo-shuto-oba-swing-ohtani-class.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T19:00:00+09:00</news:publication_date>
+      <news:title>日本ハム柴田獅子、周東佑京が「大谷翔平クラス」と絶賛　近藤健介も「凄いな」と舌を巻く二刀流の才能</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-sugiya-kenshi-takahashi-yoshinobu-talk-show-mc.html</loc>
     <news:news>
       <news:publication>
