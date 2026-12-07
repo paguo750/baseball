@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-ochiai-hiromitsu-yoshida-masataka-contract-final-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚は来季が契約最終年、落合博満氏が去就に言及　「合う合わないがある」と体の作り方の違いを指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-noma-takayoshi-hiroshima-form-remake.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+09:00</news:publication_date>
+      <news:title>広島・野間峻祥、打撃フォーム改造に着手　動作解析で弱点を洗い出し「維持では退化と一緒」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-murakami-munetaka-talk-show-postponed.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆のトークショー、当日に延期発表　ホワイトソックス1年目35本塁打、五十嵐亮太氏との対談予定だった</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-suzuki-gota-softbank-contract-3800.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク鈴木豪太、年俸3800万円で契約更改　1年目40試合・防御率1.74、来季は50試合登板が目標</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-ohtani-shohei-dodgers-two-way-workload.html</loc>
     <news:news>
       <news:publication>
