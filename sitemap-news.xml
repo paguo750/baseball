@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nishimura-kentaro-giants-third-team-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:00:00+09:00</news:publication_date>
+      <news:title>巨人・西村健太朗3軍投手コーチ、元セーブ王が育成選手の台頭願う　「2軍を脅かす存在に」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nakajima-takuya-typing-data-staff.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:00:00+09:00</news:publication_date>
+      <news:title>日本ハム中島卓也氏、来季は球団スタッフでデータ分析へ　「タイピングの練習している」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-nakao-takayoshi-veteran-catchers-movement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:00:00+09:00</news:publication_date>
+      <news:title>嶺井博希・戸柱恭孝・甲斐拓也、ベテラン捕手3人の移籍を中尾孝義氏が語る　「必要としてくれる球団がある」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-kike-hernandez-free-agent-puerto-rico-homer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:00:00+09:00</news:publication_date>
+      <news:title>ドジャースFAキケ・ヘルナンデス、母国代表で3ラン　去就は「仕事は仕事」と30球団にこだわりなし</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-mlb-hall-of-fame-era-committee-ichiro-piniella.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:00:00+09:00</news:publication_date>
+      <news:title>MLB野球殿堂・時代委員会の発表はきょう午前10時　イチロー氏が恩師ピネラ氏を支援、ベーカー・ボウチー両氏が有力</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-cubs-ito-hiromi-baseball-prospectus-analysis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:00:00+09:00</news:publication_date>
+      <news:title>カブス伊藤大海、米専門サイトが「投手版プレーンヨーグルト」と分析　山本由伸・今永昇太とは違う7球種の投球術</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-hanshin-kakefu-morishita-shota-fourth-batter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・掛布雅之氏が来季4番に森下翔太を指名　佐藤輝明のカブス移籍で「4番が森下の野球を変えていく」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-07-softbank-kokubo-shoulder-surgery-welcome-party.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T08:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク小久保裕紀監督、右肩手術でウェルカムパーティー欠席　新人へ「優勝に貢献する、という言葉は使わないで」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-07-npb-selection-taiwan-winter-league-final-2026.html</loc>
     <news:news>
       <news:publication>
