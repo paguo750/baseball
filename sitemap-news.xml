@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-fa-10-players-decided-2026-offseason.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:00:00+09:00</news:publication_date>
+      <news:title>プロ野球FA移籍まとめ、今オフ宣言10人の去就が決着　残留は広島・床田寛樹のみ、阪神は3人獲得</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-shibata-shishi-active-draft-eligible-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:00:00+09:00</news:publication_date>
+      <news:title>日本ハム柴田獅子、現役ドラフトの対象条件を満たす選手に　12月9日開催、二刀流の去就に注目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-mitsuka-rui-giants-development-contract.html</loc>
     <news:news>
       <news:publication>
