@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-carp-tatsumi-konosuke-shuto-road-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:00:00+09:00</news:publication_date>
+      <news:title>広島・辰見鴻之介に新井貴浩監督が“周東ロード”期待　代走27盗塁の記録からレギュラー奪取へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-giants-takahashi-yoshinobu-hotaku-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00+09:00</news:publication_date>
+      <news:title>巨人の補強はまだ終わっていない？　高橋由伸ヘッド「まだ発表はしません」と含み、菅野智之の背番号18にも注目集まる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-iwamoto-mune-yuma-dena-fa-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00+09:00</news:publication_date>
+      <news:title>DeNA宗佑磨のFA移籍、岩本勉氏は「キーマン」と期待　イップスの不安を打ち明けられた過去も明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-softbank-ozeki-contract-column-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク大関友久、6000万円減の契約更改を前向きに捉える　前田悠伍ら増額組が多い中で「不可能を可能にすることに好奇心がある」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-hanshin-umeno-new-mitt-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・梅野隆太郎、来季はベルト付きの珍しい捕手ミットへ　「ちょっと内野手っぽい」ハンドリング重視の相棒</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-lotte-saburo-rookies-impression-2026.html</loc>
     <news:news>
       <news:publication>
