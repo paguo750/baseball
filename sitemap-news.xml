@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-suzuki-seiya-imanaga-shota-new-contracts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也パドレス5年約176億円、今永昇太レンジャーズ3年約81億円　カブスで残した成績が大型契約を呼んだ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-active-draft-breakout-candidates-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフト「大化け候補」4人　巨人・平内龍太、中日・石橋康太、ソフトバンク前田純、西武・児玉亮涼に注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-lotte-sakakura-kozono-lineup-sakaguchi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:00:00+09:00</news:publication_date>
+      <news:title>ロッテ来季打線は坂倉将吾5番・小園海斗2番　坂口智隆氏が予想オーダーに「これは強い」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-taira-kaima-blue-jays-team-japan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:00:00+09:00</news:publication_date>
+      <news:title>平良海馬のブルージェイズ移籍、現地番記者が語る狙い　岡本和真に続く日本市場開拓で「ア・リーグ版チーム・ジャパン」へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-nogami-tatsuya-padres-press-conference.html</loc>
     <news:news>
       <news:publication>
