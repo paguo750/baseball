@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-morishita-masahito-farewell-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:00:00+09:00</news:publication_date>
+      <news:title>森下暢仁、広島で退団会見　ソフトバンクFA移籍の決断を語る「日本一の球団の期待に応えたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-nakagawa-keita-hanshin-press-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:00:00+09:00</news:publication_date>
+      <news:title>阪神・中川圭太が入団会見、4年総額10億円でFA移籍　背番号8は佐藤輝明の後継「新しい選手像をつくる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-ishikawa-masanori-advisor-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:00:00+09:00</news:publication_date>
+      <news:title>石川雅規氏、ヤクルト球団アドバイザーに就任　来年1月1日付、通算188勝のレジェンド左腕が来春キャンプで臨時コーチ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-masui-shota-contract-1100-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト増居翔太、100万円増の1100万円で契約更改　来季目標は「20試合登板」、新人王・竹丸和幸に刺激</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-oshiro-koji-contract-3100-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:00:00+09:00</news:publication_date>
+      <news:title>オリックス大城滉二、900万円減の3100万円で契約更改　左足首のケガで22試合出場、杉本裕太郎との自主トレで巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-mukugi-ren-contract-5000-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:00:00+09:00</news:publication_date>
+      <news:title>オリックス椋木蓮、3600万円増の5000万円で契約更改　49試合33ホールドで約3.6倍、来季は「中継ぎでタイトルを」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-shimauchi-sotaro-contract-fa-crisis-2026.html</loc>
     <news:news>
       <news:publication>
