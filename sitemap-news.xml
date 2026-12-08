@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-nogami-tatsuya-padres-press-conference.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00+09:00</news:publication_date>
+      <news:title>大産大・野上龍哉、パドレスとマイナー契約で入団会見　最速156キロ右腕「3、4年以内にメジャー昇格」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-hanshin-junk-sports-sakamoto-motoyama-kudo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00+09:00</news:publication_date>
+      <news:title>阪神・坂本誠志郎ら3人が「ジャンクSPORTS」収録に参加　元山飛優、工藤泰成と最前列で新年特番へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-hanshin-murakami-sato-teruaki-home-runs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00+09:00</news:publication_date>
+      <news:title>阪神・村上頌樹、カブス佐藤輝明の来季本塁打を予想　「軽く20本は超える、30本超えるか」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-giants-nakata-ayumu-catcher-utility.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・中田歩夢、20万円増の440万円で契約更改　捕手にも本格挑戦し“木村拓也2世”目指す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-fa-10-players-decided-2026-offseason.html</loc>
     <news:news>
       <news:publication>
