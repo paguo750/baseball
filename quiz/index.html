@@ -6,13 +6,17 @@
 <title>野球クイズ｜指標・記録の4択クイズ | ぱぐスタ</title>
 <meta name="description" content="野球の指標や記録をテーマにした4択クイズのコーナーです。指標クイズ・記録クイズの2セット、各10問。タップするだけその場で答え合わせができます。">
 <link rel="canonical" href="https://baseball.pug-o.jp/quiz/">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:title" content="野球クイズ｜指標・記録の4択クイズ | ぱぐスタ">
 <meta property="og:description" content="野球の指標や記録をテーマにした4択クイズのコーナーです。指標クイズ・記録クイズの2セット、各10問。タップするだけその場で答え合わせができます。">
 <meta property="og:url" content="https://baseball.pug-o.jp/quiz/">
-<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
+<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../style.css?v=20261205g2">
+<link rel="stylesheet" href="../style.css?v=20261208a">
 <link rel="icon" type="image/png" href="../images/favicon.png">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="ぱぐスタ 新着ニュース" href="https://baseball.pug-o.jp/feed.xml">
@@ -73,12 +77,12 @@
 <style>
 .corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px}
 .corner-btns{display:flex;gap:8px;flex-wrap:wrap}
-.corner-btn{font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;cursor:pointer}
+.corner-btn{min-height:44px;font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 16px;cursor:pointer}
 .corner-btn .car{font-size:10px;color:#e8d48a;display:inline-block}
 .corner-btn[aria-expanded="true"] .car{transform:rotate(180deg)}
 .corner-panel{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
 .corner-panel[hidden]{display:none}
-.corner-panel a{font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
+.corner-panel a{display:inline-flex;align-items:center;min-height:44px;font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
 .corner-panel a:hover{background:rgba(255,255,255,.14);color:#fff}
 </style>
 <script>
@@ -108,6 +112,25 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       <span class="card-link">セットのトップへ →</span>
     </a>
     </div>
+  </section>
+
+  <section class="card">
+    <h2>セットの選び方</h2>
+    <ul>
+      <li><strong>指標クイズ</strong>：OPS・WHIP・FIPなど、成績表で見かける数字の意味を問うセットです。数字の読み方を身につけたい人向けで、各問題の解説から<a href="/metrics/">指標解説</a>の個別ページへ進めます。</li>
+      <li><strong>記録クイズ</strong>：通算記録や球団記録を問うセットです。歴史や球団ごとの記録に興味がある人向けで、解説から<a href="/records/">記録コーナー</a>の球団別ページへ進めます。</li>
+      <li>どちらも全10問・4択で、1問ごとに正誤と解説が出ます。分からない問題は、解説とリンク先を読んでから次へ進むのがおすすめです。</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>スコアの見方</h2>
+    <ul>
+      <li>10問正解：野球博士級。8〜9問：かなりの野球通です。</li>
+      <li>5〜7問：なかなかの野球好き。間違えた問題の解説ページで復習すると、観戦の見え方が変わります。</li>
+      <li>4問以下：伸びしろたっぷりです。指標解説・記録ページをのぞいてから、もう一度どうぞ。何度でも挑戦できます。</li>
+    </ul>
+    <p>関連：<a href="/metrics/">指標解説</a>／<a href="/records/">記録コーナー</a>／<a href="/players/">選手名鑑</a>／<a href="/players/compare.html">選手の成績比較ツール</a></p>
   </section>
 
   <section class="card">

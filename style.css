@@ -407,3 +407,12 @@ footer.site nav a, footer.site .inner a { line-height: 2; }
 .fv4-gb-desc { display: block; font-size: 14px; color: #5a6b7a; margin-top: 8px; line-height: 1.8; max-width: 640px; }
 .fv4-topstory { padding-top: 0; }
 .fv4-table td.fv4-r { color: #c9a227; }
+
+/* タップ領域44px・フォーカス可視化（2026-12-08 AdSense対策、本体横展開） */
+.tag-chip{display:inline-flex;align-items:center;min-height:44px}
+.tag-more summary,.list-more summary{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px}
+:focus-visible{outline:3px solid #c9a227;outline-offset:2px}
+html{scroll-padding-top:16px}
+/* angle3-20261208 reduced motion */
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+

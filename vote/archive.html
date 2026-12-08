@@ -4,15 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>過去の投票と結果｜投票・アンケート | ぱぐスタ</title>
-<meta name="description" content="プロ野球の話題にワンタップで投票できるコーナーです。いまの話題への予想投票と、これまでの投票結果を蓄積しています。結果はこのページとXで発表します。">
+<meta name="description" content="締め切った野球投票の結果を蓄積するページです。各お題の総票数と選択肢ごとの票数・割合、受付中のお題への導線をまとめています。">
 <link rel="canonical" href="https://baseball.pug-o.jp/vote/archive.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="投票・アンケート | ぱぐスタ">
 <meta property="og:description" content="プロ野球の話題にワンタップで投票できるコーナーです。結果はこのページとXで発表します。">
 <meta property="og:url" content="https://baseball.pug-o.jp/vote/archive.html">
-<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
+<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-vote.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-vote.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../style.css?v=20261205g2">
+<link rel="stylesheet" href="../style.css?v=20261208a">
 <link rel="icon" type="image/png" href="../images/favicon.png">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
@@ -52,12 +56,12 @@
 <style>
 .corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px}
 .corner-btns{display:flex;gap:8px;flex-wrap:wrap}
-.corner-btn{font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;cursor:pointer}
+.corner-btn{min-height:44px;font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 16px;cursor:pointer}
 .corner-btn .car{font-size:10px;color:#e8d48a;display:inline-block}
 .corner-btn[aria-expanded="true"] .car{transform:rotate(180deg)}
 .corner-panel{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
 .corner-panel[hidden]{display:none}
-.corner-panel a{font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
+.corner-panel a{display:inline-flex;align-items:center;min-height:44px;font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
 .corner-panel a:hover{background:rgba(255,255,255,.14);color:#fff}
 </style>
 <script>
@@ -74,6 +78,37 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <section class="card">
     <h2>まだ結果はありません</h2>
     <p>締め切った投票の結果は、ここに蓄積していきます。第1回の結果は締め切り後に掲載します。</p>
+  </section>
+  <section class="card">
+    <h2>いま受付中の投票</h2>
+    <p>結果がここに載るのは、締め切りを過ぎたお題からです。受付中のお題は投票コーナーで投票できます（お一人さま1票、あとから変更・取り消しもできます）。</p>
+    <ul>
+      <li><a href="../vote.html">来季、ホークスに加入する森下暢仁は何勝すると思う？</a>（締め切り：2026年12月9日（水）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">織田翔希、来季はどこに所属すると思う？</a>（締め切り：2026年12月10日（木）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">MLBロックアウト、来季の開幕はどうなる？</a>（締め切り：2026年12月10日（木）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">ホークスが獲得に乗り出すウィットリー、来季はどうなる？</a>（締め切り：2026年12月10日（木）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">佐藤輝明、カブス1年目は何本塁打を打つと思う？</a>（締め切り：2026年12月11日（金）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">ベルーナドーム、完全ドーム化すべきだと思う？</a>（締め切り：2026年12月11日（金）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">セ・リーグのDH制導入、あなたは賛成？反対？</a>（締め切り：2026年12月12日（土）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">来季のロッテ、何位になると思う？</a>（締め切り：2026年12月12日（土）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">藤浪晋太郎と森友哉の大阪桐蔭バッテリー、来季のオリックスで実現すると思う？</a>（締め切り：2026年12月13日（日）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">広島のホーム用ユニフォーム、9.4％の値上げをどう思う？</a>（締め切り：2026年12月13日（日）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">国内FA権の取得を1年短縮する案、あなたはどう思う？</a>（締め切り：2026年12月14日（月）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">来季の阪神、4番は誰が打つべきだと思う？</a>（締め切り：2026年12月14日（月）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">明日開催の現役ドラフト、この制度は今後どうすべきだと思う？</a>（締め切り：2026年12月15日（火）23:59／選択肢4つ）</li>
+      <li><a href="../vote.html">アマ選手がNPBを経ずに直接メジャーへ挑戦すること、あなたはどう思う？</a>（締め切り：2026年12月15日（火）23:59／選択肢4つ）</li>
+    </ul>
+    <p><a href="../vote.html">投票コーナーへ →</a></p>
+  </section>
+  <section class="card">
+    <h2>結果の読み方</h2>
+    <ul>
+      <li>各お題に、締め切り日と総票数、選択肢ごとの票数と割合を載せます。割合は総票数に対する割合です。</li>
+      <li>投票期間中は、投票した人にだけ途中結果（割合のみ）が見えます。票数の入った最終結果は、締め切り後にこのページへ蓄積します。</li>
+      <li>結果のまとめ記事があるお題は、記事へのリンクもあわせて載せます。予想が当たったかどうかだけでなく、ファンの見方がどう分かれたかを見るのが楽しみ方です。</li>
+      <li>票数はこのサイトの読者による投票で、世論調査のような代表性はありません。あくまでファン同士の予想比べとしてご覧ください。</li>
+    </ul>
+    <p>関連：<a href="../yosou/">順位予想</a>／<a href="../season2027/">2027年プロ野球 開幕特集</a>／<a href="../news/">野球ニュースまとめ</a>／<a href="../board.html">みんなの野球掲示板</a></p>
   </section>
 </main>
 <footer class="site">

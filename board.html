@@ -4,16 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>みんなの野球掲示板 | ぱぐスタ</title>
-<meta name="description" content="ぱぐスタ（baseball.pug-o.jp）の総合掲示板です。球団不問、名前やメールアドレスの入力も不要で、そのまま書き込めます。応援・感想・雑談にどうぞ。">
+<meta name="description" content="ぱぐスタ（baseball.pug-o.jp）の総合掲示板です。球団不問、名前やメールアドレスの入力は不要です。投稿は管理人の承認後に表示されます。応援・感想・雑談にどうぞ。">
 <link rel="canonical" href="https://baseball.pug-o.jp/board.html">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="みんなの野球掲示板 | ぱぐスタ">
-<meta property="og:description" content="球団不問の総合掲示板。入力不要でそのまま書き込めます。野球好き同士、ワイワイ語りましょう。">
+<meta property="og:description" content="球団不問の総合掲示板。入力は不要で、投稿は承認後に表示されます。野球好き同士、ワイワイ語りましょう。">
 <meta property="og:url" content="https://baseball.pug-o.jp/board.html">
-<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
+<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-news.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="みんなの野球掲示板 | ぱぐスタ">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261205p">
+<meta name="twitter:title" content="みんなの野球掲示板 | ぱぐスタ">
+<meta name="twitter:description" content="球団不問の総合掲示板。入力は不要で、投稿は承認後に表示されます。野球好き同士、ワイワイ語りましょう。">
+<meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-news.png">
+<meta name="twitter:image:alt" content="みんなの野球掲示板 | ぱぐスタ">
+<link rel="stylesheet" href="style.css?v=20261208a">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="ぱぐスタ 新着ニュース" href="https://baseball.pug-o.jp/feed.xml">
@@ -26,6 +34,7 @@
   gtag('config', 'G-669BYPTSKL');
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "みんなの野球掲示板", "item": "https://baseball.pug-o.jp/board.html"}]}</script>
 </head>
 <body>
 <header class="site">
@@ -71,7 +80,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <div class="hero">
     <span class="badge">BBS</span>
     <h1>みんなの野球掲示板</h1>
-    <p>球団不問の総合掲示板です。名前やメールアドレスの入力は不要で、本文を書けばそのまま表示されます。応援も、感想も、オフの雑談も、野球の話ならなんでもどうぞ。</p>
+    <p>球団不問の総合掲示板です。名前やメールアドレスの入力は不要です。投稿は管理人の承認後に表示されます。応援も、感想も、オフの雑談も、野球の話ならなんでもどうぞ。</p>
   </div>
 
   <section class="card">
@@ -80,7 +89,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       <li>選手・球団・他の書き込みへの誹謗中傷は禁止です。応援と批判は違います。</li>
       <li>個人情報（住所・電話番号・メールアドレスなど）は絶対に書き込まないでください。</li>
       <li>宣伝リンクだけの投稿や、同じ内容の連投など、荒らし行為は禁止です。</li>
-      <li>ルールに反する書き込みは、管理人が予告なく削除する場合があります。</li>
+      <li>投稿は管理人の承認後に表示されます。承認まで少し時間がかかる場合があります。</li>
+      <li>ルールに反する書き込みは、承認されず、予告なく削除する場合があります。</li>
     </ul>
     <p>問題のある書き込みを見つけた場合は、<a href="contact.html">お問い合わせ</a>から、対象の書き込みと理由を知らせてください（通報）。確認のうえ、削除などの対応をします。</p>
     <p>記事ごとの感想は、各ニュース記事の下のコメント欄もご利用ください。</p>
@@ -88,7 +98,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
 
   <section class="card comments-card" id="board">
     <h2>書き込み</h2>
-    <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
+    <!-- AdSense審査対応（2026-12-09、B-3）: 事前審査（承認制）表示。実際の承認制は Waline サーバー側 COMMENT_AUDIT=true が必須（手順は hidden_files/maintenance/adsense-links-board-20261209.md）。審査後に戻す場合はこの注記・hero・meta・ルール1行・locale.placeholder を「そのまま表示」表記へ戻し、COMMENT_AUDIT を外す。board.html は静的（build_posts.py は BOARD_RANKING ブロックのみ差し替え）なので再生成で戻らない。 -->
+    <p class="comment-note">現在、投稿は承認制です。本文だけ書いて投稿できますが、表示は管理人の確認後になります。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
     <div id="waline"></div>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
     <script type="module">
@@ -105,6 +116,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
         search: false,
         pageSize: 100,
         commentSorting: 'latest',
+        locale: { placeholder: '投稿は管理人の承認後に表示されます。野球の話をどうぞ' },
         pageview: true,
       });
     </script>
