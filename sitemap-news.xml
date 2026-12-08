@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-morishita-masahito-softbank-protect-list-28.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00+09:00</news:publication_date>
+      <news:title>森下暢仁の人的補償はどうなる　ソフトバンクはプロテクト28人の選択へ、過去には田中正義・甲斐野央が移籍</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-softbank-kawase-akira-contract-morishita-classmate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク川瀬晃、200万円増の5200万円で契約更改　同学年・森下暢仁の加入発表に「鳥肌が立つ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-dena-ito-hikaru-coach-return-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00+09:00</news:publication_date>
+      <news:title>DeNA伊藤光氏がコーチで古巣復帰　2軍野手育成コーチ補佐、背番号92で指導者スタート</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-sugano-tomoyuki-giants-return-egawa-view.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰は「無いと思う」　江川卓氏が見解、メジャーで終える思いが強いと分析</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-geneki-draft-2026-dec9-preview.html</loc>
     <news:news>
       <news:publication>
