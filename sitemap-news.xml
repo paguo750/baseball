@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-mitsuka-rui-giants-development-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:00:00+09:00</news:publication_date>
+      <news:title>巨人・三塚琉生が育成再契約　秋季キャンプで松井秀喜監督の前で推定110メートル弾を放った22歳の大砲候補</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-suzuki-yamato-giants-development-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:00:00+09:00</news:publication_date>
+      <news:title>巨人・鈴木大和、160万円増の600万円で育成再契約　「僕の実力不足」、DH制追い風に3度目の支配下昇格へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-chinen-taisei-giants-development-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:00:00+09:00</news:publication_date>
+      <news:title>巨人・知念大成、130万円増の550万円で育成再契約　小林誠司の声かけに「救われたのが大きい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-nishimura-ruito-yakult-contract-1000.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト西村瑠伊斗、300万円増の1000万円で契約更改　色紙に「全部取る」、レギュラーと本塁打王を狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-ise-hiromu-dena-starter-challenge-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:00:00+09:00</news:publication_date>
+      <news:title>DeNA伊勢大夢、現状維持1億4000万円で契約更改　中継ぎ52試合から「もう一度先発に挑戦したい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-seibu-mlb-players-11-taira-takahashi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:00:00+09:00</news:publication_date>
+      <news:title>西武、メジャー輩出選手数11人で球団別トップ　平良海馬・高橋光成の移籍で巨人を抜く</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-hammond-hayate-ventures-shizuoka-join.html</loc>
     <news:news>
       <news:publication>
