@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-matoba-riku-hanshin-draft5-90kg-goal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラフト5位・的場吏玖、背番号46で甲子園初勝利へ　187センチの技巧派右腕は90キロへの増量を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-chunichi-spring-camp-2027-chatan-schedule.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:00:00+09:00</news:publication_date>
+      <news:title>中日、2027年春季キャンプ日程を発表　1軍は沖縄・北谷で2月1日から24日まで、休養日は5日</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-kinoshita-mikiya-contract-tommy-john-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・木下幹也、年俸390万円で契約更改　トミー・ジョン手術から復活し同級生・度会隆輝らに「負けたくない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-hirozawa-yu-contract-closer-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト広沢優、1300万円増の1800万円で契約更改　43試合登板の大型右腕が「守護神を狙いたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-mizuno-tatsuki-contract-second-base-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T15:00:00+09:00</news:publication_date>
+      <news:title>日本ハム水野達稀、増額で契約更改　背番号6で二塁コンバートへ、来季はOPS.800と最多安打を狙う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-morishita-masahito-farewell-2026.html</loc>
     <news:news>
       <news:publication>
