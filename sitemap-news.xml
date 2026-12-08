@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-shimauchi-sotaro-contract-fa-crisis-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00+09:00</news:publication_date>
+      <news:title>広島・島内颯太郎、2000万円減の1億1000万円で契約更改　森下暢仁・坂倉将吾のFA移籍に「チームとしての危機感もある」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-lotte-coaching-staff-2027-ochiai-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、2027年のコーチ陣を発表　落合英二氏が2017年以来の古巣復帰、ディロン氏は1軍野手総合兼打撃コーチ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-sakaguchi-kosuke-contract-double-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト阪口皓亮、倍増の2400万円で契約更改　自己最多34試合登板から来季は「チームの礎」に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-sugano-tomoyuki-rockies-return-love-call.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の去就、ロッキーズ専門メディアは残留を推す　巨人復帰待望論が上がる中で「呼び戻すのに多額の資金は必要ない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-wakatsuki-kenya-contract-200m-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス若月健矢、2000万円増の2億円で契約更改　戸柱恭孝・森友哉との捕手競争へ「試合に出れるように」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-morishita-masahito-softbank-protect-list-28.html</loc>
     <news:news>
       <news:publication>
