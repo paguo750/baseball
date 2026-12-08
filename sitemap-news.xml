@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-sato-teruaki-taira-kaima-posting-318-oku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明と平良海馬のポスティング計318億円契約、海外識者が絶賛　「日本の育成への信頼の表れ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-dena-yamasaki-yasuaki-shoulder-250-saves.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00+09:00</news:publication_date>
+      <news:title>DeNA山崎康晃、失速の一因に肩の痛みがあったと告白　通算250セーブまであと4「キャンプで見違える姿を」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-hanshin-aiba-kanta-first-team-camp-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ4相羽寛太、来春キャンプ1軍スタート内定　藤川球児監督がサプライズ明言「右のショートで若い」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-nakayama-yuzuki-two-way-shibata-leo-draft-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00+09:00</news:publication_date>
+      <news:title>大商大・中山優月、大学日本代表合宿で志願登板し最速147キロ　柴田獅子に続く二刀流の新潮流、2027年ドラフトの目玉候補へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-carp-tatsumi-konosuke-shuto-road-2026.html</loc>
     <news:news>
       <news:publication>
