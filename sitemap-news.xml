@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-geneki-draft-2026-dec9-preview.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフトは12月9日開催　5回目は対象規定を修正、全球団1人出て1人入る仕組みで結果は当日発表</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-morishita-masahito-softbank-official.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:00:00+09:00</news:publication_date>
+      <news:title>森下暢仁、ソフトバンク入団を正式発表　背番号18、4年総額20億円超でFA争奪戦を制す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-maeda-yugo-rookie-trio-interest.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク前田悠伍の〝生態〟に新人・鈴木泰成ら即戦力トリオが興味津々　「何か特別なことを考えてるんじゃないか」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-sato-teruaki-taira-kaima-posting-318-oku.html</loc>
     <news:news>
       <news:publication>
