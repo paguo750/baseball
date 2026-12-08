@@ -241,7 +241,7 @@ section.card.next-read h2{font-size:15px;margin-bottom:8px}
 .tag-more summary{display:inline-block;cursor:pointer;border:1px solid var(--line,#d8dee6);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--navy);background:#fff}
 .tag-more[open ] summary{margin-bottom:4px}
 
-/* 一覧の開閉トグル（方式A, 2026-11-30 Ikedaルール）: 先頭5件＋残りは details で開閉 */
+/* 一覧の開閉トグル（方式A, 2026-11-30 表示ルール）: 先頭5件＋残りは details で開閉 */
 .list-more{margin-top:6px}
 .list-more summary{display:inline-block;cursor:pointer;border:1px solid var(--line,#d8dee6);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--navy);background:#fff}
 .list-more[open ] summary{margin-bottom:8px}
@@ -354,7 +354,7 @@ footer.site nav a, footer.site .inner a { line-height: 2; }
 .tl-body a { font-weight: 700; line-height: 1.45; }
 .tl-meta { color: #7a8794; font-size: .75rem; }
 
-/* ===== ぱぐスタ トップ v4（寄せ切り・2026-12-05 Ikeda承認） ===== */
+/* ===== ぱぐスタ トップ v4（寄せ切り・2026-12-05 承認済み） ===== */
 .fv4-hero { padding: 88px 0 96px; background: #fff; }
 .fv4-kicker { font-family: 'Poppins', 'Noto Sans JP', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .26em; color: #c23a32; margin-bottom: 28px; }
 .fv4-kicker-gold { color: #c9a227; }
