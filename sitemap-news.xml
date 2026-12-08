@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-hammond-hayate-ventures-shizuoka-join.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00+09:00</news:publication_date>
+      <news:title>前ソフトバンク田中怜利ハモンド、ハヤテベンチャーズ静岡へ入団　背番号48で「もう一度12球団の舞台に戻る」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-iwasaki-suguru-hanshin-toy-donation-nishinomiya.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00+09:00</news:publication_date>
+      <news:title>阪神・岩崎優、西宮市の保育所へ約100万円分の玩具を寄贈　50試合登板で6年連続50試合、子どもたちとモルックで交流</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-kimura-hikaru-fujita-yutaro-softbank-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク木村光、1800万円増の3100万円で契約更改　自己最多38試合登板、藤田悠太郎は630万円でサイン</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-tongu-yuma-orix-development-contract-144.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00+09:00</news:publication_date>
+      <news:title>オリックス頓宮裕真、2500万円減の6000万円で育成契約　背番号144から首位打者の復活へ「これを正解にするだけ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-08-tobashira-yasutaka-orix-introduction-fa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00+09:00</news:publication_date>
+      <news:title>オリックス戸柱恭孝が入団会見、背番号3で単年7500万円　FA移籍のベテラン捕手「顔は怖いけど怖くない」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-08-matoba-riku-hanshin-draft5-90kg-goal.html</loc>
     <news:news>
       <news:publication>
