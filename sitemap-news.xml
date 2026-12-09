@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-hashimoto-seiya-lotte-saburo-kantai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・サブロー監督、現役ドラフト獲得の橋本星哉に期待　「2軍監督時代によく打たれた、率が残るタイプ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-giants-ikusei-sonoda-kameda-kawaharada-keiyaku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・園田純規は10万円増の430万円で契約更改　亀田啓太・川原田純平ら育成選手が支配下入りへ勝負の来季</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-hiroike-kosei-yankees-minor-kaiken.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00+09:00</news:publication_date>
+      <news:title>慶大・広池浩成、ヤンキースとマイナー契約で会見　最速156キロ右腕「野球で成功するまでは何者でもない」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-tamura-giants-keiyaku-159km.html</loc>
     <news:news>
       <news:publication>
