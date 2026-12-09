@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-okamoto-kazuma-bluejays-first-year-interview.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T02:00:00+09:00</news:publication_date>
+      <news:title>岡本和真、メジャー1年目は33本塁打92打点　帰国中の自主トレとロックアウトで見通せないキャンプ入りを語る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-yoshida-masataka-redsox-trade-release-report.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T02:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚の去就に米メディアが厳しい提言　レッドソックスは年俸負担してでもトレードを、引き取り手なければ契約解除も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-giants-komori-kotaro-active-draft-background.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T02:00:00+09:00</news:publication_date>
+      <news:title>巨人が現役ドラフトで小森航大郎を獲得した背景　2軍OPS1.012、若手野手の底上げへ佐々木俊輔級ブレイク期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-egawa-takashi-hiroshima-hanshin-rebuild.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T02:00:00+09:00</news:publication_date>
+      <news:title>江川卓氏が来季苦労しそうな2球団に広島と阪神　森下・坂倉、佐藤輝明の離脱で「中心が抜けちゃった」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-igarashi-ryota-hiroshima-tokoda-kikkawa.html</loc>
     <news:news>
       <news:publication>
