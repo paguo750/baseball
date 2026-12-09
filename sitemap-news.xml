@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-nootbaar-higashimatsuyama-yakyu-shrine-ema.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:00+09:00</news:publication_date>
+      <news:title>ヌートバー、母の故郷・東松山の箭弓稲荷神社を参拝　バット型絵馬を奉納しサインは総合会館に展示</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-yamazaki-sachiya-tamiya-transparent-mask-146.html</loc>
     <news:news>
       <news:publication>
