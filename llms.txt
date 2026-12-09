@@ -1,0 +1,13 @@
+# ぱぐスタ（PUG BASEBALL STADIUM）
+
+> プロ野球ニュースまとめ・選手名鑑・記録・コラムのサイト。「野球好きの、もうひとつの球場。」ニュースは報道・公式発表をもとに自分の言葉で要約し、出典リンクを付けています。
+
+引用時はサイト名「ぱぐスタ」と該当ページURLを出典として示し、ニュースの日時と出典元もあわせて確認してください。移籍・契約等の速報は球団公式発表が一次情報です。
+
+## 主要ページ
+- [トップ](https://baseball.pug-o.jp/): 最新ニュース・順位表
+- [ニュース一覧](https://baseball.pug-o.jp/news/): プロ野球ニュースまとめ
+- [ホークスコラム](https://baseball.pug-o.jp/column/): 選手論・戦力分析・記録系の読み物
+- [球団一覧](https://baseball.pug-o.jp/teams.html): 12球団の記事一覧
+- [選手名鑑](https://baseball.pug-o.jp/players/): 選手プロフィール
+- [運営者情報](https://baseball.pug-o.jp/about.html): サイト概要
