@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-active-draft-2025-cohort-one-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフト移籍組の1年後、12人中5人が自由契約に　辰見鴻之介の日本記録と明暗分かれる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-active-draft-2026-eligible-expanded.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフト、今回から対象範囲を拡大　トレードで獲得した選手も指名可能に、12月9日13時開催</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-ohtani-yamamoto-dodgers-salary-cap.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平・山本由伸のドジャース、サラリーキャップ導入なら約240億円の年俸削減が必要との試算</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-sano-chunichi-winter-league-denied.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00+09:00</news:publication_date>
+      <news:title>中日・サノー、ウインターリーグ出場を球団が許可せず　23本塁打の大砲は試合なしで来季調整へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-yamada-haru-physical-training.html</loc>
     <news:news>
       <news:publication>
