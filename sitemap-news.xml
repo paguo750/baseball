@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-oda-shoki-giants-mlb-egawa-decision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:00:00+09:00</news:publication_date>
+      <news:title>織田翔希の巨人入団か米挑戦か　江川卓氏は「年内は結論出ない」と進路決断の時期を予想</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-mlb-labor-talks-resume-dec10-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:00:00+09:00</news:publication_date>
+      <news:title>MLB労使交渉、12月10日に再開へ　ロックアウト後初の協議、サラリーキャップ巡る対立が焦点</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-sakamoto-seishiro-pitch-clock.html</loc>
     <news:news>
       <news:publication>
