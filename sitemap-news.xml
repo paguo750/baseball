@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-hanshin-active-draft-sixth.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+09:00</news:publication_date>
+      <news:title>阪神、現役ドラフトで今オフ6人目の「外部」の血　FA3人獲得に続く星野改革以来の大量流入へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-katayama-koshin-keiyaku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+09:00</news:publication_date>
+      <news:title>DeNA・片山皓心、750万円増の1850万円で契約更改　来季は100イニング登板とローテーション入りを目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-kitayama-koki-keiyaku-2oku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・北山亘基、1億500万円増の推定2億円で契約更改　伊藤大海のカブス移籍に「代わり以上の役割を」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-maeda-yugo-jishutore-kansai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+09:00</news:publication_date>
+      <news:title>前田悠伍、2027年1月の自主トレは「関西でやります」　ソフトバンク支配下49選手の動向一覧が公開</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-active-draft-kobayashi-issue.html</loc>
     <news:news>
       <news:publication>
