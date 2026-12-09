@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-chinplay-koplay-taisho-2026-broadcast.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00+09:00</news:publication_date>
+      <news:title>プロ野球珍プレー好プレー大賞2026は今夜19時放送　出川哲朗・藤原丈一郎の新MC体制で</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-suekane-shota-farewell-morishita-sakakura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00+09:00</news:publication_date>
+      <news:title>広島・末包昇大が森下暢仁・坂倉将吾へ惜別3ショット　FA移籍組に「またグランドで」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-nakamura-yuto-taiwan-winter-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・中村優斗、台湾ウィンターリーグで3勝・防御率1.80　最速157キロで開幕ローテ入りへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-yanagita-yuki-talkshow-41-years-old.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00+09:00</news:publication_date>
+      <news:title>柳田悠岐は41歳まで現役続行へ　糸井嘉男氏は「45歳まで見たい」とトークショーで期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-okamoto-kazuma-bluejays-first-year-interview.html</loc>
     <news:news>
       <news:publication>
