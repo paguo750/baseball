@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-yamada-haru-physical-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00+09:00</news:publication_date>
+      <news:title>西武・山田陽翔、師匠・平良海馬ばりの体づくりへ　右肘手術を経て上半身トレーニング再開</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-hanamaki-higashi-trio-university.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00+09:00</news:publication_date>
+      <news:title>花巻東トリオの進路決定　古城大翔・萬谷堅心は早大、赤間史弥は青学大に合格</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-hanshin-scout-meeting-2027-draft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00+09:00</news:publication_date>
+      <news:title>阪神スカウト会議、2027年ドラフト候補をリストアップ　関大・百合沢飛、大商大・真鍋慧ら関西勢に注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-takahashi-hiroto-offseason-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00+09:00</news:publication_date>
+      <news:title>中日・高橋宏斗、オフは自主トレ専念を宣言　テレビ・イベント出演を見送り来季逆襲へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-oda-shoki-giants-mlb-egawa-decision.html</loc>
     <news:news>
       <news:publication>
