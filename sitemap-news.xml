@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-yoshida-masataka-hamstring-talk-show.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T23:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚、今季の左太もも裏負傷は「断裂だった」　柳田悠岐・糸井嘉男とのトークショーで明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-suzuki-seiya-padres-left-field-position.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T23:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也のパドレス守備位置は左翼か右翼か　米メディアがタティスJr.との共存案を提言</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-sato-kazuma-chunichi-geneki-draft.html</loc>
     <news:news>
       <news:publication>
