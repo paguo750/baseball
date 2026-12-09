@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-mitsuka-rusei-okamoto-kazuma-training-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・三塚琉生、育成再契約で現状維持450万円　今オフも岡本和真に弟子入りし自主トレへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-ishizuka-yusei-urada-shunsuke-giants-talkshow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・石塚裕惺は100試合100安打、浦田俊輔は全143試合出場へ　同期コンビがプロ1号争いも宣言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-fushimi-torai-nakagawa-keita-hanshin-fa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・伏見寅威、FA加入の中川圭太に太鼓判　オリックス時代の同僚「環境に左右されなさそう」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-nootbaar-higashimatsuyama-yakyu-shrine-ema.html</loc>
     <news:news>
       <news:publication>
