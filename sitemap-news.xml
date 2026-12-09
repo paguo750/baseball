@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-ishikawa-takaya-dominican-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00+09:00</news:publication_date>
+      <news:title>中日・石川昂弥、ドミニカでタティスJr.らMLBスターと自主トレ　今季11本塁打の大砲が豪華メンバーと汗</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-sato-teruaki-cubs-contract-background.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明カブス移籍、6年約191億円契約の背景に村上宗隆・岡本和真の活躍　米メディア「弱点があっても活躍できると示した」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-kikuchi-yusei-taira-takahashi-mlb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、西武後輩の平良海馬・髙橋光成のメジャー移籍を祝福　8年前の約束を果たした2人に「自分のことのように嬉しい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-onishi-hiroki-keiyaku-8100.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・大西広樹、900万円減の8100万円で契約更改　15試合登板の今季から「60登板でやり返したい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-hanshin-active-draft-sixth.html</loc>
     <news:news>
       <news:publication>
