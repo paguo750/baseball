@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-tamura-giants-keiyaku-159km.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・田村朋輝、現状維持の410万円で契約更改　最速159キロ右腕が「来年は160出したい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-masuda-rakuten-geneki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00+09:00</news:publication_date>
+      <news:title>楽天が広島・益田武尚を現役ドラフトで獲得　2軍防御率2.42の右腕が新天地で再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-hashimoto-lotte-hirohata-dena-geneki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00+09:00</news:publication_date>
+      <news:title>ロッテがヤクルト・橋本星哉を現役ドラフトで獲得　広畑敦也はDeNAへ、捕手登録で外野も守る左打者</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-komori-giants-izumi-hiroshima-geneki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00+09:00</news:publication_date>
+      <news:title>巨人が楽天・小森航大郎を現役ドラフトで獲得　泉圭輔は広島へ、野手獲得はオコエ瑠偉以来4年ぶり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-yamamura-hanshin-tsuda-seibu-geneki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00+09:00</news:publication_date>
+      <news:title>阪神が西武・山村崇嘉を現役ドラフトで獲得　津田淳哉は西武へ、野手補強を続ける阪神の底上げ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-nakachi-orix-sato-kazuma-chunichi-geneki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00+09:00</news:publication_date>
+      <news:title>中日・仲地礼亜がオリックスへ、佐藤一磨は中日へ　ドラフト1位と育成1位が入れ替わる現役ドラフトの実質交換</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-sekine-taiki-yakult-hashimoto-lotte-geneki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルトがDeNA・関根大気を現役ドラフトで獲得　橋本星哉はロッテへ、DeNA一筋13年の外野手が新天地</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-kamikawabata-softbank-otake-fuga-nipponham-geneki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンクが日本ハム・上川畑大悟を獲得　大竹風雅は日本ハムへ、現役ドラフトでライバル同士が入れ替わり</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-matsumoto-kengo-yakult-keiyaku.html</loc>
     <news:news>
       <news:publication>
