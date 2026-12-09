@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-matsumoto-kengo-yakult-keiyaku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・松本健吾、1600万円増の3600万円で契約更改　今季6勝の3年目右腕、来季の目標は「先発完投」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-ito-hiromi-cubs-sayonara-kaiken-escon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:00:00+09:00</news:publication_date>
+      <news:title>伊藤大海、カブス移籍前の公開記者会見は12月20日にエスコンで　入場無料、ダルビッシュ・大谷に続くさよなら会見</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-harimoto-isao-owakare-no-kai-oh-sadaharu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:00:00+09:00</news:publication_date>
+      <news:title>張本勲さんのお別れの会に王貞治氏ら　通算3085安打の安打製造機、盟友が「優しい男だった」と追悼</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-geneki-draft-2026-results-12-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T17:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフト2026結果一覧　仲地礼亜がオリックス、上川畑大悟がソフトバンクへ、12選手の移籍先が決定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-sugano-tomoyuki-giants-egawa-view.html</loc>
     <news:news>
       <news:publication>
