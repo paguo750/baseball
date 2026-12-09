@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-sato-kazuma-chunichi-geneki-draft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T22:00:00+09:00</news:publication_date>
+      <news:title>中日がオリックス・佐藤一磨を現役ドラフトで獲得　190センチ大型左腕、工藤新監督のもとで覚醒へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-tsuda-junya-seibu-geneki-draft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T22:00:00+09:00</news:publication_date>
+      <news:title>西武が阪神・津田淳哉を現役ドラフトで獲得　ファーム優秀選手賞の25歳右腕、山村崇嘉と入れ替わり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-otake-fuga-nipponham-geneki-draft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T22:00:00+09:00</news:publication_date>
+      <news:title>日本ハムがソフトバンク・大竹風雅を現役ドラフトで獲得　今季防御率0.00、最速155キロ右腕「昼食が喉を通らなかった」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-hirohata-atsuya-dena-geneki-draft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:00:00+09:00</news:publication_date>
+      <news:title>DeNAがロッテ・広畑敦也を現役ドラフトで獲得　今季4登板の最速154キロ右腕「自分らしく頑張りたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-izumi-keisuke-hiroshima-geneki-draft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:00:00+09:00</news:publication_date>
+      <news:title>広島が巨人・泉圭輔を現役ドラフトで獲得　通算179登板の右腕に編成部長「安心して任せられる」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-hashimoto-seiya-lotte-saburo-kantai.html</loc>
     <news:news>
       <news:publication>
