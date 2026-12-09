@@ -1,6 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-sugano-tomoyuki-giants-egawa-view.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰は「無いと思う」　江川卓氏が去就未定のFA右腕に「メジャーで終えたいはず」と見解</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-darvish-ohtani-samurai-card-topps.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:00:00+09:00</news:publication_date>
+      <news:title>ダルビッシュ有、大谷翔平・イチローら侍ジャパンのトレカに「これは欲しい」　Toppsの新シリーズに反応</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-aizawa-byakko-giants-keiyaku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:00:00+09:00</news:publication_date>
+      <news:title>巨人・相沢白虎、20万円増の400万円で契約更改　3軍で本塁打は昨季6本から12本に倍増</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-seibu-senshukai-sumida-chihiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:00:00+09:00</news:publication_date>
+      <news:title>西武の選手会長は隅田知一郎に　外崎修汰からバトンタッチ、副会長は渡辺勇太朗と渡部聖弥</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-nakagawa-keita-fa-kohyo-jinteki-hosho.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:00:00+09:00</news:publication_date>
+      <news:title>阪神・中川圭太のFA契約締結をNPBが公示　Bランクで人的補償リストは2週間以内にオリックスへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-masuda-shu-yakult-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・増田珠、3400万円増の5000万円で契約更改　リーグ2位の打率.293から2ケタ本塁打を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-jinguji-okashiro-hanshin-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00+09:00</news:publication_date>
+      <news:title>阪神・神宮僚介と岡城快生が社会福祉法人を訪問　約30人とキャッチボールなどで交流</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-fighters-kamasta-fan-meeting-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、2軍ファン感で優勝ペナントのレプリカを配布　12月12日に鎌ケ谷で6選手が参加</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-shoji-kota-keiyaku-3800.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・荘司宏太、400万円減の3800万円で契約更改　昨季新人王が今季25登板から巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-yoshida-masataka-redsox-trade-future.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚の去就に米メディアが厳しい見方　レッドソックスで出場機会は限られ、移籍・トレードの可能性も指摘</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-ishikawa-takaya-dominican-training.html</loc>
     <news:news>
       <news:publication>
