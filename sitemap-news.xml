@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-active-draft-kobayashi-issue.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフトの課題を小林至氏が指摘　2巡目指名は過去一度のみ「流動化という意味では弱い」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-suzuki-seiya-padres-contract-cost.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也パドレス移籍、5年約176億円に指名権の代償も　米メディア「初の球宴へ正真正銘のチャンス」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-09-sugano-giants-return-dodgers-recommendation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰説が浮上する中、米メディアはドジャース獲得を推奨　「お買い得」と評価</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-09-active-draft-2025-cohort-one-year.html</loc>
     <news:news>
       <news:publication>
