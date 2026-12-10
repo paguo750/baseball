@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-hasegawa-shinya-seibu-contract-number1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00+09:00</news:publication_date>
+      <news:title>西武・長谷川信哉、2000万円増の5400万円で契約更改　栗山巧の背番号1継承を将来の目標に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-shoji-kosei-rakuten-contract-7500.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00+09:00</news:publication_date>
+      <news:title>楽天・荘司康誠、3500万円増の7500万円で契約更改　9勝＆最多奪三振から来季は沢村賞を狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-izumi-keisuke-hiroshima-abe-line-message.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00+09:00</news:publication_date>
+      <news:title>泉圭輔、広島移籍で阿部慎之助前監督から長文LINE　「打倒・松井巨人で頑張ります」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-yamamoto-yoshinobu-dodgers-fan-favorite-poll.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00+09:00</news:publication_date>
+      <news:title>山本由伸、ドジャースファンの「好きな選手」人気1位　大谷翔平らを抑え30.1％の票を集める</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-hiroshima-carp-spring-camp-2027-schedule.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00+09:00</news:publication_date>
+      <news:title>広島、2027年春季キャンプ日程を発表　1軍は2月1日・日南から沖縄へ、25日まで</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-npb-sato-teruaki-free-agent-tokoda-hiroshima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00+09:00</news:publication_date>
+      <news:title>NPB公示、佐藤輝明が自由契約選手に　床田寛樹と広島の2027年契約締結合意も発表</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-togo-shosei-15-wins-sugano-cheer-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00+09:00</news:publication_date>
+      <news:title>巨人・戸郷翔征、菅野智之のエールを胸に来季15勝宣言　自己最多12勝の壁を越える決意</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-komori-kotaro-giants-competition-matsui.html</loc>
     <news:news>
       <news:publication>
