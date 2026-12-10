@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-maegawa-sato-advice-three-color-bats.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・前川右京、佐藤輝明の金言「バッティングに正解はない」　3色バットと新スイングで外野定位置へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-motoyama-newcomers-pipe-role.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・元山飛優、新加入組の“パイプ役”に名乗り　現役ドラフト加入の山村崇嘉へ「最初の印象が大事」と助言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-shimamura-fa-trio-summary.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・嶌村本部長、FA3選手同時獲得を総括「やってしかるべき補強」　人的補償のプロテクトは「頭の中にある」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-hojo-matsubara-academy-coach.html</loc>
     <news:news>
       <news:publication>
