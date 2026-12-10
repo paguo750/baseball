@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-hojo-matsubara-academy-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・北條史也と松原快がアカデミーコーチに　島田海吏と藤本敦士氏は野球振興室で普及活動へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-nipponham-narama-kamikawabata-departure.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・奈良間大己、上川畑大悟のソフトバンク移籍に「精神的支柱がいなくなった」　中島卓の引退で年長組へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-rakuten-soto-acquisition-yoshii-reunion.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00+09:00</news:publication_date>
+      <news:title>楽天、ロッテ自由契約のソト獲得へ　吉井理人監督と再会、テジェスと左右の大砲で打線補強</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-fa-compensation-ito-kirishiki-protect.html</loc>
     <news:news>
       <news:publication>
