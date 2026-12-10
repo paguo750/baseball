@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-meikyukai-general-meeting-matsui-welcome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:00:00+09:00</news:publication_date>
+      <news:title>名球会総会、古田敦也理事長が巨人・松井秀喜監督に「ウェルカム。誘いますよ」　ロッテ・益田直也は初参加で緊張</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-ishida-yutaro-dena-number-18-radio.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:00:00+09:00</news:publication_date>
+      <news:title>DeNA・石田裕太郎、背番号18は「それ以外なら断ろうと思っていた」　来季160イニング＆15勝を宣言</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-sakakibara-nanato-meiji-celebration.html</loc>
     <news:news>
       <news:publication>
