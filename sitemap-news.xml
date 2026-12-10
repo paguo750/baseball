@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-egawa-giants-further-reinforcement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00+09:00</news:publication_date>
+      <news:title>巨人の今オフさらなる補強に江川卓氏「誰なんでしょうね」　外国人選手の獲得可能性に言及</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-egawa-ito-hiromi-mlb-adaptation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00+09:00</news:publication_date>
+      <news:title>江川卓氏、伊藤大海のメジャー適応へ助言　「投球の方法を早く見つけること」フォーク減らし変化球の工夫を</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-egawa-sato-teruaki-mlb-strike-zone.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00+09:00</news:publication_date>
+      <news:title>江川卓氏、佐藤輝明のメジャー適応に独自の見方　「インコースは打たなくてよくなる」35本塁打の可能性も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kikuchi-yusei-junior-team-iwate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、地元・岩手に中学生の硬式野球チーム設立へ　現役メジャーリーガーの異例の育成構想</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kyushinkai-forum-oh-kikuchi-yusei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00+09:00</news:publication_date>
+      <news:title>王貞治氏代表の球心会、菊池雄星ら大リーガー交え野球振興フォーラム　競技人口減に「屈するわけにはいかない」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-kikuchi-yusei-oda-shoki-mlb-ace.html</loc>
     <news:news>
       <news:publication>
