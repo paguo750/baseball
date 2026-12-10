@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-softbank-nipponham-active-draft-kamikawabata-otake.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンクと日本ハム、現役ドラフトで3年ぶり“実質トレード”　上川畑大悟と大竹風雅、上位指名組の入れ替わりは今回が初</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-boras-ohtani-effect-mlb-lockout-salary-cap.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平効果で「記録的な収益」　敏腕代理人ボラス氏がサラリーキャップ導入に反論、MLB労使交渉の焦点に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-ohtani-shohei-sports-illustrated-power-list-50.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、米誌「最も影響力のあるスポーツ選手50人」に選出　MLB現役選手で唯一、競技外収入は約201億円と推計</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-mitsuka-rusei-okamoto-kazuma-training-giants.html</loc>
     <news:news>
       <news:publication>
