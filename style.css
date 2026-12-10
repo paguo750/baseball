@@ -416,3 +416,70 @@ html{scroll-padding-top:16px}
 /* angle3-20261208 reduced motion */
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+/* header-b 20261210 */
+/* ヘッダーB案 共通部品（試作 2026-12-10）
+   2段：ロゴ行（52px）＋横スクロールナビ行（ピル36px＋余白8px）＝約96px固定。stickyなし。
+   サイト別に --hb-* 変数だけ差し替えて全サイト展開する想定。
+   使い方:
+   <header class="hb">
+     <div class="hb-row1">
+       <a class="hb-brand" href="/">サイト名</a>
+       <a class="hb-search" href="/search.html" aria-label="検索">🔍</a>
+     </div>
+     <nav class="hb-nav" aria-label="サイト内メニュー">
+       <a href="..." aria-current="page">主要項目を左から</a> ...
+     </nav>
+   </header>
+*/
+.hb{
+  --hb-bg:#fdfbf7; --hb-ink:#33302b; --hb-ink-soft:#6f6a61;
+  --hb-line:#e7dfd2; --hb-accent:#b04a6e; --hb-pill-bg:#f1ead9; --hb-pill-ink:#33302b;
+  background:var(--hb-bg); color:var(--hb-ink);
+  border-bottom:1px solid var(--hb-line);
+  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  .hb{ --hb-bg:#211e1a; --hb-ink:#f0ebe2; --hb-ink-soft:#b8b0a2; --hb-line:#453f36;
+       --hb-accent:#eda0b3; --hb-pill-bg:#3a352c; --hb-pill-ink:#f0ebe2; }
+}
+/* 野球（ネイビー面）用バリアント：固定の濃背景＋明文字でダークでも不変 */
+.hb--navy{ --hb-bg:#12283f; --hb-ink:#ffffff; --hb-ink-soft:#a9bccf; --hb-line:#c9a227;
+  --hb-accent:#e8d48a; --hb-pill-bg:rgba(255,255,255,.10); --hb-pill-ink:#eef2f7; }
+
+.hb-row1{
+  max-width:1080px; margin:0 auto; padding:0 16px; height:52px;
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+}
+.hb-brand{
+  font-weight:700; font-size:1.15rem; letter-spacing:.04em; text-decoration:none;
+  color:var(--hb-ink); display:inline-flex; align-items:center; gap:8px; min-height:44px;
+  white-space:nowrap;
+}
+.hb-brand .hb-sub{ font-size:.62rem; font-weight:400; letter-spacing:.12em; color:var(--hb-ink-soft); }
+.hb-brand .hb-curl{ color:var(--hb-accent); font-size:1.25rem; line-height:1; }
+.hb-search{
+  flex:0 0 auto; width:44px; height:44px; font-size:1.15rem; line-height:1;
+  text-decoration:none; color:var(--hb-pill-ink); background:var(--hb-pill-bg);
+  border-radius:50%; display:inline-flex; align-items:center; justify-content:center;
+}
+.hb-nav{
+  max-width:1080px; margin:0 auto; padding:0 16px 8px;
+  display:flex; gap:6px; overflow-x:auto; flex-wrap:nowrap;
+  scrollbar-width:none; -webkit-overflow-scrolling:touch;
+  /* 右端フェードで「まだ続く」ことを示す */
+  -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);
+          mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);
+}
+.hb-nav::-webkit-scrollbar{ display:none; }
+.hb-nav a{
+  flex:0 0 auto; font-size:.85rem; font-weight:600; text-decoration:none;
+  color:var(--hb-pill-ink); background:var(--hb-pill-bg);
+  border-radius:999px; padding:0 13px; min-height:36px;
+  display:inline-flex; align-items:center; white-space:nowrap;
+}
+.hb-nav a[aria-current="page"]{ background:var(--hb-accent); color:#fff; }
+.hb--navy .hb-nav a[aria-current="page"]{ background:#c9a227; color:#12283f; }
+@media (min-width:728px){
+  .hb-row1{ height:56px; }
+  .hb-nav{ mask-image:none; -webkit-mask-image:none; }
+}
