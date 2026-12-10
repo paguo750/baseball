@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-takagi-yutaka-hanshin-shortstop-warning.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00+09:00</news:publication_date>
+      <news:title>高木豊氏、大型補強の阪神に辛口警鐘「ショートが決まらない」　佐藤輝明の穴は上林誠知・中川圭太・立石正広で埋める計算</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-boras-mlb-lockout-private-equity.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウトの影に投資ファンド？　大物代理人ボラス氏が「金融のオオカミ」と批判、サラリーキャップ導入の背景を指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-giants-takemaru-richard-wife-oshi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00+09:00</news:publication_date>
+      <news:title>巨人・竹丸和幸の「悲しい顔」が母性くすぐる？　リチャードの妻・外薗葉月さんの推し判明、球団公式動画で舞台裏</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-imagawa-yuma-kamikawahata-transfer-fighters.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・今川優馬、現役ドラフトでソフトバンク移籍の上川畑大悟に「寂しい」　同学年は3人に、来季1軍での対戦を熱望</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-taniguchi-asahi-seibu-contract-talk-show.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00+09:00</news:publication_date>
+      <news:title>西武・谷口朝陽、現状維持280万円で契約更改　金子功児と堀越啓太・黒木優太のトークショー追加出演も発表</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-ogasawara-shinnosuke-giants-mlb-pitch-limit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00+09:00</news:publication_date>
+      <news:title>巨人・小笠原慎之介、メジャー時代の球数制限に「難しかった」　松井秀喜監督新体制で120球ブルペンから飛躍へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-kumagai-takaya-hanshin-fa-stay-fans-applause.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00+09:00</news:publication_date>
+      <news:title>阪神・熊谷敬宥、FA残留でファンの拍手に「残ってよかった」　来季へ肉体強化、80試合出場のユーティリティー</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-murton-noto-youth-baseball-coaching.html</loc>
     <news:news>
       <news:publication>
