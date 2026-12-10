@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-sakakibara-nanato-meiji-celebration.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラフト1位・榊原七斗、明大優勝祝勝会で「阪神タイガースの応援を」　同期3人への負けん気も宣言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-masaki-tomoya-exit-velocity-190.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・正木智也、打球速度190キロ到達へ　今季12球団トップ188.5キロから大谷翔平級目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-maeda-yugo-hawks-movie-stage-greeting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、球団映画の舞台あいさつで来季の規定投球回到達を宣言　上茶谷大河は“クソガキ”ぶりを暴露</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-egawa-giants-further-reinforcement.html</loc>
     <news:news>
       <news:publication>
