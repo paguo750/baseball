@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-komori-kotaro-giants-competition-matsui.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:00:00+09:00</news:publication_date>
+      <news:title>巨人加入の小森航大郎、若手ライバルずらり　松井秀喜監督1年目のチーム内競争を活性化へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-hosokawa-ryohei-yazawa-eikichi-live.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・細川凌平、矢沢永吉のライブ参戦を報告　登場曲に使う大ファンの貴重ショット</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kamikawabata-daigo-softbank-thanks-nipponham.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:00:00+09:00</news:publication_date>
+      <news:title>上川畑大悟、ソフトバンク移籍で日本ハムへ感謝の投稿　「最後に一つだけ、僕の応援歌マジで最高でした」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-masuda-takemasa-rakuten-bullpen-active-draft.html</loc>
     <news:news>
       <news:publication>
