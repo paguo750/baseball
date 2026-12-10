@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kikuchi-yusei-oda-shoki-mlb-ace.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、織田翔希に「球界の宝」　巨人ドラフト1位の米挑戦へ「数年後メジャーでエースになれる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kataoka-atsushi-kai-takuya-trade-big-news.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00+09:00</news:publication_date>
+      <news:title>片岡篤史氏、甲斐拓也の楽天移籍は「今年一番のビッグニュース」　FA加入2年でのトレードに驚き</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-taisei-izumi-keisuke-hiroshima-message.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・大勢、現役ドラフトで広島移籍の泉圭輔へエール　カープファンに「温かく迎えて」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-nakagawa-kodai-dominican-winter-struggle.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00+09:00</news:publication_date>
+      <news:title>DeNA・中川虎大、ドミニカ武者修行で苦戦　2者連続被弾で防御率17.36に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-sakamoto-yuya-dena-contract-4000.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00+09:00</news:publication_date>
+      <news:title>DeNA・坂本裕哉、400万円減の4000万円で契約更改　左の中継ぎとして巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-takahashi-kona-diamondbacks-egawa-advice.html</loc>
     <news:news>
       <news:publication>
