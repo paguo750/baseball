@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-ohtani-shohei-mlb-fan-survey-overrated.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、米ファン調査で「最も過大評価」1位に452票　山本由伸・佐々木朗希ら日本勢も各項目に名前</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kaneko-koji-seibu-development-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00+09:00</news:publication_date>
+      <news:title>西武・金子功児、現状維持400万円で育成再契約　台湾ウィンターで打率.360＆サヨナラ満塁弾</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-hayashi-takuma-sekine-taiki-thanks.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00+09:00</news:publication_date>
+      <news:title>DeNA・林琢真、現役ドラフトでヤクルト移籍の関根大気へ感謝　東邦の先輩は「ずっと憧れの存在」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-ishiyama-taichi-yakult-contract-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・石山泰稚、4500万円減の7500万円で契約更改　14年目で初の1軍登板なしから復活へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-hasegawa-shinya-seibu-contract-number1.html</loc>
     <news:news>
       <news:publication>
