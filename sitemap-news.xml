@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kawashita-seibu-taiwan-winter-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:00:00+09:00</news:publication_date>
+      <news:title>西武・川下将勲、育成再契約で現状維持300万円　台湾ウィンター防御率0.53、最速150キロで支配下候補へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-dena-baystars-hatsuharu-2027-uniform.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:00:00+09:00</news:publication_date>
+      <news:title>DeNA、2027年1月20日に「初春の集い」開催へ　新ホームユニホームとシーズンスローガンを初披露</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-iwata-yukihiro-yakult-contract-5400.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・岩田幸宏、倍増5400万円で契約更改　盗塁王から来季は50盗塁で2年連続タイトル宣言</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-ohtani-shohei-mlb-fan-survey-overrated.html</loc>
     <news:news>
       <news:publication>
