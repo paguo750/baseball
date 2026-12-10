@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kaneko-chihiro-ito-hikaru-retirement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・金子千尋コーディネーター、引退の伊藤光をねぎらう　オリックス時代の最優秀バッテリーの絆</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-orix-azuma-kohei-fujikawa-atsuya-ikusei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:00+09:00</news:publication_date>
+      <news:title>オリックス、東晃平・藤川敦也と育成契約　右肘手術明けの2投手、背番号124・125で復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-azuma-katsuki-dena-contract-4years-20oku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:00+09:00</news:publication_date>
+      <news:title>DeNA・東克樹、4年総額20億円の大型契約でサイン　4年連続2ケタ勝利のエース、年俸5億円規模へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-kawashita-seibu-taiwan-winter-league.html</loc>
     <news:news>
       <news:publication>
