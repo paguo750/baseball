@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-nagano-hisayoshi-palau-baseball-oshiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・長野久義参与と大城卓三、パラオで野球指導　球団が現地写真を公開</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-reyes-yoshida-kengo-dominican-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・レイエス、吉田賢吾との母国ドミニカ自主トレを公開　練習後は川でリフレッシュ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-takemaru-kazuyuki-cabbage-drop-sorry.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・竹丸和幸、珍プレー好プレーでキャベッジの落球を回顧　ベンチで「ソーリー、ソーリー」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-richard-chinplay-ohshiro-batting-order.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・リチャード、珍プレー好プレーで大城卓三との打順間違いを回顧　「よく見てなかった」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-nishidate-yuyo-chinplay-matsui-sleep-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・西舘勇陽、珍プレー好プレー大賞で熟睡動画を回顧　松井秀喜監督に「寝るのもトレーニング」とイジられた</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-meikyukai-general-meeting-matsui-welcome.html</loc>
     <news:news>
       <news:publication>
