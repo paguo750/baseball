@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-masuda-takemasa-rakuten-bullpen-active-draft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00+09:00</news:publication_date>
+      <news:title>楽天が現役ドラフトで益田武尚を獲得した背景　救援防御率は12球団最下位で唯一の4点台</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-motoyama-hiyu-hanshin-takoyaki-glove.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00+09:00</news:publication_date>
+      <news:title>阪神・元山飛優の「たこ焼きグラブ」　遊撃レギュラーがメーカーに伝えた職人的こだわり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-hanshin-protect-list-nakagawa-sato-teruaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00+09:00</news:publication_date>
+      <news:title>阪神の人的補償プロテクトリスト、FA加入の中川圭太・上林誠知・小島和哉と佐藤輝明は含めず作成へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-ohtani-shohei-dodgers-opening-hitter-only.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、ドジャース開幕は打者専念か　米メディアが来季陣容を予測、山本由伸・佐々木朗希は先発ローテ想定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-softbank-nipponham-active-draft-kamikawabata-otake.html</loc>
     <news:news>
       <news:publication>
