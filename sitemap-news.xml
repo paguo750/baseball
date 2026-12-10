@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-takahashi-kona-diamondbacks-egawa-advice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00+09:00</news:publication_date>
+      <news:title>高橋光成のメジャー挑戦に江川卓氏がエール　「心意気で投げるタイプ、何勝とか思わずに」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-kurano-shinji-softbank-pitching-coach-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、倉野信次コーチが投手コーチ（チーフ）に役職変更　来季は1軍専任で3人体制へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-fujisawa-ryosuke-yakult-yokohama-national-university.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・ドラフト1位藤沢涼介、母校・横浜国大を表敬訪問　国立大から異例の1位入団</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-miyamoto-takeshi-yakult-contract-3000-fa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・宮本丈、200万円増の3000万円で契約更改　FA残留に届いた「ありがとう」が励みに</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-10-uchiyama-soma-yakult-contract-4000-shoulder.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・内山壮真、400万円減の4000万円で契約更改　左肩手術から「開幕には間に合わせる」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-10-ronny-oliver-seibu-release.html</loc>
     <news:news>
       <news:publication>
