@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-fujiwara-kyota-osaka-toin-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・藤原恭大、母校・大阪桐蔭を訪問し西谷監督とツーショット　「力貰えました」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-akihiro-yuto-father-bar-last-chance.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・秋広優人、父の店「球縁」の開業資金を肩代わり　育成再スタートは「ラストチャンス」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-tamiya-yua-patele-numa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・田宮裕涼、パテレアワードで「田宮の沼にハマらせる」宣言　他球団ファン獲得を“任務完了”</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-four-straight-hr-patele-mvp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、先頭から4者連続本塁打がパテレアワード2026のMVP　史上初の快挙は攻撃開始から8分</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-taira-kaima-patele-award.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ移籍の平良海馬、パテレアワード受賞で「またパ・リーグで野球がしたい」　12勝・防御率1.36の今季を評価</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-npb-new-uniforms-2027-four-teams.html</loc>
     <news:news>
       <news:publication>
