@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-sakakibara-nanato-sponge-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラフト1位・榊原七斗、83歳の明大・松岡コーチとのスポンジボール特訓で進化　畳が破れるほど振り込んだ日々</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-mlb-samurai-2027-ohtani-relief.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平のリリーフ転向論と山本由伸・佐々木朗希の2027年　MLB日本人選手が過去最多ペース、侍たちの天国と地獄</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-irie-daiki-ikusei.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00+09:00</news:publication_date>
+      <news:title>オリックス、楽天戦力外の入江大樹を育成で獲得へ　大阪出身の大型内野手、通算26試合から再起目指す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-baystars-inoue-tomoya-masaki-training.html</loc>
     <news:news>
       <news:publication>
