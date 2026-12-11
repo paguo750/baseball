@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-baystars-inoue-tomoya-masaki-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
+      <news:title>DeNA・井上朋也、ソフトバンク正木智也に師事して自主トレへ　28本塁打のタイミングの取り方を吸収</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-giants-nakayama-raitto-okamoto-advice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
+      <news:title>巨人・中山礼都、岡本和真の助言「無駄を省く」を胸に打撃改造　打率.191からの巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-kuri-aren-176km-knuckle-patele.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
+      <news:title>オリックス・九里亜蓮の176キロ表示ナックルがパテレアワード受賞　76キロの超遅球がスピードガンを惑わせた</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-marines-yamaguchi-koki-patele-newstar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・山口航輝、パテレ的ニュースター賞を受賞　38本塁打と4度のサヨナラ打、転機は中田翔氏との遭遇</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-nakagawa-keita-compensation-list.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
+      <news:title>オリックス、中川圭太のFA人的補償プロテクトリストは「届いてない」　阪神への補償内容は明言避ける</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-fushimi-torai-ojitora-kojima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・伏見寅威、FA加入の小島和哉と「おじとら」バッテリーへ　オリックス時代に2年自主トレを共にした間柄</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-fujiwara-kyota-osaka-toin-visit.html</loc>
     <news:news>
       <news:publication>
