@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="横浜DeNAベイスターズのニュースを新しい順にまとめたページです。試合・移籍・契約更改などの動向を、要約と出典リンクつきで新しい順に追えます。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-news.png">
 <meta name="twitter:image:alt" content="横浜DeNAベイスターズ（DeNA）のニュース・動向まとめ | ぱぐスタ">
-<link rel="stylesheet" href="../style.css?v=20261208a">
+<link rel="stylesheet" href="../style.css?v=20261210h">
 <link rel="icon" type="image/png" href="../images/favicon.png">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
 <!-- Google tag (gtag.js) -->
@@ -35,47 +35,15 @@
   gtag('js', new Date());
   gtag('config', 'G-669BYPTSKL');
 </script>
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
-<header class="site">
-  <div class="inner">
-    <a class="brand" href="../">ぱぐスタ<small>PUG BASEBALL STADIUM</small></a>
-    <nav class="site-nav">
-      <a href="../">トップ</a>
-      <a href="../board.html">掲示板</a>
-    </nav>
-  </div>
-  <nav class="corner-nav" aria-label="コーナー一覧">
-    <div class="corner-btns">
-      <button type="button" class="corner-btn" data-panel="shiru" aria-expanded="false">知る <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="shira" aria-expanded="false">調べる <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="kataru" aria-expanded="false">語る <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="asobu" aria-expanded="false">遊ぶ <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="atsumeru" aria-expanded="false">集める <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="ouen" aria-expanded="false">応援する <span class="car">▼</span></button>
-    </div>
-    <div class="corner-panel" id="cp-shiru" hidden><a href="../news/">ニュース</a><a href="../scores.html">試合結果</a><a href="../transfers.html">移籍まとめ</a><a href="../teams.html">球団別</a></div>
-    <div class="corner-panel" id="cp-shira" hidden><a href="../records/">記録</a><a href="../metrics/">指標解説</a><a href="../players/">選手名鑑</a><a href="../players.html">選手一覧</a><a href="../wakate.html">期待の若手</a><a href="../youtubers.html">YouTuber</a><a href="../players/compare.html">成績比較</a><a href="../draft/">ドラフト</a></div>
-    <div class="corner-panel" id="cp-kataru" hidden><a href="../board.html">掲示板</a><a href="../news/">記事コメント</a></div>
-    <div class="corner-panel" id="cp-asobu" hidden><a href="../game/about/">球団運営ゲーム（試作）</a><a href="../game/board.html">ゲーム掲示板</a><a href="../yosou/">順位予想</a><a href="../quiz/">クイズ</a></div>
-    <div class="corner-panel" id="cp-atsumeru" hidden><a href="../cards/">カード図鑑</a><a href="../cards/rookie.html">ルーキーカード</a><a href="../cards/calendar.html">発売カレンダー</a></div>
-    <div class="corner-panel" id="cp-ouen" hidden><a href="../vote.html">投票</a><a href="../#fav-team-news">推し球団</a><a href="../tags/前田悠伍.html">前田悠伍</a><a href="../tags/柴田獅子.html">柴田獅子</a></div>
-  </nav>
-<style>
-.corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px}
-.corner-btns{display:flex;gap:8px;flex-wrap:wrap}
-.corner-btn{min-height:44px;font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 16px;cursor:pointer}
-.corner-btn .car{font-size:10px;color:#e8d48a;display:inline-block}
-.corner-btn[aria-expanded="true"] .car{transform:rotate(180deg)}
-.corner-panel{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
-.corner-panel[hidden]{display:none}
-.corner-panel a{display:inline-flex;align-items:center;min-height:44px;font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
-.corner-panel a:hover{background:rgba(255,255,255,.14);color:#fff}
-</style>
-<script>
-document.addEventListener('click',function(e){var b=e.target.closest('.corner-btn');if(!b)return;var nav=b.closest('.corner-nav');var p=nav.querySelector('#cp-'+b.getAttribute('data-panel'));var willOpen=p.hidden;nav.querySelectorAll('.corner-panel').forEach(function(x){x.hidden=true});nav.querySelectorAll('.corner-btn').forEach(function(x){x.setAttribute('aria-expanded','false')});if(willOpen){p.hidden=false;b.setAttribute('aria-expanded','true')}});
-</script>
+<header class="hb hb--navy">
+<div class="hb-row1"><a class="hb-brand" href="../">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><a class="hb-search" href="../search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="../news/">ニュース</a><a href="../scores.html">試合結果</a><a href="../board.html">掲示板</a><a href="../teams.html">球団別</a><a href="../players/">選手名鑑</a><a href="../game/about/">ゲーム</a><a href="../vote.html">投票</a><a href="../column/">コラム</a></nav>
 </header>
 <!-- pug-adsense-slot-top -->
 <div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
@@ -92,18 +60,20 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <section class="card">
     <h1 class="edition-head">#DeNA のニュース</h1>
     <div class="tag-intro-block"><p>横浜DeNAベイスターズ（セ・リーグ、本拠地は横浜スタジアム）のニュースを、新しい順にまとめています。山本祐大の移籍など、捕手・バッテリーの話題も多い球団です。</p><p>球団ごとの記事一覧は<a href="../team/dena.html">横浜DeNAベイスターズの球団ページ</a>にもまとめています。下の一覧は新しい順です。</p></div>
-    <p class="tag-intro">タグ「DeNA」のニュースは67件あります（新しい順）。各ニュースには、事実関係を自分の言葉でまとめた要約と、飼い主のひとことを載せています。詳しい経緯や表現は、出典元の記事でご確認ください。</p>
+    <p class="tag-intro">タグ「DeNA」のニュースは69件あります（新しい順）。各ニュースには、事実関係を自分の言葉でまとめた要約と、飼い主のひとことを載せています。詳しい経緯や表現は、出典元の記事でご確認ください。</p>
     <h2 class="sub-head">このタグの見どころと読み方</h2>
-    <p>掲載期間は2026年11月23日（月・祝）〜2026年12月10日（木）で、直近の記事は「DeNA・中川虎大、ドミニカ武者修行で苦戦　2者連続被弾で防御率17.36に」（2026年12月10日（木））です。一緒に付くことの多いタグは#契約更改（24件）、#FA（8件）、#現役ドラフト（6件）で、話題の広がりはそちらからも辿れます。出典は主に日刊スポーツ（27件）、Full-Count（12件）、スポーツ報知（10件）です。</p>
+    <p>掲載期間は2026年11月23日（月・祝）〜2026年12月11日（金）で、直近の記事は「DeNA・東克樹、4年総額20億円契約の裏で若手に「貪欲に野心を持て」　メジャー断念し石川雅規氏超えの現役生活を目指す」（2026年12月11日（金））です。一緒に付くことの多いタグは#契約更改（25件）、#FA（8件）、#東克樹（6件）で、話題の広がりはそちらからも辿れます。出典は主に日刊スポーツ（27件）、Full-Count（13件）、スポーツ報知（10件）です。</p>
     <p>下の一覧は新しい順で、最初に3件を表示し、残りは「もっと見る」で開けます。各行には要約とひとことを付けているので、見出しだけでなく中身を掴んでから記事を選べます。経緯を最初から追いたい場合は、一覧の下（古い記事）から読むのがおすすめです。</p>
     <ul class="archive-list">
+      <li><a href="../news/2026-12-11-dena-azuma-young-players-ambition-ishikawa-record.html">DeNA・東克樹、4年総額20億円契約の裏で若手に「貪欲に野心を持て」　メジャー断念し石川雅規氏超えの現役生活を目指す</a>（2026年12月11日（金） 9時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-11-dena-azuma-young-players-ambition-ishikawa-record.html">0</span>件</span>）<br><span class="li-summary">DeNAの東克樹投手が10日、4年総額20億円規模の大型契約を結び、来季年俸は1億円増の4億円プラス出来高払いになると報じられた。東は若手へのメッセージとして、チームのことよりまず自分のために貪欲に野心を持ってほしいと語ったという。かねて抱いていたメジャー挑戦への思いは断ち切り、リーグ優勝への意欲を強調。ヤクルト一筋25年で今季限りで引退した石川雅規氏を超える現役生活も目標に掲げたと伝えられている。</span><br><span class="li-hitokoto">ひとこと：「僕だけ勝てばいいぐらいの野心」という言葉、エースらしい本音だね。きれいごとじゃなく個人の成績がチームに直結するという考え方は、若手にも響くと思う。1998年以来のリーグ制覇をこの左腕と一緒に、という横浜ファンの願いが叶う日を見たいなあ。</span></li>
+      <li><a href="../news/2026-12-10-ishida-yutaro-dena-number-18-radio.html">DeNA・石田裕太郎、背番号18は「それ以外なら断ろうと思っていた」　来季160イニング＆15勝を宣言</a>（2026年12月10日（木） 22時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-ishida-yutaro-dena-number-18-radio.html">0</span>件</span>）<br><span class="li-summary">来季から背番号18を背負う石田裕太郎投手が10日、ニッポン放送の番組に出演し、番号変更の経緯を明かした。横浜の18番といえば三浦大輔氏が長く背負ったエースナンバーで、石田は54番にも愛着があったとしつつ、変えるなら18番と決めていたという。提示がそれ以外の番号だったら断るつもりだったとも語り、三浦氏からは電話で託された趣旨の言葉を受けたことも紹介された。来季の目標には160イニング以上の登板と15勝を挙げ、東克樹投手に次ぐ先発の軸として飛躍を誓った。</span><br><span class="li-hitokoto">ひとこと：「18以外は断る」と言い切れる若手がいるのは、ベイスターズファンにはたまらない話だと思う。東との開幕投手争いも含めて、来季の横浜の先発陣は目が離せない。</span></li>
       <li><a href="../news/2026-12-10-nakagawa-kodai-dominican-winter-struggle.html">DeNA・中川虎大、ドミニカ武者修行で苦戦　2者連続被弾で防御率17.36に</a>（2026年12月10日（木） 19時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-nakagawa-kodai-dominican-winter-struggle.html">0</span>件</span>）<br><span class="li-summary">ドミニカ共和国のウインターリーグに派遣されているDeNAの中川虎大投手が9日（日本時間10日）、ヒガンテス・デル・シバオ戦の7回に登板し、先頭から2者連続で本塁打を浴びるなど1死も取れずに降板したと報じられた。防御率は17.36まで悪化しているという。今季DeNAでは52試合で6勝6敗28ホールドポイント、防御率2.45と活躍し、来季年俸5000万円でサインしたばかりだ。</span><br><span class="li-hitokoto">ひとこと：数字だけ見るとかなりきついが、マルテやガルシアJr.といったメジャークラスの打者と真っ向勝負できるのは武者修行ならでは。ここで打たれた経験が来季の糧になるなら、安い授業料だと思う。</span></li>
-      <li><a href="../news/2026-12-10-sakamoto-yuya-dena-contract-4000.html">DeNA・坂本裕哉、400万円減の4000万円で契約更改　左の中継ぎとして巻き返しへ</a>（2026年12月10日（木） 19時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-sakamoto-yuya-dena-contract-4000.html">0</span>件</span>）<br><span class="li-summary">DeNAの坂本裕哉投手が10日、横浜スタジアムで契約交渉に臨み、400万円減の年俸4000万円でサインしたと報じられた。左の中継ぎとしてブルペンを支えてきた坂本だが、来季年俸は減額査定となった。金額は推定とされている。</span><br><span class="li-hitokoto">ひとこと：左の中継ぎは1枚いるかいないかで継投の組み立てがだいぶ変わる。減額更改をバネに、来季は勝ちパターンに食い込む投球を見せてほしいところだ。</span></li>
-      <li><a href="../news/2026-12-10-hashimoto-tatsuya-dena-ikusei-128.html">DeNA、橋本達弥と育成契約で再出発　背番号128、今季は6試合でプロ初勝利も戦力外から巻き返しへ</a>（2026年12月10日（木） 17時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-hashimoto-tatsuya-dena-ikusei-128.html">0</span>件</span>）<br><span class="li-summary">DeNAは10日、橋本達弥投手と2027年シーズンの育成選手契約を結んだと発表した。背番号は128となる。慶大から2022年ドラフト5位で入団した右腕は、右肩の手術や育成契約を経験しながら昨年支配下復帰を果たし、今季は開幕1軍入りして6試合に登板、プロ初勝利も挙げた。だが今オフに戦力外通告を受け、自身2度目の育成契約から支配下復帰を目指すことになった。</span><br><span class="li-hitokoto">ひとこと：初勝利を挙げた年に戦力外、それでも同じ球団で育成から再出発できるのは、球団がまだ可能性を見ている証拠だと思う。128番からもう一度35番の場所へ、這い上がる姿を見たい。</span></li>
     </ul>
     <details class="list-more">
-      <summary>残りの64件を表示／隠す</summary>
+      <summary>残りの66件を表示／隠す</summary>
       <ul class="archive-list">
+      <li><a href="../news/2026-12-10-sakamoto-yuya-dena-contract-4000.html">DeNA・坂本裕哉、400万円減の4000万円で契約更改　左の中継ぎとして巻き返しへ</a>（2026年12月10日（木） 19時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-sakamoto-yuya-dena-contract-4000.html">0</span>件</span>）<br><span class="li-summary">DeNAの坂本裕哉投手が10日、横浜スタジアムで契約交渉に臨み、400万円減の年俸4000万円でサインしたと報じられた。左の中継ぎとしてブルペンを支えてきた坂本だが、来季年俸は減額査定となった。金額は推定とされている。</span><br><span class="li-hitokoto">ひとこと：左の中継ぎは1枚いるかいないかで継投の組み立てがだいぶ変わる。減額更改をバネに、来季は勝ちパターンに食い込む投球を見せてほしいところだ。</span></li>
+      <li><a href="../news/2026-12-10-hashimoto-tatsuya-dena-ikusei-128.html">DeNA、橋本達弥と育成契約で再出発　背番号128、今季は6試合でプロ初勝利も戦力外から巻き返しへ</a>（2026年12月10日（木） 17時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-hashimoto-tatsuya-dena-ikusei-128.html">0</span>件</span>）<br><span class="li-summary">DeNAは10日、橋本達弥投手と2027年シーズンの育成選手契約を結んだと発表した。背番号は128となる。慶大から2022年ドラフト5位で入団した右腕は、右肩の手術や育成契約を経験しながら昨年支配下復帰を果たし、今季は開幕1軍入りして6試合に登板、プロ初勝利も挙げた。だが今オフに戦力外通告を受け、自身2度目の育成契約から支配下復帰を目指すことになった。</span><br><span class="li-hitokoto">ひとこと：初勝利を挙げた年に戦力外、それでも同じ球団で育成から再出発できるのは、球団がまだ可能性を見ている証拠だと思う。128番からもう一度35番の場所へ、這い上がる姿を見たい。</span></li>
       <li><a href="../news/2026-12-10-azuma-katsuki-dena-contract-4years-20oku.html">DeNA・東克樹、4年総額20億円の大型契約でサイン　4年連続2ケタ勝利のエース、年俸5億円規模へ</a>（2026年12月10日（木） 15時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-azuma-katsuki-dena-contract-4years-20oku.html">0</span>件</span>）<br><span class="li-summary">DeNAの東克樹投手が10日、横浜スタジアムで契約更改交渉に臨み、4年総額20億円の大型契約でサインしたと報じられた。今季年俸は推定3億円だったという。プロ9年目の今季は25試合に先発して12勝6敗、防御率2.40を記録し、4年連続の2ケタ勝利と3年ぶり2度目のゴールデン・グラブ賞を手にした。</span><br><span class="li-hitokoto">ひとこと：提示の段階から「生涯横浜」への先手と言われていたけれど、正式に判を押したとなると話の重みが違う。4年連続2ケタを積み上げた左腕に、球団がエースの値段をきっちり付けた契約だと思う。</span></li>
       <li><a href="../news/2026-12-10-dena-baystars-hatsuharu-2027-uniform.html">DeNA、2027年1月20日に「初春の集い」開催へ　新ホームユニホームとシーズンスローガンを初披露</a>（2026年12月10日（木） 14時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-dena-baystars-hatsuharu-2027-uniform.html">0</span>件</span>）<br><span class="li-summary">DeNAは10日、2027年1月20日にイベント「横浜DeNAベイスターズ 2027初春の集い」を開催すると発表した。会場では2027年シーズンから着用する新ホームユニフォームと、シーズンスローガンが初めて披露される。相川亮二監督に加え、石田裕太郎投手と度会隆輝外野手が登壇し、トークセッションなども行われる予定だ。</span><br><span class="li-hitokoto">ひとこと：ユニホームが変わる年は、チームの空気まで新しくなる気がしてワクワクする。スローガンと一緒にどんなデザインが出てくるのか、1月20日が待ち遠しい。</span></li>
       <li><a href="../news/2026-12-10-hayashi-takuma-sekine-taiki-thanks.html">DeNA・林琢真、現役ドラフトでヤクルト移籍の関根大気へ感謝　東邦の先輩は「ずっと憧れの存在」</a>（2026年12月10日（木） 13時／<span class="count-guard" data-kind="comment">コメント<span class="waline-comment-count" data-path="/news/2026-12-10-hayashi-takuma-sekine-taiki-thanks.html">0</span>件</span>）<br><span class="li-summary">DeNAの林琢真が、現役ドラフトでヤクルトへ移籍する関根大気への感謝をインスタグラムにつづった。2人はともに東邦出身で5学年違い。林は高校時代から関根に憧れ、2023年の入団後4年間一緒にプレーして多くを学んだと振り返り、再び同じグラウンドに立てる日を信じて頑張ると記した。</span><br><span class="li-hitokoto">ひとこと：憧れの先輩と4年間同じユニホームを着られた時間は、林にとって何よりの財産だったはず。次は敵同士、神宮とハマスタでその成長を見せ合ってほしい。</span></li>
@@ -171,7 +141,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
       </ul>
     </details>
     <h2 class="sub-head">関連するタグ</h2>
-    <p class="tag-chips"><a class="tag-chip" href="../tags/契約更改.html">#契約更改</a> <a class="tag-chip" href="../tags/FA.html">#FA</a> <a class="tag-chip" href="../tags/現役ドラフト.html">#現役ドラフト</a> <a class="tag-chip" href="../tags/中継ぎ.html">#中継ぎ</a> <a class="tag-chip" href="../tags/東克樹.html">#東克樹</a> <a class="tag-chip" href="../tags/ロッテ.html">#ロッテ</a> <a class="tag-chip" href="../tags/宗佑磨.html">#宗佑磨</a> <a class="tag-chip" href="../tags/仮契約.html">#仮契約</a> <a class="tag-chip" href="../tags/戦力外.html">#戦力外</a> <a class="tag-chip" href="../tags/ヤクルト.html">#ヤクルト</a></p>
+    <p class="tag-chips"><a class="tag-chip" href="../tags/契約更改.html">#契約更改</a> <a class="tag-chip" href="../tags/FA.html">#FA</a> <a class="tag-chip" href="../tags/東克樹.html">#東克樹</a> <a class="tag-chip" href="../tags/現役ドラフト.html">#現役ドラフト</a> <a class="tag-chip" href="../tags/中継ぎ.html">#中継ぎ</a> <a class="tag-chip" href="../tags/ロッテ.html">#ロッテ</a> <a class="tag-chip" href="../tags/宗佑磨.html">#宗佑磨</a> <a class="tag-chip" href="../tags/仮契約.html">#仮契約</a> <a class="tag-chip" href="../tags/戦力外.html">#戦力外</a> <a class="tag-chip" href="../tags/ヤクルト.html">#ヤクルト</a></p>
     <p><a href="../news/">野球ニュースまとめの一覧へ →</a></p>
   </section>
 
@@ -204,6 +174,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <div class="inner">
     <div>baseball.pug-o.jp</div>
     <div><a href="https://baseball.pug-o.jp/transfers.html">FA・移籍まとめ</a>／<a href="https://baseball.pug-o.jp/teams.html">球団別ニュース</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/cards/">カードは資産</a>／<a href="https://baseball.pug-o.jp/records/">過去の記録・成績</a>／<a href="https://baseball.pug-o.jp/scores.html">試合結果</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a>／<a href="https://baseball.pug-o.jp/about.html">飼い主について</a>／<a href="https://baseball.pug-o.jp/board.html">みんなの掲示板</a>／<a href="https://baseball.pug-o.jp/privacy.html">プライバシーポリシー</a>／<a href="https://baseball.pug-o.jp/contact.html">お問い合わせ</a></div>
+    <div class="hb-footer-links"><a href="https://baseball.pug-o.jp/transfers.html">移籍まとめ</a>／<a href="https://baseball.pug-o.jp/records/">記録</a>／<a href="https://baseball.pug-o.jp/metrics/">指標解説</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/players/compare.html">選手比較</a>／<a href="https://baseball.pug-o.jp/wakate.html">期待の若手</a>／<a href="https://baseball.pug-o.jp/youtubers.html">YouTuber</a>／<a href="https://baseball.pug-o.jp/draft/">ドラフト</a>／<a href="https://baseball.pug-o.jp/yosou/">順位予想</a>／<a href="https://baseball.pug-o.jp/quiz/">クイズ</a>／<a href="https://baseball.pug-o.jp/cards/">カード図鑑</a>／<a href="https://baseball.pug-o.jp/#fav-team-news">推し球団ニュース</a>／<a href="https://baseball.pug-o.jp/tags/前田悠伍.html">前田悠伍</a>／<a href="https://baseball.pug-o.jp/tags/柴田獅子.html">柴田獅子</a>／<a href="https://baseball.pug-o.jp/game/board.html">ゲーム掲示板</a>／<a href="https://baseball.pug-o.jp/cards/rookie.html">ルーキーカード</a>／<a href="https://baseball.pug-o.jp/cards/calendar.html">発売カレンダー</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a></div>
     <div>© 2026 ぱぐお（ぱぐのしっぽ）</div>
   </div>
 </footer>

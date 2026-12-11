@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-vote.png">
 <meta name="twitter:image:alt" content="投票・アンケート | ぱぐスタ">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "投票・アンケート", "item": "https://baseball.pug-o.jp/vote.html"}]}</script>
-<link rel="stylesheet" href="/style.css?v=20261208a">
+<link rel="stylesheet" href="/style.css?v=20261210h">
 <link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
@@ -49,60 +49,12 @@
 @media (min-width: 900px) { .polls-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; } .polls-wrap .poll { margin: 0; } }
 .poll-total { color: #8a7a6a; font-size: .9rem; }
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
-<header class="site">
-  <div class="inner">
-    <a class="brand" href="/">ぱぐスタ<small>PUG BASEBALL STADIUM</small></a>
-    <nav class="site-nav">
-      <a href="/">トップ</a>
-      <a href="/board.html">掲示板</a>
-    </nav>
-  </div>
-  <nav class="corner-nav" aria-label="コーナー一覧">
-    <div class="corner-btns">
-      <button type="button" class="corner-btn" data-panel="shiru" aria-expanded="false">知る <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="shira" aria-expanded="false">調べる <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="kataru" aria-expanded="false">語る <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="asobu" aria-expanded="false">遊ぶ <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="atsumeru" aria-expanded="false">集める <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="ouen" aria-expanded="false">応援する <span class="car">▼</span></button>
-    </div>
-    <div class="corner-panel" id="cp-shiru" hidden><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/transfers.html">移籍まとめ</a><a href="/teams.html">球団別</a></div>
-    <div class="corner-panel" id="cp-shira" hidden><a href="/records/">記録</a><a href="/metrics/">指標解説</a><a href="/players/">選手名鑑</a><a href="/players.html">選手一覧</a><a href="/wakate.html">期待の若手</a><a href="/youtubers.html">YouTuber</a><a href="/players/compare.html">成績比較</a><a href="/draft/">ドラフト</a></div>
-    <div class="corner-panel" id="cp-kataru" hidden><a href="/board.html">掲示板</a><a href="/news/">ニュース記事</a></div>
-    <div class="corner-panel" id="cp-asobu" hidden><a href="/game/about/">球団運営ゲーム（試作）</a><a href="/yosou/">順位予想</a><a href="/quiz/">クイズ</a></div>
-    <div class="corner-panel" id="cp-atsumeru" hidden><a href="/cards/">カード図鑑</a><a href="/cards/rookie.html">ルーキーカード</a><a href="/cards/calendar.html">発売カレンダー</a></div>
-    <div class="corner-panel" id="cp-ouen" hidden><a href="/vote.html">投票</a><a href="/#fav-team-news">推し球団</a><a href="/tags/前田悠伍.html">前田悠伍</a><a href="/tags/柴田獅子.html">柴田獅子</a></div>
-  </nav>
-<style>
-.corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px}
-.corner-btns{display:flex;gap:8px;flex-wrap:wrap}
-.corner-btn{min-height:44px;font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 16px;cursor:pointer}
-.corner-btn .car{font-size:10px;color:#e8d48a;display:inline-block}
-.corner-btn[aria-expanded="true"] .car{transform:rotate(180deg)}
-.corner-panel{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
-.corner-panel[hidden]{display:none}
-.corner-panel a{display:inline-flex;align-items:center;min-height:44px;font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
-.corner-panel a:hover{background:rgba(255,255,255,.14);color:#fff}
-</style>
-<script>
-document.addEventListener('click',function(e){var b=e.target.closest('.corner-btn');if(!b)return;var nav=b.closest('.corner-nav');var p=nav.querySelector('#cp-'+b.getAttribute('data-panel'));var willOpen=p.hidden;nav.querySelectorAll('.corner-panel').forEach(function(x){x.hidden=true});nav.querySelectorAll('.corner-btn').forEach(function(x){x.setAttribute('aria-expanded','false')});if(willOpen){p.hidden=false;b.setAttribute('aria-expanded','true')}});
-</script>
+<header class="hb hb--navy">
+<div class="hb-row1"><a class="hb-brand" href="/">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/board.html">掲示板</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/game/about/">ゲーム</a><a href="/vote.html">投票</a><a href="/column/">コラム</a></nav>
 </header>
-<!-- pug-adsense-slot-top -->
-<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
-<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
-<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
-<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
-<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- /pug-adsense-slot-top -->
-
-
 <main>
   <div class="hero">
     <span class="badge">投票・アンケート</span>
@@ -110,97 +62,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <p>プロ野球の話題に、ワンタップで投票できるコーナーです。お一人さま1票、あとから変更もできます。投票すると途中結果（割合のみ）がその場で見られて、最終結果は締め切り後にこのページとXで発表します。</p>
   </div>
 
-<div class="polls-wrap">  <section class="card poll" data-qid="oda-2027-dest" data-deadline="2026-12-10T23:59:00+09:00">
-    <h2>いまの投票（2026年12月2日〜）</h2>
-    <p><strong>織田翔希、来季はどこに所属すると思う？</strong></p>
-    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
-    <p>投票の締め切り：<strong>2026年12月10日（木）23:59</strong></p>
-    <p>横浜高の最速157キロ右腕。巨人がドラフト1位で指名し、背番号55と約90ページの育成プラン、将来のポスティング移籍の容認を提示しました。一方で本人は高校卒業後の米挑戦を表明していて、アメリカの大学へ進む「第3の道」も報じられています。</p>
-    <div class="poll-opts">
-    <button type="button" class="poll-opt" data-idx="0">
-      <span class="bar"></span>
-      <span class="lbl">メジャー</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="1">
-      <span class="bar"></span>
-      <span class="lbl">巨人</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="2">
-      <span class="bar"></span>
-      <span class="lbl">アメリカの大学</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="3">
-      <span class="bar"></span>
-      <span class="lbl">その他</span>
-      <span class="pct"></span>
-    </button>
-    </div>
-    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
-  </section>
-  <section class="card poll" data-qid="mlb-lockout-2027-opening" data-deadline="2026-12-10T23:59:00+09:00">
-    <h2>いまの投票（2026年12月3日〜）</h2>
-    <p><strong>MLBロックアウト、来季の開幕はどうなる？</strong></p>
-    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
-    <p>投票の締め切り：<strong>2026年12月10日（木）23:59</strong></p>
-    <p>MLBがロックアウトに突入し、来季は3月24日の開幕が予定されています。開幕の遅延が現実味を帯びてきたと報じられ、カブスと契約した佐藤輝明のメジャーデビューが先送りになる可能性も出ています。来季の開幕時期を予想してみてください。</p>
-    <div class="poll-opts">
-    <button type="button" class="poll-opt" data-idx="0">
-      <span class="bar"></span>
-      <span class="lbl">予定通り3月24日に開幕</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="1">
-      <span class="bar"></span>
-      <span class="lbl">少し遅れて4月に開幕</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="2">
-      <span class="bar"></span>
-      <span class="lbl">大幅に遅れて5月以降に開幕</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="3">
-      <span class="bar"></span>
-      <span class="lbl">開幕時期は未定・シーズン短縮も</span>
-      <span class="pct"></span>
-    </button>
-    </div>
-    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
-  </section>
-  <section class="card poll" data-qid="whitley-hawks-2027" data-deadline="2026-12-10T23:59:00+09:00">
-    <h2>いまの投票（2026年12月3日〜）</h2>
-    <p><strong>ホークスが獲得に乗り出すウィットリー、来季はどうなる？</strong></p>
-    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
-    <p>投票の締め切り：<strong>2026年12月10日（木）23:59</strong></p>
-    <p>巨人を自由契約になった最速160キロの右腕ウィットリーに、ソフトバンクが獲得に乗り出すと報じられました。森下暢仁に続く先発補強として期待されていますが、来季のホークスでどんな働きをするでしょうか。</p>
-    <div class="poll-opts">
-    <button type="button" class="poll-opt" data-idx="0">
-      <span class="bar"></span>
-      <span class="lbl">先発ローテーションに定着</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="1">
-      <span class="bar"></span>
-      <span class="lbl">中継ぎ・抑えで活躍</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="2">
-      <span class="bar"></span>
-      <span class="lbl">1軍で苦戦する</span>
-      <span class="pct"></span>
-    </button>
-    <button type="button" class="poll-opt" data-idx="3">
-      <span class="bar"></span>
-      <span class="lbl">ケガ・調整で出番は少なめ</span>
-      <span class="pct"></span>
-    </button>
-    </div>
-    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
-  </section>
-  <section class="card poll" data-qid="sato-teruaki-cubs-2027-hr" data-deadline="2026-12-11T23:59:00+09:00">
+<div class="polls-wrap">  <section class="card poll" data-qid="sato-teruaki-cubs-2027-hr" data-deadline="2026-12-11T23:59:00+09:00">
     <h2>いまの投票（2026年12月4日〜）</h2>
     <p><strong>佐藤輝明、カブス1年目は何本塁打を打つと思う？</strong></p>
     <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
@@ -590,6 +452,66 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     </div>
     <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
   </section>
+  <section class="card poll" data-qid="kikuchi-until-50-20261211" data-deadline="2026-12-18T23:59:00+09:00">
+    <h2>いまの投票（2026年12月11日〜）</h2>
+    <p><strong>菊池雄星、何歳まで現役を続けられると思う？</strong></p>
+    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
+    <p>投票の締め切り：<strong>2026年12月18日（金）23:59</strong></p>
+    <p>エンゼルスの菊池雄星は35歳で、未来野球会議の場で「50歳まで現役」を続けたい思いを明かしました。今季は左肩の炎症で約4カ月離脱し、14試合で1勝7敗、防御率4.92と苦しんだシーズンでした。来季36歳を迎える左腕の現役生活は、どこまで続くでしょうか。</p>
+    <div class="poll-opts">
+    <button type="button" class="poll-opt" data-idx="0">
+      <span class="bar"></span>
+      <span class="lbl">50歳以上まで</span>
+      <span class="pct"></span>
+    </button>
+    <button type="button" class="poll-opt" data-idx="1">
+      <span class="bar"></span>
+      <span class="lbl">45〜49歳まで</span>
+      <span class="pct"></span>
+    </button>
+    <button type="button" class="poll-opt" data-idx="2">
+      <span class="bar"></span>
+      <span class="lbl">40〜44歳まで</span>
+      <span class="pct"></span>
+    </button>
+    <button type="button" class="poll-opt" data-idx="3">
+      <span class="bar"></span>
+      <span class="lbl">39歳以下で引退</span>
+      <span class="pct"></span>
+    </button>
+    </div>
+    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
+  </section>
+  <section class="card poll" data-qid="yamamoto-yudai-2027-games-20261211" data-deadline="2026-12-18T23:59:00+09:00">
+    <h2>いまの投票（2026年12月11日〜）</h2>
+    <p><strong>背番号2になる山本祐大、来季は何試合に出場すると思う？</strong></p>
+    <p class="poll-meta"><span class="poll-badge remain">締切を確認中</span><span class="poll-badge vstate">未投票</span></p>
+    <p>投票の締め切り：<strong>2026年12月18日（金）23:59</strong></p>
+    <p>ソフトバンクの山本祐大は年俸2億円プラス出来高払いの5年契約（推定）で更改し、来季から背番号が39から2に変わります。5月にDeNAから移籍した今季は55試合で打率.267、6本塁打、41打点を記録しました。正捕手としてフルシーズンを戦う来季の出場試合数を予想してみてください。</p>
+    <div class="poll-opts">
+    <button type="button" class="poll-opt" data-idx="0">
+      <span class="bar"></span>
+      <span class="lbl">110試合以上</span>
+      <span class="pct"></span>
+    </button>
+    <button type="button" class="poll-opt" data-idx="1">
+      <span class="bar"></span>
+      <span class="lbl">80〜109試合</span>
+      <span class="pct"></span>
+    </button>
+    <button type="button" class="poll-opt" data-idx="2">
+      <span class="bar"></span>
+      <span class="lbl">50〜79試合</span>
+      <span class="pct"></span>
+    </button>
+    <button type="button" class="poll-opt" data-idx="3">
+      <span class="bar"></span>
+      <span class="lbl">50試合未満</span>
+      <span class="pct"></span>
+    </button>
+    </div>
+    <p class="poll-total">投票すると、その場で途中結果（割合のみ）が見られます。票数の入った最終結果は、締め切り後にこのページと記事、Xで発表します。自分の票は、もう一度押すと取り消せます（取り消すと途中結果も見えなくなります）。</p>
+  </section>
 </div>
   <section class="card">
     <h2>これまでの投票結果</h2>
@@ -601,18 +523,12 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
     <h2>感想は掲示板・コメントへ</h2>
     <p>投票の理由や感想は、<a href="/board.html">みんなの野球掲示板</a>や各ニュース記事のコメント欄でお待ちしています。</p>
   </section>
-<!-- pug-adsense-slot -->
-<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
-<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
-<ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- /pug-adsense-slot -->
 </main>
 <footer class="site">
   <div class="inner">
     <div>baseball.pug-o.jp</div>
     <div><a href="/about.html">飼い主について</a>／<a href="/board.html">みんなの掲示板</a>／<a href="/privacy.html">プライバシーポリシー</a>／<a href="/contact.html">お問い合わせ</a>／<a href="/wakate.html">期待の若手</a>／<a href="/players.html">選手一覧</a></div>
+    <div class="hb-footer-links"><a href="https://baseball.pug-o.jp/transfers.html">移籍まとめ</a>／<a href="https://baseball.pug-o.jp/records/">記録</a>／<a href="https://baseball.pug-o.jp/metrics/">指標解説</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/players/compare.html">選手比較</a>／<a href="https://baseball.pug-o.jp/wakate.html">期待の若手</a>／<a href="https://baseball.pug-o.jp/youtubers.html">YouTuber</a>／<a href="https://baseball.pug-o.jp/draft/">ドラフト</a>／<a href="https://baseball.pug-o.jp/yosou/">順位予想</a>／<a href="https://baseball.pug-o.jp/quiz/">クイズ</a>／<a href="https://baseball.pug-o.jp/cards/">カード図鑑</a>／<a href="https://baseball.pug-o.jp/#fav-team-news">推し球団ニュース</a>／<a href="https://baseball.pug-o.jp/tags/前田悠伍.html">前田悠伍</a>／<a href="https://baseball.pug-o.jp/tags/柴田獅子.html">柴田獅子</a>／<a href="https://baseball.pug-o.jp/game/board.html">ゲーム掲示板</a>／<a href="https://baseball.pug-o.jp/cards/rookie.html">ルーキーカード</a>／<a href="https://baseball.pug-o.jp/cards/calendar.html">発売カレンダー</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a></div>
     <div>© 2026 ぱぐお（ぱぐのしっぽ）</div>
   </div>
 </footer>

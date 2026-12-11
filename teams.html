@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="プロ野球12球団とMLB（日本人選手）の球団別ニュース一覧ページです。応援する球団のニュースだけを、新しい順にまとめて読めます。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
 <meta name="twitter:image:alt" content="球団別ニュース一覧 | ぱぐスタ">
-<link rel="stylesheet" href="/style.css?v=20261208a">
+<link rel="stylesheet" href="/style.css?v=20261210h">
 <link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <!-- Google tag (gtag.js) -->
@@ -35,47 +35,15 @@
   gtag('js', new Date());
   gtag('config', 'G-669BYPTSKL');
 </script>
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
-<header class="site">
-  <div class="inner">
-    <a class="brand" href="/">ぱぐスタ<small>PUG BASEBALL STADIUM</small></a>
-    <nav class="site-nav">
-      <a href="/">トップ</a>
-      <a href="/board.html">掲示板</a>
-    </nav>
-  </div>
-  <nav class="corner-nav" aria-label="コーナー一覧">
-    <div class="corner-btns">
-      <button type="button" class="corner-btn" data-panel="shiru" aria-expanded="false">知る <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="shira" aria-expanded="false">調べる <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="kataru" aria-expanded="false">語る <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="asobu" aria-expanded="false">遊ぶ <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="atsumeru" aria-expanded="false">集める <span class="car">▼</span></button>
-      <button type="button" class="corner-btn" data-panel="ouen" aria-expanded="false">応援する <span class="car">▼</span></button>
-    </div>
-    <div class="corner-panel" id="cp-shiru" hidden><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/transfers.html">移籍まとめ</a><a href="/teams.html">球団別</a></div>
-    <div class="corner-panel" id="cp-shira" hidden><a href="/records/">記録</a><a href="/metrics/">指標解説</a><a href="/players/">選手名鑑</a><a href="/players.html">選手一覧</a><a href="/wakate.html">期待の若手</a><a href="/youtubers.html">YouTuber</a><a href="/players/compare.html">成績比較</a><a href="/draft/">ドラフト</a></div>
-    <div class="corner-panel" id="cp-kataru" hidden><a href="/board.html">掲示板</a><a href="/news/">記事コメント</a></div>
-    <div class="corner-panel" id="cp-asobu" hidden><a href="/game/about/">球団運営ゲーム（試作）</a><a href="/game/board.html">ゲーム掲示板</a><a href="/yosou/">順位予想</a><a href="/quiz/">クイズ</a></div>
-    <div class="corner-panel" id="cp-atsumeru" hidden><a href="/cards/">カード図鑑</a><a href="/cards/rookie.html">ルーキーカード</a><a href="/cards/calendar.html">発売カレンダー</a></div>
-    <div class="corner-panel" id="cp-ouen" hidden><a href="/vote.html">投票</a><a href="/#fav-team-news">推し球団</a><a href="/tags/前田悠伍.html">前田悠伍</a><a href="/tags/柴田獅子.html">柴田獅子</a></div>
-  </nav>
-<style>
-.corner-nav{max-width:920px;margin:0 auto;padding:0 20px 14px}
-.corner-btns{display:flex;gap:8px;flex-wrap:wrap}
-.corner-btn{min-height:44px;font-size:13px;font-weight:700;color:#eef2f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 16px;cursor:pointer}
-.corner-btn .car{font-size:10px;color:#e8d48a;display:inline-block}
-.corner-btn[aria-expanded="true"] .car{transform:rotate(180deg)}
-.corner-panel{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
-.corner-panel[hidden]{display:none}
-.corner-panel a{display:inline-flex;align-items:center;min-height:44px;font-size:12.5px;text-decoration:none;color:#eef2f7;font-weight:600;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px}
-.corner-panel a:hover{background:rgba(255,255,255,.14);color:#fff}
-</style>
-<script>
-document.addEventListener('click',function(e){var b=e.target.closest('.corner-btn');if(!b)return;var nav=b.closest('.corner-nav');var p=nav.querySelector('#cp-'+b.getAttribute('data-panel'));var willOpen=p.hidden;nav.querySelectorAll('.corner-panel').forEach(function(x){x.hidden=true});nav.querySelectorAll('.corner-btn').forEach(function(x){x.setAttribute('aria-expanded','false')});if(willOpen){p.hidden=false;b.setAttribute('aria-expanded','true')}});
-</script>
+<header class="hb hb--navy">
+<div class="hb-row1"><a class="hb-brand" href="/">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/board.html">掲示板</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/game/about/">ゲーム</a><a href="/vote.html">投票</a><a href="/column/">コラム</a></nav>
 </header>
 <!-- pug-adsense-slot-top -->
 <div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
@@ -101,32 +69,32 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <section class="card">
     <h2>球団を選ぶ</h2>
 
-    <h3><a href="team/giants.html">巨人のニュース</a>（全137件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-kikuchi-yusei-oda-shoki-mlb-ace.html">菊池雄星、織田翔希に「球界の宝」　巨人ドラフト1位の米挑戦へ「数年後メジャーでエースになれる」</a>（2026年12月10日（木） 19時）</p>
-    <h3><a href="team/hanshin.html">阪神のニュース</a>（全174件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-ojima-kazuya-hanshin-fa-press-conference.html">阪神・小島和哉、FA移籍の入団会見で「骨を埋める覚悟」　背番号14、4年総額10億円規模で規定投球回と2ケタ勝利へ</a>（2026年12月10日（木） 16時）</p>
-    <h3><a href="team/dena.html">DeNAのニュース</a>（全67件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-nakagawa-kodai-dominican-winter-struggle.html">DeNA・中川虎大、ドミニカ武者修行で苦戦　2者連続被弾で防御率17.36に</a>（2026年12月10日（木） 19時）</p>
-    <h3><a href="team/hiroshima.html">広島のニュース</a>（全89件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-taisei-izumi-keisuke-hiroshima-message.html">巨人・大勢、現役ドラフトで広島移籍の泉圭輔へエール　カープファンに「温かく迎えて」</a>（2026年12月10日（木） 19時）</p>
+    <h3><a href="team/giants.html">巨人のニュース</a>（全149件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-giants-sugano-yoshida-acquisition-possibility.html">巨人、菅野智之の復帰と吉田正尚の移籍獲得の可能性は　FA獲得ゼロの静かなオフ、AERAが去就を検証</a>（2026年12月11日（金） 11時）</p>
+    <h3><a href="team/hanshin.html">阪神のニュース</a>（全186件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-hanshin-chikamoto-radio-podcast-fans.html">阪神・近本光司、ラジオ収録でファンとの距離感を語る　ポッドキャスト「CHIKA BLEND」で自然体を発信</a>（2026年12月11日（金） 8時）</p>
+    <h3><a href="team/dena.html">DeNAのニュース</a>（全69件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-dena-azuma-young-players-ambition-ishikawa-record.html">DeNA・東克樹、4年総額20億円契約の裏で若手に「貪欲に野心を持て」　メジャー断念し石川雅規氏超えの現役生活を目指す</a>（2026年12月11日（金） 9時）</p>
+    <h3><a href="team/hiroshima.html">広島のニュース</a>（全91件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-egawa-takashi-hanshin-hiroshima-offseason-warning.html">江川卓氏、阪神と広島の来季編成に「一苦労する」　佐藤輝明移籍と主力流出で形の作り直しを指摘</a>（2026年12月11日（金） 4時）</p>
     <h3><a href="team/yakult.html">ヤクルトのニュース</a>（全52件）</h3>
     <p class="muted">最新：<a href="news/2026-12-10-fujisawa-ryosuke-yakult-yokohama-national-university.html">ヤクルト・ドラフト1位藤沢涼介、母校・横浜国大を表敬訪問　国立大から異例の1位入団</a>（2026年12月10日（木） 18時）</p>
-    <h3><a href="team/chunichi.html">中日のニュース</a>（全54件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-nakachi-reia-orix-kishida-starter-expectation.html">仲地礼亜のオリックス移籍に岸田監督が先発期待　中日ドラフト1位右腕「新天地はすごくチャンス」</a>（2026年12月10日（木） 4時）</p>
-    <h3><a href="team/softbank.html">ソフトバンクのニュース</a>（全124件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-kurano-shinji-softbank-pitching-coach-2027.html">ソフトバンク、倉野信次コーチが投手コーチ（チーフ）に役職変更　来季は1軍専任で3人体制へ</a>（2026年12月10日（木） 18時）</p>
-    <h3><a href="team/nipponham.html">日本ハムのニュース</a>（全93件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-shibata-reo-tatsu-kota-mental.html">日本ハム・柴田獅子、達孝太が感心した“肝っ玉”　CS失策にも堂々、二刀流のメンタルと球質を絶賛</a>（2026年12月10日（木） 16時）</p>
-    <h3><a href="team/rakuten.html">楽天のニュース</a>（全51件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-kataoka-atsushi-kai-takuya-trade-big-news.html">片岡篤史氏、甲斐拓也の楽天移籍は「今年一番のビッグニュース」　FA加入2年でのトレードに驚き</a>（2026年12月10日（木） 19時）</p>
-    <h3><a href="team/seibu.html">西武のニュース</a>（全96件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-ronny-oliver-seibu-release.html">西武、育成のロニー・オリバーと来季契約結ばず　193センチ右腕は在籍1年、ファーム登板なしで退団</a>（2026年12月10日（木） 17時）</p>
-    <h3><a href="team/lotte.html">ロッテのニュース</a>（全55件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-09-hirohata-atsuya-dena-geneki-draft.html">DeNAがロッテ・広畑敦也を現役ドラフトで獲得　今季4登板の最速154キロ右腕「自分らしく頑張りたい」</a>（2026年12月9日（水） 21時）</p>
-    <h3><a href="team/orix.html">オリックスのニュース</a>（全78件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-kawase-kento-softbank-ikusei.html">ソフトバンク、川瀬堅斗を育成契約で獲得　オリックス戦力外から背番号145、兄・川瀬晃と兄弟コンビへ</a>（2026年12月10日（木） 16時）</p>
-    <h3><a href="team/mlb.html">MLBのニュース</a>（全269件）</h3>
-    <p class="muted">最新：<a href="news/2026-12-10-kikuchi-yusei-oda-shoki-mlb-ace.html">菊池雄星、織田翔希に「球界の宝」　巨人ドラフト1位の米挑戦へ「数年後メジャーでエースになれる」</a>（2026年12月10日（木） 19時）</p>
+    <h3><a href="team/chunichi.html">中日のニュース</a>（全55件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-orix-nakachi-geneki-draft-strikeout-rate-jump.html">現役ドラフトでオリックス移籍の仲地礼亜、防御率9.00の裏で奪三振率が5.92から9.19へ急上昇　中日ドラ1右腕の変貌</a>（2026年12月11日（金） 9時）</p>
+    <h3><a href="team/softbank.html">ソフトバンクのニュース</a>（全132件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-softbank-yamamoto-yudai-five-year-contract-number2.html">ソフトバンク・山本祐大、年俸2億円の5年契約で更改　背番号2へ変更、来季中の国内FA取得見据えた大型契約</a>（2026年12月11日（金） 11時）</p>
+    <h3><a href="team/nipponham.html">日本ハムのニュース</a>（全100件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-nipponham-nomura-six-positions-matsumoto-outfield.html">日本ハム・野村佑希、来季も6ポジション対応へ準備　巨人・松本剛に外野守備の極意を学ぶ伊江島自主トレ</a>（2026年12月11日（金） 9時）</p>
+    <h3><a href="team/rakuten.html">楽天のニュース</a>（全53件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-rakuten-soto-contract-agreement-announced.html">楽天、ネフタリ・ソトと契約合意を正式発表　NPB通算212本塁打、吉井理人監督と再タッグ</a>（2026年12月11日（金） 11時）</p>
+    <h3><a href="team/seibu.html">西武のニュース</a>（全98件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-hanshin-motoyama-newcomers-pipe-role.html">阪神・元山飛優、新加入組の“パイプ役”に名乗り　現役ドラフト加入の山村崇嘉へ「最初の印象が大事」と助言</a>（2026年12月11日（金） 7時）</p>
+    <h3><a href="team/lotte.html">ロッテのニュース</a>（全57件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-rakuten-soto-acquisition-yoshii-reunion.html">楽天、ロッテ自由契約のソト獲得へ　吉井理人監督と再会、テジェスと左右の大砲で打線補強</a>（2026年12月11日（金） 6時）</p>
+    <h3><a href="team/orix.html">オリックスのニュース</a>（全80件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-orix-nakachi-geneki-draft-strikeout-rate-jump.html">現役ドラフトでオリックス移籍の仲地礼亜、防御率9.00の裏で奪三振率が5.92から9.19へ急上昇　中日ドラ1右腕の変貌</a>（2026年12月11日（金） 9時）</p>
+    <h3><a href="team/mlb.html">MLBのニュース</a>（全278件）</h3>
+    <p class="muted">最新：<a href="news/2026-12-11-mlb-lockout-labor-talks-players-reject-proposal.html">MLB労使交渉、ロックアウト後初の協議で選手側がオーナー案を拒否　サラリーキャップ前提の154試合制提案、次回は17日</a>（2026年12月11日（金） 9時）</p>
   </section>
 
   <!-- 広告枠（下部）：AdSense は pug-o.jp 本体の審査通過後に有効化する。それまでは空枠 -->
@@ -143,6 +111,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.corner-bt
   <div class="inner">
     <div>baseball.pug-o.jp</div>
     <div><a href="https://baseball.pug-o.jp/transfers.html">FA・移籍まとめ</a>／<a href="https://baseball.pug-o.jp/teams.html">球団別ニュース</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/cards/">カードは資産</a>／<a href="https://baseball.pug-o.jp/records/">過去の記録・成績</a>／<a href="https://baseball.pug-o.jp/scores.html">試合結果</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a>／<a href="https://baseball.pug-o.jp/about.html">飼い主について</a>／<a href="https://baseball.pug-o.jp/board.html">みんなの掲示板</a>／<a href="https://baseball.pug-o.jp/privacy.html">プライバシーポリシー</a>／<a href="https://baseball.pug-o.jp/contact.html">お問い合わせ</a></div>
+    <div class="hb-footer-links"><a href="https://baseball.pug-o.jp/transfers.html">移籍まとめ</a>／<a href="https://baseball.pug-o.jp/records/">記録</a>／<a href="https://baseball.pug-o.jp/metrics/">指標解説</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/players/compare.html">選手比較</a>／<a href="https://baseball.pug-o.jp/wakate.html">期待の若手</a>／<a href="https://baseball.pug-o.jp/youtubers.html">YouTuber</a>／<a href="https://baseball.pug-o.jp/draft/">ドラフト</a>／<a href="https://baseball.pug-o.jp/yosou/">順位予想</a>／<a href="https://baseball.pug-o.jp/quiz/">クイズ</a>／<a href="https://baseball.pug-o.jp/cards/">カード図鑑</a>／<a href="https://baseball.pug-o.jp/#fav-team-news">推し球団ニュース</a>／<a href="https://baseball.pug-o.jp/tags/前田悠伍.html">前田悠伍</a>／<a href="https://baseball.pug-o.jp/tags/柴田獅子.html">柴田獅子</a>／<a href="https://baseball.pug-o.jp/game/board.html">ゲーム掲示板</a>／<a href="https://baseball.pug-o.jp/cards/rookie.html">ルーキーカード</a>／<a href="https://baseball.pug-o.jp/cards/calendar.html">発売カレンダー</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a></div>
     <div>© 2026 ぱぐお（ぱぐのしっぽ）</div>
   </div>
 </footer>
