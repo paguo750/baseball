@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hawks-maeda-yugo-medetaka-new-year-show.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、元日特番「めで鷹ホークス新年会」にVTR出演　近藤健介・周東佑京らと新年の顔ぶれ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-ohtani-angels-debut-season-top5-second.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、エンゼルス歴代デビューシーズン2位に選出　1位はゲレロ、トラウトは圏外</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-mlb-strasburg-worst-fa-contract-athletic.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:00:00+09:00</news:publication_date>
+      <news:title>ストラスバーグの7年395億円契約が「史上最悪」選出　米メディア査定、最高はシャーザーの7年338億円</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-giants-richard-okamoto-kazuma-line.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・リチャード、岡本和真には「一線は越えないようにしていた」　村上宗隆の活躍にも言及した珍プレー好プレー</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-lions-akshay-more-154km-winter-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:00:00+09:00</news:publication_date>
+      <news:title>西武・アクシャイ・モーレ、ウインターリーグで154キロの沈む速球　インド出身初のNPB選手が1回無失点</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-hawks-yamamoto-yudai-equipment-staff-gratitude.html</loc>
     <news:news>
       <news:publication>
