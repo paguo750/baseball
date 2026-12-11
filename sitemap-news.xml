@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-giants-sugano-yoshida-acquisition-possibility.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T11:00:00+09:00</news:publication_date>
+      <news:title>巨人、菅野智之の復帰と吉田正尚の移籍獲得の可能性は　FA獲得ゼロの静かなオフ、AERAが去就を検証</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-rakuten-soto-contract-agreement-announced.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T11:00:00+09:00</news:publication_date>
+      <news:title>楽天、ネフタリ・ソトと契約合意を正式発表　NPB通算212本塁打、吉井理人監督と再タッグ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-softbank-yamamoto-yudai-five-year-contract-number2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・山本祐大、年俸2億円の5年契約で更改　背番号2へ変更、来季中の国内FA取得見据えた大型契約</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-nipponham-nomura-six-positions-matsumoto-outfield.html</loc>
     <news:news>
       <news:publication>
