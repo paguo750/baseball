@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-ohtani-cactus-league-lockout-letter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平ら参加のカクタスリーグ、コミッショナーへ書簡　MLBロックアウトで春季キャンプ中止を懸念</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-marines-young-pitchers-school-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:00:00+09:00</news:publication_date>
+      <news:title>ロッテ若手4投手、特別支援学校で野球体験授業　廣池康志郎が生徒96人に「その道のプロになって」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hawks-yamamoto-yudai-fa-value-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・山本祐大の5年契約は「FA相当の市場価値で」　三笠GMが年俸2億円の根拠を説明</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-tigers-kojima-fa-compensation-notice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:00:00+09:00</news:publication_date>
+      <news:title>阪神・小島和哉のFA合意をNPBが公示　人的補償あるか、ロッテへ2週間以内にプロテクト名簿提出へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-swallows-shimizu-contract-87m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・清水昇、1200万円増の年俸8700万円で契約更改　3年ぶり50登板、「初志貫徹」で完走目指す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-marines-miyazaki-contract-14m.html</loc>
     <news:news>
       <news:publication>
