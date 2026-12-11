@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-nipponham-nomura-six-positions-matsumoto-outfield.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T09:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・野村佑希、来季も6ポジション対応へ準備　巨人・松本剛に外野守備の極意を学ぶ伊江島自主トレ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-dena-azuma-young-players-ambition-ishikawa-record.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T09:00:00+09:00</news:publication_date>
+      <news:title>DeNA・東克樹、4年総額20億円契約の裏で若手に「貪欲に野心を持て」　メジャー断念し石川雅規氏超えの現役生活を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-orix-nakachi-geneki-draft-strikeout-rate-jump.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T09:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフトでオリックス移籍の仲地礼亜、防御率9.00の裏で奪三振率が5.92から9.19へ急上昇　中日ドラ1右腕の変貌</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-orix-fujinami-nakao-warning-form-fix.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T09:00:00+09:00</news:publication_date>
+      <news:title>オリックス・藤浪晋太郎に中尾孝義氏が警鐘「本当に終わっちゃう」　制球難の原因は肘と右膝、阪神時代から変わらぬ悪癖を指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-mlb-lockout-labor-talks-players-reject-proposal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T09:00:00+09:00</news:publication_date>
+      <news:title>MLB労使交渉、ロックアウト後初の協議で選手側がオーナー案を拒否　サラリーキャップ前提の154試合制提案、次回は17日</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-chikamoto-radio-podcast-fans.html</loc>
     <news:news>
       <news:publication>
