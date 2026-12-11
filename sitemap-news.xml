@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-chikamoto-radio-podcast-fans.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司、ラジオ収録でファンとの距離感を語る　ポッドキャスト「CHIKA BLEND」で自然体を発信</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-kikuchi-yusei-50-years-old-active-declaration.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、「50歳まで現役」宣言　エンゼルス左腕が未来野球会議で「現役だから伝えていけることがある」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-maegawa-sato-advice-three-color-bats.html</loc>
     <news:news>
       <news:publication>
