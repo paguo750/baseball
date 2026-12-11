@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-marines-miyazaki-contract-14m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・宮崎竜成、100万円減の年俸1400万円で契約更改　プロ初本塁打も打席減、レギュラー奪取へ打撃磨く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-marines-tamura-contract-down-45m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・田村龍弘、減額制限超え2500万円減の4500万円で契約更改　今季出場2試合「厳しい立場」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-carp-taka-taichi-contract-52m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+09:00</news:publication_date>
+      <news:title>広島・高太一、3400万円増の年俸5200万円で契約更改　中継ぎ転向で56試合・防御率1.90の大ブレーク</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-marines-nishino-contract-150m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・西野勇士、現状維持の年俸1億5000万円で契約更改　腰痛で7試合登板、来季は100イニング目標</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hawks-kawase-kento-joins-brother.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・川瀬堅斗が入団会見　育成契約で背番号145、兄・川瀬晃と兄弟チームメートに</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-mets-senga-trade-lockout-report.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+09:00</news:publication_date>
+      <news:title>千賀滉大、メッツがロックアウト終了後にトレード放出へと米報道　今季0勝9敗8セーブ、高額年俸が壁に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-fighters-shibata-nukedama-first-win.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柴田獅子、来季は“抜け球使い”でプロ初白星へ　失投に見せかけたスライダーを磨く二刀流の工夫</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-giants-takemaru-velocity-up-second-year.html</loc>
     <news:news>
       <news:publication>
