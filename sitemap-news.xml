@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-giants-takemaru-velocity-up-second-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・竹丸和幸、2年目は平均球速アップに集中　新人王左腕が「来年の春のお楽しみ」と予告</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-yakult-kizawa-contract-53m-elbow-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・木沢尚文、1000万円減の年俸5300万円で契約更改　右肘手術から「開幕に間に合わせるつもり」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-lotte-tanaka-haruya-contract-39m-marriage.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・田中晴也、1600万円増の年俸3900万円で契約更改　結婚も発表「奥さんの分まで頑張らないと」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-hanshin-2027-new-uniform-brown-khaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00+09:00</news:publication_date>
+      <news:title>阪神、2027年新ユニホームを発表　ホームは胸番号復活、ビジターはブラウンカーキに一新</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-11-lotte-taneichi-contract-110m-achilles-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・種市篤暉、2000万円減の年俸1億1000万円で契約更改　アキレス腱断裂で2試合登板、「取り返す」再起へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-11-giants-matsui-sugano-okamoto-future-manager.html</loc>
     <news:news>
       <news:publication>
