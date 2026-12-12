@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-morishita-masahito-uniform-reaction.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・森下暢仁、背番号18の新ユニホーム姿に鷹党絶賛　赤から黄への変身に「めっちゃ似合ってる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-giants-ishida-juza-okinawa-winter-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・石田充冴、沖縄ウィンターリーグで防御率0.75　192センチ右腕が3回無失点で支配下復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-giants-hanada-yuki-australia-11-strikeouts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・花田侑樹、豪州で2試合連続2ケタ奪三振　育成23歳が11Kで2勝目、支配下返り咲きへ猛アピール</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-giants-komori-kotaro-talk-show-sendai.html</loc>
     <news:news>
       <news:publication>
