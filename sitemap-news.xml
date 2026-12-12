@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-dodgers-sasaki-roki-number-i-tokyo-dome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00+09:00</news:publication_date>
+      <news:title>佐々木朗希、Number_iと東京ドームで再会し4ショット公開　9月のドジャースタジアム始球式から3カ月</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-giants-hirayama-kota-abl-home-run.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・平山功太、豪州ABLで打率.462の首位打者　右中間弾含む3安打2打点で「ジャイアンツの未来」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-bluejays-okamoto-kazuma-mvp-rookie-award.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00+09:00</news:publication_date>
+      <news:title>岡本和真、ブルージェイズ年間最優秀選手と新人王のダブル受賞　メジャー1年目33本塁打・92打点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-hawks-morishita-masahito-intro-press-conference.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・森下暢仁、FA移籍の入団会見で背番号18披露　通算60勝右腕「日本一のチームのピースに」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-carp-arai-manager-smile-season.html</loc>
     <news:news>
       <news:publication>
