@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-tigers-oyama-yusuke-hojo-fumiya-talk-show.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:00:00+09:00</news:publication_date>
+      <news:title>阪神・大山悠輔、引退する同学年・北條史也氏のトークショーにサプライズ出演　花束を手渡し約100人を沸かせる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-kuwata-masumi-pl-gakuen-recruitment-halt.html</loc>
     <news:news>
       <news:publication>
