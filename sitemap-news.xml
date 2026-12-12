@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-carp-contract-renewal-total-up.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
+      <news:title>広島の契約更改、総アップ額は2億円超　高太一は3400万円増の5200万円、主力流出の中で大盤振る舞い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-senryokugai-popular-hawks-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
+      <news:title>戦力外組で一番人気はソフトバンク　大江竜聖・岩井俊介ら5人がNPB移籍、藤浪晋太郎はオリックスへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-carp-tatsumi-mochitsuki-batting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
+      <news:title>広島・辰見鴻之介、餅つきで打撃のヒント　代走27盗塁の新記録男がスタメン奪取へ「連動が一番」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-egawa-suguru-giants-coach-staff.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
+      <news:title>江川卓氏、巨人のコーチ人事に私見　松井秀喜監督の新体制は「球団と両方合わさった図式」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-kuwata-masumi-oda-shoki-npb-mlb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
+      <news:title>桑田真澄氏、織田翔希にNPB経由のMLB挑戦を勧める　巨人ドラフト1位の進路に「中長期的にプラス」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-swallows-outfield-reinforcement-shiomi.html</loc>
     <news:news>
       <news:publication>
