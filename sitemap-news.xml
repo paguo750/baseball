@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-toritani-takashi-contract-holdout-story.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:00:00+09:00</news:publication_date>
+      <news:title>鳥谷敬氏、プロ2年目に契約更改を2、3回保留していた過去を告白　阪神OB会で明かした「銭闘員」の一面</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-giants-inoue-hotta-talk-show-opening-pitcher.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・井上温大と堀田賢慎がトークショー　井上は開幕投手に意欲、堀田は大勢との「釣りトレ」を明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-dodgers-sasaki-roki-kumamoto-baseball-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:00:00+09:00</news:publication_date>
+      <news:title>佐々木朗希、熊本の野球教室でロッテ高野脩汰を先輩イジリ　長島幸佑も加わり和やかなオフの一日に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-mlb-japanese-players-2027-sato-taira-murakami.html</loc>
     <news:news>
       <news:publication>
