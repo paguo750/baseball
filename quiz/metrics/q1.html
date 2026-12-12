@@ -93,6 +93,8 @@
   var QNUM = 1, ANSWER = 1;
   function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
   function save(st){ try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e){} }
+  function gaEv(n,extra){try{if(typeof window.gtag!=='function')return;var p={site:location.hostname,host:location.hostname,page_path:location.pathname};if(extra)for(var k in extra)p[k]=extra[k];window.gtag('event',n,p);}catch(e){}}
+  var SET_ID = KEY.replace('baseball-quiz-','');
   var state = load(); state.answers = state.answers || {};
   var btns = Array.prototype.slice.call(document.querySelectorAll('.quiz-choice'));
   var fb = document.getElementById('quiz-feedback');
@@ -112,6 +114,7 @@
   btns.forEach(function(b, i){
     b.addEventListener('click', function(){
       state.answers[QNUM] = i; save(state); lock(i);
+      gaEv('quiz_answer',{set_id:SET_ID,position:QNUM,result:i===ANSWER?'correct':'incorrect'});
     });
   });
 })();
