@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-mlb-japanese-players-2027-sato-taira-murakami.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明・平良海馬・村上宗隆らMLB日本人選手の2027年　過去最多ペースの侍たちの天国と地獄【後編】</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-nakachi-rea-number-67.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
+      <news:title>オリックス・仲地礼亜、現役ドラフト加入の入団会見で中川圭太の背番号67を継承　「中川のような存在になる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-iwamoto-tsutomu-pacific-league-2027-outlook.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
+      <news:title>岩本勉氏が来季パ・リーグを展望　楽天・ロッテの補強を絶賛、オリックスには「ちょっと不安」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-shibata-reo-tamiya-yua-chan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柴田獅子、田宮裕涼を「たみちゃん」と呼びたい　6学年上の先輩捕手は「獅子次第」と笑顔</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-hawks-maeda-yugo-2026-review-double-digit-wins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、新人王の12勝1敗を回顧　5月から12連勝、防御率2.10で3連覇の原動力に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-dodgers-sasaki-roki-number-i-tokyo-dome.html</loc>
     <news:news>
       <news:publication>
