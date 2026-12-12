@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-baystars-miyazaki-toshiro-birthday-baseball-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宮崎敏郎、38歳の誕生日に野球教室でサプライズ祝い　380人の小学生前に「1年でも長くユニホームを」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-hawks-morishita-masahito-acquisition-reason.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンクが森下暢仁をFA獲得した理由　三笠GM「唯一の改善点は先発補強」、高校時代から11年越しの縁</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-tatsu-kota-world-top-goal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・達孝太、5年後は「世界最高峰のプレーヤーに」　来季開幕投手で180イニングと伊藤大海超えを目標に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-hawks-morishita-masahito-mlb-challenge.html</loc>
     <news:news>
       <news:publication>
