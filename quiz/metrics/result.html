@@ -81,6 +81,8 @@
   var KEY = 'baseball-quiz-metrics', TOTAL = 10;
   var ANSWERS = [1, 1, 1, 1, 1, 2, 1, 1, 1, 1];
   var BANDS = ["まずは楽しむところから。解説ページで予習して、もう一度どうぞ。", "まずは楽しむところから。解説ページで予習して、もう一度どうぞ。", "まずは楽しむところから。解説ページで予習して、もう一度どうぞ。", "伸びしろたっぷりです。関連ページをのぞいてみてください。", "伸びしろたっぷりです。関連ページをのぞいてみてください。", "なかなかの野球好きぶりです。解説ページで復習すると、もっと楽しくなります。", "なかなかの野球好きぶりです。解説ページで復習すると、もっと楽しくなります。", "なかなかの野球好きぶりです。解説ページで復習すると、もっと楽しくなります。", "かなりの野球通ですね！", "かなりの野球通ですね！", "全問正解！野球博士級です。さすがです！"];
+  function gaEv(n,extra){try{if(typeof window.gtag!=='function')return;var p={site:location.hostname,host:location.hostname,page_path:location.pathname};if(extra)for(var k in extra)p[k]=extra[k];window.gtag('event',n,p);}catch(e){}}
+  var SET_ID = KEY.replace('baseball-quiz-','');
   var state = {};
   try { state = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){}
   var answers = state.answers || {};
@@ -89,6 +91,7 @@
     if (typeof answers[n] === 'number'){ answered++; if (answers[n] === ANSWERS[n - 1]) correct++; }
   }
   document.getElementById('quiz-score-num').textContent = String(correct);
+  if (answered === TOTAL) { try { if (!sessionStorage.getItem('quiz-complete-sent')) { sessionStorage.setItem('quiz-complete-sent','1'); gaEv('quiz_complete',{set_id:SET_ID,total:TOTAL,correct:correct,answered:answered,accuracy_bucket:(function(p){return p>=90?'90_plus':p>=70?'70_89':p>=50?'50_69':'under_50';})(Math.round(correct/TOTAL*100))}); } } catch(e){} }
   document.getElementById('quiz-comment').textContent = BANDS[correct];
   if (answered < TOTAL){
     document.getElementById('quiz-left').textContent = String(TOTAL - answered);
@@ -98,7 +101,9 @@
   document.getElementById('quiz-share').href =
     'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) +
     '&url=' + encodeURIComponent('https://baseball.pug-o.jp/quiz/metrics/');
+  document.getElementById('quiz-share').addEventListener('click', function(){ gaEv('quiz_share',{set_id:SET_ID,method:'x',correct:correct}); });
   document.getElementById('quiz-retry').addEventListener('click', function(){
+    gaEv('quiz_start',{set_id:SET_ID,source:'retry',total:TOTAL}); try{sessionStorage.removeItem('quiz-complete-sent');}catch(e){}
     try { localStorage.removeItem(KEY); } catch(e){}
   });
 })();
