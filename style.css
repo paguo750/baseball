@@ -528,3 +528,6 @@ html{scroll-padding-top:16px}
   body.top-page .rank-tab{padding:10px 0}
   body.top-page footer.site .inner{padding-top:24px;padding-bottom:28px}
 }
+
+/* tech-audit-20261212: 横スクロール防止の全体ガード（個別クラス指定が優先） */
+img{max-width:100%;height:auto}
