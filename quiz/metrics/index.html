@@ -113,7 +113,9 @@
     </details>
   </section>
 <script>
+function gaEv(n,extra){try{if(typeof window.gtag!=='function')return;var p={site:location.hostname,host:location.hostname,page_path:location.pathname};if(extra)for(var k in extra)p[k]=extra[k];window.gtag('event',n,p);}catch(e){}}
 document.getElementById('quiz-start').addEventListener('click', function(){
+  gaEv('quiz_start',{set_id:location.pathname.split('/').filter(Boolean).pop(),source:'set_top',total:10}); try{sessionStorage.removeItem('quiz-complete-sent');}catch(e){}
   try { localStorage.removeItem('baseball-quiz-metrics'); } catch(e){}
 });
 </script>
