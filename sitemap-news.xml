@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-swallows-outfield-reinforcement-shiomi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、外野手補強に独自色　ドラフト上位2人と関根大気加入で塩見泰隆「僕が壁にならないと」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-pineda-development-salary.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
+      <news:title>オリックス・ピネダ、育成で年俸5000万円の破格契約　24歳・3Aで12本塁打の逸材に球団本部長「まだまだ伸びる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-lions-kaneko-koji-yamamura-chance.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
+      <news:title>西武・金子功児、山村崇嘉の阪神移籍で左打者内野枠に空席　台湾ウィンターでサヨナラ満塁弾の育成4年目へ追い風</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-takahashi-haruto-new-uniform.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、新ビジターユニホームは「パドレスみたい」　敵地13勝の左腕がブラウンカーキで来季へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-giants-asano-shogo-machine-batting-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
+      <news:title>巨人・浅野翔吾、右膝手術からマシン打撃再開で快音　育成再スタートから支配下復帰へ「あとは上がるだけ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-nishi-junya-two-way-nishi-yuki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
+      <news:title>阪神・西純矢、二刀流再挑戦へ西勇輝氏がゲキ　「立場をもらえた。意気に感じてやるだけ」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-sakakibara-nanato-sponge-training.html</loc>
     <news:news>
       <news:publication>
