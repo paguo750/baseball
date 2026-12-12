@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-carp-arai-manager-smile-season.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:00:00+09:00</news:publication_date>
+      <news:title>広島・新井貴浩監督、騒動に振り回された今季の苦悩　辞意を伝えた日々から「カープは生まれ変わります」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-marines-special-support-school-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・木村優人ら若手4投手が特別支援学校を訪問　96人の生徒と野球体験、廣池康志郎「その道のプロになって」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-kiyomiya-kotaro-ikusei-recontract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・清宮虎多朗、育成再契約で背番号115から再出発　最速161キロ右腕、戦力外からの支配下復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-12-carp-contract-renewal-total-up.html</loc>
     <news:news>
       <news:publication>
