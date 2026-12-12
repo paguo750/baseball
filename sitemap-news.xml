@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-giants-komori-kotaro-talk-show-sendai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T05:00:00+09:00</news:publication_date>
+      <news:title>巨人移籍の小森航大郎、仙台のトークショーで決意　現役ドラフト加入の23歳「絶対に必要とされる選手に」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-dodgers-ohtani-shohei-lockout-prime.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T05:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の全盛期をロックアウトで失う危うさ　米メディア「真の代償で金額では測れない」と警鐘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-nipponham-hosono-haruki-ito-hiromi-joint-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T05:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・細野晴希、カブス移籍の伊藤大海と1月に合同自主トレ　「何か一つでも吸収できたら」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-dena-carlos-hernandez-acquisition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T05:00:00+09:00</news:publication_date>
+      <news:title>DeNA、新外国人ヘルナンデス獲得へ　前ガーディアンズの最速163キロ右腕、ブルペン補強第1弾</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-nipponham-tatsu-kota-shibata-shishi-mental.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T05:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・達孝太が柴田獅子の強心臓を絶賛　CSのエラーにも堂々「多少はピッチャーの気持ちも…すごいな」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-tigers-oyama-yusuke-hojo-fumiya-talk-show.html</loc>
     <news:news>
       <news:publication>
