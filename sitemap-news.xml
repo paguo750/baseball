@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-shimizu-musashi-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・清水武蔵、70万円増の320万円で更改　育成3年目へ「しっかりキャッチボールから」基礎強化</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-imasaka-koki-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・今坂幸暉、70万円増の320万円でサイン　育成ドラフト1位の遊撃手「結果にこだわって」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-kono-sota-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・河野聡太、70万円増の330万円で更改　「いよいよ後がない」グルテンフリーで体脂肪率2％減</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-tajima-kosuke-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・田島光祐、70万円増の320万円でサイン　育成捕手がファーム打率.284から支配下へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-rakuten-ito-tatsuki-sendai-ikuei-coaching.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00+09:00</news:publication_date>
+      <news:title>楽天・伊藤樹、母校・仙台育英で凱旋指導　今季2勝のルーキー「高ぶってもらえるような活躍を」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-hanshin-chikamoto-koji-fourth-batter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司、佐藤輝明移籍で空く4番に名乗り　109代4番が「いつでも待ってます」、来季は骨折離脱ゼロへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-fushimi-torai-first-hawaii-victory-trip.html</loc>
     <news:news>
       <news:publication>
