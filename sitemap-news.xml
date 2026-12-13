@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-yakult-ishiyama-ishikawa-talk-show-tsubame.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・石山泰稚と石川雅規さん、巨人・中日の新体制に「楽しみ」　燕市トークショーに680人</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-seibu-iwaki-sora-fan-meeting-bakibaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:00:00+09:00</news:publication_date>
+      <news:title>西武・岩城颯空、初トークイベントで緊張を「今もバキバキです」　新人18セーブの抑えが約350人を沸かせる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-developmental-seven-warm-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:00:00+09:00</news:publication_date>
+      <news:title>オリックス、育成7選手が全員70万円増の“暖冬更改”　物価高を考慮し例年の昇給幅を拡大</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-bluejays-okamoto-kazuma-contract-praise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ・岡本和真、96億円契約に地元記者が太鼓判　球団MVP＆新人王の二冠で「早くも見合う活躍」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-dodgers-ohtani-shohei-rookie-card-auction.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の新人時代カード、約1億1500万円で落札　世界に5枚だけの限定品に49件の入札</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-morishita-masahito-hiroshima-fan-festa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・森下暢仁、入団会見翌日に広島でファンイベント　栗林・森浦と約2時間、鯉党400人に感謝</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-suzuki-gota-parade-50-games.html</loc>
     <news:news>
       <news:publication>
