@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-suzuki-gota-parade-50-games.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・鈴木豪太、西新でパレード参加し来季50試合登板を誓う　新人40試合・防御率1.74の火消し右腕</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-lotte-kozono-kaito-donation-continue.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:00:00+09:00</news:publication_date>
+      <news:title>ロッテ移籍の小園海斗、広島被害者支援センターへの寄付を来季も継続　安打数に応じた支援は3年で407本分</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-teramoto-seiichi-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:00:00+09:00</news:publication_date>
+      <news:title>オリックス・寺本聖一、70万円増の320万円でサイン　育成3年目へ左のスラッガーが支配下昇格狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-nipponham-yoshida-kengo-dominican-reunion.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・吉田賢吾、自主トレ先ドミニカでカストロと再会　「永遠にマイブラザー」とツーショット公開</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-hanshin-oyama-hanshin-jf-talkshow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:00:00+09:00</news:publication_date>
+      <news:title>阪神・大山悠輔、阪神競馬場で初の競馬トークショー　阪神JF予想はクリーンアップ背番号の「3―8―1」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-shimizu-musashi-contract-renewal.html</loc>
     <news:news>
       <news:publication>
