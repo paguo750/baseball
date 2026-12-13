@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-giants-ishizuka-yusei-baseball-clinic-600.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:00:00+09:00</news:publication_date>
+      <news:title>巨人・石塚裕惺、埼玉の野球教室で約600人の少年少女と交流　松井監督へは走攻守すべてでアピール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-nipponham-gunji-yuya-baseball-clinic-monomane.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・郡司裕也、野球教室で小学生に「物まね」の勧め　エスコンフィールドで34人を指導</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-rakuten-koja-tatsuki-talkshow-nakashima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T03:00:00+09:00</news:publication_date>
+      <news:title>楽天・古謝樹、初の単独トークショーで“独り立ち”宣言　同期・中島大輔の心配りにも感謝</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-mlb-luxury-tax-811-oku-9teams.html</loc>
     <news:news>
       <news:publication>
