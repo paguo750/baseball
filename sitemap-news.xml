@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-takahashi-hisanori-seki-rentaro-youth-system.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00+09:00</news:publication_date>
+      <news:title>高橋尚成氏、巨人・関蓮太郎の中学生指名にユース制度を提言　甲子園は「なくせない」も大会構想に言及</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-chunichi-kudo-kimiyasu-training-style.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督の“工藤流”指導　走り込みと合気道の姿勢、根尾には連続投球メニュー</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-sasaki-roki-murakami-goal-kumamoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00+09:00</news:publication_date>
+      <news:title>佐々木朗希、来季目標に村上宗隆封じ　熊本の野球教室で「打たれた方が熊本的には…」と笑いも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-sasaki-rintaro-going-takahashi-ohtani-kikuchi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00+09:00</news:publication_date>
+      <news:title>佐々木麟太郎、高橋由伸氏を「野球のお父さん」と感謝　大谷翔平への尊敬と菊池雄星の助言も明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-hanshin-sato-teruaki-posting-fee-use.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T09:00:00+09:00</news:publication_date>
+      <news:title>阪神、佐藤輝明の譲渡金約32億円を“テルマネー”として活用へ　半額約16億円が入金、外国人補強と年俸増に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-morishita-masahito-uniform-reaction.html</loc>
     <news:news>
       <news:publication>
