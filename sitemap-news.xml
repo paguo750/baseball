@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-mlb-lockout-arizona-spring-training-japanese-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウトでアリゾナ州が危機感　大谷翔平ら日本選手13人のキャンプ地に影響懸念</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-hanshin-takahashi-haruto-kakegawa-baseball-clinic.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、掛川で野球教室の講師に　沢村賞左腕が地元・静岡の約100人を指導</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-dodgers-yamamoto-yoshinobu-chrome-hearts-la.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・山本由伸、ロサンゼルスの高級店で私服ショット　店員との2ショットに反響</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-giants-sakamoto-tatsuya-australia-laser-beam.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・坂本達也、豪州で右翼から“大砲のような送球”　捕手の強肩で本塁刺殺</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-kurihara-ryoya-contract-mvp-raise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・栗原陵矢、MVPの契約更改は大幅増へ　年俸1.4億円から「正木がすごい契約を…」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-sugano-tomoyuki-giants-return-riverbed-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰の去就注目の中で帰国中は河川敷で“コソ練”　長野久義氏とほのぼのトーク</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-yakult-ishiyama-ishikawa-talk-show-tsubame.html</loc>
     <news:news>
       <news:publication>
