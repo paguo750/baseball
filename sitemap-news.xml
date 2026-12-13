@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-shapiro-matthew-ichiro-contract-310.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:00:00+09:00</news:publication_date>
+      <news:title>オリックス・シャピロ・マシュー一郎、70万円増の310万円で更改　帽子改良の要望も球団へ伝える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-yakult-iwata-yukihiro-on-base-title-goal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・岩田幸宏、最高出塁率のタイトル宣言　2年連続盗塁王とゴールデングラブも狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-kuri-aren-camp-plan-230-innings.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:00:00+09:00</news:publication_date>
+      <news:title>オリックス・九里亜蓮、来春は“爆投げキャンプイン”見合わせ　230イニング到達へやり方を変更</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-hiroshima-higashihama-nao-kuri-advice-joint-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:00:00+09:00</news:publication_date>
+      <news:title>広島・東浜巨、九里亜蓮から“カープのトリセツ”入手　1月合同自主トレ参加で早期融合へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-hiroshima-izumi-keisuke-giants-declaration.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:00:00+09:00</news:publication_date>
+      <news:title>広島移籍の泉圭輔、巨人ファンの前で「ジャイアンツをぶっつぶす」　現役ドラフト加入右腕が宣戦布告</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-chunichi-kudo-kimiyasu-nagoya-stadium-visit-camp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督、ナゴヤ球場を視察　来春キャンプは守備と走塁にこだわる方針</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-dena-shinoki-kentaro-yokosuka-baseball-clinic-rotation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:00:00+09:00</news:publication_date>
+      <news:title>DeNA・篠木健太郎、横須賀で野球教室　小学生約100人を指導し先発ローテ奪取を誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-giants-komori-kotaro-takahashi-yoshinobu-expectation.html</loc>
     <news:news>
       <news:publication>
