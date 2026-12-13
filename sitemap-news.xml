@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-fa-compensation-protect-list.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00+09:00</news:publication_date>
+      <news:title>阪神のFA人的補償、岩崎・梅野・木浪ら実績組がプロテクト外か　元ヤクルト編成部長が指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-giants-kyomoto-jwl-strikeouts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・京本眞、ジャパンウインターリーグで9回14奪三振　育成右腕が支配下復帰へ猛アピール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-beasley-rodriguez-kbo-lotte-resign.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00+09:00</news:publication_date>
+      <news:title>元阪神ビーズリーと元ヤクルト・ロドリゲス、韓国ロッテと再契約　ともに10勝で残留</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-giants-dalbec-praises-sato-teruaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・ダルベック、佐藤輝明は「メジャー級」と絶賛　カブス移籍の主砲に虎キラーがエール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-dena-velazquez-acquisition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00+09:00</news:publication_date>
+      <news:title>DeNA、新外国人ベラスケス獲得へ　メジャー通算37本塁打の右の大砲、助っ人補強第2号</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-takahashi-haruto-learns-from-higashihama.html</loc>
     <news:news>
       <news:publication>
