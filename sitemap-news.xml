@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-fushimi-torai-first-hawaii-victory-trip.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:00:00+09:00</news:publication_date>
+      <news:title>阪神・伏見寅威、三度目の正直で初のハワイ優勝旅行へ　オリックス時代はコロナ禍で2年連続中止</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-matsuura-keito-winter-league-three-homers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:00:00+09:00</news:publication_date>
+      <news:title>巨人・松浦慶斗、プエルトリコWLで3被弾7失点　好調だった防御率1.47から3.54へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-kanemaru-yumeto-dormitory-sawamura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:00:00+09:00</news:publication_date>
+      <news:title>中日・金丸夢斗、今オフに昇竜館を退寮し一人暮らしへ　来季3年目は完投数増と沢村賞を目標に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-bando-yugo-last-pitch-fukuoka.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:00:00+09:00</news:publication_date>
+      <news:title>元ソフトバンク・板東湧梧、福岡で最後のブルペン投球へ　引退イベントのVIP席とS席は完売</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-dena-carlos-hernandez-official-announcement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:00:00+09:00</news:publication_date>
+      <news:title>DeNA、カルロス・ヘルナンデス獲得を正式発表　最速165キロ右腕が背番号49、新外国人補強第1号</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-takahashi-hisanori-seki-rentaro-youth-system.html</loc>
     <news:news>
       <news:publication>
