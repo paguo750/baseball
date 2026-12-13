@@ -531,3 +531,37 @@ html{scroll-padding-top:16px}
 
 /* tech-audit-20261212: 横スクロール防止の全体ガード（個別クラス指定が優先） */
 img{max-width:100%;height:auto}
+/* hamburger 20261213 */
+
+.hb{position:relative;z-index:60}
+.hb-bar{max-width:1080px;margin:0 auto;padding:0 12px;height:56px;display:flex;align-items:center;gap:8px;box-sizing:border-box}
+.hb-bar .hb-brand{flex:0 1 auto;min-width:0;min-height:44px}
+.hb-pillars{display:flex;gap:5px;margin-left:auto;overflow:hidden;flex:0 1 auto}
+.hb-pillars a{font-size:.84rem;font-weight:700;text-decoration:none;color:var(--hb-pill-ink);background:var(--hb-pill-bg);border-radius:999px;padding:8px 12px;white-space:nowrap;line-height:1.2}
+.hb-p-short{display:none}
+.hb-details{flex:0 0 auto;position:relative}
+.hb-burger{list-style:none;cursor:pointer;width:44px;height:44px;border-radius:10px;background:var(--hb-pill-bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.hb-burger::-webkit-details-marker{display:none}
+.hb-burger span{display:block;width:20px;height:2.5px;border-radius:2px;background:var(--hb-pill-ink)}
+.hb-details[open ] .hb-burger{background:var(--hb-accent)}
+.hb-details[open ] .hb-burger span{background:#fff}
+.hb-panel{position:absolute;right:0;top:52px;width:min(92vw,430px);max-height:calc(100dvh - 76px);overflow-y:auto;background:var(--hb-bg);color:var(--hb-ink);border:1px solid var(--hb-line);border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,.28);padding:14px 16px 16px;box-sizing:border-box}
+.hb-panel-h{margin:10px 0 7px;font-size:.78rem;font-weight:700;letter-spacing:.08em;color:var(--hb-ink-soft)}
+.hb-panel-h:first-child{margin-top:0}
+.hb-panel-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.hb-panel-grid a{display:block;padding:9px 10px;border-radius:9px;background:var(--hb-pill-bg);color:var(--hb-pill-ink);text-decoration:none;font-size:.88rem;font-weight:600;line-height:1.35}
+.hb-panel-line{display:block;margin-top:12px;padding:11px 12px;border-radius:10px;background:#06c755;color:#ffffff;text-decoration:none;font-weight:700;font-size:.92rem;text-align:center}
+.hb-panel-sub{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px}
+.hb-panel-sub a{color:var(--hb-ink);font-size:.82rem;text-decoration:underline}
+@media (max-width:640px){
+.hb-bar{height:52px;padding:0 8px;gap:4px}
+.hb-bar .hb-brand{font-size:.97rem;letter-spacing:.01em;gap:4px}
+.hb-bar .hb-brand small,.hb-bar .hb-brand .hb-sub{display:none}
+.hb-bar .hb-brand img{height:28px;max-width:74px}
+.hb-pillars{gap:3px}
+.hb-pillars a{font-size:.73rem;padding:7px 7px}
+.hb-p-full{display:none}
+.hb-p-short{display:inline}
+.hb-burger{width:40px;height:40px}
+.hb-panel{top:48px}
+}
