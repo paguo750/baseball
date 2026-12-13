@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-giants-komori-kotaro-takahashi-yoshinobu-expectation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00+09:00</news:publication_date>
+      <news:title>巨人・小森航大郎に高橋由伸ヘッドが期待　現役ドラフト加入の23歳は「外野のレギュラー争いに、内野もできる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-samurai-japan-iguchi-tadahito-taipei-selection-january.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン・井口資仁監督、台湾交流試合の代表選出は1月に絞り込み　候補は約120人、MLB勢の意欲も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-hankyu-legends-fukumoto-kato-yamada-talkshow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00+09:00</news:publication_date>
+      <news:title>阪急「花の44年組」福本豊・加藤秀司・山田久志が西宮でトークショー　西本幸雄監督への感謝と幻のトレード話</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-ishizuka-soichiro-makihara-advice-position.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・石塚綜一郎、牧原大成の愛あるダメ出しで即修正　「一塁で出るのが一番です」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-makihara-taisei-1000-hits-goal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・牧原大成、育成ドラフト出身初の通算1000安打へ　通算877安打から来季の大台狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-rangers-imanaga-shota-chatgpt-english-lockout-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00+09:00</news:publication_date>
+      <news:title>レンジャーズ・今永昇太、生成AIで英会話レッスン　ロックアウト対策は3〜5年先を見据えた中長期トレ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-13-softbank-maeda-yugo-perfect-comment-ishikawa-igarashi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍は「コメントが完璧すぎて面白くない」　石川雅規氏と五十嵐亮太氏が絶賛する自己分析力</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-mlb-lockout-arizona-spring-training-japanese-players.html</loc>
     <news:news>
       <news:publication>
