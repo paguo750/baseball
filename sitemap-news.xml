@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-mlb-luxury-tax-811-oku-9teams.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T01:00:00+09:00</news:publication_date>
+      <news:title>MLBぜいたく税は史上最高の約811億円　ドジャースやパドレス、カブスなど9球団が対象と報道</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-chunichi-ono-yudai-kanemaru-takahashi-sawamura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T01:00:00+09:00</news:publication_date>
+      <news:title>中日・大野雄大、金丸夢斗と高橋宏斗に沢村賞への資質　「タフさと、しっかりした球」左右の両輪に期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-softbank-tsukayama-kenshiro-expectation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T01:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・津嘉山憲志郎、周東佑京と柳田悠岐の期待に反響　最速155キロ右腕が3年目で開花狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-orix-watanabe-issei-contract-310.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T01:00:00+09:00</news:publication_date>
+      <news:title>オリックス・渡辺一生、70万円増の310万円で契約更改　左肩の故障を乗り越え「来年は勝負をかけたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-dodgers-pitchers-exodus-yamamoto-sasaki-ohtani.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T01:00:00+09:00</news:publication_date>
+      <news:title>ドジャース投手陣に大量流出、山本由伸・佐々木朗希・大谷翔平の先発陣でも穴埋め課題と米メディア</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-senryokugai-22-players-ikusei-kozono-kaito.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T01:00:00+09:00</news:publication_date>
+      <news:title>戦力外から他球団移籍22人のうち81.8％が育成契約　野手で支配下はロッテ加入の小園海斗だけ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-kudo-kinoshita-kk-combi-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T01:00:00+09:00</news:publication_date>
+      <news:title>阪神・工藤泰成と木下里都、剛腕KKコンビでリーグ3連覇へ　工藤は6300万円、木下は5000万円で契約更改</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-13-orix-shapiro-matthew-ichiro-contract-310.html</loc>
     <news:news>
       <news:publication>
@@ -658,567 +735,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T01:00:00+09:00</news:publication_date>
       <news:title>カブス・伊藤大海、ロックアウト直前に投手コーチと電話　接触禁止まで「あと20分」の短期集中講座</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-baystars-miyazaki-toshiro-birthday-baseball-school.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T23:00:00+09:00</news:publication_date>
-      <news:title>DeNA・宮崎敏郎、38歳の誕生日に野球教室でサプライズ祝い　380人の小学生前に「1年でも長くユニホームを」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-hawks-morishita-masahito-acquisition-reason.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T23:00:00+09:00</news:publication_date>
-      <news:title>ソフトバンクが森下暢仁をFA獲得した理由　三笠GM「唯一の改善点は先発補強」、高校時代から11年越しの縁</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-tatsu-kota-world-top-goal.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T23:00:00+09:00</news:publication_date>
-      <news:title>日本ハム・達孝太、5年後は「世界最高峰のプレーヤーに」　来季開幕投手で180イニングと伊藤大海超えを目標に</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-hawks-morishita-masahito-mlb-challenge.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:00:00+09:00</news:publication_date>
-      <news:title>ソフトバンク・森下暢仁、FA移籍後もMLB挑戦への思いは「常に持ってる」　目標は球界を代表する投手</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-kuwata-masumi-oda-shoki-number-55-18.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:00:00+09:00</news:publication_date>
-      <news:title>桑田真澄氏、織田翔希への背番号55提示に「びっくりした」　巨人ドラフト1位には空き番の18番が似合うと持論</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-sato-teruaki-taira-kaima-data-ops.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:00:00+09:00</news:publication_date>
-      <news:title>佐藤輝明の打撃データは「本当に三冠王」　平良海馬の被本塁打の少なさにも専門家が驚き、MLB移籍組を日米アナリストが分析</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-toritani-takashi-contract-holdout-story.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00+09:00</news:publication_date>
-      <news:title>鳥谷敬氏、プロ2年目に契約更改を2、3回保留していた過去を告白　阪神OB会で明かした「銭闘員」の一面</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-giants-inoue-hotta-talk-show-opening-pitcher.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00+09:00</news:publication_date>
-      <news:title>巨人・井上温大と堀田賢慎がトークショー　井上は開幕投手に意欲、堀田は大勢との「釣りトレ」を明かす</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-dodgers-sasaki-roki-kumamoto-baseball-school.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00+09:00</news:publication_date>
-      <news:title>佐々木朗希、熊本の野球教室でロッテ高野脩汰を先輩イジリ　長島幸佑も加わり和やかなオフの一日に</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-mlb-japanese-players-2027-sato-taira-murakami.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
-      <news:title>佐藤輝明・平良海馬・村上宗隆らMLB日本人選手の2027年　過去最多ペースの侍たちの天国と地獄【後編】</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-nakachi-rea-number-67.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
-      <news:title>オリックス・仲地礼亜、現役ドラフト加入の入団会見で中川圭太の背番号67を継承　「中川のような存在になる」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-iwamoto-tsutomu-pacific-league-2027-outlook.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
-      <news:title>岩本勉氏が来季パ・リーグを展望　楽天・ロッテの補強を絶賛、オリックスには「ちょっと不安」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-shibata-reo-tamiya-yua-chan.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
-      <news:title>日本ハム・柴田獅子、田宮裕涼を「たみちゃん」と呼びたい　6学年上の先輩捕手は「獅子次第」と笑顔</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-hawks-maeda-yugo-2026-review-double-digit-wins.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:00:00+09:00</news:publication_date>
-      <news:title>ソフトバンク・前田悠伍、新人王の12勝1敗を回顧　5月から12連勝、防御率2.10で3連覇の原動力に</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-dodgers-sasaki-roki-number-i-tokyo-dome.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00+09:00</news:publication_date>
-      <news:title>佐々木朗希、Number_iと東京ドームで再会し4ショット公開　9月のドジャースタジアム始球式から3カ月</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-giants-hirayama-kota-abl-home-run.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00+09:00</news:publication_date>
-      <news:title>巨人・平山功太、豪州ABLで打率.462の首位打者　右中間弾含む3安打2打点で「ジャイアンツの未来」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-bluejays-okamoto-kazuma-mvp-rookie-award.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00+09:00</news:publication_date>
-      <news:title>岡本和真、ブルージェイズ年間最優秀選手と新人王のダブル受賞　メジャー1年目33本塁打・92打点</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-hawks-morishita-masahito-intro-press-conference.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00+09:00</news:publication_date>
-      <news:title>ソフトバンク・森下暢仁、FA移籍の入団会見で背番号18披露　通算60勝右腕「日本一のチームのピースに」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-carp-arai-manager-smile-season.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:00:00+09:00</news:publication_date>
-      <news:title>広島・新井貴浩監督、騒動に振り回された今季の苦悩　辞意を伝えた日々から「カープは生まれ変わります」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-marines-special-support-school-visit.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:00:00+09:00</news:publication_date>
-      <news:title>ロッテ・木村優人ら若手4投手が特別支援学校を訪問　96人の生徒と野球体験、廣池康志郎「その道のプロになって」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-kiyomiya-kotaro-ikusei-recontract.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:00:00+09:00</news:publication_date>
-      <news:title>日本ハム・清宮虎多朗、育成再契約で背番号115から再出発　最速161キロ右腕、戦力外からの支配下復帰へ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-carp-contract-renewal-total-up.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
-      <news:title>広島の契約更改、総アップ額は2億円超　高太一は3400万円増の5200万円、主力流出の中で大盤振る舞い</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-senryokugai-popular-hawks-players.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
-      <news:title>戦力外組で一番人気はソフトバンク　大江竜聖・岩井俊介ら5人がNPB移籍、藤浪晋太郎はオリックスへ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-carp-tatsumi-mochitsuki-batting.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
-      <news:title>広島・辰見鴻之介、餅つきで打撃のヒント　代走27盗塁の新記録男がスタメン奪取へ「連動が一番」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-egawa-suguru-giants-coach-staff.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
-      <news:title>江川卓氏、巨人のコーチ人事に私見　松井秀喜監督の新体制は「球団と両方合わさった図式」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-kuwata-masumi-oda-shoki-npb-mlb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:00:00+09:00</news:publication_date>
-      <news:title>桑田真澄氏、織田翔希にNPB経由のMLB挑戦を勧める　巨人ドラフト1位の進路に「中長期的にプラス」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-swallows-outfield-reinforcement-shiomi.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
-      <news:title>ヤクルト、外野手補強に独自色　ドラフト上位2人と関根大気加入で塩見泰隆「僕が壁にならないと」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-pineda-development-salary.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
-      <news:title>オリックス・ピネダ、育成で年俸5000万円の破格契約　24歳・3Aで12本塁打の逸材に球団本部長「まだまだ伸びる」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-lions-kaneko-koji-yamamura-chance.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
-      <news:title>西武・金子功児、山村崇嘉の阪神移籍で左打者内野枠に空席　台湾ウィンターでサヨナラ満塁弾の育成4年目へ追い風</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-takahashi-haruto-new-uniform.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
-      <news:title>阪神・高橋遥人、新ビジターユニホームは「パドレスみたい」　敵地13勝の左腕がブラウンカーキで来季へ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-giants-asano-shogo-machine-batting-return.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
-      <news:title>巨人・浅野翔吾、右膝手術からマシン打撃再開で快音　育成再スタートから支配下復帰へ「あとは上がるだけ」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-nishi-junya-two-way-nishi-yuki.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:00:00+09:00</news:publication_date>
-      <news:title>阪神・西純矢、二刀流再挑戦へ西勇輝氏がゲキ　「立場をもらえた。意気に感じてやるだけ」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-sakakibara-nanato-sponge-training.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00+09:00</news:publication_date>
-      <news:title>阪神ドラフト1位・榊原七斗、83歳の明大・松岡コーチとのスポンジボール特訓で進化　畳が破れるほど振り込んだ日々</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-mlb-samurai-2027-ohtani-relief.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00+09:00</news:publication_date>
-      <news:title>大谷翔平のリリーフ転向論と山本由伸・佐々木朗希の2027年　MLB日本人選手が過去最多ペース、侍たちの天国と地獄</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-irie-daiki-ikusei.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00+09:00</news:publication_date>
-      <news:title>オリックス、楽天戦力外の入江大樹を育成で獲得へ　大阪出身の大型内野手、通算26試合から再起目指す</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-baystars-inoue-tomoya-masaki-training.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
-      <news:title>DeNA・井上朋也、ソフトバンク正木智也に師事して自主トレへ　28本塁打のタイミングの取り方を吸収</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-giants-nakayama-raitto-okamoto-advice.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
-      <news:title>巨人・中山礼都、岡本和真の助言「無駄を省く」を胸に打撃改造　打率.191からの巻き返しへ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-kuri-aren-176km-knuckle-patele.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
-      <news:title>オリックス・九里亜蓮の176キロ表示ナックルがパテレアワード受賞　76キロの超遅球がスピードガンを惑わせた</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-marines-yamaguchi-koki-patele-newstar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
-      <news:title>ロッテ・山口航輝、パテレ的ニュースター賞を受賞　38本塁打と4度のサヨナラ打、転機は中田翔氏との遭遇</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-buffaloes-nakagawa-keita-compensation-list.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
-      <news:title>オリックス、中川圭太のFA人的補償プロテクトリストは「届いてない」　阪神への補償内容は明言避ける</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-tigers-fushimi-torai-ojitora-kojima.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00+09:00</news:publication_date>
-      <news:title>阪神・伏見寅威、FA加入の小島和哉と「おじとら」バッテリーへ　オリックス時代に2年自主トレを共にした間柄</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-fujiwara-kyota-osaka-toin-visit.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
-      <news:title>ロッテ・藤原恭大、母校・大阪桐蔭を訪問し西谷監督とツーショット　「力貰えました」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-akihiro-yuto-father-bar-last-chance.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
-      <news:title>ソフトバンク・秋広優人、父の店「球縁」の開業資金を肩代わり　育成再スタートは「ラストチャンス」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-tamiya-yua-patele-numa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
-      <news:title>日本ハム・田宮裕涼、パテレアワードで「田宮の沼にハマらせる」宣言　他球団ファン獲得を“任務完了”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-four-straight-hr-patele-mvp.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
-      <news:title>日本ハム、先頭から4者連続本塁打がパテレアワード2026のMVP　史上初の快挙は攻撃開始から8分</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-taira-kaima-patele-award.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T03:00:00+09:00</news:publication_date>
-      <news:title>ブルージェイズ移籍の平良海馬、パテレアワード受賞で「またパ・リーグで野球がしたい」　12勝・防御率1.36の今季を評価</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-npb-new-uniforms-2027-four-teams.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:00:00+09:00</news:publication_date>
-      <news:title>2027年プロ野球新ユニホームは4球団　ソフトバンク大幅刷新、日本ハム・広島・阪神も変更、DeNAは1月発表へ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-egawa-enatsu-strikeout-philosophy.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:00:00+09:00</news:publication_date>
-      <news:title>江川卓氏、江夏豊さんを追悼　3年前の対談で衝撃を受けた三振の取り方「全く逆でびっくり」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-dragons-ward-takagi-30hr.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:00:00+09:00</news:publication_date>
-      <news:title>中日・ウォードに高木豊氏が太鼓判「30発以上はいく」　細川成也＆サノーとの計100発トリオに期待</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-egawa-suguru-pitchcom-rule.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:00:00+09:00</news:publication_date>
-      <news:title>江川卓氏、来季導入のピッチコムに「僕ならつけません」　打球への“フーフー禁止”にも異議</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://baseball.pug-o.jp/news/2026-12-12-fighters-shinjo-millionaire-23years.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:00:00+09:00</news:publication_date>
-      <news:title>日本ハム・新庄剛志監督、元日「クイズ＄ミリオネア」に23年ぶり参戦　史上初の2度目1000万円獲得へ“連覇”宣言</news:title>
     </news:news>
   </url>
 </urlset>
