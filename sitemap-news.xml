@@ -1,6 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-takahashi-haruto-learns-from-higashihama.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、大学時代から目標の広島・東浜巨に教え請う　亜大OBの食事会で「本当に勉強になります」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-chunichi-ono-yudai-crown-award-third-vantelin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00+09:00</news:publication_date>
+      <news:title>中日・大野雄大、史上初のクラウン賞3度目受賞でファンと交流　バンテリン最多勝に王手で「銅像」にも意欲</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-yakult-masuda-monteru-talk-show-breakthrough.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・増田珠とモンテル、飛躍の同学年コンビが互いのすごさ語る　モンテルは元投手として登板準備の裏話も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-takadera-nomu-no-homer-300-average.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・高寺望夢、本塁打ゼロ宣言で打率3割を目指す　V旅行は欠席し同郷のDeNA・牧秀悟に学ぶ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-ito-masashi-no-early-peak-plan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・伊藤将司、来季へ「早仕上げ封印」　1月に400球投げ込んだ反省から3月開幕に照準</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-otake-kotaro-ekiden-training-most-wins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・大竹耕太郎、興国高陸上部で「駅伝トレ」　和田毅氏の助言で体幹の使い方を学び最多勝へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-rangers-imanaga-shota-two-dreams-shibuya.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00+09:00</news:publication_date>
+      <news:title>レンジャーズ・今永昇太が明かした2つの夢　野球教室の子との再会と、渋谷の改札で外国人を案内すること</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-giants-ishizuka-yusei-baseball-clinic-600.html</loc>
     <news:news>
       <news:publication>
