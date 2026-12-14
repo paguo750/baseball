@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-lotte-suzuki-shota-hospital-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T22:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・鈴木昭汰、松戸の病院で子ども約30人と交流　自己最多55試合登板の1年を「大切な時間」で締めくくる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-dena-ogata-us-training-hop.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T22:00:00+09:00</news:publication_date>
+      <news:title>DeNA・尾形崇斗、単身渡米でメジャーリーガーを驚かせた剛速球　ホップ成分57〜58センチは平均を大きく上回る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-posting-four-players-zips-projection-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T22:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明は25本塁打・96打点、平良海馬は10勝　メジャー移籍組4選手の1年目を米データ予測が占う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-dena-velazquez-official-number-50.html</loc>
     <news:news>
       <news:publication>
