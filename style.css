@@ -493,7 +493,7 @@ html{scroll-padding-top:16px}
   body.top-page main{padding:16px 14px 36px}
   body.top-page .fv4-hero{padding:28px 0 32px}
   body.top-page .fv4-kicker{margin-bottom:14px}
-  body.top-page .fv4-h1{font-size:26px;line-height:1.4}
+  body.top-page .fv4-h1{font-size:min(26px,5.5vw);line-height:1.4;letter-spacing:.01em;white-space:nowrap} /* Ikeda 2026-12-14 モバイルで1行 */
   body.top-page .fv4-sub{margin-top:18px;line-height:1.75}
   body.top-page .fv4-sec{padding:40px 0}
   body.top-page .fv4-h2{font-size:22px}
