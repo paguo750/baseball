@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-yamamoto-takumi-kiyomiya-friends-relay.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T05:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・山本拓実、新加入の同学年・大竹風雅と「清宮フレンズリレー」構想　5回から9回まで任される便利屋として勝負のオフ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-yanagita-qualifying-plate-appearances.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T05:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐、39歳シーズンの目標は規定打席到達　小久保監督以来の記録へ「試合に出て規定ならどこでもいい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-cox-dena-recontract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T05:00:00+09:00</news:publication_date>
+      <news:title>DeNA、今季6月に退団したコックスと異例の再契約へ　左肘手術を経て育成契約から再起、貴重な先発左腕の復帰に期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-whitley-softbank-acquisition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T05:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、巨人自由契約のウィットリー獲得へ　201センチ右腕は今季3勝4敗・防御率2.31、前田悠伍ら先発陣をさらに厚く</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-watanabe-issei-orix-contract.html</loc>
     <news:news>
       <news:publication>
