@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-fa-compensation-ishizuka-ibaraki-candidates.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:00:00+09:00</news:publication_date>
+      <news:title>森下暢仁・小島和哉のFA人的補償候補に注目　ソフトバンク石塚綜一郎と阪神茨木秀俊、プロテクト28人の予想</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-nakano-takumu-classmates-kojima-nakagawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・中野拓夢、FA加入の同学年・小島和哉と中川圭太を歓迎　2月キャンプで「同級生会」開催へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-murakami-shoki-chikamoto-ism-ku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・村上頌樹、今年の漢字は「苦」で10勝9敗を反省　近本光司との合同自主トレで来季は明るい1字へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-iwasaki-sho-nakachi-reia-support.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:00:00+09:00</news:publication_date>
+      <news:title>オリックス・岩崎翔、現役ドラフト加入の仲地礼亜にサポート約束　中日時代の同僚へ「知っている人がいれば心強い」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-yamamoto-takumi-kiyomiya-friends-relay.html</loc>
     <news:news>
       <news:publication>
