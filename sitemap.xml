@@ -1785,10 +1785,6 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://baseball.pug-o.jp/games/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
     <loc>https://baseball.pug-o.jp/draft/maker.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
@@ -9634,6 +9630,10 @@
   </url>
   <url>
     <loc>https://baseball.pug-o.jp/tags/%E3%83%9B%E3%83%BC%E3%82%AF%E3%82%B9%E3%82%B3%E3%83%A9%E3%83%A0.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/games/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>

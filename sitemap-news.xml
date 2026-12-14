@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-yamagata-hide-kanji-sonae-shortstop.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・山県秀、今年の漢字は「備」で3年目の遊撃レギュラーへ　61試合・打率.227からエスコン自主トレで守備と打撃を磨く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-kobayashi-seiji-talkshow-gun-surprise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・小林誠司、湯浅大氏とのトークショーに郡拓也がサプライズ登場　重信慎之介氏がMC、背番号22は「まだまだ頑張りたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-taira-kaima-taira-mind-naha-350.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:00:00+09:00</news:publication_date>
+      <news:title>平良海馬、那覇の自著「タイラマインド」イベントに350人　ブルージェイズ移籍後初の沖縄凱旋、1月8日は石垣島でも交流へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-takatera-nozomu-kanji-ubau-shortstop.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・高寺望夢、来年の漢字は「奪」で遊撃レギュラー狙う　128試合出場の今年は「苦」、打率3割目標と定位置奪取へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-fa-compensation-ishizuka-ibaraki-candidates.html</loc>
     <news:news>
       <news:publication>
