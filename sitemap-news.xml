@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-uehara-koji-meikyukai-showa50.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:00:00+09:00</news:publication_date>
+      <news:title>上原浩治氏、松井稼頭央氏・福浦和也氏と「昭和50年組」3ショット公開　名球会ゴルフでは佐々木主浩氏らともラウンド</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-kondo-kensuke-nakashima-takuya-farewell.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:00:00+09:00</news:publication_date>
+      <news:title>近藤健介ら元日本ハムの後輩が集結、中島卓也氏のお疲れ様会を報告　西川遥輝・万波中正・上沢直之らも参加</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-morishita-shota-100nin-batting-third.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太、プロ野球100人分の1位・打撃部門で15票の3位　佐藤輝明「穴がない」、巨人・井上温大も進化に驚き</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-ohtani-shohei-overrated-fan-vote.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、米ファン投票で「最も過大評価」7.9％で1位　故障の1年でも30本塁打・8勝、「見ていて楽しい選手」は2位</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-iwakuma-hisashi-24th-anniversary.html</loc>
     <news:news>
       <news:publication>
