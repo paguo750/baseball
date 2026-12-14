@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-yamamoto-yoshinobu-salary-26-million-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:00:00+09:00</news:publication_date>
+      <news:title>山本由伸の年俸、来季2600万ドルへ倍増　今季1200万ドルで移籍後最多14勝、12年総額3億2500万ドル契約の3年目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-darvish-yu-padres-2027-retirement-decision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:00:00+09:00</news:publication_date>
+      <news:title>ダルビッシュ有、2027年も投げるか判断迫る　パドレスがキング＆ビーバー獲得、右肘手術からの復帰と引退の間で</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-yamamura-takayoshi-hanshin-introduction-number-61.html</loc>
     <news:news>
       <news:publication>
