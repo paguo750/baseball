@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-toda-natsuki-nc-dinos-recontract-kbo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00+09:00</news:publication_date>
+      <news:title>元巨人・戸田懐生、韓国NCと総額約3360万円で再契約　防御率5.03でも8勝と制球力が評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-giants-hirayama-kota-abl-404-ops.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00+09:00</news:publication_date>
+      <news:title>巨人・平山功太、豪州ABLで打率.404＆OPS1.108　育成7位から松井監督のキーマン候補へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hiroshima-hirakawa-ren-camp-return-breakthrough.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00+09:00</news:publication_date>
+      <news:title>広島・平川蓮、左足首骨折から2月キャンプへ「余裕で間に合います」　来季は大ブレーク誓う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-suzuki-seiya-padres-tatis-shortstop-report.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也のパドレス獲得、背景にタティスの遊撃復帰希望か　米報道で右翼起用の見通しが変化</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-nipponham-shibata-shishi-two-way-plan-monthly-two-homers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柴田獅子、二刀流の来季プランは中6日先発＆週3試合の野手出場　月2発で初の2桁本塁打へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-fa-compensation-protect-list.html</loc>
     <news:news>
       <news:publication>
