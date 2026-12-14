@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-seibu-development-foreign-trio-released.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:00:00+09:00</news:publication_date>
+      <news:title>西武、育成助っ人3選手が自由契約にNPB公示　オリバー・フレッド・カルロスはファーム公式戦出場なしで1年退団</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-mlb-lockout-japanese-minor-leaguers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウトでも準備できる日本人マイナーリーガー　森井翔太郎・佐々木麟太郎・バルザー・ブライアンら9選手の現在地</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-rakuten-yoshii-tejez-expectation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:00:00+09:00</news:publication_date>
+      <news:title>楽天・吉井理人監督、新助っ人テジェスに期待「柔らかいので打ってくれるかな」　MLB通算123発、ソトと左右の大砲で最下位脱出へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-yamagata-hide-kanji-sonae-shortstop.html</loc>
     <news:news>
       <news:publication>
