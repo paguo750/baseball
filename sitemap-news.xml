@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-seibu-kojima-taiga-iwaki-battery-award.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00+09:00</news:publication_date>
+      <news:title>西武・小島大河、同期・岩城颯空とのバッテリー賞を夢見る　「一緒に取れたら嬉しい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-softbank-kokubo-kamikawabata-welcome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・小久保監督、現役ドラフト加入の上川畑大悟を歓迎　「二遊間を安定して守れる。加入は大きい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hiroshima-ramirez-ikusei-resign.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00+09:00</news:publication_date>
+      <news:title>広島・モイセス・ラミレスと育成再契約　ファーム打率.279・7本塁打、二塁打25本は3地区トップ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-kondo-kensuke-100nin-batting-3renpa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・近藤健介、プロ野球100人分の1位・打撃部門で3連覇　26票で三冠王・佐藤輝明を上回る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-toda-natsuki-nc-dinos-recontract-kbo.html</loc>
     <news:news>
       <news:publication>
