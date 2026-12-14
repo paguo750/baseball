@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-yamamura-takayoshi-hanshin-introduction-number-61.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:00:00+09:00</news:publication_date>
+      <news:title>阪神・山村崇嘉、現役ドラフト加入の入団会見で背番号61　高校の先輩・森下翔太から「鍛え直してやる」と愛のゲキ、三塁争いへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-ohta-hikaru-carp-introduction-number-2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:00:00+09:00</news:publication_date>
+      <news:title>広島・太田光、入団会見で背番号2と4年総額4億8000万円を発表　球団史上初のFA補強、正捕手として3年連続Bクラスからの巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-sugano-tomoyuki-giants-return-number-18.html</loc>
     <news:news>
       <news:publication>
