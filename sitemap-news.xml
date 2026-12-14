@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-yamashita-kota-retirement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T19:00:00+09:00</news:publication_date>
+      <news:title>元巨人・山下航汰が26歳で現役引退を報告　高校通算75本塁打、2軍では高卒新人でイチロー以来の首位打者</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-sugiyama-kazuki-number-16.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・杉山一樹、背番号を40から16へ変更　東浜巨が14年背負った番号を守護神が継承、今オフ6人目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-morishita-masahito-fa-compensation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・森下暢仁のFA契約締結をNPBが公示　人的補償は40日以内に返答、プロテクトリストは2週間以内</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hoshi-tomoya-contract-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T19:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・星知弥、1000万円増の6600万円＋出来高で契約更改　FA行使せず複数年残留、来季の漢字は「満」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-yamamoto-yoshinobu-salary-26-million-2027.html</loc>
     <news:news>
       <news:publication>
