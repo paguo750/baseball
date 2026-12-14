@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-iwakuma-hisashi-24th-anniversary.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:00:00+09:00</news:publication_date>
+      <news:title>岩隈久志氏、結婚24周年を報告し妻・家族へ感謝　4児の父で長女と末っ子は20歳差、来年は銀婚式へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-kuriyama-takumi-fa-seibu-loyalty.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:00:00+09:00</news:publication_date>
+      <news:title>栗山巧、FA取得も西武残留に「揺れなかった」　通算2152安打のレジェンドが語るベルーナドーム隣接の12球団唯一の強み</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-seibu-uema-towa-development-sixth-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:00:00+09:00</news:publication_date>
+      <news:title>西武・上間永遠、異例の育成再契約6年目で先発枠へ　平良海馬・高橋光成ら先発右腕3人のMLB流出が追い風</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-senga-kodai-salary-14million-mets.html</loc>
     <news:news>
       <news:publication>
