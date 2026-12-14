@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-watanabe-issei-orix-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:00:00+09:00</news:publication_date>
+      <news:title>オリックス育成・渡邉一生、契約更改で支配下登録へ勝負の2年目　左肩は「今は万全」、台湾ウインターリーグの経験を糧に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-fujinami-shintaro-dena-interview.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:00:00+09:00</news:publication_date>
+      <news:title>オリックス・藤浪晋太郎、DeNAでの1年半を独占インタビューで回顧　制球難は「気負いと力み」、イップス説には反論</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-okamoto-kazuma-bluejays-offense.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:00:00+09:00</news:publication_date>
+      <news:title>岡本和真のブルージェイズ、チザム獲得でも得点力不足と米メディア　648得点・152本塁打はリーグ最低、アロザレーナ獲得を提言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-suzuki-seiya-misiorowski-169km.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也、最速169.8キロのミジオロウスキーとの対戦を回顧　「腹をくくらないと死ぬ可能性」パドレス移籍は「ラストの大型契約」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-uehara-koji-meikyukai-showa50.html</loc>
     <news:news>
       <news:publication>
