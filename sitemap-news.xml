@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-sugano-tomoyuki-giants-return-number-18.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰の可能性に新報道　背番号18は「元エースのために空けてある」との見方、ロックアウト長期化が鍵</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-yakult-ogawa-yasuhiro-contract-form-change.html</loc>
     <news:news>
       <news:publication>
