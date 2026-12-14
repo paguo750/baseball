@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-redsox-alexis-diaz-minor-league-deal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:00:00+09:00</news:publication_date>
+      <news:title>レッドソックス、元守護神アレキシス・ディアスとマイナー契約へ　吉田正尚の所属球団がブルペン補強、キャンプ招待付き</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-mets-skubal-training-team-colors-715.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:00:00+09:00</news:publication_date>
+      <news:title>メッツ・スクバル、9年約715億円契約後にチームカラーでトレーニング　山本由伸を上回る投手史上最高額の左腕</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-tigers-women-six-new-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:00:00+09:00</news:publication_date>
+      <news:title>阪神タイガースWomen、新入団6選手を発表　児玉椛姫・堀みずほ・四方菜桜・斉藤凜・盛田美桜・出口葉雪が加入</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-giants-matsui-hideki-oda-shoki-direct-negotiation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:00:00+09:00</news:publication_date>
+      <news:title>巨人・松井秀喜監督、織田翔希と電撃直接交渉　ニューヨークから緊急再来日し30分面談「ご縁があることを祈っています」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-seibu-kojima-taiga-iwaki-battery-award.html</loc>
     <news:news>
       <news:publication>
