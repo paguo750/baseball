@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-dena-velazquez-official-number-50.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:00:00+09:00</news:publication_date>
+      <news:title>DeNA、ネルソン・ベラスケスの獲得を正式発表　背番号50は山本祐大の旧番号、メジャー通算37本塁打の右の大砲</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-ohtani-shohei-nhk-special-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平「ひと言で言うなら、悔しかった」NHKスペシャルが20日放送　故障と不振の2026年をロングインタビューで振り返る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-oda-shoki-international-draft-decision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、巨人入団かMLB挑戦かの決断を左右する国際ドラフト　機構案なら所属先決定は来秋以降、希望球団に入れない可能性も</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-chunichi-muramatsu-kanji-hajime.html</loc>
     <news:news>
       <news:publication>
