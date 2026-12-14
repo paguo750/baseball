@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-nishida-riku-rockies-mlb-regular-aim.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:00:00+09:00</news:publication_date>
+      <news:title>ロッキーズ・西田陸浮、新天地でメジャー定着へ「必要な人材になりたい」　DFA翌日のトレード移籍、内外野で出場機会狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-imanaga-shota-greenbasecamp-sunrise-project.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:00:00+09:00</news:publication_date>
+      <news:title>レンジャーズ・今永昇太、川崎・登戸の初心者向け野球施設に多大な寄付　幼児〜小学2年生対象「SUNRISEプロジェクト」発足</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-lotte-suzuki-shota-hospital-visit.html</loc>
     <news:news>
       <news:publication>
