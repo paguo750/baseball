@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-chunichi-muramatsu-kanji-hajime.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:00:00+09:00</news:publication_date>
+      <news:title>中日・村松開人、今年の漢字は「始」来年は「磨」　正遊撃手つかんだ飛躍の1年、自主トレで再現性の追求へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-hanshin-chikamoto-kanji-yasumi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司、今年の1字は「休」　左手首骨折で2カ月半離脱「骨休め、今に合うなと思った」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-14-softbank-maeda-opening-pitcher-race.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、開幕投手争いは森下暢仁らと横一線　小久保監督「キャンプ中に決めたい」ハワイ優勝旅行へ出発</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-14-yamashita-kota-retirement.html</loc>
     <news:news>
       <news:publication>
