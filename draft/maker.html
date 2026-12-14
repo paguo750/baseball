@@ -53,7 +53,9 @@
 .bdm-card h1{font-size:1.35rem;margin:0 0 8px}
 .bdm-card h2{font-size:1.05rem;margin:0 0 10px}
 .bdm-note{color:var(--muted,#66707b);font-size:.88rem;line-height:1.6}
-.bdm-years,.bdm-teams,.bdm-pos{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.bdm-pos{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.bdm-select{display:block;width:100%;min-height:52px;margin:8px 0 16px;padding:12px 44px 12px 16px;font-size:16px;font-weight:700;border:2px solid #7fa6c9;border-radius:12px;background:#fff;color:#12283f;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%2312283f' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;cursor:pointer}
+.bdm-select:focus{outline:3px solid #c9a227;outline-offset:1px}
 .bdm-btn[hidden]{display:none}
 .bdm-btn{appearance:none;border:2px solid #12283f;background:#fff;color:#12283f;border-radius:999px;padding:8px 16px;font-size:.95rem;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
 .bdm-btn[aria-pressed="true"]{background:#12283f;color:#fff}
@@ -123,6 +125,7 @@
 .bdm-player{background:#16222c;color:#e8f1f7}
 .bdm-player .bdm-meta{color:#a9bccb}
 .bdm-search{background:#16222c;color:#e8f1f7}
+.bdm-select{background-color:#16222c;color:#e8f1f7;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%23e8f1f7' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E")}
 .bdm-pick{background:#1a3a5c;color:#e8f1f7}
 .bdm-note{color:#a9bccb}
 }
@@ -136,9 +139,9 @@
 
 <section class="bdm-card" id="bdm-setup">
 <h2>1. 年度を選ぶ</h2>
-<div class="bdm-years" id="bdm-years"></div>
+<select class="bdm-select" id="bdm-years" aria-label="年度を選ぶ"></select>
 <h2>2. 球団を選ぶ</h2>
-<div class="bdm-teams" id="bdm-teams"></div>
+<select class="bdm-select" id="bdm-teams" aria-label="球団を選ぶ"></select>
 <button class="bdm-btn bdm-start" id="bdm-start" disabled>ドラフト開始</button>
 <p class="bdm-note">指名の順番は現実の指名順と同じです。支配下指名は「支配下指名終了」、育成指名は「育成指名終了」ボタンを押すまで続けられます（現実の巡数を超えても指名できます。他球団は現実の指名が終わったら選択終了です）。候補は、その年に指名された支配下・育成の全選手です。2005〜2007年は高校生ドラフトと大学生・社会人ドラフトが分かれていたため、高校生1位入札→高校生指名→希望入団枠（2007年は大学・社会人1位入札）→大学・社会人指名→育成指名の順に進みます。選手データはNPB公式のドラフト会議結果等で確認しています。</p>
 </section>
@@ -249,24 +252,24 @@ function metaText(){
 }
 function renderSetup(){
   var years = Object.keys(DATA).sort().reverse();
-  $("bdm-years").innerHTML = years.map(function(y){
-    return '<button class="bdm-btn" data-year="' + y + '" aria-pressed="' + (year===y) + '">' + y + '年</button>';
-  }).join("");
-  $("bdm-teams").innerHTML = TEAMS.map(function(t){
-    var done = year && save.clears[year + "-" + t];
-    return '<button class="bdm-btn" data-team="' + t + '" aria-pressed="' + (team===t) + '">' + t +
-      (done ? ' <span class="bdm-clear">★クリア済み</span>' : '') + '</button>';
-  }).join("");
+  $("bdm-years").innerHTML = '<option value="">年度を選んでください</option>' +
+    years.map(function(y){
+      return '<option value="' + y + '"' + (year===y ? ' selected' : '') + '>' + y + '年</option>';
+    }).join("");
+  $("bdm-teams").innerHTML = '<option value="">球団を選んでください</option>' +
+    TEAMS.map(function(t){
+      var done = year && save.clears[year + "-" + t];
+      return '<option value="' + t + '"' + (team===t ? ' selected' : '') + '>' + t +
+        (done ? ' ★クリア済み' : '') + '</option>';
+    }).join("");
   $("bdm-start").disabled = !(year && team);
   metaText();
 }
-$("bdm-years").addEventListener("click", function(e){
-  var b = e.target.closest("[data-year]"); if (!b) return;
-  year = b.getAttribute("data-year"); renderSetup();
+$("bdm-years").addEventListener("change", function(e){
+  year = e.target.value || null; renderSetup();
 });
-$("bdm-teams").addEventListener("click", function(e){
-  var b = e.target.closest("[data-team]"); if (!b) return;
-  team = b.getAttribute("data-team"); renderSetup();
+$("bdm-teams").addEventListener("change", function(e){
+  team = e.target.value || null; renderSetup();
 });
 function byName(name){
   return DATA[year].filter(function(p){ return p.name === name; })[0];
