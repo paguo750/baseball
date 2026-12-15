@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-hayashi-takuma-honolulu-marathon-10k.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:00:00+09:00</news:publication_date>
+      <news:title>DeNA・林琢真、ホノルルマラソン10キロを完走　午前5時スタートの人波に「ビビった」、オフの走り込みで来季の内野競争へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-softbank-fujii-koya-rehab-morishita-welcome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・藤井皓哉、優勝旅行の裏で地道なリハビリ　森下暢仁のFA加入を歓迎し、2月キャンプでの実戦復帰を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-oda-shoki-matsui-meeting-moved-giants-draft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、松井秀喜監督との初対面に「ぐさっときた」　巨人ドラフト1位とMLB挑戦の間で揺れる18歳、背番号55の言葉が刺さる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-justin-turner-lockout-players-consultation-mexico.html</loc>
     <news:news>
       <news:publication>
