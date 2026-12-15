@@ -141,9 +141,9 @@
 <h2>モードを選ぶ</h2>
 <select class="bdm-select" id="bdm-mode" aria-label="モードを選ぶ">
 <option value="1">1年版</option>
-<option value="10">10年版（本編）</option>
+<option value="10">5年版（本編）</option>
 </select>
-<p class="bdm-note">10年版は10年分ドラフトして、指名した選手の中からベストナイン（指名打者含む9人）・ローテーション6人・中継ぎ2人・守護神1人の計18人チームを作る本編モードです。</p>
+<p class="bdm-note">5年版は5年分ドラフトして、指名した選手の中からベストナイン（指名打者含む9人）・ローテーション6人・中継ぎ2人・守護神1人の計18人チームを作る本編モードです。</p>
 <h2 id="bdm-year-label">1. 年度を選ぶ</h2>
 <select class="bdm-select" id="bdm-years" aria-label="年度を選ぶ"></select>
 <h2>2. 球団を選ぶ</h2>
@@ -184,14 +184,14 @@
 </section>
 <section class="bdm-card bdm-result" id="bdm-lineup" hidden>
 <h2 id="bdm-lineup-title">ベストナインと投手陣を選ぶ</h2>
-<p class="bdm-note">10年分で指名した選手の中から選んでください。同じ選手は1か所だけに入れられます。</p>
+<p class="bdm-note">5年分で指名した選手の中から選んでください。同じ選手は1か所だけに入れられます。</p>
 <div id="bdm-lineup-form"></div>
 <div class="bdm-actions">
 <button class="bdm-btn" id="bdm-lineup-auto">おまかせで埋める</button>
 <button class="bdm-btn bdm-start" id="bdm-lineup-decide" disabled>このメンバーで決定</button>
 </div>
 <div id="bdm-decade-result" hidden>
-<h3>あなたの10年ベストメンバー</h3>
+<h3>あなたの5年ベストメンバー</h3>
 <div id="bdm-decade-body"></div>
 <div class="bdm-actions">
 <button class="bdm-btn bdm-share" id="bdm-decade-download">結果カード画像を保存</button>
@@ -280,14 +280,14 @@ function metaText(){
 function renderSetup(){
 var years = Object.keys(DATA).sort().reverse();
 if (mode10) {
-years = years.filter(function(y){ return +y + 9 <= 2026;});
+years = years.filter(function(y){ return +y + 4 <= 2026;});
 if (year && years.indexOf(year) < 0) year = null;
 }
-$("bdm-year-label").textContent = mode10? "1. 開始年を選ぶ（10年分）": "1. 年度を選ぶ";
+$("bdm-year-label").textContent = mode10? "1. 開始年を選ぶ（5年分）": "1. 年度を選ぶ";
 $("bdm-years").innerHTML = '<option value="">' +
 (mode10? "開始年を選んでください": "年度を選んでください") + '</option>' +
 years.map(function(y){
-var label = mode10? y + "年〜" + (+y + 9) + "年": y + "年";
+var label = mode10? y + "年〜" + (+y + 4) + "年": y + "年";
 return '<option value="' + y + '"' + (year===y? ' selected': '') + '>' + label + '</option>';
 }).join("");
   $("bdm-teams").innerHTML = '<option value="">球団を選んでください</option>' +
@@ -833,7 +833,7 @@ $("bdm-end").addEventListener("click", function(){
 $("bdm-start").addEventListener("click", function(){
 if (mode10) {
 decadeYears = [];
-for (var i = 0; i < 10; i++) decadeYears.push(String(+year + i));
+for (var i = 0; i < 5; i++) decadeYears.push(String(+year + i));
 decadeIdx = 0; decadePicks = [];
 }
 startYear();
@@ -912,7 +912,7 @@ function finish(){
   picks.forEach(function(p){ posCount[p.pos] = (posCount[p.pos] || 0) + 1; });
   var posText = Object.keys(posCount).map(function(k){ return k + posCount[k]; }).join("・");
   $("bdm-result-title").textContent = (mode10
-? decadeYears[0] + "〜" + decadeYears[9] + "年 " + team + " ― " +
+? decadeYears[0] + "〜" + decadeYears[4] + "年 " + team + " ― " +
 (decadeIdx + 1) + "年目（" + year + "年）の結果"
 : year + "年 " + team + " ― あなたのドラフト結果");
   var rows = picks.map(function(p, i){
@@ -943,7 +943,7 @@ function finish(){
     if (save.collection.indexOf(id) < 0) save.collection.push(id);
   });
    persist(); metaText();
-var interim = mode10 && decadeIdx < 9;
+var interim = mode10 && decadeIdx < 4;
 if (mode10) {
 picks.forEach(function(p, i){
 decadePicks.push({year: year, name: p.name, pos: p.pos,
@@ -954,12 +954,12 @@ $("bdm-next-year").hidden =!interim;
 if (interim) {
 $("bdm-next-year").textContent =
 "次の年（" + decadeYears[decadeIdx + 1] + "年）へ ― あと" +
-(9 - decadeIdx) + "年";
+(4 - decadeIdx) + "年";
 }
 ["bdm-download", "bdm-copy", "bdm-x"].forEach(function(id){
 $(id).hidden = interim;
 });
-if (mode10 && decadeIdx === 9) { showLineup(); return;}
+if (mode10 && decadeIdx === 4) { showLineup(); return;}
 // 結果画面の下部に通常枠を1つだけ表示（全画面広告は使わない。
   // Ikeda決定 2026-12-15）。表示時に初めて push する。
   var adBox = $("bdm-result-ad");
@@ -1075,7 +1075,7 @@ function showLineup(){
 $("bdm-result").hidden = true;
 $("bdm-lineup").hidden = false;
 $("bdm-decade-result").hidden = true;
-$("bdm-lineup-title").textContent = decadeYears[0] + "〜" + decadeYears[9] +
+$("bdm-lineup-title").textContent = decadeYears[0] + "〜" + decadeYears[4] +
 "年 " + team + " ― ベストナインと投手陣を選ぶ";
 var cnt = {};
 decadePicks.forEach(function(p){ cnt[p.pos] = (cnt[p.pos] || 0) + 1; });
@@ -1165,9 +1165,9 @@ var x = c.getContext("2d");
 x.fillStyle = "#12283f"; x.fillRect(0, 0, 1200, 1620);
 x.fillStyle = "#c9a227"; x.fillRect(0, 0, 1200, 10);
 x.fillStyle = "#ffffff"; x.font = "bold 46px sans-serif";
-x.fillText("ベストドラフトメーカー 10年版", 60, 85);
+x.fillText("ベストドラフトメーカー 5年版", 60, 85);
 x.font = "32px sans-serif"; x.fillStyle = "#e8f1f7";
-x.fillText(decadeYears[0] + "〜" + decadeYears[9] + "年 " + team +
+x.fillText(decadeYears[0] + "〜" + decadeYears[4] + "年 " + team +
 "のベストメンバー", 60, 140);
 var y = 215, group = "";
 members.forEach(function(m){
@@ -1195,9 +1195,9 @@ a.href = decadeCanvas().toDataURL("image/png");
 a.click();
 });
 $("bdm-decade-x").addEventListener("click", function(){
-var text = "" + decadeYears[0] + "〜" +
-decadeYears[9] + "年 " + team +
-"で10年分ドラフトして、ベストナインと投手陣を選びました。メンバーは画像で！" +
+var text = "【ベストドラフトメーカー5年版】" + decadeYears[0] + "〜" +
+decadeYears[4] + "年 " + team +
+"で5年分ドラフトして、ベストナインと投手陣を選びました。メンバーは画像で！" +
 String.fromCharCode(10) + "https://baseball.pug-o.jp/draft/maker.html";
 var canvas = decadeCanvas();
 function fallback(){
