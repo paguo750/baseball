@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-chunichi-cheer-dragons-six-graduation-mizuki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:00+09:00</news:publication_date>
+      <news:title>中日チアドラゴンズ、リーダーMIZUKIら6人が今季限りで卒業　結成30周年の来季は新人6人加入で新体制へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-dena-mune-yuma-fa-needs-match-kimura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宗佑磨のFA獲得、木村社長が明かした「ニーズと一致」　地元横浜だけじゃない走攻守とDH制の計算</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-senga-kodai-mets-rotation-two-spots.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:00+09:00</news:publication_date>
+      <news:title>千賀滉大、メッツ先発ローテ残り2枠の争いへ　スクバルら軸の陣容で先発復帰の機会、契約最終年の勝負</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-darvish-yu-2027-retirement-crossroads-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:00+09:00</news:publication_date>
+      <news:title>ダルビッシュ有、2027年は現役続行か引退かの岐路　ロックアウトで球団施設が使えず、右肘リハビリにも影響と米報道</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-imanaga-shota-rangers-contract-breakdown.html</loc>
     <news:news>
       <news:publication>
