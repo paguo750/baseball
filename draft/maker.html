@@ -985,6 +985,7 @@ if (mode10 && decadeIdx === 4) { showLineup(); return;}
 // 結果画面の下部に通常枠を1つだけ表示（全画面広告は使わない。
   // Ikeda決定 2026-12-15）。表示時に初めて push する。
   var adBox = $("bdm-result-ad");
+  if (adBox) $("bdm-result").appendChild(adBox);
   if (adBox && adBox.hidden) {
     adBox.hidden = false;
     try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch(e){}
