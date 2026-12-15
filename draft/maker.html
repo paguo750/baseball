@@ -749,7 +749,7 @@ function startRound(){
   justRevealed = null;
   listEnabled = false; fast = false;
   $("bdm-round").textContent = kindLabel(mainKind) + mainRound + "位指名 ― 現実の指名順に捲ります…";
-  renderPlay(); showSkip(!round.solo);
+  renderPlay(); showSkip(!round.solo); scrollPlay();
   scrollPlay();
   if (round.solo) {
     // 他球団の指名がない巡は、選択終了パネルを並べてすぐ自分の番にする
@@ -887,7 +887,7 @@ $("bdm-quit").addEventListener("click", function(){
 $("bdm-list").addEventListener("click", function(e){
   var b = e.target.closest("[data-name]"); if (!b || !listEnabled) return;
   var name = b.getAttribute("data-name");
-  if (phase === "first") { resolveBidRound(name); return; }
+  if (phase === "first") { resolveBidRound(name); scrollPlay(); return; }
   var round = currentRound;
   picks.push(byName(name));
   sequence.push({label: round.label});
