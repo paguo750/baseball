@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-mune-yuma-dena-number-one-fan-unveiling-surprise.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宗佑磨、背番号1をファンに初お披露目　中学時代の担任が駆けつけるサプライズに会場沸く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-kikuchi-yusei-angels-rotation-third-starter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、エンゼルス先発3番手で「財政面の柱」と米報道　契約最終年の35歳左腕に大きく復活の期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-senga-kodai-mets-trade-candidate-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:00:00+09:00</news:publication_date>
+      <news:title>千賀滉大、ロックアウト明けのトレード候補筆頭と米報道　メッツのぜいたく税削減で「最も関心を集める」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-morishita-fa-compensation-protect-28-oyama-ishizuka-sasagawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:00:00+09:00</news:publication_date>
+      <news:title>森下暢仁のFA人的補償、ソフトバンクのプロテクト28人予想　前田悠伍は固く、大山凌・石塚綜一郎・笹川吉康が候補に浮上</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-chunichi-cheer-dragons-six-graduation-mizuki.html</loc>
     <news:news>
       <news:publication>
