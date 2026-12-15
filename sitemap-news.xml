@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-kojima-compensation-noto-shuto-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:00:00+09:00</news:publication_date>
+      <news:title>阪神・小島和哉のFA人的補償、能登嵩都が候補に浮上　ファーム4冠の25歳右腕は一軍登板ゼロ、ロッテの選択に注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-hiroshima-yanquiel-fernandez-signing-27-homers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:00:00+09:00</news:publication_date>
+      <news:title>広島、キューバ出身23歳フェルナンデス獲得へ　今季3Aで27発の左の大砲、ファビアン退団で長打力不足解消へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-chunichi-ishii-yuta-owase-supporters-club.html</loc>
     <news:news>
       <news:publication>
