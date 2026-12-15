@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-giants-bryan-mata-kbo-medical-check.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00+09:00</news:publication_date>
+      <news:title>巨人自由契約のブライアン・マタ、韓国KBO入りへメディカルチェック渡韓と報道　今季7試合2勝1敗・防御率2.65の160キロ右腕</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-giants-uchiumi-tsurugakehi-ob-talkshow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・内海哲也コーチ、敦賀気比OBトークショーに山田修義・西川龍馬・長谷川信哉ら6人集結　球速アップの手本は山本由伸</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-orix-tobashira-farewell-party-dena.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00+09:00</news:publication_date>
+      <news:title>オリックス移籍の戸柱恭孝、DeNAの送別会に20人超が集結　寄せ書きを手に笑顔、宮城滝太が「トバさんお世話になりました」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-dragons-arima-keito-uwajima-restart.html</loc>
     <news:news>
       <news:publication>
