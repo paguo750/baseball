@@ -149,6 +149,13 @@
 <h2>2. 球団を選ぶ</h2>
 <select class="bdm-select" id="bdm-teams" aria-label="球団を選ぶ"></select>
 <button class="bdm-btn bdm-start" id="bdm-start" disabled>ドラフト開始</button>
+<div id="bdm-resume" hidden>
+<p class="bdm-note" id="bdm-resume-text"></p>
+<div class="bdm-actions">
+<button class="bdm-btn bdm-start" id="bdm-resume-btn">途中から再開する</button>
+<button class="bdm-btn" id="bdm-resume-discard">保存を消す</button>
+</div>
+</div>
 <p class="bdm-note">指名の順番は現実の指名順と同じです。支配下指名は「支配下指名終了」、育成指名は「育成指名終了」ボタンを押すまで続けられます（現実の巡数を超えても指名できます。他球団は現実の指名が終わったら選択終了です）。候補は、その年に指名された支配下・育成の全選手です。2005〜2007年は高校生ドラフトと大学生・社会人ドラフトが分かれていたため、高校生1位入札→高校生指名→希望入団枠（2007年は大学・社会人1位入札）→大学・社会人指名→育成指名の順に進みます。選手データはNPB公式のドラフト会議結果等で確認しています。</p>
 </section>
 
@@ -297,6 +304,14 @@ return '<option value="' + y + '"' + (year===y? ' selected': '') + '>' + label +
         (done ? ' ★クリア済み' : '') + '</option>';
     }).join("");
   $("bdm-start").disabled = !(year && team);
+  var r = save.decadeResume;
+  $("bdm-resume").hidden = !r;
+  if (r) {
+    $("bdm-resume-text").textContent = "5年版の途中保存があります：" +
+      r.years[0] + "〜" + r.years[4] + "年 " + r.team + "（" +
+      (r.idx + 1) + "年目・" + r.years[r.idx] + "年から再開、指名済み" +
+      r.picks.length + "名）";
+  }
   metaText();
 }
 $("bdm-mode").addEventListener("change", function(e){
@@ -835,6 +850,8 @@ if (mode10) {
 decadeYears = [];
 for (var i = 0; i < 5; i++) decadeYears.push(String(+year + i));
 decadeIdx = 0; decadePicks = [];
+save.decadeResume = {years: decadeYears, idx: 0, team: team, picks: []};
+persist();
 }
 startYear();
 });
@@ -950,7 +967,12 @@ decadePicks.push({year: year, name: p.name, pos: p.pos,
 school: p.school, label: sequence[i].label});
 });
 }
-$("bdm-next-year").hidden =!interim;
+if (interim) {
+save.decadeResume = {years: decadeYears, idx: decadeIdx + 1,
+team: team, picks: decadePicks};
+persist();
+}
+$("bdm-next-year").hidden = !interim;
 if (interim) {
 $("bdm-next-year").textContent =
 "次の年（" + decadeYears[decadeIdx + 1] + "年）へ ― あと" +
@@ -1149,6 +1171,7 @@ html += "<p><b>" + m.slot.label + "</b>　" + m.player.name +
 $("bdm-decade-body").innerHTML = html;
 $("bdm-decade-result").hidden = false;
 save.decadeClears = (save.decadeClears || 0) + 1;
+delete save.decadeResume;
 persist();
 var adBox = $("bdm-result-ad");
 $("bdm-decade-result").appendChild(adBox);
@@ -1221,6 +1244,18 @@ fallback();
 } else fallback();
 }, "image/png");
 } else fallback();
+});
+$("bdm-resume-btn").addEventListener("click", function(){
+var r = save.decadeResume;
+if (!r) return;
+mode10 = true;
+$("bdm-mode").value = "10";
+decadeYears = r.years; decadeIdx = r.idx; decadePicks = r.picks;
+team = r.team; year = r.years[r.idx];
+startYear();
+});
+$("bdm-resume-discard").addEventListener("click", function(){
+delete save.decadeResume; persist(); renderSetup();
 });
 $("bdm-decade-again").addEventListener("click", function(){
 $("bdm-lineup").hidden = true; $("bdm-setup").hidden = false; renderSetup();
