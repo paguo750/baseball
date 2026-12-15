@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-giants-richard-wedding-hokazono-hazuki-okinawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:00:00+09:00</news:publication_date>
+      <news:title>巨人・リチャード、元HKT48外薗葉月さんとの結婚式を公開　沖縄で300人超の披露宴、HKTメンバーも駆けつけて祝福</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-rakuten-hayakawa-takahisa-yamaguchi-koki-rematch.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:00:00+09:00</news:publication_date>
+      <news:title>楽天・早川隆久、ロッテ山口航輝封じを誓う　今季対戦打者最多の3被弾、10月には2打席連弾で逆転負けの苦い記憶</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-protect-list-lotte-orix-submitted.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:00:00+09:00</news:publication_date>
+      <news:title>阪神、FA人的補償のプロテクトリストをロッテとオリックスに提出　小島和哉・中川圭太獲得に伴い、返答期限は公示から40日以内</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-kemna-makoto-yakult-analyst-interpreter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T05:00:00+09:00</news:publication_date>
+      <news:title>元広島・ケムナ誠、引退してヤクルトのアナリスト兼通訳へ　同郷・青木GMのオファーで新天地、海外移住の道から方向転換</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-kojima-compensation-noto-shuto-candidate.html</loc>
     <news:news>
       <news:publication>
