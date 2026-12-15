@@ -138,7 +138,13 @@
 </section>
 
 <section class="bdm-card" id="bdm-setup">
-<h2>1. 年度を選ぶ</h2>
+<h2>モードを選ぶ</h2>
+<select class="bdm-select" id="bdm-mode" aria-label="モードを選ぶ">
+<option value="1">1年版</option>
+<option value="10">10年版（本編）</option>
+</select>
+<p class="bdm-note">10年版は10年分ドラフトして、指名した選手の中からベストナイン・ローテーション・中継ぎエース・守護神を選ぶ本編モードです。</p>
+<h2 id="bdm-year-label">1. 年度を選ぶ</h2>
 <select class="bdm-select" id="bdm-years" aria-label="年度を選ぶ"></select>
 <h2>2. 球団を選ぶ</h2>
 <select class="bdm-select" id="bdm-teams" aria-label="球団を選ぶ"></select>
@@ -167,12 +173,32 @@
 <button class="bdm-btn bdm-share" id="bdm-download">結果カード画像を保存</button>
 <button class="bdm-btn" id="bdm-copy">結果テキストをコピー</button>
 <button class="bdm-btn" id="bdm-x">Xに画像でシェア</button>
+<button class="bdm-btn bdm-start" id="bdm-next-year" hidden>次の年へ</button>
 <button class="bdm-btn" id="bdm-again">もう一度やる</button>
 </div>
 <p class="bdm-note" id="bdm-copy-msg" aria-live="polite"></p>
 <div id="bdm-result-ad" hidden style="margin:28px auto 4px;max-width:100%;text-align:center;clear:both">
 <div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
 <ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+</section>
+<section class="bdm-card bdm-result" id="bdm-lineup" hidden>
+<h2 id="bdm-lineup-title">ベストナインと投手陣を選ぶ</h2>
+<p class="bdm-note">10年分で指名した選手の中から選んでください。同じ選手は1か所だけに入れられます。</p>
+<div id="bdm-lineup-form"></div>
+<div class="bdm-actions">
+<button class="bdm-btn" id="bdm-lineup-auto">おまかせで埋める</button>
+<button class="bdm-btn bdm-start" id="bdm-lineup-decide" disabled>このメンバーで決定</button>
+</div>
+<div id="bdm-decade-result" hidden>
+<h3>あなたの10年ベストメンバー</h3>
+<div id="bdm-decade-body"></div>
+<div class="bdm-actions">
+<button class="bdm-btn bdm-share" id="bdm-decade-download">結果カード画像を保存</button>
+<button class="bdm-btn" id="bdm-decade-x">Xに画像でシェア</button>
+<button class="bdm-btn" id="bdm-decade-again">もう一度やる</button>
+</div>
+<p class="bdm-note" id="bdm-decade-msg" aria-live="polite"></p>
 </div>
 </section>
 <p class="bdm-note"><a href="index.html">ドラフト指名選手データベース</a>／<a href="2026.html">2026年一覧</a>／<a href="2025.html">2025年一覧</a>／<a href="2024.html">2024年一覧</a></p>
@@ -191,6 +217,7 @@ var save = {clears:{}, collection:[], plays:0};
 try { var raw = localStorage.getItem(KEY); if (raw) save = JSON.parse(raw); } catch(e){}
 function persist(){ try { localStorage.setItem(KEY, JSON.stringify(save)); } catch(e){} }
 var year = null, team = null;
+var mode10 = false, decadeYears = [], decadeIdx = 0, decadePicks = [];
 var picks = [], taken = {}, posFilter = "すべて", sequence = [];
 var phase = "first";        // first=1位入札 / main=2位以降
 var phaseSeq = [], phaseIdx = 0;  // 進行フェーズ列（分離ドラフト年は高校→大学→育成）
@@ -251,11 +278,18 @@ function metaText(){
     cleared + "／" + (Object.keys(DATA).length * 12) + "通り／指名した選手 " + save.collection.length + "名";
 }
 function renderSetup(){
-  var years = Object.keys(DATA).sort().reverse();
-  $("bdm-years").innerHTML = '<option value="">年度を選んでください</option>' +
-    years.map(function(y){
-      return '<option value="' + y + '"' + (year===y ? ' selected' : '') + '>' + y + '年</option>';
-    }).join("");
+var years = Object.keys(DATA).sort().reverse();
+if (mode10) {
+years = years.filter(function(y){ return +y + 9 <= 2026;});
+if (year && years.indexOf(year) < 0) year = null;
+}
+$("bdm-year-label").textContent = mode10? "1. 開始年を選ぶ（10年分）": "1. 年度を選ぶ";
+$("bdm-years").innerHTML = '<option value="">' +
+(mode10? "開始年を選んでください": "年度を選んでください") + '</option>' +
+years.map(function(y){
+var label = mode10? y + "年〜" + (+y + 9) + "年": y + "年";
+return '<option value="' + y + '"' + (year===y? ' selected': '') + '>' + label + '</option>';
+}).join("");
   $("bdm-teams").innerHTML = '<option value="">球団を選んでください</option>' +
     TEAMS.map(function(t){
       var done = year && save.clears[year + "-" + t];
@@ -265,6 +299,9 @@ function renderSetup(){
   $("bdm-start").disabled = !(year && team);
   metaText();
 }
+$("bdm-mode").addEventListener("change", function(e){
+mode10 = e.target.value === "10"; renderSetup();
+});
 $("bdm-years").addEventListener("change", function(e){
   year = e.target.value || null; renderSetup();
 });
@@ -794,7 +831,20 @@ $("bdm-end").addEventListener("click", function(){
   later(revealStep, 500);
 });
 $("bdm-start").addEventListener("click", function(){
-  sequence = [];  // プレイヤーの指名ラベル（指名のたびに積む）
+if (mode10) {
+decadeYears = [];
+for (var i = 0; i < 10; i++) decadeYears.push(String(+year + i));
+decadeIdx = 0; decadePicks = [];
+}
+startYear();
+});
+$("bdm-next-year").addEventListener("click", function(){
+decadeIdx++;
+year = decadeYears[decadeIdx];
+startYear();
+});
+function startYear(){
+sequence = []; // プレイヤーの指名ラベル（指名のたびに積む）
   runId++;
   picks = []; taken = {}; teamDone = {}; teamFirst = {}; teamPicks = {};
   bidRound = 0; endRequested = false; justRevealed = null;
@@ -805,10 +855,11 @@ $("bdm-start").addEventListener("click", function(){
     teamQueue[t] = DATA[year].filter(function(p){ return p.team === t; })
       .sort(function(a,b){ return a.global - b.global; });
   });
-  phaseSeq = buildPhaseSeq(); phaseIdx = 0;
-  $("bdm-setup").hidden = true; $("bdm-result").hidden = true; $("bdm-play").hidden = false;
-  startBidPhase(phaseSeq[0]);
-});
+   phaseSeq = buildPhaseSeq(); phaseIdx = 0;
+$("bdm-setup").hidden = true; $("bdm-result").hidden = true;
+$("bdm-lineup").hidden = true; $("bdm-play").hidden = false;
+startBidPhase(phaseSeq[0]);
+}
 $("bdm-quit").addEventListener("click", function(){
   runId++; busy = false; listEnabled = false; showSkip(false);
   $("bdm-lottery").hidden = true;
@@ -860,7 +911,10 @@ function finish(){
   var posCount = {};
   picks.forEach(function(p){ posCount[p.pos] = (posCount[p.pos] || 0) + 1; });
   var posText = Object.keys(posCount).map(function(k){ return k + posCount[k]; }).join("・");
-  $("bdm-result-title").textContent = year + "年 " + team + " ― あなたのドラフト結果";
+  $("bdm-result-title").textContent = (mode10
+? decadeYears[0] + "〜" + decadeYears[9] + "年 " + team + " ― " +
+(decadeIdx + 1) + "年目（" + year + "年）の結果"
+: year + "年 " + team + " ― あなたのドラフト結果");
   var rows = picks.map(function(p, i){
     return "<tr><td>" + sequence[i].label + "</td><td><b>" + p.name + "</b></td><td>" + p.pos +
       "</td><td>" + p.school + "</td><td>実際は" + p.team + p.label + "</td></tr>";
@@ -888,8 +942,25 @@ function finish(){
     var id = year + ":" + p.name;
     if (save.collection.indexOf(id) < 0) save.collection.push(id);
   });
-  persist(); metaText();
-  // 結果画面の下部に通常枠を1つだけ表示（全画面広告は使わない。
+   persist(); metaText();
+var interim = mode10 && decadeIdx < 9;
+if (mode10) {
+picks.forEach(function(p, i){
+decadePicks.push({year: year, name: p.name, pos: p.pos,
+school: p.school, label: sequence[i].label});
+});
+}
+$("bdm-next-year").hidden =!interim;
+if (interim) {
+$("bdm-next-year").textContent =
+"次の年（" + decadeYears[decadeIdx + 1] + "年）へ ― あと" +
+(9 - decadeIdx) + "年";
+}
+["bdm-download", "bdm-copy", "bdm-x"].forEach(function(id){
+$(id).hidden = interim;
+});
+if (mode10 && decadeIdx === 9) { showLineup(); return;}
+// 結果画面の下部に通常枠を1つだけ表示（全画面広告は使わない。
   // Ikeda決定 2026-12-15）。表示時に初めて push する。
   var adBox = $("bdm-result-ad");
   if (adBox && adBox.hidden) {
@@ -978,7 +1049,180 @@ $("bdm-x").addEventListener("click", function(){
   } else fallback();
 });
 $("bdm-again").addEventListener("click", function(){
-  $("bdm-result").hidden = true; $("bdm-setup").hidden = false; renderSetup();
+$("bdm-result").hidden = true; $("bdm-setup").hidden = false; renderSetup();
+});
+var SLOTS = [
+{group: "ベストナイン", label: "捕手", pos: ["捕手"]},
+{group: "ベストナイン", label: "一塁手", pos: ["内野手"]},
+{group: "ベストナイン", label: "二塁手", pos: ["内野手"]},
+{group: "ベストナイン", label: "三塁手", pos: ["内野手"]},
+{group: "ベストナイン", label: "遊撃手", pos: ["内野手"]},
+{group: "ベストナイン", label: "左翼手", pos: ["外野手"]},
+{group: "ベストナイン", label: "中堅手", pos: ["外野手"]},
+{group: "ベストナイン", label: "右翼手", pos: ["外野手"]},
+{group: "ベストナイン", label: "DH", pos: ["捕手", "内野手", "外野手"]},
+{group: "ローテーション", label: "先発1", pos: ["投手"]},
+{group: "ローテーション", label: "先発2", pos: ["投手"]},
+{group: "ローテーション", label: "先発3", pos: ["投手"]},
+{group: "ローテーション", label: "先発4", pos: ["投手"]},
+{group: "ローテーション", label: "先発5", pos: ["投手"]},
+{group: "ローテーション", label: "先発6", pos: ["投手"]},
+{group: "ブルペン", label: "中継ぎエース", pos: ["投手"]},
+{group: "ブルペン", label: "守護神", pos: ["投手"]}
+];
+function showLineup(){
+$("bdm-result").hidden = true;
+$("bdm-lineup").hidden = false;
+$("bdm-decade-result").hidden = true;
+$("bdm-lineup-title").textContent = decadeYears[0] + "〜" + decadeYears[9] +
+"年 " + team + " ― ベストナインと投手陣を選ぶ";
+var cnt = {};
+decadePicks.forEach(function(p){ cnt[p.pos] = (cnt[p.pos] || 0) + 1; });
+var fielders = ["捕手", "内野手", "外野手"];
+SLOTS.forEach(function(slot){
+if (slot.pos.length === 1 && slot.pos[0] === "投手" && (cnt["投手"] || 0) < 8)
+slot.effPos = ["投手", "捕手", "内野手", "外野手"];
+else if (slot.pos.length === 1 && (cnt[slot.pos[0]] || 0) <
+SLOTS.filter(function(x){ return x.pos.length === 1 && x.pos[0] === slot.pos[0]; }).length)
+slot.effPos = fielders;
+else slot.effPos = slot.pos;
+});
+var html = "", group = "";
+SLOTS.forEach(function(slot, i){
+if (slot.group!== group) { group = slot.group; html += "<h3>" + group + "</h3>";}
+html += '<label class="bdm-note" for="bdm-slot-' + i + '">' + slot.label + "</label>" +
+'<select class="bdm-select bdm-slot" id="bdm-slot-' + i +
+'" data-slot="' + i + '" aria-label="' + slot.label + 'を選ぶ">' +
+'<option value="">選んでください</option>';
+decadePicks.forEach(function(p, j){
+if (slot.effPos.indexOf(p.pos) < 0) return;
+html += '<option value="' + j + '">' + p.name + "（" + p.year + "年" +
+p.label + "・" + p.pos + "・" + p.school + "）</option>";
+});
+html += "</select>";
+});
+$("bdm-lineup-form").innerHTML = html;
+Array.prototype.forEach.call(document.querySelectorAll(".bdm-slot"),
+function(sel){ sel.addEventListener("change", refreshLineup);});
+refreshLineup();
+$("bdm-lineup").scrollIntoView({block: "start"});
+}
+function refreshLineup(){
+var sels = Array.prototype.slice.call(document.querySelectorAll(".bdm-slot"));
+var used = {};
+sels.forEach(function(sel){ if (sel.value!== "") used[sel.value] = true;});
+sels.forEach(function(sel){
+Array.prototype.forEach.call(sel.options, function(opt){
+opt.disabled = opt.value!== "" && opt.value!== sel.value &&!!used[opt.value];
+});
+});
+$("bdm-lineup-decide").disabled =
+sels.some(function(sel){ return sel.value === "";});
+}
+$("bdm-lineup-auto").addEventListener("click", function(){
+var used = {};
+Array.prototype.forEach.call(document.querySelectorAll(".bdm-slot"),
+function(sel){
+sel.value = "";
+for (var k = 0; k < sel.options.length; k++) {
+var v = sel.options[k].value;
+if (v!== "" &&!used[v]) { sel.value = v; used[v] = true; break;}
+}
+});
+refreshLineup();
+});
+function decadeMembers(){
+return SLOTS.map(function(slot, i){
+var sel = $("bdm-slot-" + i);
+return {slot: slot, player: decadePicks[+sel.value]};
+});
+}
+$("bdm-lineup-decide").addEventListener("click", function(){
+var html = "", group = "";
+decadeMembers().forEach(function(m){
+if (m.slot.group!== group) { group = m.slot.group; html += "<h3>" + group + "</h3>";}
+html += "<p><b>" + m.slot.label + "</b>　" + m.player.name +
+"（" + m.player.year + "年" + m.player.label + "・" + m.player.pos +
+"・" + m.player.school + "）</p>";
+});
+$("bdm-decade-body").innerHTML = html;
+$("bdm-decade-result").hidden = false;
+save.decadeClears = (save.decadeClears || 0) + 1;
+persist();
+var adBox = $("bdm-result-ad");
+$("bdm-decade-result").appendChild(adBox);
+if (adBox.hidden) {
+adBox.hidden = false;
+try { (window.adsbygoogle = window.adsbygoogle || []).push({});} catch(e){}
+}
+$("bdm-decade-result").scrollIntoView({block: "start"});
+});
+function decadeCanvas(){
+var members = decadeMembers();
+var c = document.createElement("canvas"); c.width = 1200; c.height = 1500;
+var x = c.getContext("2d");
+x.fillStyle = "#12283f"; x.fillRect(0, 0, 1200, 1500);
+x.fillStyle = "#c9a227"; x.fillRect(0, 0, 1200, 10);
+x.fillStyle = "#ffffff"; x.font = "bold 46px sans-serif";
+x.fillText("ベストドラフトメーカー 10年版", 60, 85);
+x.font = "32px sans-serif"; x.fillStyle = "#e8f1f7";
+x.fillText(decadeYears[0] + "〜" + decadeYears[9] + "年 " + team +
+"のベストメンバー", 60, 140);
+var y = 215, group = "";
+members.forEach(function(m){
+if (m.slot.group!== group) {
+group = m.slot.group; y += 18;
+x.fillStyle = "#c9a227"; x.font = "bold 30px sans-serif";
+x.fillText(group, 60, y); y += 52;
+}
+x.fillStyle = "#c9a227"; x.font = "bold 27px sans-serif";
+x.fillText(m.slot.label, 60, y);
+x.fillStyle = "#ffffff"; x.font = "30px sans-serif";
+x.fillText(m.player.name, 330, y);
+x.fillStyle = "#a9bccb"; x.font = "22px sans-serif";
+x.fillText(m.player.year + "年" + m.player.label + "・" + m.player.school, 330, y + 30);
+y += 62;
+});
+x.fillStyle = "#a9bccb"; x.font = "24px sans-serif";
+x.fillText("baseball.pug-o.jp/draft/maker.html", 60, 1455);
+return c;
+}
+$("bdm-decade-download").addEventListener("click", function(){
+var a = document.createElement("a");
+a.download = "best-draft-decade.png";
+a.href = decadeCanvas().toDataURL("image/png");
+a.click();
+});
+$("bdm-decade-x").addEventListener("click", function(){
+var text = "" + decadeYears[0] + "〜" +
+decadeYears[9] + "年 " + team +
+"で10年分ドラフトして、ベストナインと投手陣を選びました。メンバーは画像で！" +
+String.fromCharCode(10) + "https://baseball.pug-o.jp/draft/maker.html";
+var canvas = decadeCanvas();
+function fallback(){
+var a = document.createElement("a");
+a.download = "best-draft-decade.png";
+a.href = canvas.toDataURL("image/png"); a.click();
+$("bdm-decade-msg").textContent =
+"結果カード画像を保存しました。Xの投稿画面で画像を添付してください。";
+window.open("https://twitter.com/intent/tweet?text=" +
+encodeURIComponent(text), "_blank", "noopener");
+}
+if (canvas.toBlob && navigator.canShare && navigator.share) {
+canvas.toBlob(function(blob){
+if (!blob) { fallback(); return;}
+var file = new File([blob], "best-draft-decade.png", {type: "image/png"});
+if (navigator.canShare({files: [file]})) {
+navigator.share({files: [file], text: text}).catch(function(e){
+if (e && e.name === "AbortError") return;
+fallback();
+});
+} else fallback();
+}, "image/png");
+} else fallback();
+});
+$("bdm-decade-again").addEventListener("click", function(){
+$("bdm-lineup").hidden = true; $("bdm-setup").hidden = false; renderSetup();
 });
 renderSetup();
 })();
