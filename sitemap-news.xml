@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-fushimi-takahashi-harutora-quota.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00+09:00</news:publication_date>
+      <news:title>阪神・伏見寅威と高橋遥人「はるとら」が来季ノルマ設定　沢村賞左腕に29勝でロレックスの大目標、DH制で消える8番の特等席</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-ishida-yutaro-kanji-ten-ace.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00+09:00</news:publication_date>
+      <news:title>DeNA・石田裕太郎、今年の漢字は「転」で背番号18へ　先発5勝・侍ジャパン選出の転機から「本気でエース狙う」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-tsuji-torin-baseball5-bronze-672.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00+09:00</news:publication_date>
+      <news:title>元巨人・辻東倫、Baseball5日本代表主将でW杯銅メダル　打率.672・チーム最多23打点、戦力外から8年の転身</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-yakult-roster-67-foreign-pitchers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト支配下枠は残り3枠で12球団最多67人　3日間で新外国人投手4人を獲得、関根大気加入で外野手も最多タイ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-miguel-rojas-super-special-assistant.html</loc>
     <news:news>
       <news:publication>
