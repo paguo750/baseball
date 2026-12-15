@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="プロ野球（NPB）とMLBの試合結果を日付ごとにまとめたページです。日本シリーズ、クライマックスシリーズ、セ・リーグ、パ・リーグ、MLBの最終スコアと勝敗投手を掲載しています。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
 <meta name="twitter:image:alt" content="試合結果 | ぱぐスタ">
-<link rel="stylesheet" href="/style.css?v=20261210h">
+<link rel="stylesheet" href="/style.css?v=20261215b">
 <link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <!-- Google tag (gtag.js) -->
@@ -42,8 +42,7 @@
 </head>
 <body>
 <header class="hb hb--navy">
-<div class="hb-row1"><a class="hb-brand" href="/">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><a class="hb-search" href="/search.html" aria-label="検索">🔍</a></div>
-<nav class="hb-nav" aria-label="サイト内メニュー"><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/board.html">掲示板</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/game/about/">ゲーム</a><a href="/vote.html">投票</a><a href="/column/">コラム</a></nav>
+<div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/players/"><span class="hb-p-full">選手名鑑</span><span class="hb-p-short">名鑑</span></a><a href="/column/"><span class="hb-p-full">コラム</span><span class="hb-p-short">コラム</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/board.html">掲示板</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/game/about/">ゲーム</a><a href="/vote.html">投票</a><a href="/column/">コラム</a><a href="/records/">記録・成績</a><a href="/players/salary.html">年俸</a><a href="/transfers.html">移籍まとめ</a><a href="/wakate.html">期待の若手</a><a href="/cards/">カード図鑑</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/draft/">ドラフト</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
 <!-- pug-adsense-slot-top -->
 <div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
@@ -66,6 +65,34 @@
   <!-- 広告枠（上部）：AdSense は pug-o.jp 本体の審査通過後に有効化する。それまでは空枠 -->
   <div class="ad-slot" data-ad-position="top" aria-hidden="true"></div>
 
+  <div class="score-cal">
+    <label for="score-date">日付を選んで試合結果へ</label>
+    <input type="date" id="score-date" min="2026-10-10" max="2026-10-28" value="2026-10-28">
+    <button type="button" id="score-go">その日の結果を見る</button>
+    <p class="score-cal-note">試合のある日だけ選べます。試合のない日を選ぶと、いちばん近い試合日に移動します。</p>
+  </div>
+  <script>
+  (function () {
+    var days = ['2026-10-28', '2026-10-27', '2026-10-26', '2026-10-25', '2026-10-24', '2026-10-23', '2026-10-17', '2026-10-16', '2026-10-15', '2026-10-14', '2026-10-12', '2026-10-11', '2026-10-10'];
+    var input = document.getElementById('score-date');
+    function go() {
+      var v = input.value; if (!v) return;
+      var best = days[0], bd = Infinity;
+      days.forEach(function (d) {
+        var diff = Math.abs(new Date(d) - new Date(v));
+        if (diff < bd) { bd = diff; best = d; }
+      });
+      var el = document.getElementById('d-' + best.replace(/-/g, ''));
+      if (el) {
+        if (el.tagName === 'DETAILS') el.open = true;
+        el.scrollIntoView({behavior: 'smooth', block: 'start'});
+        history.replaceState(null, '', '#d-' + best.replace(/-/g, ''));
+      }
+    }
+    document.getElementById('score-go').addEventListener('click', go);
+    input.addEventListener('change', go);
+  })();
+  </script>
   <nav class="score-nav"><a href="#d-20261028">2026年10月28日（水）</a><a href="#d-20261027">2026年10月27日（火）</a><a href="#d-20261026">2026年10月26日（月）</a><a href="#d-20261025">2026年10月25日（日）</a><a href="#d-20261024">2026年10月24日（土）</a><a href="#d-20261023">2026年10月23日（金）</a><a href="#d-20261017">2026年10月17日（土）</a><a href="#d-20261016">2026年10月16日（金）</a><a href="#d-20261015">2026年10月15日（木）</a><a href="#d-20261014">2026年10月14日（水）</a><a href="#d-20261012">2026年10月12日（月）</a><a href="#d-20261011">2026年10月11日（日）</a><a href="#d-20261010">2026年10月10日（土）</a></nav>
 
   <section class="card" id="d-20261028">
@@ -269,5 +296,13 @@
   </div>
 </footer>
 <script src="/mission-log.js" defer></script>
+<!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
 </body>
 </html>
