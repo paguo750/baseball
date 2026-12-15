@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-ohtani-dodgers-payroll-gap-brewers-lockout-salary-cap.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平のドジャース年俸総額3億3800万ドル対ブルワーズ1億4350万ドル　ロックアウトの争点サラリーキャップと戦力均衡の盲点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-chunichi-kudo-nagoya-stadium-running-form-check.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督、年内最後のナゴヤ球場視察で走り方「だいぶ良くなった」　2月1日キャンプインからタイム設定走力メニューへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-ibata-hirokazu-tokai-radio-guts-nighter-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:00:00+09:00</news:publication_date>
+      <news:title>井端弘和氏、東海ラジオ「ガッツナイター」に4年ぶり復帰　山本昌・谷繁元信・福留孝介・中田翔と豪華解説陣</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-urata-naoji-seibu-golden-era-scout-dies-90.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:00:00+09:00</news:publication_date>
+      <news:title>西武黄金時代を築いた浦田直治さんが死去、90歳　秋山幸二・工藤公康・清原和博・松坂大輔らの獲得を陣頭指揮</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-mune-yuma-dena-number-one-fan-unveiling-surprise.html</loc>
     <news:news>
       <news:publication>
