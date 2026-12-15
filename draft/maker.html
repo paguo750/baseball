@@ -143,7 +143,7 @@
 <option value="1">1年版</option>
 <option value="10">10年版（本編）</option>
 </select>
-<p class="bdm-note">10年版は10年分ドラフトして、指名した選手の中からベストナイン・ローテーション・中継ぎエース・守護神を選ぶ本編モードです。</p>
+<p class="bdm-note">10年版は10年分ドラフトして、指名した選手の中からベストナイン（指名打者含む9人）・ローテーション6人・中継ぎ2人・守護神1人の計18人チームを作る本編モードです。</p>
 <h2 id="bdm-year-label">1. 年度を選ぶ</h2>
 <select class="bdm-select" id="bdm-years" aria-label="年度を選ぶ"></select>
 <h2>2. 球団を選ぶ</h2>
@@ -1067,7 +1067,8 @@ var SLOTS = [
 {group: "ローテーション", label: "先発4", pos: ["投手"]},
 {group: "ローテーション", label: "先発5", pos: ["投手"]},
 {group: "ローテーション", label: "先発6", pos: ["投手"]},
-{group: "ブルペン", label: "中継ぎエース", pos: ["投手"]},
+{group: "ブルペン", label: "中継ぎ1", pos: ["投手"]},
+{group: "ブルペン", label: "中継ぎ2", pos: ["投手"]},
 {group: "ブルペン", label: "守護神", pos: ["投手"]}
 ];
 function showLineup(){
@@ -1080,7 +1081,7 @@ var cnt = {};
 decadePicks.forEach(function(p){ cnt[p.pos] = (cnt[p.pos] || 0) + 1; });
 var fielders = ["捕手", "内野手", "外野手"];
 SLOTS.forEach(function(slot){
-if (slot.pos.length === 1 && slot.pos[0] === "投手" && (cnt["投手"] || 0) < 8)
+if (slot.pos.length === 1 && slot.pos[0] === "投手" && (cnt["投手"] || 0) < 9)
 slot.effPos = ["投手", "捕手", "内野手", "外野手"];
 else if (slot.pos.length === 1 && (cnt[slot.pos[0]] || 0) <
 SLOTS.filter(function(x){ return x.pos.length === 1 && x.pos[0] === slot.pos[0]; }).length)
@@ -1159,9 +1160,9 @@ $("bdm-decade-result").scrollIntoView({block: "start"});
 });
 function decadeCanvas(){
 var members = decadeMembers();
-var c = document.createElement("canvas"); c.width = 1200; c.height = 1500;
+var c = document.createElement("canvas"); c.width = 1200; c.height = 1620;
 var x = c.getContext("2d");
-x.fillStyle = "#12283f"; x.fillRect(0, 0, 1200, 1500);
+x.fillStyle = "#12283f"; x.fillRect(0, 0, 1200, 1620);
 x.fillStyle = "#c9a227"; x.fillRect(0, 0, 1200, 10);
 x.fillStyle = "#ffffff"; x.font = "bold 46px sans-serif";
 x.fillText("ベストドラフトメーカー 10年版", 60, 85);
@@ -1184,7 +1185,7 @@ x.fillText(m.player.year + "年" + m.player.label + "・" + m.player.school, 330
 y += 62;
 });
 x.fillStyle = "#a9bccb"; x.font = "24px sans-serif";
-x.fillText("baseball.pug-o.jp/draft/maker.html", 60, 1455);
+x.fillText("baseball.pug-o.jp/draft/maker.html", 60, 1575);
 return c;
 }
 $("bdm-decade-download").addEventListener("click", function(){
