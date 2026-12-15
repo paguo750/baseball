@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dodgers-betts-lockout-optimistic-2027-season.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T02:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・ベッツ、MLBロックアウトでも来季開催を楽観視　「野球ができない理由はない」、17日の労使交渉が次の山場</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-uehara-koji-zatsudankon-tour-hiroshima-nomura-maeda.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T02:00:00+09:00</news:publication_date>
+      <news:title>上原浩治の雑談魂、初全国ツアー広島公演は20日に野村謙二郎・前田智徳が登場　登録者120万人超チャンネルが地方テレビ局とタッグ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-orix-yamada-nobuyoshi-tsuruga-kehi-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T02:00:00+09:00</news:publication_date>
+      <news:title>オリックス・山田修義、引退後は母校・敦賀気比へ職員として復帰　生え抜き17年・通算329試合の左腕が原点で再出発</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-hayashi-takuma-honolulu-marathon-10k.html</loc>
     <news:news>
       <news:publication>
