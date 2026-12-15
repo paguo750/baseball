@@ -975,8 +975,8 @@ persist();
 $("bdm-next-year").hidden = !interim;
 if (interim) {
 $("bdm-next-year").textContent =
-"次の年（" + decadeYears[decadeIdx + 1] + "年）へ ― あと" +
-(4 - decadeIdx) + "年";
+"次の年もプレイする（" + decadeYears[decadeIdx + 1] + "年・あと" +
+(4 - decadeIdx) + "年）";
 }
 ["bdm-download", "bdm-copy", "bdm-x"].forEach(function(id){
 $(id).hidden = interim;
