@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-kike-hernandez-banana-ball.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00+09:00</news:publication_date>
+      <news:title>ドジャースFA・キケ・ヘルナンデス、ロックアウト長期化ならバナナボール参戦も「報酬がもらえるならやる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-hanshin-five-unsigned-newyear.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00+09:00</news:publication_date>
+      <news:title>阪神、村上頌樹・才木浩人・坂本誠志郎・中野拓夢・森下翔太の主力5選手が契約未更改　2年連続「越年」の可能性</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-carp-rookies-9-intro-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00+09:00</news:publication_date>
+      <news:title>広島、新入団選手9人の発表会見　ドラ1山里宝は「1年目から即戦力」、新井監督は「横一線のスタート」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-otake-fuga-fighters-intro-64.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・大竹風雅、現役ドラフト加入の入団会見で背番号64　新庄監督からDM「優勝のために力を貸してくれ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-yamaoka-contract-6500-starter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00+09:00</news:publication_date>
+      <news:title>オリックス・山岡泰輔、1500万円減の6500万円で契約更改　今季20試合で防御率6.25、先発への再挑戦を視野に調整へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-doala-contract-bread-620g.html</loc>
     <news:news>
       <news:publication>
