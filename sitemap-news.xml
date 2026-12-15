@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-arai-akihiro-ehime-mandarin-pirates.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:00:00+09:00</news:publication_date>
+      <news:title>広島・新井貴浩監督の長男、新井亮規浩が四国IL愛媛と入団合意　ドラフト指名漏れから独立リーグ経由で親子2代のNPBを目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-shindo-tatsuya-rokitekuno-toyama.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:00:00+09:00</news:publication_date>
+      <news:title>元DeNA・進藤達哉氏がロキテクノ富山ヘッドコーチに就任　98年日本一メンバーが社会人野球へ「新たな挑戦にワクワク」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-yakult-yoshimura-kojiro-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・吉村貢司郎、500万円減の7000万円で契約更改　開幕投手で4勝12敗の悔しさを「成」の一字に込め、山野太一超えと勝利のタイトルへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-rakuten-masuda-takehisa-introduction.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:00:00+09:00</news:publication_date>
+      <news:title>楽天・益田武尚、現役ドラフト移籍の入団会見で「後がない立場」　黒田博樹氏の助言で転向したサイド右腕が最下位ブルペンの救世主へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-kike-hernandez-banana-ball.html</loc>
     <news:news>
       <news:publication>
