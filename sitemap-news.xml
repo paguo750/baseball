@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-kemuna-retirement-hiroshima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:00:00+09:00</news:publication_date>
+      <news:title>元広島・ケムナ誠が現役引退を発表　戦力外から52日、通訳オファーもあった31歳右腕の9年間</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-sugano-giants-return-takagi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰の可能性を高木豊氏が予想　山川穂高のトレード案も、補強が地味な巨人への大胆提言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-yakult-yamano-koga-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・山野太一、約3.5倍の8000万円で契約更改　古賀優大は選手会長として保留、守谷移転など話し合い継続へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-ohtani-banana-ball-hope.html</loc>
     <news:news>
       <news:publication>
