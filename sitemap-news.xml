@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-chunichi-ishii-yuta-owase-supporters-club.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T03:00:00+09:00</news:publication_date>
+      <news:title>中日・石伊雄太、地元・三重県尾鷲市で後援会が16日に発足　有志が9月から準備、2027年1月31日まで会員募集</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-pro-yakyu-news-2026-year-end-special.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T03:00:00+09:00</news:publication_date>
+      <news:title>『プロ野球ニュース2026 年末大反省会SP』16日19時から3時間生放送　全12球団の2026年総括、20日には年間好プレー大賞も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-ohtani-shohei-lockout-two-way-adjustment.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T03:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、ロックアウトで二刀流調整に暗雲　「全盛期は待ってくれない」と米メディア、故障明け32歳の来季計画が立てられず</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-dodgers-betts-lockout-optimistic-2027-season.html</loc>
     <news:news>
       <news:publication>
