@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-giants-tanaka-eito-contract-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・田中瑛斗、倍額超の1億300万円で契約更改　現役ドラフト移籍組で最速の大台突破、最優秀中継ぎの評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-dena-mune-yuma-number-one.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宗佑磨、FA移籍の入団会見で背番号1　4年6億円で地元横浜へ「横浜の1番は宗だと示したい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-fuku-keito-gifu-independent-league.html</loc>
     <news:news>
       <news:publication>
