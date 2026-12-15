@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-dodgers-ohtani-franchise-rate-leader.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、ドジャース歴代で長打率・OPS+など4部門1位　移籍3年でピアザやシェフィールドを上回る打撃記録</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-oix-miyamori-return-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:00:00+09:00</news:publication_date>
+      <news:title>元楽天・宮森智志、韓国サムスンを経てオイシックス新潟に再入団　今季17試合5勝の193センチ右腕が再出発</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-giants-tanaka-eito-contract-2027.html</loc>
     <news:news>
       <news:publication>
