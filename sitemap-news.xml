@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-fa-three-signings-sato-hole.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:00:00+09:00</news:publication_date>
+      <news:title>阪神FA3人補強の死角、佐藤輝明39本塁打の穴は埋まるか　中川圭太・上林誠知は今季計8発、小島和哉加入で投手陣はさらに厚く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-softbank-kurihara-full-innings-hawaii-party.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク栗原陵矢、来季はフルイニング出場を宣言　ハワイ優勝旅行457人の記念パーティーで城島CBO「一人でも欠けたら優勝はなかった」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-giants-bryan-mata-kbo-medical-check.html</loc>
     <news:news>
       <news:publication>
