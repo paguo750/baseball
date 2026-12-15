@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-fuku-keito-gifu-independent-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:00:00+09:00</news:publication_date>
+      <news:title>元中日・福敬登、独立リーグ岐阜の入団発表で背番号98　亡き後輩・木下雄介の意志を背負い、選手兼任コーチとして第1期の道を開く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-giants-asano-shogo-restart.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・浅野翔吾、眠れない夜を越えて育成から再スタート　右膝手術の不安と「半年間キャンプ」の覚悟、目標は4月の開幕</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-softbank-maeda-yugo-stoic-offseason.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、オフも休みなしのストイックさ　寿司屋での行動まで明かされた新人王の素顔、球団映画は18日公開</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-arai-akihiro-ehime-mandarin-pirates.html</loc>
     <news:news>
       <news:publication>
