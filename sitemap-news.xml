@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-imanaga-shota-rangers-contract-breakdown.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:00+09:00</news:publication_date>
+      <news:title>今永昇太、レンジャーズと3年総額5100万ドル契約の内訳判明　初年度700万ドルから2年目1700万ドルへ、2030年相互オプション付き</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-softbank-nomura-isami-elbow-net-throw.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・野村勇、右肘手術からネットスロー解禁　「治れば全然いける」庄子・上川畑らとの遊撃争いへ再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-seibu-hasegawa-shinya-marriage-miyazaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:00+09:00</news:publication_date>
+      <news:title>西武・長谷川信哉、元AKB48宮崎美穂さんと結婚を発表　交流戦MVPの24歳外野手、母校イベントでも生報告</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-hanshin-hawaii-victory-trip-400-sato.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:00+09:00</news:publication_date>
+      <news:title>阪神、ハワイ優勝旅行へ総勢400人で出発　球団初のセ・リーグ連覇、カブス移籍の佐藤輝明は虎ナインとの最後の旅に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-chunichi-ward-yano-lineup.html</loc>
     <news:news>
       <news:publication>
