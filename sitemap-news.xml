@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-ohtani-banana-ball-hope.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平にバナナボール参戦待望論　MLBロックアウトで米ファンが熱望、杉谷拳士との対戦も話題に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-orix-hirano-kyoto-hall-of-fame.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:00:00+09:00</news:publication_date>
+      <news:title>オリックス・平野佳寿2軍監督、京都スポーツの殿堂入りと関西スポーツ賞「功労」を同日に受賞　日米258セーブの21年</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-softbank-maeda-kurano-meeting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、倉野信次コーチが明かしたオフ面談　一番長く話したのは前田と徐若熙、開幕投手争いへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-dodgers-ohtani-franchise-rate-leader.html</loc>
     <news:news>
       <news:publication>
