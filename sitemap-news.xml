@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dragons-arima-keito-uwajima-restart.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:00:00+09:00</news:publication_date>
+      <news:title>中日・有馬惠叶、地元・宇和島で支配下復帰へ再スタート　育成再契約の20歳右腕、市長へユニホーム贈呈し激励受ける</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-takahashi-haruto-hawaii-v-trip.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、沢村賞のシーズンを終えてハワイV旅行へ　「喜んでいる姿を見てまた頑張ろう」、ポキ丼と練習も忘れず</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-fighters-imagawa-us-training-judge.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・今川優馬、3年連続の米国自主トレに前向き　ロックアウトで大リーガーと遭遇の機会増「できればジャッジに」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-giants-richard-wedding-hokazono-hazuki-okinawa.html</loc>
     <news:news>
       <news:publication>
