@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-doala-contract-bread-620g.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00+09:00</news:publication_date>
+      <news:title>中日ドアラ、契約更改は現状維持の食パン620グラム　最下位でも「6位なんで」と降参、ブラックドアラも登場</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-yano-masaya-tryout-four-weeks.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00+09:00</news:publication_date>
+      <news:title>元広島・矢野雅哉、戦力外から75日で新天地未定　トライアウト4週間、GG賞遊撃手は海外も視野に越年か</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-hirooka-taishi-contract-3520.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00+09:00</news:publication_date>
+      <news:title>オリックス・広岡大志、保留経て880万円減3520万円で契約更改　腰手術の今季16試合、移籍組の穴埋めへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-npb-pickoff-limit-three-balk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00+09:00</news:publication_date>
+      <news:title>NPB牽制球制限、来季から同一打者にプレート離脱3回まで　4回目はボーク、ピッチクロックと同時導入へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-giants-roster-57-oda-matsui-55.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00+09:00</news:publication_date>
+      <news:title>巨人支配下は12球団最少57人で残り13枠　織田翔希めぐる松井秀喜監督の「55」交渉術に米紙も注目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-fushimi-takahashi-harutora-quota.html</loc>
     <news:news>
       <news:publication>
