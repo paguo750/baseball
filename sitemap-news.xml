@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-miguel-rojas-super-special-assistant.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・ロハス氏、引退直後から「スーパー特別補佐」で第2のキャリア始動　大谷翔平らの同僚は将来の監督候補、球団運営を学ぶ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-motoyama-hiyu-kanji-arashi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:00:00+09:00</news:publication_date>
+      <news:title>阪神・元山飛優、今年の漢字は「嵐」で戦力外から連覇の遊撃手へ　チーム最多47試合先発、ハワイ優勝旅行でも毎朝自主トレへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-sasaki-roki-lockout-rotation-chance.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:00:00+09:00</news:publication_date>
+      <news:title>佐々木朗希、ロックアウトで先発定着の好機を潰される恐れと米報道　スクバル移籍で空いたドジャース先発枠、山本由伸・大谷翔平の後ろを狙う3年目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-seibu-development-foreign-trio-released.html</loc>
     <news:news>
       <news:publication>
