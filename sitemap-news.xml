@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-chunichi-ward-yano-lineup.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:00:00+09:00</news:publication_date>
+      <news:title>中日・新助っ人ウォードは攻撃的2番、矢野燿大氏が来季オーダーを予想　4番サノー、6番DH細川成也、9番にルーキー柴崎聖人の名前も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-15-posting-deadline-sato-ito-taira.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:00:00+09:00</news:publication_date>
+      <news:title>ポスティング申請期間が終了、佐藤輝明・伊藤大海はカブス、平良海馬はブルージェイズへ　今オフ申請3人全員がMLB移籍を決めた</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-15-kemuna-retirement-hiroshima.html</loc>
     <news:news>
       <news:publication>
