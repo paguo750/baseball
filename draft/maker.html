@@ -184,6 +184,7 @@
 <button class="bdm-btn" id="bdm-again">もう一度やる</button>
 </div>
 <p class="bdm-note" id="bdm-copy-msg" aria-live="polite"></p>
+<div id="bdm-card-preview"></div>
 <div id="bdm-result-ad" hidden style="margin:28px auto 4px;max-width:100%;text-align:center;clear:both">
 <div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
 <ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
@@ -206,6 +207,7 @@
 <button class="bdm-btn" id="bdm-decade-again">もう一度やる</button>
 </div>
 <p class="bdm-note" id="bdm-decade-msg" aria-live="polite"></p>
+<div id="bdm-decade-preview"></div>
 </div>
 </section>
 <p class="bdm-note"><a href="index.html">ドラフト指名選手データベース</a>／<a href="2026.html">2026年一覧</a>／<a href="2025.html">2025年一覧</a>／<a href="2024.html">2024年一覧</a></p>
@@ -1036,11 +1038,46 @@ function resultCanvas(){
   x.fillText("baseball.pug-o.jp/draft/maker.html", 60, height - 35);
   return c;
 }
+function saveCanvas(c, filename, previewId, msgId){
+  // iOS Safari/アプリ内ブラウザでは a[download] が効かないことがあるため、
+  // (1) 画像を画面に表示して長押し保存できる形にし、
+  // (2) 共有シート（「画像を保存」）が使えればそちらも開く。
+  var url = c.toDataURL("image/png");
+  var prev = $(previewId);
+  if (prev) {
+    prev.innerHTML = "";
+    var img = document.createElement("img");
+    img.src = url; img.alt = "結果カード画像";
+    img.style.cssText = "width:100%;max-width:420px;display:block;margin:12px auto;border-radius:12px";
+    prev.appendChild(img);
+    var note = document.createElement("p");
+    note.className = "bdm-note";
+    note.textContent = "保存できないときは、この画像を長押しして「写真に追加」／「画像を保存」を選んでください。";
+    prev.appendChild(note);
+    prev.scrollIntoView({block: "center"});
+  }
+  function dl(){
+    var a = document.createElement("a");
+    a.download = filename; a.href = url;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  }
+  if (c.toBlob && navigator.canShare && navigator.share) {
+    c.toBlob(function(blob){
+      if (!blob) { dl(); return; }
+      var file = new File([blob], filename, {type: "image/png"});
+      if (navigator.canShare({files: [file]})) {
+        navigator.share({files: [file]}).then(function(){
+          if (msgId) $(msgId).textContent = "共有シートから保存できます。";
+        }).catch(function(e){
+          if (e && e.name === "AbortError") return;
+          dl();
+        });
+      } else dl();
+    }, "image/png");
+  } else dl();
+}
 function downloadCanvas(c){
-  var a = document.createElement("a");
-  a.download = "best-draft-" + year + ".png";
-  a.href = c.toDataURL("image/png");
-  a.click();
+  saveCanvas(c, "best-draft-" + year + ".png", "bdm-card-preview", "bdm-copy-msg");
 }
 $("bdm-download").addEventListener("click", function(){
   downloadCanvas(resultCanvas());
@@ -1213,10 +1250,7 @@ x.fillText("baseball.pug-o.jp/draft/maker.html", 60, 1575);
 return c;
 }
 $("bdm-decade-download").addEventListener("click", function(){
-var a = document.createElement("a");
-a.download = "best-draft-decade.png";
-a.href = decadeCanvas().toDataURL("image/png");
-a.click();
+saveCanvas(decadeCanvas(), "best-draft-decade.png", "bdm-decade-preview", "bdm-decade-msg");
 });
 $("bdm-decade-x").addEventListener("click", function(){
 var text = "【ベストドラフトメーカー5年版】" + decadeYears[0] + "〜" +
@@ -1225,11 +1259,9 @@ decadeYears[4] + "年 " + team +
 String.fromCharCode(10) + "https://baseball.pug-o.jp/draft/maker.html";
 var canvas = decadeCanvas();
 function fallback(){
-var a = document.createElement("a");
-a.download = "best-draft-decade.png";
-a.href = canvas.toDataURL("image/png"); a.click();
+saveCanvas(canvas, "best-draft-decade.png", "bdm-decade-preview", "bdm-decade-msg");
 $("bdm-decade-msg").textContent =
-"結果カード画像を保存しました。Xの投稿画面で画像を添付してください。";
+"結果カード画像を表示しました。保存して、Xの投稿画面で画像を添付してください。";
 window.open("https://twitter.com/intent/tweet?text=" +
 encodeURIComponent(text), "_blank", "noopener");
 }
