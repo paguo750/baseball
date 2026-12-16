@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-makihara-kota-development-catcher.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00+09:00</news:publication_date>
+      <news:title>巨人・牧原巧汰、育成契約で再出発しG球場で初練習　支配下捕手は4人のみ、開幕までの昇格枠を山瀬慎之助らと争う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-yakult-okugawa-kyoshin-precision-control.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・奥川恭伸、来季は「精密機械」を目指す　直球の両コース制球を磨き、7勝11敗から全試合でゲームを作る投手へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-sugano-yoshida-giants-return-pinzuba.html</loc>
     <news:news>
       <news:publication>
