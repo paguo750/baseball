@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-sakaeda-compensation-candidate-kojima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・榮枝裕貴、FA小島和哉の人的補償候補に浮上か　今季わずか2試合出場の選手会副会長捕手、ロッテの選択に注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-mexican-league-mlb-lockout-special-rule-ohtani.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平も理論上は契約可能、メキシカンリーグがMLBロックアウトで特別規則　各球団最大6人まで受け入れ、障壁は医療保険と期間</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-carp-rookies-mazda-stadium-visit-yamazato.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:00:00+09:00</news:publication_date>
+      <news:title>広島新入団9人、マツダスタジアムを初見学　ドラ1山里宝は背番号6で「目が覚めるような打球を」、西野啓也は広さに長打を誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-cox-re-sign-development-042.html</loc>
     <news:news>
       <news:publication>
