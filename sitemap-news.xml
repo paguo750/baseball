@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-sugano-yoshida-giants-return-pinzuba.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T07:00:00+09:00</news:publication_date>
+      <news:title>菅野智之・吉田正尚、巨人復帰・移籍の「狙い目」説を事情通が議論　背番号18の空きと吉田の年俸負担が鍵、FA補強ゼロの舞台裏</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-bullpen-nakagawa-tanaka-reliever-value.html</loc>
     <news:news>
       <news:publication>
