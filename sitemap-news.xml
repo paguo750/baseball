@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-abe-shota-senryokugai-tsukoku-tbs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00+09:00</news:publication_date>
+      <news:title>前オリックス・阿部翔太、TBS「プロ野球戦力外通告」に出演へ　26日深夜放送、支えた妻・福本愛菜さんの涙も予告に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-ohtani-mlb-lockout-asia-market.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平効果で膨らんだMLBアジア市場、ロックアウト長期化で失速懸念　ドジャース協賛76社のうち日本勢20社という占有率</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-maki-tsutsugo-contract-january.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00+09:00</news:publication_date>
+      <news:title>DeNA・牧秀悟と筒香嘉智の契約更改は越年へ　来年1月実施見込み、球団はスケジュール調整で交渉は順調と説明</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-question-box-4-ishida-ogata.html</loc>
     <news:news>
       <news:publication>
