@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dodgers-rivas-signing-oda-lockout-window.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、156キロ右腕リバスを駆け込み獲得　国際アマ契約期間の最終日、織田翔希の次期期間はロックアウト終了後へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-softbank-stewart-recontract-near-agreement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、スチュワートと再契約合意間近　年俸7億円から大幅見直し前提も日本でのプレーが第一</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-hiroshima-fernandez-official-signing-announced.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:00:00+09:00</news:publication_date>
+      <news:title>広島、フェルナンデス獲得を正式発表　契約金35万ドル・年俸75万ドル、3Aで27発の23歳「とても感謝」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-giants-funasako-4th-straight-50-appearances.html</loc>
     <news:news>
       <news:publication>
