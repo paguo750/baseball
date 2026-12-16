@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-kikuchi-yusei-oda-shoki-own-decision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、進路に悩む織田翔希へ「常識は法律ではない」　自身も日米で揺れた経験から「自分の意思で決めてほしい」とエール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-chunichi-roster-60-spots-10-left-kudo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:00:00+09:00</news:publication_date>
+      <news:title>中日、来季の支配下は60人で残り10枠　工藤公康監督のもと最下位からの逆襲へ、ウォードら新外国人加入でも編成の余地を残す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-murakami-munetaka-kohaku-judge-whitesox-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆、紅白歌合戦のゲスト審査員に4年ぶり2度目の抜擢　MLB1年目35本塁打の躍動にホワイトソックスは来季も大きな貢献を期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-ogata-kyoda-contract-renewal.html</loc>
     <news:news>
       <news:publication>
