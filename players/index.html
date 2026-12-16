@@ -41,7 +41,7 @@
 </head>
 <body>
 <header class="hb hb--navy">
-<div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/players/"><span class="hb-p-full">選手名鑑</span><span class="hb-p-short">名鑑</span></a><a href="/column/"><span class="hb-p-full">コラム</span><span class="hb-p-short">コラム</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/board.html">掲示板</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/game/about/">ゲーム</a><a href="/vote.html">投票</a><a href="/column/">コラム</a><a href="/records/">記録・成績</a><a href="/players/salary.html">年俸</a><a href="/transfers.html">移籍まとめ</a><a href="/wakate.html">期待の若手</a><a href="/cards/">カード図鑑</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/draft/">ドラフト</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
+<div class="hb-bar"><a class="hb-brand" href="/">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/players/"><span class="hb-p-full">選手名鑑</span><span class="hb-p-short">名鑑</span></a><a href="/column/"><span class="hb-p-full">コラム</span><span class="hb-p-short">コラム</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/board.html">掲示板</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/game/about/">ゲーム</a><a href="/vote.html">投票</a><a href="/column/">コラム</a><a href="/records/">記録・成績</a><a href="/players/salary.html">年俸</a><a href="/transfers.html">移籍まとめ</a><a href="/wakate.html">期待の若手</a><a href="/cards/">カード図鑑</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/draft/">ドラフト</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
 <!-- pug-adsense-slot-top -->
 <div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
@@ -62,6 +62,22 @@
   </div>
 
   <section class="card">
+    <h2>球団ごとに選手を見る</h2>
+    <p>要点：全861名（現役845名・OB16名）を12球団ごとに分けました。球団を選ぶと、その球団の選手全員をポジション別・背番号順で見られます。名前が分かっている場合は下の検索が早いです。</p>
+
+<style>
+.team-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0 4px}
+.team-card{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:64px;
+  padding:10px 12px;background:#ffffff;color:#1c232b;border:1px solid #9fb0c0;border-radius:10px;
+  text-decoration:none}
+.team-card .tc-name{font-weight:700;font-size:15px;color:#12283f}
+.team-card .tc-count{font-size:13px;color:#1c232b}
+@media (max-width:640px){.team-cards{grid-template-columns:1fr 1fr}}
+</style>
+    <div class="team-cards"><a class="team-card" href="teams/hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span><span class="tc-count">現役72名・OB10名</span></a><a class="team-card" href="teams/fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span><span class="tc-count">現役70名</span></a><a class="team-card" href="teams/buffaloes.html"><span class="tc-name">オリックス・バファローズ</span><span class="tc-count">現役70名</span></a><a class="team-card" href="teams/lions.html"><span class="tc-name">埼玉西武ライオンズ</span><span class="tc-count">現役72名・OB2名</span></a><a class="team-card" href="teams/marines.html"><span class="tc-name">千葉ロッテマリーンズ</span><span class="tc-count">現役71名・OB1名</span></a><a class="team-card" href="teams/eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span><span class="tc-count">現役72名・OB1名</span></a><a class="team-card" href="teams/tigers.html"><span class="tc-name">阪神タイガース</span><span class="tc-count">現役70名・OB1名</span></a><a class="team-card" href="teams/giants.html"><span class="tc-name">読売ジャイアンツ</span><span class="tc-count">現役71名</span></a><a class="team-card" href="teams/baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span><span class="tc-count">現役73名</span></a><a class="team-card" href="teams/dragons.html"><span class="tc-name">中日ドラゴンズ</span><span class="tc-count">現役69名</span></a><a class="team-card" href="teams/swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span><span class="tc-count">現役68名・OB1名</span></a><a class="team-card" href="teams/carp.html"><span class="tc-name">広島東洋カープ</span><span class="tc-count">現役67名</span></a></div>
+  </section>
+
+  <section class="card">
     <h2>選手を探す</h2>
     <p>名前（読みがな可）の部分一致検索、球団・ポジション・投打・年俸帯・背番号帯の絞り込み、名前順・年俸順・背番号順の並び替えができます。条件を指定すると該当する選手が全件表示されます（全861名収録）。年俸は報道ベースの推定額で、未公表の選手は年俸順の末尾に並びます。</p>
 
@@ -78,7 +94,7 @@
     <div class="pl-tools">
       <label class="pl-q">名前で検索<input type="search" id="pl-q" placeholder="例：柴田／しばた" autocomplete="off"></label>
       <label>球団<select id="pl-team"><option value="">すべての球団</option><option value="福岡ソフトバンクホークス">福岡ソフトバンクホークス</option><option value="北海道日本ハムファイターズ">北海道日本ハムファイターズ</option><option value="オリックス・バファローズ">オリックス・バファローズ</option><option value="埼玉西武ライオンズ">埼玉西武ライオンズ</option><option value="千葉ロッテマリーンズ">千葉ロッテマリーンズ</option><option value="東北楽天ゴールデンイーグルス">東北楽天ゴールデンイーグルス</option><option value="阪神タイガース">阪神タイガース</option><option value="読売ジャイアンツ">読売ジャイアンツ</option><option value="横浜DeNAベイスターズ">横浜DeNAベイスターズ</option><option value="中日ドラゴンズ">中日ドラゴンズ</option><option value="東京ヤクルトスワローズ">東京ヤクルトスワローズ</option><option value="広島東洋カープ">広島東洋カープ</option></select></label>
-      <label>ポジション<select id="pl-pos"><option value="">すべて</option><option value="投手">現役・投手</option><option value="捕手">現役・捕手</option><option value="内野手">現役・内野手</option><option value="外野手">現役・外野手</option><option value="OB">ホークスOB</option></select></label>
+      <label>ポジション<select id="pl-pos"><option value="">すべて</option><option value="投手">現役・投手</option><option value="捕手">現役・捕手</option><option value="内野手">現役・内野手</option><option value="外野手">現役・外野手</option><option value="OB">OB</option></select></label>
       <label>並び替え<select id="pl-sort">
         <option value="default">ポジション別（初期表示）</option>
         <option value="reading">名前順（読み）</option>
@@ -116,9 +132,13 @@
         <a href="team-hawks.html">福岡ソフトバンクホークス</a>／<a href="team-fighters.html">北海道日本ハムファイターズ</a>／<a href="team-buffaloes.html">オリックス・バファローズ</a>／<a href="team-lions.html">埼玉西武ライオンズ</a>／<a href="team-marines.html">千葉ロッテマリーンズ</a>／<a href="team-eagles.html">東北楽天ゴールデンイーグルス</a>／<a href="team-tigers.html">阪神タイガース</a>／<a href="team-giants.html">読売ジャイアンツ</a>／<a href="team-baystars.html">横浜DeNAベイスターズ</a>／<a href="team-dragons.html">中日ドラゴンズ</a>／<a href="team-swallows.html">東京ヤクルトスワローズ</a>／<a href="team-carp.html">広島東洋カープ</a></li>
     </ul>
   </section>
+  <section class="card">
+    <h2>ポジション別に全選手を見る</h2>
+    <p>全861名をポジション別に並べた一覧です。表示は畳んでありますが、検索・絞り込みを使うと該当選手が全件表示されます。</p>
+    <details class="list-more"><summary>ポジション別一覧を開く（全861名）</summary>
 
   <section class="card player-sec">
-    <h2>現役・投手</h2>
+    <h2>現役・投手（437名）</h2>
     <ul>
       <li class="player-item" data-search="柴田獅子 しばた れお 北海道日本ハムファイターズ 投手" data-reading="しばた れお" data-team="北海道日本ハムファイターズ" data-pos="投手" data-throws="右" data-bats="左" data-salary="1980" data-number="31"><a href="shibata-reo.html">柴田獅子</a>（北海道日本ハムファイターズ・投手・背番号31・年俸1,980万円）</li>
       <li class="player-item" data-search="カーター・スチュワート・ジュニア かーたー すちゅわーと じゅにあ 福岡ソフトバンクホークス 投手" data-reading="かーたー すちゅわーと じゅにあ" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="2"><a href="stewart-jr.html">カーター・スチュワート・ジュニア</a>（福岡ソフトバンクホークス・投手・背番号2）</li>
@@ -564,7 +584,7 @@
     </details>
   </section>
   <section class="card player-sec">
-    <h2>現役・捕手</h2>
+    <h2>現役・捕手（84名）</h2>
     <ul>
       <li class="player-item" data-search="海野隆司 うみの たかし 福岡ソフトバンクホークス 捕手" data-reading="うみの たかし" data-team="福岡ソフトバンクホークス" data-pos="捕手" data-throws="右" data-bats="右" data-salary="5500" data-number="62"><a href="umino-takashi.html">海野隆司</a>（福岡ソフトバンクホークス・捕手・背番号62・年俸5,500万円）</li>
       <li class="player-item" data-search="山本祐大 やまもと ゆうだい 福岡ソフトバンクホークス 捕手" data-reading="やまもと ゆうだい" data-team="福岡ソフトバンクホークス" data-pos="捕手" data-throws="右" data-bats="右" data-salary="20000" data-number="2"><a href="yamamoto-yudai.html">山本祐大</a>（福岡ソフトバンクホークス・捕手・背番号2・年俸20,000万円）</li>
@@ -657,7 +677,7 @@
     </details>
   </section>
   <section class="card player-sec">
-    <h2>現役・内野手</h2>
+    <h2>現役・内野手（188名）</h2>
     <ul>
       <li class="player-item" data-search="今宮健太 いまみや けんた 福岡ソフトバンクホークス 内野手" data-reading="いまみや けんた" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="20000" data-number="6"><a href="imamiya-kenta.html">今宮健太</a>（福岡ソフトバンクホークス・内野手・背番号6・年俸20,000万円）</li>
       <li class="player-item" data-search="牧原大成 まきはら たいせい 福岡ソフトバンクホークス 内野手" data-reading="まきはら たいせい" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="15000" data-number="8"><a href="makihara-taisei.html">牧原大成</a>（福岡ソフトバンクホークス・内野手・背番号8・年俸15,000万円）</li>
@@ -854,7 +874,7 @@
     </details>
   </section>
   <section class="card player-sec">
-    <h2>現役・外野手</h2>
+    <h2>現役・外野手（136名）</h2>
     <ul>
       <li class="player-item" data-search="周東佑京 しゅうとう うきょう 福岡ソフトバンクホークス 外野手" data-reading="しゅうとう うきょう" data-team="福岡ソフトバンクホークス" data-pos="外野手" data-throws="右" data-bats="左" data-salary="40000" data-number="23"><a href="shuto-ukyo.html">周東佑京</a>（福岡ソフトバンクホークス・外野手・背番号23・年俸40,000万円）</li>
       <li class="player-item" data-search="柳田悠岐 やなぎた ゆうき 福岡ソフトバンクホークス 外野手" data-reading="やなぎた ゆうき" data-team="福岡ソフトバンクホークス" data-pos="外野手" data-throws="右" data-bats="左" data-salary="37000" data-number="9"><a href="yanagita-yuki.html">柳田悠岐</a>（福岡ソフトバンクホークス・外野手・背番号9・年俸37,000万円）</li>
@@ -999,7 +1019,7 @@
     </details>
   </section>
   <section class="card player-sec">
-    <h2>ホークスOB</h2>
+    <h2>OB（16名）</h2>
     <ul>
       <li class="player-item" data-search="和田毅 わだ つよし 福岡ソフトバンクホークス 投手" data-reading="わだ つよし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="左" data-bats="左" data-salary="20000" data-number="21"><a href="wada-tsuyoshi.html">和田毅</a>（福岡ソフトバンクホークス・投手・背番号21・年俸20,000万円）</li>
       <li class="player-item" data-search="松田宣浩 まつだ のぶひろ 福岡ソフトバンクホークス 内野手" data-reading="まつだ のぶひろ" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="2000" data-number="5"><a href="matsuda-nobuhiro.html">松田宣浩</a>（福岡ソフトバンクホークス・内野手・背番号5・年俸2,000万円）</li>
@@ -1021,6 +1041,8 @@
       <li class="player-item" data-search="荻野貴司 おぎの たかし 千葉ロッテマリーンズ 外野手" data-reading="おぎの たかし" data-team="千葉ロッテマリーンズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="0"><a href="ogino-takashi.html">荻野貴司</a>（千葉ロッテマリーンズ・外野手・背番号0）</li>
       <li class="player-item" data-search="攝津正 せっつ ただし 福岡ソフトバンクホークス（OB） 投手" data-reading="せっつ ただし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="50"><a href="settsu-sho.html">攝津正</a>（福岡ソフトバンクホークス（OB）・投手・背番号50）</li>
     </ul>
+    </details>
+  </section>
     </details>
   </section>
 <!-- pug-adsense-slot -->
@@ -1059,13 +1081,13 @@
   function num(li,k){var v=li.getAttribute(k);return v===''?null:parseFloat(v);}
   function apply(){
     restore();
-    var active=q.value.trim()!==''||team.value!==''||pos.value!==''||sort.value!=='default'||thr.value!==''||bat.value!==''||salb.value!==''||numb.value!=='';
+    var active=q.value.trim()!==''||(team&&team.value!=='')||pos.value!==''||sort.value!=='default'||thr.value!==''||bat.value!==''||salb.value!==''||numb.value!=='';
     if(!active){secs.forEach(function(s){s.style.display='';});resCard.style.display='none';
       count.textContent='';return;}
     var needle=fold(q.value);
     var hit=items.filter(function(li){
       if(needle&&fold(li.getAttribute('data-search')).indexOf(needle)===-1)return false;
-      if(team.value&&li.getAttribute('data-team')!==team.value)return false;
+      if(team&&team.value&&li.getAttribute('data-team')!==team.value)return false;
       if(pos.value&&li.getAttribute('data-pos')!==pos.value)return false;
       if(thr.value&&li.getAttribute('data-throws')!==thr.value)return false;
       if(bat.value&&li.getAttribute('data-bats')!==bat.value)return false;
@@ -1094,13 +1116,13 @@
     count.textContent='該当 '+hit.length+'名（全'+items.length+'名）'
       +(hit.length===0?'。条件を変えてお試しください。':'');
   }
-  [q,team,pos,sort,thr,bat,salb,numb].forEach(function(el){
+  [q,team,pos,sort,thr,bat,salb,numb].filter(Boolean).forEach(function(el){
     el.addEventListener('input',apply);el.addEventListener('change',apply);});
   document.getElementById('pl-reset').addEventListener('click',function(){
-    q.value='';team.value='';pos.value='';sort.value='default';thr.value='';bat.value='';salb.value='';numb.value='';apply();});
+    q.value='';if(team)team.value='';pos.value='';sort.value='default';thr.value='';bat.value='';salb.value='';numb.value='';apply();});
   var params=new URLSearchParams(location.search);
   if(params.get('q'))q.value=params.get('q');
-  if(params.get('team'))team.value=params.get('team');
+  if(team&&params.get('team'))team.value=params.get('team');
   if(params.get('pos'))pos.value=params.get('pos');
   if(params.get('sort'))sort.value=params.get('sort');
   if(params.get('throws'))thr.value=params.get('throws');
