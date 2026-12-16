@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-ogata-kyoda-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:00:00+09:00</news:publication_date>
+      <news:title>DeNA・尾形崇斗70％アップ4600万円、京田陽太は現状維持6000万円で複数年契約　先発転向の飛躍とFA残留、来季へ対照的な誓い</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-hawaii-v-trip-fujikawa-sato.html</loc>
     <news:news>
       <news:publication>
