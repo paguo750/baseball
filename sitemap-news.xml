@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-yakult-yamada-tetsuto-cleanup-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・山田哲人の4番筆頭候補案、池山隆寛監督の構想に賛成の声　7年契約最終年、Aクラス入りの必要なピースか</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-geneki-draft-2026-uniform-numbers-list.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00+09:00</news:publication_date>
+      <news:title>現役ドラフト移籍12選手の背番号が決定　上川畑大悟はソフトバンクで4、津田淳哉30、橋本星哉43、泉圭輔のみ未定</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-oda-shoki-giants-us-media-reports.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、米国で一斉に「読売ジャイアンツ入り」報道　松井秀喜監督の電撃訪問で風向き変化、決断は今週中か</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-softbank-armenta-maeda-yugo-next-golden-egg.html</loc>
     <news:news>
       <news:publication>
