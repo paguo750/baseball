@@ -636,3 +636,17 @@ pre{overflow-x:auto}
   body .fv4-sc-lg{font-size:12px}
   h2 a,h3 a{display:inline-block;padding:5px 0}
 }
+
+/* ===== 2026-12-16 Ikeda指示：トップ各コーナー間の余白を統一 =====
+   コーナー間（ヒーロー→最新ニュース→順位表→試合結果→PICK UP→
+   ここでできること→このサイトについて）の白い間隔を、
+   モバイル48px／PC72pxに揃える。コーナー内部は変更しない。 */
+body.top-page{--top-gap:72px}
+@media (max-width:759px){body.top-page{--top-gap:48px}}
+body.top-page .fv4-hero{padding-bottom:calc(var(--top-gap)/2)}
+body.top-page .fv4-sec{padding-top:calc(var(--top-gap)/2);padding-bottom:calc(var(--top-gap)/2)}
+body.top-page .fv4-hero + .fv4-sec{padding-top:calc(var(--top-gap)/2)}
+body.top-page .fv4-sec .fv4-kicker{margin-top:0}
+body.top-page .fv4-standings,body.top-page .fv4-scores{margin-top:var(--top-gap)!important}
+body.top-page section.card{margin-top:calc(var(--top-gap)/2)}
+body.top-page .fv4-hero .wrap > :last-child{margin-bottom:0}
