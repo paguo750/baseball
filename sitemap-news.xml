@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-yoshida-kosei-katagami-kanano-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:00:00+09:00</news:publication_date>
+      <news:title>オリックス・吉田輝星、故郷・潟上市役所と母校・金足農を訪問　ふるさと応援大使が「久々に母校にも挨拶」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-suzuki-seiya-padres-contract-evaluation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也、パドレス5年1億1000万ドル契約を米メディアが高評価　「球団の将来を担う重要な存在」、守備指標も急上昇</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-maeda-yugo-kurano-160-innings-podcast.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、ブレークの原点は有原航平の移籍　倉野コーチが明かす「空いた160イニングを本気で取りに来た」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-dodgers-rivas-signing-oda-lockout-window.html</loc>
     <news:news>
       <news:publication>
