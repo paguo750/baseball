@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-orix-espinoza-stays-mlb-interest-optout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:00:00+09:00</news:publication_date>
+      <news:title>オリックス・エスピノーザ、MLB3球団の関心でも残留を選んだ理由　3年総額約35億6000万円と毎年のオプトアウト条項</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-hanshin-morishita-tateishi-joint-training.html</loc>
     <news:news>
       <news:publication>
