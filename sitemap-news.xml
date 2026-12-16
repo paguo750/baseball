@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-hanshin-morishita-tateishi-joint-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太、V旅行不参加で立石正広と合同自主トレ　佐藤輝明の穴を埋めるドラ1コンビに「新アイブラック兄弟」の声</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-fa-compensation-candidates-itohara-momosaki-yamamoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:00:00+09:00</news:publication_date>
+      <news:title>FA人的補償候補に糸原健斗・百﨑蒼生・山本恵大　阪神とソフトバンクのプロテクト予想、ベテランと若手と大砲候補が並ぶ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-oda-shoki-giants-decision-matsui-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、巨人入団を決断と報道　松井秀喜監督の直接交渉とMLBロックアウトが逆転劇を生み、今週中にも正式発表へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-fa-compensation-candidates-ishiguro-shimamura-maeda-ishimi.html</loc>
     <news:news>
       <news:publication>
