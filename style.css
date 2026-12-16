@@ -594,12 +594,41 @@ body.top-page .fv4-alt .wrap{background:#f2f5f7}
 .score-cal button{font-size:15px;font-weight:800;padding:10px 18px;border:none;border-radius:999px;background:#c23a32;color:#fff;cursor:pointer}
 .score-cal-note{flex-basis:100%;margin:0;font-size:12px;color:#66707b}
 
-/* fullcheck-judgment3 dark-body 20261216 */
+/* ===== 2026-12-16 Ikeda指示：白色基調に戻す＋モバイル見やすさ改善 =====
+   同日朝のダーク本文反転（fullcheck-judgment3）で画面が黒基調になったため撤回。
+   ライト／ダークとも白基調・濃文字で統一する（ヘッダーとヒーローのネイビー面は従来どおり）。
+   あわせて全ページ種モバイル実描画チェックで見つけた問題をここで直す。 */
+:root{--bg:#ffffff;color-scheme:light}
+body{background:#ffffff;color:var(--ink)}
+body.top-page .fv4-alt .wrap{background:#ffffff}
+body .fv4-today-btn{color:#8a6d14}
+a{overflow-wrap:anywhere}
+img,iframe,video{max-width:100%}
+pre{overflow-x:auto}
+@media (max-width:640px){
+  body{line-height:1.8}
+  main{padding:20px 14px 44px}
+  section.card{padding:20px 16px;margin-bottom:16px}
+  .hero{padding:24px 18px;margin-bottom:18px}
+  .hero h1{font-size:23px;line-height:1.45}
+  .edition-head{font-size:21px;line-height:1.5}
+  .badge{font-size:12.5px;padding:4px 12px}
+  .hb-pillars a{font-size:.8rem;padding:9px 8px;min-height:36px;display:inline-flex;align-items:center}
+  .hb-panel-grid a{padding:12px 10px}
+  .hb-panel-sub a{padding:8px 0}
+  footer.site .inner a{display:inline-block;padding:8px 2px}
+  .tag-chip{padding:7px 13px;font-size:13.5px}
+  .rank-tab{padding:11px 0;font-size:14px}
+  .fv4-table-cap{font-size:12px}
+  input,select,textarea{font-size:16px}
+  table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .fv4-latest-box li{margin:7px 0}
+}
 @media (prefers-color-scheme:dark){
-:root{--ink:#e8edf2;--muted:#a9bccf;--line:#33475a;--bg:#10161d;--card:#1a242e;--navy-tint:#1d2c3d}
-body{background:var(--bg,var(--green-pale));color:var(--ink)}
-h1,h2,h3{color:#e8edf2}
-a{color:#8fc1f0}
-.site-header,.exam-card,.field-item,.qa-item,.article-card,.hero,.points-box,.risk-box,.nature-box,.zukan-table,.flow-step,.example-box,.flag-card,.pick-card,.stat-cell,.term-card,.tag-chip,.tag-mini,.rank-tab,.fav-chip,.focus-card,.score-cal,.news-featured,.market-strip,.rail-box,.news-sub,.cmp-chart,.trend-svg,.figures,.map-wrap,.pref-group,.plan-card,.day-toc,.sources,.budget-bars,.footer-paguo,.pick-chip,.badge-note,.wb-hero-tag,.shelf-soon,kbd,table,.data-table thead th,.footer-nav a,details.more-list>summary,.tag-more summary,.list-more summary,.score-nav a,.qa-check button,.next-set-btn.ghost,.drill-tools button,.comment-form input[type="text"],.comment-form textarea,.score-cal input[type="date"],input,select,textarea{background:#1a242e;color:#e8edf2}
-body.top-page main,body.top-page .fv4-hero .wrap,body.top-page .fv4-sec .wrap,.fv4-hero,.fv4-sec,.front-grid,.stand-table{background:#141c24;color:#e8edf2}body.top-page .fv4-alt .wrap,.fv4-alt,.front-panel{background:#10161d;color:#e8edf2}.fv4-h1,.fv4-h2,.fv4-sec,.fv4-statement{color:#e8edf2}
+  body .sal-sort button,body .sal-more{background:#ffffff;color:#0f5aa8}
+}
+@media (max-width:640px){
+  summary{padding-top:8px;padding-bottom:8px}
+  td a,th a{display:inline-block;padding:6px 2px}
+  .fv4-sc-lg{font-size:12px}
 }
