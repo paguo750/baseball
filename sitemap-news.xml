@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-question-box-4-ishida-ogata.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00+09:00</news:publication_date>
+      <news:title>DeNA石田裕太郎、牧秀悟との食事エピソードを告白　尾形崇斗は筋トレを「歯磨きの感覚」、質問箱で10選手の素顔</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-taira-kaima-vaa-blue-jays-kato.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00+09:00</news:publication_date>
+      <news:title>平良海馬、173センチは弱点ではなく武器　ブルージェイズ加藤豪将氏が明かす直球の角度「アンダースロー並み」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-mizukami-konno-fukuda-retirement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00+09:00</news:publication_date>
+      <news:title>水上由伸・今野龍太が現役引退、福田光輝は六花亭を勇退　新人王右腕と日本一リリーフ、甲子園制覇内野手が区切り</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-kikuchi-yusei-oda-shoki-own-decision.html</loc>
     <news:news>
       <news:publication>
