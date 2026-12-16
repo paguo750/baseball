@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-dodgers-bullpen-reinforcement-ohtani.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T03:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、大谷翔平の負担軽減へロックアウト明けに救援補強か　フィリップス・ベシア退団で「もう1人頼りになる投手」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-rangers-imanaga-rocker-bullpen-role.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T03:00:00+09:00</news:publication_date>
+      <news:title>レンジャーズ・今永昇太の加入で有望株ロッカーに配置転換案　3年総額5100万ドル契約が先発ローテの勢力図を変える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-hanshin-ishii-daichi-starter-plan-scrapped.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T03:00:00+09:00</news:publication_date>
+      <news:title>阪神・石井大智、先発転向は白紙に　小島和哉・ブレイロック獲得でリリーフ復帰、リーグ3連覇へ「ミスターゼロ」がキーマン</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-orix-espinoza-stays-mlb-interest-optout.html</loc>
     <news:news>
       <news:publication>
