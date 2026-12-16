@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-giants-funasako-4th-straight-50-appearances.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00+09:00</news:publication_date>
+      <news:title>巨人・船迫大雅、球団史上初の日本人右腕4年連続50登板へ意欲　達成者は山口鉄也・マシソン・高梨雄平の3人のみ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-ohtani-best-athlete-2026-43rd-bleacher-report.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、米サイトの2026年ベストアスリート43位　日本人唯一の選出、MLBトップはPCAの7位</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-yoshida-masataka-salary-cap-floor-trade.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚、移籍の追い風はサラリーキャップ導入か　年俸1860万ドルが下限到達の助けに、現地メディアが候補4球団を挙げる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-fa-three-signings-sato-hole.html</loc>
     <news:news>
       <news:publication>
