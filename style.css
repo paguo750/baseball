@@ -433,7 +433,7 @@ html{scroll-padding-top:16px}
 */
 .hb{
   --hb-bg:#fdfbf7; --hb-ink:#33302b; --hb-ink-soft:#6f6a61;
-  --hb-line:#e7dfd2; --hb-accent:#b04a6e; --hb-pill-bg:#f1ead9; --hb-pill-ink:#33302b;
+  --hb-line:#e7dfd2; --hb-accent:#c23a32; --hb-pill-bg:#f1ead9; --hb-pill-ink:#33302b;
   background:var(--hb-bg); color:var(--hb-ink);
   border-bottom:1px solid var(--hb-line);
   font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
