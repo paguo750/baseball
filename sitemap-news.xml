@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-softbank-armenta-maeda-yugo-next-golden-egg.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・アルメンタ、前田悠伍に続く「金の卵」へ　最速159キロ左腕を倉野コーチが菊池雄星に重ね「独り立ちが使命」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-rakuten-kurokawa-shiyo-contract-4700.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00+09:00</news:publication_date>
+      <news:title>楽天・黒川史陽、1400万円増の4700万円で契約更改　初の規定打席到達から「3割・2桁本塁打」へ、内野の激戦に挑む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-nipponham-gunji-nomura-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・郡司裕也1億2000万円、野村佑希9000万円で契約更改　複数ポジションで支えた2人が来季も「どこでもやる」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-lotte-inoue-kodai-miyakojima-training.html</loc>
     <news:news>
       <news:publication>
