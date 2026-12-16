@@ -632,3 +632,7 @@ pre{overflow-x:auto}
   td a,th a{display:inline-block;padding:6px 2px}
   .fv4-sc-lg{font-size:12px}
 }
+@media (max-width:640px){
+  body .fv4-sc-lg{font-size:12px}
+  h2 a,h3 a{display:inline-block;padding:5px 0}
+}
