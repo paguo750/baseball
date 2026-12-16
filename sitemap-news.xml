@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-mikolas-retirement-knuckleball.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:00:00+09:00</news:publication_date>
+      <news:title>元巨人マイコラス、現役引退に「9割方」傾く　続けるならナックルボーラー転身も、38歳が家族との時間を優先</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-yakult-suzuki-kyo-kai-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・鈴木叶、今オフも楽天・甲斐拓也に弟子入り　盗塁阻止率2割5分から4割の“叶肩”目指し、来季70試合出場を宣言</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-japanese-mlb-record-19-korean-crisis.html</loc>
     <news:news>
       <news:publication>
