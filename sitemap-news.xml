@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-morita-shunya-muscle-plan-bullpen.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T05:00:00+09:00</news:publication_date>
+      <news:title>巨人・森田駿哉、救援仕様の筋量増加計画で勝ちパターン入りへ　33登板12ホールドの左腕が目指す「ユニホームがパツパツ」の体</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-bright-kenta-news23-depression-retirement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T05:00:00+09:00</news:publication_date>
+      <news:title>前中日・ブライト健太、うつ病引退の舞台裏をnews23が特集　井上一樹・高橋周平・山口一郎に支えられた回復と再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-kikuchi-yusei-samurai-japan-taiwan-dilemma.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T05:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、侍ジャパン台湾戦へ「個人的には投げたいけど」　若手の経験を奪う葛藤と、MLBロックアウトで浮上する招集可能性</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-murakami-munetaka-kuriyama-nakamura-scouter.html</loc>
     <news:news>
       <news:publication>
