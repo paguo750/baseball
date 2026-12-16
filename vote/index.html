@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12283f">
+<title>投票ハブ｜受付中・過去の投票一覧 | ぱぐスタ</title>
+<meta name="description" content="ぱぐスタの野球投票ハブです。現在受付中の投票を締切順に、過去の投票と結果をアーカイブでまとめています。受付中のお題はタップで投票ページへ進めます。">
+<link rel="canonical" href="https://baseball.pug-o.jp/vote/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ぱぐスタ">
+<meta property="og:title" content="投票ハブ｜受付中・過去の投票一覧 | ぱぐスタ">
+<meta property="og:description" content="現在受付中の野球投票と、過去の投票結果の一覧です。">
+<meta property="og:url" content="https://baseball.pug-o.jp/vote/">
+<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-vote.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="投票ハブ｜受付中・過去の投票一覧 | ぱぐスタ">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="投票ハブ｜受付中・過去の投票一覧 | ぱぐスタ">
+<meta name="twitter:description" content="現在受付中の野球投票と、過去の投票結果の一覧です。">
+<meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-vote.png">
+<meta name="twitter:image:alt" content="投票ハブ｜受付中・過去の投票一覧 | ぱぐスタ">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "投票・アンケート", "item": "https://baseball.pug-o.jp/vote.html"}, {"@type": "ListItem", "position": 3, "name": "投票ハブ", "item": "https://baseball.pug-o.jp/vote/"}]}</script>
+<link rel="stylesheet" href="../style.css?v=20261216b">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+<style>
+.vote-hub-sec{background:#ffffff;color:#14232f}
+.vote-summary{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 4px}
+.vote-summary div{background:#fff8ec;color:#14232f;border:1px solid #ecd9ae;border-radius:14px;padding:14px;text-align:center}
+.vote-summary strong{display:block;font-size:28px;line-height:1.2;color:#8a5a12}
+.vote-summary span{font-size:13px;font-weight:700;color:#5b4a2f}
+.vote-card{background:#ffffff;color:#14232f;border:1px solid #e2e8f0;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 6px 18px rgba(18,40,63,.06)}
+.vote-card-open{border:2px solid #d9a441;background:#fffdf6}
+.vote-card-past{background:#f8fafc;color:#334155;box-shadow:none}
+.vote-card-closed{background:#f8fafc;color:#475569;box-shadow:none}
+.vote-card h3{margin:8px 0;font-size:17px;line-height:1.55;color:#14232f}
+.vote-card-past h3,.vote-card-closed h3{color:#334155}
+.vote-card h3 a{color:#0f4f86;text-decoration:none}
+.vote-card-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;font-size:13px;color:#475569}
+.vote-badge-open{display:inline-block;background:#b7791f;color:#ffffff;font-weight:800;border-radius:999px;padding:3px 11px}
+.vote-badge-past,.vote-badge-closed{display:inline-block;background:#e2e8f0;color:#475569;font-weight:700;border-radius:999px;padding:3px 11px}
+.vote-deadline{font-weight:700;color:#7c4a03}
+.vote-card-past .vote-deadline,.vote-card-closed .vote-deadline{color:#64748b}
+.vote-remain{font-weight:800;color:#b03a2e}
+.vote-opts{margin:6px 0;color:#475569;font-size:14px;line-height:1.7}
+.vote-cta{margin:10px 0 0}
+.vote-cta a{display:inline-flex;align-items:center;min-height:44px;background:#12283f;color:#ffffff;font-weight:800;text-decoration:none;border-radius:999px;padding:10px 18px}
+.vote-cta-past a{background:#ffffff;color:#0f4f86;border:1px solid #cbd5e1}
+.vote-more summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:800;color:#0f4f86}
+@media(max-width:640px){.vote-summary{grid-template-columns:1fr 1fr}.vote-card{padding:14px}.vote-cta a{width:100%;justify-content:center;box-sizing:border-box}}
+</style>
+</head>
+<body>
+<header class="hb hb--navy">
+<div class="hb-bar"><a class="hb-brand" href="../">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="../news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="../scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="../players/"><span class="hb-p-full">選手名鑑</span><span class="hb-p-short">名鑑</span></a><a href="../column/"><span class="hb-p-full">コラム</span><span class="hb-p-short">コラム</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="../search.html">🔍 サイト内検索</a><a href="../news/">ニュース</a><a href="../scores.html">試合結果</a><a href="../board.html">掲示板</a><a href="../teams.html">球団別</a><a href="../players/">選手名鑑</a><a href="../game/about/">ゲーム</a><a href="../vote.html">投票</a><a href="../column/">コラム</a><a href="../records/">記録・成績</a><a href="../transfers.html">移籍まとめ</a><a href="../wakate.html">期待の若手</a><a href="../cards/">カード図鑑</a><a href="../quiz/">クイズ</a><a href="../yosou/">順位予想</a><a href="../draft/">ドラフト</a><a href="../about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="../about.html">飼い主について</a><a href="../privacy.html">プライバシーポリシー</a><a href="../contact.html">お問い合わせ</a></div></nav></div></details></div>
+</header>
+<main>
+  <div class="hero">
+    <span class="badge">投票・アンケート</span>
+    <h1>投票ハブ</h1>
+    <p>現在受付中の投票と、過去の投票結果をまとめた入口です。受付中のお題はカードをタップすると、その投票専用ページへ直接進めます。</p>
+  </div>
+
+  <nav aria-label="パンくず" style="background:#ffffff;color:#14232f;border:1px solid #e2e8f0;border-radius:999px;padding:8px 16px;margin:0 0 14px;font-size:13.5px;line-height:1.7;"><a href="../" style="color:#0f4f86;text-decoration:none;font-weight:700;">トップ</a> <span aria-hidden="true" style="color:#94a3b8;">›</span> <span aria-current="page" style="color:#14232f;font-weight:800;">投票ハブ</span></nav>
+  <section class="card vote-hub-sec">
+    <h2>要点</h2>
+    <div class="vote-summary">
+      <div><strong id="vote-open-count">15件</strong><span>現在受付中</span></div>
+      <div><strong>14件</strong><span>過去の投票（結果掲載済み）</span></div>
+    </div>
+    <p>受付中は締切が近い順に並べています。お一人さま1票で、あとから変更・取り消しもできます。投票すると途中結果（割合のみ）が見られ、票数の入った最終結果は締切後に過去アーカイブへ掲載します。</p>
+    <p><a href="../vote.html">投票コーナーでまとめて投票する →</a>／<a href="archive.html">過去の投票と結果の詳細へ →</a></p>
+  </section>
+
+  <section class="card vote-hub-sec" id="open">
+    <h2>現在受付中（15件）</h2>
+    <p>金色の枠と「受付中」バッジが目印です。締切と残り日数を確認して、気になるお題からどうぞ。</p>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-16T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月16日（水）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="pitch-clock-20261209.html">来季から試行されるピッチクロック、あなたはどう思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：賛成、試合が締まると思う／賛成だが、罰則も必要だと思う／反対、駆け引きが減ると思う／まずは試行を見て判断したい</p>
+      <p class="vote-cta"><a href="pitch-clock-20261209.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-17T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月17日（木）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="geneki-draft-breakout-20261210.html">現役ドラフト2026、来季いちばんブレイクするのは誰だと思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：上川畑大悟（ソフトバンク）／大竹風雅（日本ハム）／仲地礼亜（オリックス）／その他の選手</p>
+      <p class="vote-cta"><a href="geneki-draft-breakout-20261210.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-17T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月17日（木）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="togo-2027-wins-20261210.html">巨人・戸郷翔征、来季は15勝宣言を達成できると思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：15勝以上で達成／12〜14勝／8〜11勝／7勝以下</p>
+      <p class="vote-cta"><a href="togo-2027-wins-20261210.html">この投票のページへ →</a></p>
+    </article>
+    <details class="list-more vote-more"><summary>もっと見る（受付中・残り12件）</summary>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-18T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月18日（金）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="kikuchi-until-50-20261211.html">菊池雄星、何歳まで現役を続けられると思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：50歳以上まで／45〜49歳まで／40〜44歳まで／39歳以下で引退</p>
+      <p class="vote-cta"><a href="kikuchi-until-50-20261211.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-18T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月18日（金）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="yamamoto-yudai-2027-games-20261211.html">背番号2になる山本祐大、来季は何試合に出場すると思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：110試合以上／80〜109試合／50〜79試合／50試合未満</p>
+      <p class="vote-cta"><a href="yamamoto-yudai-2027-games-20261211.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-19T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月19日（土）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="shibata-shishi-2027-first-win-20261212.html">柴田獅子、来季は投打どちらの目標を達成すると思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：両方達成する／先発1勝だけ達成する／2桁本塁打だけ達成する／どちらも届かない</p>
+      <p class="vote-cta"><a href="shibata-shishi-2027-first-win-20261212.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-19T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月19日（土）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="new-uniform-2027-favorite-20261212.html">来季の新ユニホーム、4球団の中でいちばん好きなのは？</a></h3>
+      <p class="vote-opts">選択肢4つ：ソフトバンク／日本ハム／広島／阪神</p>
+      <p class="vote-cta"><a href="new-uniform-2027-favorite-20261212.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-20T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月20日（日）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="hanshin-teru-money-20261213.html">阪神の“テルマネー”約32億円、いちばん使ってほしいのは？</a></h3>
+      <p class="vote-opts">選択肢4つ：外国人補強／既存選手の年俸アップ／若手育成・設備投資／将来のために残す</p>
+      <p class="vote-cta"><a href="hanshin-teru-money-20261213.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-20T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月20日（日）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="tatsu-kota-2027-innings-20261213.html">日本ハム・達孝太、来季は180イニングに届くと思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：180イニング以上／150〜179イニング／120〜149イニング／120イニング未満</p>
+      <p class="vote-cta"><a href="tatsu-kota-2027-innings-20261213.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-21T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月21日（月）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="maeda-yugo-2027-wins-20261214.html">前田悠伍、来季は何勝すると思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：15勝以上／12〜14勝／8〜11勝／7勝以下</p>
+      <p class="vote-cta"><a href="maeda-yugo-2027-wins-20261214.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-21T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月21日（月）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="mlb-salary-cap-20261214.html">MLBのぜいたく税が史上最高額、サラリーキャップは必要だと思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：サラリーキャップを導入すべき／ぜいたく税の強化で十分／現行のままでいい／どちらでもない・分からない</p>
+      <p class="vote-cta"><a href="mlb-salary-cap-20261214.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-22T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月22日（火）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="pickoff-limit-20261215.html">牽制球の制限（同一打者にプレート離脱3回まで）、あなたはどう思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：賛成、テンポが良くなると思う／もっと厳しくすべき（2回まで）／反対、駆け引きが減ると思う／まずは様子を見て判断したい</p>
+      <p class="vote-cta"><a href="pickoff-limit-20261215.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-22T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月22日（火）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="yanagita-2027-plate-appearances-20261215.html">柳田悠岐、39歳シーズンに規定打席へ到達できると思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：到達して打率3割も残す／到達するが打率は3割未満／規定打席に少し届かない／大きく届かない</p>
+      <p class="vote-cta"><a href="yanagita-2027-plate-appearances-20261215.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-23T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月23日（水）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="fa-compensation-20261216.html">FAの人的補償制度、この先どうすべきだと思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：今のまま続けるべき／プロテクト人数を増やすべき／プロテクトを減らして移籍を活性化すべき／人的補償は廃止し金銭のみにすべき</p>
+      <p class="vote-cta"><a href="fa-compensation-20261216.html">この投票のページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-23T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月23日（水）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="mune-yuma-2027-target-20261216.html">DeNA・宗佑磨、来季は打率3割と30本塁打の目標を達成すると思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：両方達成する／打率3割だけ達成する／30本塁打だけ達成する／どちらも届かない</p>
+      <p class="vote-cta"><a href="mune-yuma-2027-target-20261216.html">この投票のページへ →</a></p>
+    </article>
+    </details>
+  </section>
+
+  <section class="card vote-hub-sec" id="past">
+    <h2>過去の投票アーカイブ（14件）</h2>
+    <p>終了した投票です。各カードに締切日・総票数・最多の選択肢を載せています。選択肢ごとの票数と割合は結果ページで確認できます。</p>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月15日（火）23:59</span><span>総票数：3票</span></p>
+      <h3><a href="past-409bdb2021.html">アマ選手がNPBを経ずに直接メジャーへ挑戦すること、あなたはどう思う？</a></h3>
+      <p class="vote-opts">最多：日本を選べる環境整備が先 2票（66.7%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-409bdb2021.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月15日（火）23:59</span><span>総票数：1票</span></p>
+      <h3><a href="past-a97d3359e6.html">明日開催の現役ドラフト、この制度は今後どうすべきだと思う？</a></h3>
+      <p class="vote-opts">最多：仕組みを見直すべき 1票（100.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-a97d3359e6.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月14日（月）23:59</span><span>総票数：3票</span></p>
+      <h3><a href="past-de3fef57ef.html">国内FA権の取得を1年短縮する案、あなたはどう思う？</a></h3>
+      <p class="vote-opts">最多：どちらでもない・分からない 2票（66.7%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-de3fef57ef.html">この投票の結果ページへ →</a></p>
+    </article>
+    <details class="list-more vote-more"><summary>もっと見る（過去の投票・残り11件）</summary>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月14日（月）23:59</span><span>総票数：2票</span></p>
+      <h3><a href="past-85d4bfb519.html">来季の阪神、4番は誰が打つべきだと思う？</a></h3>
+      <p class="vote-opts">最多：森下翔太 2票（100.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-85d4bfb519.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月13日（日）23:59</span><span>総票数：4票</span></p>
+      <h3><a href="past-bf0a306756.html">藤浪晋太郎と森友哉の大阪桐蔭バッテリー、来季のオリックスで実現すると思う？</a></h3>
+      <p class="vote-opts">最多：1回だけ 2票（50.0%）／実現しないと思う 2票（50.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-bf0a306756.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月13日（日）23:59</span><span>総票数：2票</span></p>
+      <h3><a href="past-dd4a830514.html">広島のホーム用ユニフォーム、9.4％の値上げをどう思う？</a></h3>
+      <p class="vote-opts">最多：仕方ない 2票（100.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-dd4a830514.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月12日（土）23:59</span><span>総票数：4票</span></p>
+      <h3><a href="past-2e5731e8c7.html">来季のロッテ、何位になると思う？</a></h3>
+      <p class="vote-opts">最多：2〜3位（Aクラス） 2票（50.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-2e5731e8c7.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月12日（土）23:59</span><span>総票数：5票</span></p>
+      <h3><a href="past-e41d81ba84.html">セ・リーグのDH制導入、あなたは賛成？反対？</a></h3>
+      <p class="vote-opts">最多：賛成 5票（100.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-e41d81ba84.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月11日（金）23:59</span><span>総票数：5票</span></p>
+      <h3><a href="past-8b1640e411.html">佐藤輝明、カブス1年目は何本塁打を打つと思う？</a></h3>
+      <p class="vote-opts">最多：20〜29本 3票（60.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-8b1640e411.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月11日（金）23:59</span><span>総票数：3票</span></p>
+      <h3><a href="past-7aaddfa5e3.html">ベルーナドーム、完全ドーム化すべきだと思う？</a></h3>
+      <p class="vote-opts">最多：完全ドーム化すべき 2票（66.7%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-7aaddfa5e3.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月10日（木）23:59</span><span>総票数：14票</span></p>
+      <h3><a href="past-44210a6a23.html">織田翔希、来季はどこに所属すると思う？</a></h3>
+      <p class="vote-opts">最多：巨人 14票（100.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-44210a6a23.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月10日（木）23:59</span><span>総票数：11票</span></p>
+      <h3><a href="past-4a95e95a6e.html">MLBロックアウト、来季の開幕はどうなる？</a></h3>
+      <p class="vote-opts">最多：大幅に遅れて5月以降に開幕 6票（54.5%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-4a95e95a6e.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月10日（木）23:59</span><span>総票数：8票</span></p>
+      <h3><a href="past-713ccc656c.html">ホークスが獲得に乗り出すウィットリー、来季はどうなる？</a></h3>
+      <p class="vote-opts">最多：先発ローテーションに定着 5票（62.5%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-713ccc656c.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月9日（水）23:59</span><span>総票数：15票</span></p>
+      <h3><a href="past-b9a871bb2e.html">来季、ホークスに加入する森下暢仁は何勝すると思う？</a></h3>
+      <p class="vote-opts">最多：15勝以上 5票（33.3%）／10〜14勝 5票（33.3%）／5〜9勝 5票（33.3%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-b9a871bb2e.html">この投票の結果ページへ →</a></p>
+    </article>
+    </details>
+    <p><a href="archive.html">過去の投票と結果をすべて見る →</a></p>
+  </section>
+
+  <section class="card vote-hub-sec">
+    <h2>関連コーナー</h2>
+    <p><a href="../board.html">みんなの野球掲示板</a>／<a href="../yosou/">順位予想</a>／<a href="../quiz/">野球クイズ</a>／<a href="../news/">野球ニュースまとめ</a></p>
+  </section>
+</main>
+<footer class="site">
+  <div class="inner">
+    <div>baseball.pug-o.jp</div>
+    <div><a href="../about.html">飼い主について</a>／<a href="../board.html">みんなの掲示板</a>／<a href="../privacy.html">プライバシーポリシー</a>／<a href="../contact.html">お問い合わせ</a>／<a href="../wakate.html">期待の若手</a>／<a href="../players.html">選手一覧</a></div>
+    <div class="hb-footer-links"><a href="https://baseball.pug-o.jp/transfers.html">移籍まとめ</a>／<a href="https://baseball.pug-o.jp/records/">記録</a>／<a href="https://baseball.pug-o.jp/metrics/">指標解説</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/players/compare.html">選手比較</a>／<a href="https://baseball.pug-o.jp/wakate.html">期待の若手</a>／<a href="https://baseball.pug-o.jp/youtubers.html">YouTuber</a>／<a href="https://baseball.pug-o.jp/draft/">ドラフト</a>／<a href="https://baseball.pug-o.jp/yosou/">順位予想</a>／<a href="https://baseball.pug-o.jp/quiz/">クイズ</a>／<a href="https://baseball.pug-o.jp/cards/">カード図鑑</a>／<a href="https://baseball.pug-o.jp/#fav-team-news">推し球団ニュース</a>／<a href="https://baseball.pug-o.jp/tags/前田悠伍.html">前田悠伍</a>／<a href="https://baseball.pug-o.jp/tags/柴田獅子.html">柴田獅子</a>／<a href="https://baseball.pug-o.jp/game/board.html">ゲーム掲示板</a>／<a href="https://baseball.pug-o.jp/cards/rookie.html">ルーキーカード</a>／<a href="https://baseball.pug-o.jp/cards/calendar.html">発売カレンダー</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a></div>
+    <div>© 2026 ぱぐお</div>
+  </div>
+</footer>
+<script src="/mission-log.js" defer></script>
+<script>
+(function(){
+  var openCount = 0;
+  document.querySelectorAll('.vote-card-open').forEach(function(card){
+    var iso = card.getAttribute('data-deadline-iso');
+    var remain = card.querySelector('.vote-remain');
+    var badge = card.querySelector('.vote-badge-open');
+    if (!iso || !remain) return;
+    var ms = new Date(iso).getTime() - Date.now();
+    if (isNaN(ms)) return;
+    if (ms < 0) {
+      remain.textContent = '締切済み（結果集計待ち）';
+      if (badge) badge.textContent = '締切済み';
+      card.classList.add('vote-card-closed');
+      return;
+    }
+    openCount += 1;
+    var days = Math.floor(ms / 86400000);
+    var hours = Math.floor(ms / 3600000);
+    remain.textContent = days >= 1 ? 'あと' + days + '日' : (hours >= 1 ? 'あと' + hours + '時間' : '本日締切（まもなく）');
+  });
+  var el = document.getElementById('vote-open-count');
+  if (el && openCount > 0) el.textContent = openCount + '件';
+})();
+</script>
+</body>
+</html>
