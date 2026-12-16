@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-japanese-mlb-record-19-korean-crisis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:00:00+09:00</news:publication_date>
+      <news:title>日本人メジャーリーガーは過去最多19人へ、韓国勢は「絶滅危機」と韓国紙　佐藤輝明・平良海馬ら今オフ4人が海を渡り明暗くっきり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-softbank-maeda-yugo-competition-whitley-morishita.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、前田悠伍ら12勝カルテットに森下暢仁・ウィットリーを重ねる大補強　球団OBが明かす「尻を叩く」真の狙い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-sugano-tomoyuki-rockies-no-return-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰説の裏で米メディアはロッキーズ再契約に否定的　「今すぐ勝ちたいチームで戦うべき」救援転向も選択肢</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-abe-shota-senryokugai-tsukoku-tbs.html</loc>
     <news:news>
       <news:publication>
