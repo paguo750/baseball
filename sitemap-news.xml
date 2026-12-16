@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-cox-re-sign-development-042.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+09:00</news:publication_date>
+      <news:title>DeNA、コックス再獲得を正式発表　育成契約で背番号042、左肘手術から半年後の異例の出戻りで先発左腕の復活へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-sugano-giants-return-mlb-fa-outlook.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰かMLB残留か　FA未契約のままロックアウト、米メディアは解除後の先発需要を展望し巨人はFA獲得ゼロの異変</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-sakakura-lotte-number9-sato-toshiya.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・坂倉将吾、入団会見で背番号9を披露　福浦和也以来の番号に「恥じない成績を」、佐藤都志也は25本塁打と正捕手死守を宣言</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-yoshida-kosei-katagami-kanano-visit.html</loc>
     <news:news>
       <news:publication>
