@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-murakami-munetaka-kuriyama-nakamura-scouter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T04:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆は「スカウターが反応せえへん」　栗山巧と中村剛也、西武レジェンドコンビが分析をあきらめた若き才能</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-dodgers-bullpen-reinforcement-ohtani.html</loc>
     <news:news>
       <news:publication>
