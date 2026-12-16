@@ -593,3 +593,13 @@ body.top-page .fv4-alt .wrap{background:#f2f5f7}
 .score-cal input[type="date"]{font-size:16px;padding:8px;border:1px solid #b9c4cf;border-radius:8px;background:#fff;color:#14232f}
 .score-cal button{font-size:15px;font-weight:800;padding:10px 18px;border:none;border-radius:999px;background:#c23a32;color:#fff;cursor:pointer}
 .score-cal-note{flex-basis:100%;margin:0;font-size:12px;color:#66707b}
+
+/* fullcheck-judgment3 dark-body 20261216 */
+@media (prefers-color-scheme:dark){
+:root{--ink:#e8edf2;--muted:#a9bccf;--line:#33475a;--bg:#10161d;--card:#1a242e;--navy-tint:#1d2c3d}
+body{background:var(--bg,var(--green-pale));color:var(--ink)}
+h1,h2,h3{color:#e8edf2}
+a{color:#8fc1f0}
+.site-header,.exam-card,.field-item,.qa-item,.article-card,.hero,.points-box,.risk-box,.nature-box,.zukan-table,.flow-step,.example-box,.flag-card,.pick-card,.stat-cell,.term-card,.tag-chip,.tag-mini,.rank-tab,.fav-chip,.focus-card,.score-cal,.news-featured,.market-strip,.rail-box,.news-sub,.cmp-chart,.trend-svg,.figures,.map-wrap,.pref-group,.plan-card,.day-toc,.sources,.budget-bars,.footer-paguo,.pick-chip,.badge-note,.wb-hero-tag,.shelf-soon,kbd,table,.data-table thead th,.footer-nav a,details.more-list>summary,.tag-more summary,.list-more summary,.score-nav a,.qa-check button,.next-set-btn.ghost,.drill-tools button,.comment-form input[type="text"],.comment-form textarea,.score-cal input[type="date"],input,select,textarea{background:#1a242e;color:#e8edf2}
+body.top-page main,body.top-page .fv4-hero .wrap,body.top-page .fv4-sec .wrap,.fv4-hero,.fv4-sec,.front-grid,.stand-table{background:#141c24;color:#e8edf2}body.top-page .fv4-alt .wrap,.fv4-alt,.front-panel{background:#10161d;color:#e8edf2}.fv4-h1,.fv4-h2,.fv4-sec,.fv4-statement{color:#e8edf2}
+}
