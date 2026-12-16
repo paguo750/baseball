@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-hawaii-v-trip-fujikawa-sato.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:00+09:00</news:publication_date>
+      <news:title>阪神、ハワイ優勝旅行で祝賀会　藤川球児監督「バックトゥバック」、カブス移籍の佐藤輝明も参加し近本光司・高橋遥人ら400人が連覇を祝う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-angels-kikuchi-yusei-hanamaki-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:00+09:00</news:publication_date>
+      <news:title>エンゼルス・菊池雄星、契約最終年に向け花巻で自主トレ公開　「メジャーリーガーとして最後のオフかもしれない」危機感と米50勝まであと1勝</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-dena-onuki-shinichi-ikusei-70down.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:00+09:00</news:publication_date>
+      <news:title>DeNA・大貫晋一、70％減の1900万円で育成契約　背番号116で再出発、2桁勝利2度の右腕が支配下復帰を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-yakult-yamada-tetsuto-cleanup-candidate.html</loc>
     <news:news>
       <news:publication>
