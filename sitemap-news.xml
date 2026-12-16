@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-lotte-inoue-kodai-miyakojima-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・井上広大、宮古島自主トレを終えて報告　現役ドラフト移籍1年目に自己最多54試合・8本塁打、2年目の飛躍へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-padres-2027-roster-suzuki-matsui-darvish.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00+09:00</news:publication_date>
+      <news:title>パドレス2027年開幕ロースター予想、鈴木誠也と松井裕樹は入りダルビッシュ有は外れる　米誌が20発ペースに太鼓判</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-16-seibu-tsuda-junya-number30-press-conference.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00+09:00</news:publication_date>
+      <news:title>西武・津田淳哉、現役ドラフト移籍の入団会見で背番号30　阪神時代の悔しさを糧に、近藤健介へのリベンジを誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-16-hanshin-sakaeda-compensation-candidate-kojima.html</loc>
     <news:news>
       <news:publication>
