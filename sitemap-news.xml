@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-bullpen-nakagawa-tanaka-reliever-value.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:00:00+09:00</news:publication_date>
+      <news:title>巨人・中川皓太を囲む鉄壁リリーフ陣、救援防御率2.57で結束　田中瑛斗は1億円突破で「リリーフの価値を上げたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-npb-pitch-clock-pickoff-limit-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:00:00+09:00</news:publication_date>
+      <news:title>NPB、2027年からピッチクロック試験導入とけん制制限へ　プレート離脱は1打者3回まで、4回目はボークの見込み</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-softbank-shuto-ukyo-los-angeles-olympics-2028.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・周東佑京、2028年ロス五輪出場に強い意欲　WBC2大会出場でも「オリンピックだけは出ていない」、2027年プレミア12から狙う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-morita-shunya-muscle-plan-bullpen.html</loc>
     <news:news>
       <news:publication>
