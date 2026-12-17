@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-hanshin-shiiba-tsuyoshi-shoulder-surgery.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・椎葉剛が右肩クリーニング手術を終えて退院　夏頃からの違和感で決断、今季4試合登板から育成契約で再起目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-orix-contract-renewals-yamazaki-mikata-uehara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス契約更改、山崎颯一郎は3年ぶりアップの7000万円　育成・三方陽登310万円、上原堆我320万円で支配下狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-oda-shoki-giants-press-conference-dec18.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、18日午前に横浜高で進路会見へ　米球界挑戦表明から64日、巨人入りを自らの口で正式表明する見通し</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-dena-irie-taisei-winter-league-comeback.html</loc>
     <news:news>
       <news:publication>
