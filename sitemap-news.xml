@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-softbank-released-8-players-destinations.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク戦力外8選手の去就が全て決定　中村稔弥は引退して1軍広報へ、秋広優人ら4人は育成再出発、岩井俊介はヤクルト支配下</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-morishita-masahito-universal-music-artists-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・森下暢仁、ユニバーサル ミュージックアーティスツとマネジメント契約　野球選手では初の所属、広告出演など担う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-mlb-salary-cap-poll-fans-60-percent.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト、サラリーキャップ導入は野球ファン60％が支持　世論調査で戦力均衡への理解が浮き彫り、試合減なら責任は「両方」が4割</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-seibu-nishiguchi-foreign-starter-request.html</loc>
     <news:news>
       <news:publication>
