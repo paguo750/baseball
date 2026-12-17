@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-adolis-garcia-free-agent-mlb-lockout-former-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T01:00:00+09:00</news:publication_date>
+      <news:title>元巨人アドリス・ガルシア、FAもMLBロックアウトで去就は足踏み　右広背筋手術から開幕復帰見通し、打撃練習で健在をアピール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-hiroshima-fernandez-arm-strength-mlb-right-field-first.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T01:00:00+09:00</news:publication_date>
+      <news:title>広島新外国人フェルナンデス、右翼送球はMLB右翼手1位　平均97.4マイルの爆肩は鈴木誠也を14キロ超上回る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-puerto-rico-winter-league-japanese-pitchers-yokokawa-yamashiro-taguchi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T01:00:00+09:00</news:publication_date>
+      <news:title>プエルトリコWLで日本人投手が防御率上位5人のうち4人を占める　巨人・横川凱と山城京平は帰国、田口麗斗と内野海斗も躍動</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-anraku-tomohiro-venezuela-winter-league-departure.html</loc>
     <news:news>
       <news:publication>
