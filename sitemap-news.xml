@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-taylor-ward-npb-move-possibility-athletic.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:00:00+09:00</news:publication_date>
+      <news:title>元エンゼルス大砲テイラー・ウォードにNPB移籍浮上か　2025年36本塁打、米記者が新天地候補に「日本でのプレー」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-released-4-players-destinations-okada.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:00:00+09:00</news:publication_date>
+      <news:title>巨人戦力外4人の現在地　山田龍聖はヤクルト育成、郡拓也は日本ハム復帰、湯浅大は引退してコーチ、岡田悠希だけ未定</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-morii-shotaro-athletics-youngest-pitching-prospect.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:00:00+09:00</news:publication_date>
+      <news:title>アスレチックス森井翔太郎、球団最年少の投手有望株に選出　MLB公式が「興味深いスプリッター」と評価、二刀流の現在地</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-dena-hirohata-atsuya-joining-press-conference-67.html</loc>
     <news:news>
       <news:publication>
