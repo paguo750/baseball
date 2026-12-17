@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-hashigami-youtube-acting-manager.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:00:00+09:00</news:publication_date>
+      <news:title>巨人・橋上秀樹氏が監督代行の舞台裏を明かす　監督室を使わずコーチ席で指揮、阿部慎之助前監督とはLINEで確認を重ねた激動の1年</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-oda-shoki-giants-hara-kuriyama-mlb-risk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:00:00+09:00</news:publication_date>
+      <news:title>織田翔希の巨人決断を原辰徳氏・栗山英樹氏が歓迎　松井秀喜監督の弾丸交渉は「100点満点」、MLB側には佐々木朗希争奪の代償という影</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-mlb-lockout-second-negotiation-sugano-yoshida.html</loc>
     <news:news>
       <news:publication>
