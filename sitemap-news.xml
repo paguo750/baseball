@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-roster-seven-openings-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:00:00+09:00</news:publication_date>
+      <news:title>阪神、FAで3人獲得しても支配下枠は7つ空き　佐藤輝明のカブス移籍で来季63人見込み、人的補償次第では9枠に拡大</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-iguchi-ishikawa-new-year-talk-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン・井口資仁監督×石川雅規氏が新春対談　ヤクルト臨時コーチ就任に「どういう指導をするのか楽しみ」、青学大の先輩後輩が元日に共演</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-softbank-kamichatani-morishita-beast-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T06:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・上茶谷大河、森下暢仁に「悪いことを教えようかな」　8年越し共闘へ“ビースト化”で5キロ減、先発ローテ争いに宣戦布告</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-ikeyama-nishiguchi-yoshii-managers-2027.html</loc>
     <news:news>
       <news:publication>
