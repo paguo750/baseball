@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-alex-vesia-mets-green-manager-cafe-dodgers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:00:00+09:00</news:publication_date>
+      <news:title>ドジャース退団ベシア、メッツ移籍の決め手はグリーン監督のカフェ90分面談　3年3900万ドル、元日本ハム選手の指揮官が熱意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-ohtani-shohei-samurai-japan-taiwan-cpbl-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、侍ジャパン台湾戦参加へ台湾側が期待　CPBL会長「ロックアウト長引けば両国メジャーリーガー招集で合意」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-yakult-toda-stadium-stand-removed-moriya-swallows-wings-square.html</loc>
     <news:news>
       <news:publication>
