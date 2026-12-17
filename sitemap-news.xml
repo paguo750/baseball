@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-yoshihiro-maru-oda-giants-npb-future.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:00:00+09:00</news:publication_date>
+      <news:title>巨人・丸佳浩、織田翔希の決断に「結果を残すことが正解にする唯一の方法」　直接米球界入りには「より魅力あるNPBに」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-taiga-kojima-los-angeles-olympics-dream.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:00:00+09:00</news:publication_date>
+      <news:title>西武・小島大河、夢は2028年ロス五輪の日本代表　小学校の「夢の教室」で宣言、アジア選手権の経験をトップチームへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-kodai-senga-ghost-fork-grip-abema.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:00:00+09:00</news:publication_date>
+      <news:title>メッツ千賀滉大、「お化けフォーク」は挟んでいない　指を乗せるだけの握りと「思い立ってできちゃった」誕生秘話</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-taylor-ward-npb-move-possibility-athletic.html</loc>
     <news:news>
       <news:publication>
