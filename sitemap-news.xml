@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-ikeyama-nishiguchi-yoshii-managers-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト池山隆寛監督は61歳で「もっと笑っていられるように」、西武・西口文也監督は津田淳哉に中継ぎ期待、楽天・吉井理人監督は先発150回熱望</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-chikamoto-ohtake-pitch-clock.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司×大竹耕太郎、ピッチクロック攻略は残り1秒のクイック　「嫌がらせをいっぱいして」考える2人の対談</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-hawaii-umeno-sato-fushimi-kudo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T05:00:00+09:00</news:publication_date>
+      <news:title>阪神ハワイ優勝旅行、梅野隆太郎は佐藤輝明と最後のゴルフ同組で89、伏見寅威は101打、工藤泰成は元世界王者と2時間筋トレ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-alex-vesia-mets-green-manager-cafe-dodgers.html</loc>
     <news:news>
       <news:publication>
