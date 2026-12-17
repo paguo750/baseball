@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-hanshin-shimoyanagi-foreign-hitter-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T23:00:00+09:00</news:publication_date>
+      <news:title>阪神の残る補強は外国人野手、下柳剛氏がロックアウト中の大物獲得を提言　「デカいの取ってこい」佐藤輝明の穴とDH候補が焦点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-lotte-tokyo-dome-2027-rakuten-home-game.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T23:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、2027年7月8日の楽天戦を東京ドームでホーム開催　2年ぶり6度目、過去5試合は2勝3敗で雪辱へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-yoshihiro-maru-oda-giants-npb-future.html</loc>
     <news:news>
       <news:publication>
