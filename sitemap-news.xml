@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-dena-irie-taisei-winter-league-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:00:00+09:00</news:publication_date>
+      <news:title>DeNA・入江大生、先発転向で苦しんだ1年から復活へ　ウインターリーグで最速157キロ、来季は先発・中継ぎ両にらみ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-ohtani-shohei-suzuki-seiya-nl-west-2027-outlook.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平はESPNのナ・リーグ西地区MVP大本命、鈴木誠也はパドレス2番・右翼予想　来季の地区争いを米メディアが展望</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-nakamura-toshiya-kawaguchi-touya-softbank-new-start.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:00:00+09:00</news:publication_date>
+      <news:title>中村稔弥は引退してソフトバンク1軍広報へ、川口冬弥は徳島で選手兼任コーチ　戦力外の元鷹2人が選んだ別々の再出発</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-fujiwara-kyota-nishikawa-ryoma-contract-renewals.html</loc>
     <news:news>
       <news:publication>
