@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-yakult-tanaka-haruto-yoshida-masataka-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T10:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・田中陽翔、2年連続で吉田正尚に弟子入りへ　打率.270・10本塁打・OPS.800掲げ「1軍でスタメン」狙う20歳</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-devaney-royals-minor-contract-hanshin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T10:00:00+09:00</news:publication_date>
+      <news:title>前阪神ディベイニー、古巣ロイヤルズとマイナー契約　1軍10試合1安打の悔しい日本挑戦から2年ぶりメジャー復帰目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-tryout-one-month-5-of-45-development-contracts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T10:00:00+09:00</news:publication_date>
+      <news:title>トライアウトから1か月、NPB復帰は45人中5人だけ　牧原巧汰・入江大樹ら全員育成契約、愛斗・矢野雅哉は新天地未定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-oda-shoki-giants-us-media-dodgers.html</loc>
     <news:news>
       <news:publication>
