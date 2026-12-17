@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-oda-shoki-giants-us-media-dodgers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T09:00:00+09:00</news:publication_date>
+      <news:title>織田翔希の巨人入り決断に米メディア反応　ドジャースは「ロックアウトで日本の高校No.1投手を逃した」、将来の再接近にも言及</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-castro-blue-jays-minor-contract-okamoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T09:00:00+09:00</news:publication_date>
+      <news:title>前日本ハム・カストロ、岡本和真のブルージェイズとマイナー契約へ　NPB退団から約1か月、メジャーキャンプ招待で再起目指す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-makihara-kota-development-catcher.html</loc>
     <news:news>
       <news:publication>
