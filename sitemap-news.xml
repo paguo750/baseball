@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-yakult-spring-camp-2027-schedule.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、2027年春季キャンプ日程を発表　1軍は2月1日から浦添で28日まで、2軍は戸田から西都へ移動</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-lotte-masuda-naoya-contract-9000.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・益田直也、3000万円減の9000万円で契約更改　通算250セーブの37歳が岩瀬仁紀の1002試合登板超えを目標に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-hashigami-youtube-acting-manager.html</loc>
     <news:news>
       <news:publication>
