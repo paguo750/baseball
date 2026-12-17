@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-giants-hirayama-kota-hanada-yuki-australia-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・平山功太は打率.404、花田侑樹は奪三振リーグトップ　豪州リーグで躍動する22歳と育成右腕、21日帰国へ最終カード</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-hiroshima-izumi-keisuke-joining-press-conference-61.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:00:00+09:00</news:publication_date>
+      <news:title>広島・泉圭輔、背番号61で入団会見　現役ドラフトで巨人から移籍、赤いネクタイと長野久義氏の帯同に感謝</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-sugano-tomoyuki-giants-return-mlb-fa-top-class.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰説の裏で米評価は「残るFAの中でトップクラス」　ロッキーズで12勝し投手陣のエース、ロックアウト明けの先発需要に注目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-hanshin-shiiba-tsuyoshi-shoulder-surgery.html</loc>
     <news:news>
       <news:publication>
