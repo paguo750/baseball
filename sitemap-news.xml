@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-chunichi-hosokawa-seiya-100th-homerun-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:00:00+09:00</news:publication_date>
+      <news:title>中日・細川成也、プロ通算100号まであと2本　開幕・巨人戦で好発進狙い、4年連続20発の主砲は「30本40本」へシンプル打撃を追求</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-mlb-lockout-spring-camp-scouts-guerrero-japan-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウトの余波、2027年春季キャンプにMLB幹部・スカウト集結か　才木浩人・高橋宏斗ら視察対象、ブルージェイズ・ゲレロは日本で自主トレ検討</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-severino-hawaii-victory-trip-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・セベリーノ、助っ人で唯一ハワイ優勝旅行に合流　単年契約で残留し「3連覇の一部になりたい」、22試合防御率2.35の左腕が決意新た</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-roster-seven-openings-2027.html</loc>
     <news:news>
       <news:publication>
