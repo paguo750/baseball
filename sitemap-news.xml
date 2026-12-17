@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-dena-hirohata-atsuya-joining-press-conference-67.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T20:00:00+09:00</news:publication_date>
+      <news:title>DeNA・広畑敦也が背番号67で入団会見　現役ドラフトでロッテから移籍、目標は50イニングと横浜市歌を覚えること</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-softbank-scout-kanazawa-mise-terahara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、スカウト部門を強化　金沢健人氏はBCリーグ担当、三瀬幸司氏は九州アマ担当、寺原隼人氏は関東地区へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-hanshin-sakakibara-hiroshima-yamazato-opening-lineup.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T20:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ1榊原七斗と広島ドラ1山里宝、史上初の開幕スタメン対決へ　同じ高砂市立松陽中出身の22歳が新人王も競い合う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-softbank-released-8-players-destinations.html</loc>
     <news:news>
       <news:publication>
