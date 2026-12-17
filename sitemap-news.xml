@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-fujiwara-kyota-nishikawa-ryoma-contract-renewals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・藤原恭大が1億円更改で新キャプテンへ、オリックス・西川龍馬は4億8000万円　小園海斗との再会と最多安打の評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-softbank-maeda-yugo-catchers-watanabe-umino-yamamoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、捕手3人への感謝を語る　渡邉陸との出発、海野隆司が引き出したスライダー、山本祐大の「余裕でしょ？」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-yakult-tanaka-haruto-yoshida-masataka-training.html</loc>
     <news:news>
       <news:publication>
