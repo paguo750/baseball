@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-seibu-nishiguchi-foreign-starter-request.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:00:00+09:00</news:publication_date>
+      <news:title>西武・西口文也監督、新外国人は先発候補の補強を要請　高橋光成・平良海馬のMLB移籍で284回1/3が空白、ロックアウト解除後も選択肢</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-lotte-ochiai-eiji-return-coordinator.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・落合英二氏が投手統括コーディネーターで復帰　サブロー監督の引退試合で交わした「ピッチャー陣頼みますよ」の約束を果たす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-17-pro-sports-award-murakami-sato-softbank.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆・佐藤輝明が日本プロスポーツ大賞「殊勲賞」、ソフトバンクは特別賞　MLB1年目35発と三冠王、リーグ3連覇が並んで表彰</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-17-yakult-spring-camp-2027-schedule.html</loc>
     <news:news>
       <news:publication>
