@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-sugano-tomoyuki-rockies-recontract-unlikely-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T19:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、ロッキーズ再契約は「デンバーに戻る可能性は低い」と米報道　先発2人補強で巨人復帰説の行方にも注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-giants-yamaguchi-owner-foreign-capital-proposal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・山口寿一オーナー、NPB球団への外資受け入れを提言　「知見が役立つ」、外資49％以下規制とスポーツ興行権の法制化が論点に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-oda-shoki-murata-tanaka-welcome-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T19:00:00+09:00</news:publication_date>
+      <news:title>織田翔希の巨人入り、横浜・村田浩明監督は「人生の勝者たれ」で送り出し　松坂大輔氏にも相談、田中将大は「証明するしかない」と歓迎</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-nipponham-fighters-girl-graduation-members-2026.html</loc>
     <news:news>
       <news:publication>
