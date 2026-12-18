@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-fa-compensation-fukushima-obata.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・福島圭音と小幡竜平がFA人的補償候補に浮上　小島和哉・中川圭太獲得の代償、支配下昇格の俊足外野手と開幕遊撃の去就に注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-giants-yokokawa-kai-contract-2340.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00+09:00</news:publication_date>
+      <news:title>巨人・横川凱、660万円減の2340万円で契約更改　左肘手術で7年ぶり1軍登板なし、プエルトリコ帰りの9年目は「人生を変えられるようなシーズンに」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-npb-open-sen-2027-schedule-matsui-kudo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:00:00+09:00</news:publication_date>
+      <news:title>2027年オープン戦日程が発表、2月20日に沖縄で開幕　松井秀喜監督の巨人は広島戦、工藤公康監督の中日は日本ハム戦、甲子園は無観客開催</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-dodgers-oda-shoki-lockout-romero.html</loc>
     <news:news>
       <news:publication>
