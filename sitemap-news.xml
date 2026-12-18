@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-dena-miyagi-baba-childrens-hospital-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宮城滝太と馬場皐輔、横浜F・マリノスと合同でこども医療センターを訪問　競技の垣根を越えた初の連携で入院中の子供たちと交流</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-nipponham-tokushima-open-sen-hanshin-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、創業の地・徳島で2027年3月6日に阪神とオープン戦　リニューアルしたオロナミンC球場で開催、1942年の食肉加工場設立が縁</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-sports-athlete-protection-council-preparatory-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00+09:00</news:publication_date>
+      <news:title>選手への誹謗中傷・違法賭博対策で官民連携協議会の準備会が設立　巨人・山口寿一オーナーと室伏広治氏が共同座長、2027年中に政府へ提言へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-nipponham-kiyomiya-mannami-tatsu-imagawa-contract-new-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・清宮幸太郎、万波中正、達孝太、今川優馬の契約更改は越年へ　今川は球団11年ぶり保留のまま、主力3人は日程調整難航</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-giants-sawamura-eiji-ise-open-sen-2027.html</loc>
     <news:news>
       <news:publication>
