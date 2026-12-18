@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-iwazaki-yu-stable-flight-parasailing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・岩崎優、来季目標は「安定飛行」で防御率1、2点台を継続へ　高橋遥人とハワイでパラセーリング初挑戦、母とも同乗し2回満喫</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-koshikawa-kaito-kane-no-ame.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T06:00:00+09:00</news:publication_date>
+      <news:title>阪神D6位・越川海翔、憧れオカダ・カズチカ流に「カネの雨を降らせたい」　1.4プロレス観戦は断念、東京ドームは巨人戦で立つ目標へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-takahashi-haruto-oyama-eat-advice.html</loc>
     <news:news>
       <news:publication>
