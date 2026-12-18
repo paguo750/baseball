@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-softbank-whitley-acquisition-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、巨人自由契約のウィットリー獲得を正式発表　201センチ右腕は今季3勝4敗・防御率2.31、4連覇へ先発陣をさらに強化</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-seibu-kaino-hiroshi-3year-contract-mlb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:00:00+09:00</news:publication_date>
+      <news:title>西武・甲斐野央、3年総額6億6000万円で契約更改　史上3人目の20ホールド＆20セーブ、条件次第で2028年オフにメジャー挑戦も</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-fa-compensation-fukushima-obata.html</loc>
     <news:news>
       <news:publication>
