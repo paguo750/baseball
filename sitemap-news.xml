@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-miyagi-highschool-baseball-terms-revision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:00:00+09:00</news:publication_date>
+      <news:title>宮城県高野連、野球用語の言い換え案を承認　1死は「1アウト」、死球は「HP」、盗塁は「ST」へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-koryo-vice-captain-suspension-student-baseball.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:00:00+09:00</news:publication_date>
+      <news:title>広陵高野球部の副部長、体罰と暴言で6カ月の謹慎処分　日本学生野球協会が審査室会議で決定</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-yakult-takeoka-sekine-taiki-welcome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・武岡龍世、現役ドラフト加入の関根大気を歓迎　構えも取り組みも「そっくり」な先輩と共闘誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-oda-shoki-giants-development-maeda-yugo.html</loc>
     <news:news>
       <news:publication>
