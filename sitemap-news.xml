@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-open-game-2027-lotte-miyakonojo-dena-escon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:00:00+09:00</news:publication_date>
+      <news:title>2027年オープン戦、ロッテは都城でオリックス戦、DeNAはエスコンで日本ハムと2度対戦　地方開催と異例の日程が並ぶ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-orix-kita-ryoto-wedding-reception-report.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:00:00+09:00</news:publication_date>
+      <news:title>オリックス・来田涼斗、鶴岡果恋との結婚披露宴を報告「最高に幸せな1日」　103試合9本塁打の飛躍から来季は全試合出場へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-dena-watarai-katsumata-talk-muscle-offseason.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:00:00+09:00</news:publication_date>
+      <news:title>DeNA・度会隆輝の上腕二頭筋に「合成？」の声　勝又温史はトークショーで度会へ「変わらない人がいてくれる安心感」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-hiroshima-carp-staff-personnel-2027.html</loc>
     <news:news>
       <news:publication>
