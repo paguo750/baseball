@@ -650,3 +650,8 @@ body.top-page .fv4-sec .fv4-kicker{margin-top:0}
 body.top-page .fv4-standings,body.top-page .fv4-scores{margin-top:var(--top-gap)!important}
 body.top-page section.card{margin-top:calc(var(--top-gap)/2)}
 body.top-page .fv4-hero .wrap > :last-child{margin-bottom:0}
+.affiliate-box{background:#fdf6e9;color:#333;border:1px solid #e8d9b8;border-radius:12px;padding:16px 18px;margin:24px 0}
+.affiliate-box h2{color:#333;margin:4px 0 8px}
+.affiliate-box p{color:#444}
+.affiliate-box a{color:#12283f;font-weight:700}
+.pr-badge{display:inline-block;background:#8a6a3b;color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:2px 8px}
