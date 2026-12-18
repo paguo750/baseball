@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-tsunemi-sota-draft3-lefty-friend.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラフト3位・常深颯大、普段は右利きでも野球だけ左投げ　難病の親友と交わした「後悔せんといて」を背負う左腕</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-seibu-genda-sosuke-golden-glove-uzr-takizawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00+09:00</news:publication_date>
+      <news:title>西武・源田壮亮、ゴールデングラブ賞2年連続落選の背景　遊撃UZRトップ級でも打率.218と滝澤夏央の台頭で立場に変化</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-giants-taisei-inoue-takagi-oda-shoki-welcome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00+09:00</news:publication_date>
+      <news:title>巨人・大勢は織田翔希に「大エースになる」、井上温大は「次元が違う」、高木豊氏は「遠回りのようで近道」と巨人入り決断を称賛</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-chunichi-hosokawa-seiya-100th-homerun-2027.html</loc>
     <news:news>
       <news:publication>
