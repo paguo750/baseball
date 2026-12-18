@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-nipponham-fighters-girl-graduation-members-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:00:00+09:00</news:publication_date>
+      <news:title>ファイターズガール、2026シーズン卒業メンバー6人を発表　石田琴実・小原永愛・千葉しずく・新井田愛理・長谷川桜子・山本蘭加、ファンから惜しむ声</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-seibu-kojima-taiga-isehara-elementary-school-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:00:00+09:00</news:publication_date>
+      <news:title>西武・小島大河、地元伊勢原の小学校2校を訪問　全校約300人の前で道徳授業の講師、母校・高部屋小にも凱旋</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-chunichi-yanagi-yuya-elbow-surgery-slope-pitching.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:00:00+09:00</news:publication_date>
+      <news:title>中日・柳裕也、右肘手術後初めて傾斜マウンドで20球「痛くない肘で投げるのは楽しい」　巨人入り表明の横浜高後輩・織田翔希にもエール</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-dena-miyagi-baba-childrens-hospital-visit.html</loc>
     <news:news>
       <news:publication>
