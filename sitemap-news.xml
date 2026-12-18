@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-bluejays-hirayama-okamoto-espn-al-east-preview.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:00:00+09:00</news:publication_date>
+      <news:title>平良海馬と岡本和真のブルージェイズ、ESPNのア・リーグ東地区予想は3位　ヤンキース1位・レイズ2位、投手陣の層の厚さが評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-giants-komori-kotaro-joining-press-conference.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・小森航大郎が入団会見、背番号63に決定　現役ドラフトで楽天から加入、東京ドームでの3三振の苦い思い出を雪辱へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-seibu-narita-haruse-contract-puerto-rico.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:00:00+09:00</news:publication_date>
+      <news:title>西武・成田晴風、現状維持650万円で契約更改　プエルトリコで“和製リベラ”と評された20歳、来季は勝ちパターンと地元・弘前での凱旋登板へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-nipponham-arihara-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T15:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・有原航平、現状維持の推定5億円で契約更改　6年ぶり復帰の今季は7勝9敗で「全然ダメ」、4年契約2年目はゼロから巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-softbank-whitley-acquisition-giants.html</loc>
     <news:news>
       <news:publication>
