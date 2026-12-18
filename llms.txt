@@ -8,6 +8,7 @@
 - [トップ](https://baseball.pug-o.jp/): 最新ニュース・順位表
 - [ニュース一覧](https://baseball.pug-o.jp/news/): プロ野球ニュースまとめ
 - [ホークスコラム](https://baseball.pug-o.jp/column/): 選手論・戦力分析・記録系の読み物
+- [球団ハブ](https://baseball.pug-o.jp/team/): セ・パ12球団とMLBへの入口
 - [球団一覧](https://baseball.pug-o.jp/teams.html): 12球団の記事一覧
 - [選手名鑑](https://baseball.pug-o.jp/players/): 選手プロフィール
 - [運営者情報](https://baseball.pug-o.jp/about.html): サイト概要
