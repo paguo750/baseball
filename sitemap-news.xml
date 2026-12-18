@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-oda-shoki-giants-presser-ishizuka-hara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、18日10時30分に巨人入り表明会見へ　石塚裕惺はサポート役名乗り、原辰徳氏は「決して遠回りではなく正しい道」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-giants-yokokawa-kai-arenado-puerto-rico.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:00:00+09:00</news:publication_date>
+      <news:title>巨人・横川凱、プエルトリコでアレナドと共闘して帰国　「えげつない経験でした」、7登板防御率3.04で来季ローテへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-suzuki-seiya-padres-darvish-meeting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也、パドレス移籍の決め手はダルビッシュ有　面談同席で「彼は神様だ」、5年1億1000万ドル契約の裏側</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-hanshin-tsunemi-sota-draft3-lefty-friend.html</loc>
     <news:news>
       <news:publication>
