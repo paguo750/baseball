@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-giants-sawamura-eiji-ise-open-sen-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:00:00+09:00</news:publication_date>
+      <news:title>巨人、沢村栄治生誕110周年記念オープン戦を2027年3月12日に伊勢で開催　楽天戦、前日は三重縣護國神社で慰霊祭</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-yakult-shimizu-noboru-takeoka-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・清水昇、武岡龍世と投手野手の異例自主トレ　野手目線を聞いて「嫌な投手に」、50登板の30歳は前の自分超えへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-tamura-shunsuke-suga-oisix-presser.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:00:00+09:00</news:publication_date>
+      <news:title>田村俊介、オイシックス入団会見で背番号00の再出発　寿賀弘都は21、宮森智志は17、広島戦力外から「見本になる」決意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-softbank-stove-league-morishita-maeda-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、ストーブリーグも独走でパ・リーグ4連覇へ　森下暢仁・ウィットリー補強に前田悠伍ら2桁勝利4人、西武・日本ハムはエース流出</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-bluejays-hirayama-okamoto-espn-al-east-preview.html</loc>
     <news:news>
       <news:publication>
