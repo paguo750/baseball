@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-oda-shoki-giants-development-maeda-yugo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:00:00+09:00</news:publication_date>
+      <news:title>織田翔希の巨人入りで問われる育成力　前田悠伍は3年目12勝、甲子園スターの明暗から見る90ページ育成プランの行方</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-yakult-fujisawa-ryosuke-jaba-best-nine.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:00:00+09:00</news:publication_date>
+      <news:title>ヤクルトドラフト1位・藤沢涼介、JABA東京都ベストナイン受賞　打率.416の社会人外野手は背番号23で即戦力へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-chunichi-matayoshi-katsuki-manager-pr.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:00:00+09:00</news:publication_date>
+      <news:title>又吉克樹、中日に工藤公康監督付広報で復帰　現役時代の「又吉広報」が2027年1月から正式に始動</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-softbank-matsumoto-haru-us-training-bregman.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・松本晴、米国トレ10日間でブレグマンと野球論　12勝左腕は左足首から立ち姿を再構築し来季ローテの柱へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-rakuten-spring-camp-2027-schedule-kin-hyuga.html</loc>
     <news:news>
       <news:publication>
