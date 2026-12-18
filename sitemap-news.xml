@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-dodgers-oda-shoki-lockout-romero.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、織田翔希を取り逃がし現地で悔しさ噴出　山本由伸に憧れた18歳は巨人へ、ロックアウトが招いた機会損失とロメロへの路線変更</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-rakuten-hayakawa-takahisa-100million-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:00:00+09:00</news:publication_date>
+      <news:title>楽天・早川隆久、4000万円増で初の1億円到達　左肩手術明けに規定投球回、来季は「優勝してホノルルマラソン10キロ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-dena-watarai-ryuki-contract-6700-oda-shoki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:00:00+09:00</news:publication_date>
+      <news:title>DeNA・度会隆輝、3200万円増の6700万円で契約更改　初ベストナイン＆ゴールデングラブの飛躍、横浜高後輩・織田翔希との対戦も心待ち</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-giants-matsuura-keito-ikusei-recontract-050.html</loc>
     <news:news>
       <news:publication>
