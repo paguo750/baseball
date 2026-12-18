@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-oda-shoki-giants-press-conference-no-script.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T04:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、巨人入り表明会見はカンペなしで約4分　高橋尚成氏は「素晴らしい会見」と称賛、ロックアウトを言い訳にせず</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-softbank-yanagita-matsuda-record-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T04:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐、“熱男”松田宣浩超えを宣言　あと77安打・14本塁打・22打点、17年目の来季中に通算記録更新へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-orix-kuri-aren-long-term-contract-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T04:00:00+09:00</news:publication_date>
+      <news:title>オリックス・九里亜蓮に異例の3年契約準備　36歳シーズンへ2年連続チーム最多163回2/3、宮城・山下不在の先発軸を長期で囲い込み</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-honda-new-players-tayama-sukegawa-saito-2027.html</loc>
     <news:news>
       <news:publication>
