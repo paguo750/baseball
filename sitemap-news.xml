@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-giants-oda-shoki-dokumamushi-godzilla-theme.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:00:00+09:00</news:publication_date>
+      <news:title>G党・毒蝮三太夫、織田翔希の巨人入りを歓迎　松井秀喜監督の弾丸帰国は「巨人の作戦勝ち」、登場曲には『ゴジラのテーマ』を提案</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-iwazaki-yu-stable-flight-parasailing.html</loc>
     <news:news>
       <news:publication>
