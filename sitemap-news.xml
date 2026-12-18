@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-honda-new-players-tayama-sukegawa-saito-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:00:00+09:00</news:publication_date>
+      <news:title>Honda、仙台育英の4番・田山纏ら新加入5選手を発表　ドラフト指名なしから社会人へ、法大・助川太志と立大・斎藤蓉も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-mets-senga-kodai-fan-grading-final-contract-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:00:00+09:00</news:publication_date>
+      <news:title>メッツ千賀滉大、NYファンの採点は賛否真っ二つ　5年総額7500万ドル契約は来季が最終年、稼働率が問われる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-open-game-2027-lotte-miyakonojo-dena-escon.html</loc>
     <news:news>
       <news:publication>
