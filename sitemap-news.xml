@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-takahashi-haruto-oyama-eat-advice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人に大山悠輔が「飯を食え」指令　16勝で沢村賞の左腕、来季フル回転へ内臓の強さと体重管理が鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-sato-teruaki-farewell-fujikawa-lineup.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T05:00:00+09:00</news:publication_date>
+      <news:title>阪神、佐藤輝明の送別会を年明け開催へ検討　藤川監督は新4番を「楽しみ」、1番・近本光司は継続方針で中川圭太と切磋琢磨</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-kesamaru-yuki-maeda-yugo-breakout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・今朝丸裕喜、3年目の来季は「10勝ぐらい」　新人王・前田悠伍の12勝に刺激、1軍定着と新人王へ勝負の年</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-oda-shoki-giants-press-conference-no-script.html</loc>
     <news:news>
       <news:publication>
