@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-ohtani-shohei-pedro-advice-boss-video.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T10:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平にペドロ・マルティネス氏が助言「体の声に耳を傾ける方法を教えたい」　BOSSのクリスマス映像ではテディベアに「So cute」と笑顔</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-yamasaki-kyohei-giants-contract-togo-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T10:00:00+09:00</news:publication_date>
+      <news:title>巨人・山城京平、100万円減の900万円で契約更改　開幕ローテ入りも悔しいルーキーイヤー、1月自主トレは戸郷翔征に弟子入り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-18-oda-shoki-giants-official-announcement-matsui.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T10:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、巨人入りを正式表明「松井監督さんのもとで野球がしたい」　ドラフト強行指名から57日、背番号55と90ページ育成プランが決め手</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-18-oda-shoki-giants-presser-ishizuka-hara.html</loc>
     <news:news>
       <news:publication>
