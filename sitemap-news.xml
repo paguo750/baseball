@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-urata-shunsuke-giants-oya-advice-gamecraft.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・浦田俊輔に大矢明彦氏が注文「駆け引きを覚えて」　プロ2年目118試合・36盗塁、配球の読みでさらなる飛躍へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-tsutsugo-tanaka-eito-oda-shoki-giants-encouragement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:00:00+09:00</news:publication_date>
+      <news:title>筒香嘉智と田中瑛斗、織田翔希の巨人入りにエール　横浜高の先輩は「全員が尊重して」、同じバッティングセンター出身の先輩は記録更新に笑顔</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-sato-teruaki-cubs-beat-writers-no-grace-period.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明、カブス番記者は「最初から主力として活躍しなければ」　6年1億2000万ドル契約、3番起用予想と猶予のなさが語られる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-kanemaru-yumeto-koshikawa-kaito-kandai-celebration.html</loc>
     <news:news>
       <news:publication>
