@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-oda-shoki-giants-yamada-sakakibara-oyokawa-voices.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T06:00:00+09:00</news:publication_date>
+      <news:title>織田翔希の巨人入りに球界から歓迎と闘志　ヤクルト山田哲人は「対戦したくないけど見たい」、阪神ドラ1榊原七斗は再戦へ、及川雅貴は伝統の一戦での競演熱望</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-hanshin-jingu-shimamura-battery-hero-interview.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・神宮僚介と嶋村麟士朗、来季はバッテリーでお立ち台へ　育成から支配下をつかんだ23歳同学年コンビが誓う50試合登板と20本塁打</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-hanshin-nakano-murakami-sato-teruaki-douki-talk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・中野拓夢と村上頌樹、ハワイで同期の絆を語る　カブス移籍の佐藤輝明へ「応援する気持ちが一番」、主砲の穴は全員でカバーへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-dena-tsutsugo-yoshitomo-sports-school-hashimoto.html</loc>
     <news:news>
       <news:publication>
