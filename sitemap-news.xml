@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-iwamoto-tsutomu-oda-shoki-giants-yell.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:00:00+09:00</news:publication_date>
+      <news:title>元日本ハム岩本勉氏、織田翔希の巨人入りに「ビッグニュースですな」　18歳で渡米する壁を語り、日本でタイトルを取りまくってからメジャーへとエール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-darvish-suzuki-seiya-trading-card-padres.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:00:00+09:00</news:publication_date>
+      <news:title>ダルビッシュ有、トレカを開けたら新同僚・鈴木誠也「サイン書いてもらえたら飾ります」　パドレス加入のスラッガーと侍ジャパンカードで思わぬ縁</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-nipponham-tamiya-yua-javelin-secret-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・田宮裕涼、盗塁阻止率4割へやり投げ五輪代表と「秘密トレ」　ゆあビーム強化と肘の負担軽減、来季は背番号9で正捕手争いへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-latin-prospects-npb-lockout-pacheco-softbank.html</loc>
     <news:news>
       <news:publication>
