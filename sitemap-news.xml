@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-kojima-compensation-hayakawa-ito-masashi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:00:00+09:00</news:publication_date>
+      <news:title>阪神・小島和哉の人的補償候補に早川太貴と伊藤将司　市役所出身右腕は今季防御率9.22、2度10勝の左腕は故障で12試合</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-rakuten-ito-tatsuki-early-training-rotation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:00:00+09:00</news:publication_date>
+      <news:title>楽天・伊藤樹、2年目は28日から年またぎ自主トレ　1月にブルペン5回で開幕ローテ奪取へ、銀次氏は15勝を期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-tanaka-masahiro-matsui-yuki-reunion-giants-padres.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:00:00+09:00</news:publication_date>
+      <news:title>巨人・田中将大、パドレス松井裕樹と久々の再会　楽天時代の後輩と食事し野球談議、ファンは水道橋入りを熱望</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-abe-tomohiro-junk-sports-hiroshima-apology.html</loc>
     <news:news>
       <news:publication>
