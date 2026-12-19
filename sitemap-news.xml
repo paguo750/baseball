@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-dena-tsutsugo-yoshitomo-sports-school-hashimoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:00:00+09:00</news:publication_date>
+      <news:title>DeNA・筒香嘉智、地元・橋本市で小学生70人とスポーツ教室　「いっぱい失敗して成長して」と野球・ラグビー・陸上の垣根を越えて交流</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-orix-sato-ryuga-opening-rotation-ishigaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:00:00+09:00</news:publication_date>
+      <news:title>オリックス・佐藤龍月、来季は「開幕から先発に入ることが目標」　健大高崎の同級生ロッテ石垣元気に先にプロ初勝利を誓う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-seibu-akshay-more-starter-development-nishiguchi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T05:00:00+09:00</news:publication_date>
+      <news:title>西武・アクシャイ・モーレ、来季は先発で育成へ　NPB初のインド出身右腕、ジャパンウィンターリーグで150キロ台後半を計測</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-iriyama-kaito-osaka-fire-department-ceremony.html</loc>
     <news:news>
       <news:publication>
