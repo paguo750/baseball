@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-oyama-32nd-birthday-hawaii.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・大山悠輔、32歳の誕生日は2年連続ハワイで　今季20本塁打・85打点の主砲「まだまだ上を目指す」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-hiroshima-futamata-shortstop-okamoto-juku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:00:00+09:00</news:publication_date>
+      <news:title>広島・二俣翔一、来季は「ショート一本で勝負」　ドラ1山里らとの遊撃争いへ、1月は岡本和真塾で3年連続の弟子入り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-orix-miyagi-yamashita-rehab-may-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:00:00+09:00</news:publication_date>
+      <news:title>オリックス・宮城大弥、今オフは帰省返上でリハビリ専念　左肘手術から来年5月の実戦復帰想定、山下舜平大も同じく5月復帰を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-giants-oda-shoki-dokumamushi-godzilla-theme.html</loc>
     <news:news>
       <news:publication>
