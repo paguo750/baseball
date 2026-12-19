@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-iriyama-kaito-osaka-fire-department-ceremony.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:00:00+09:00</news:publication_date>
+      <news:title>オリックス・入山海斗、2027年1月6日の大阪市消防出初式に参加へ　年俸3200万円で更改した右腕、来季目標は40試合以上登板</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-isomura-yoshitaka-toyota-coach-hiroshima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:00:00+09:00</news:publication_date>
+      <news:title>広島・磯村嘉孝2軍マネジャー、年末退団で地元トヨタ自動車のコーチへ　16年間のカープ生活に区切り、通算289試合出場の女房役</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-nishi-junya-aoyagi-koyo-baseball-school-nara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T04:00:00+09:00</news:publication_date>
+      <news:title>阪神・西純矢とヤクルト自由契約の青柳晃洋、奈良で野球教室　13チーム220人の児童と3時間交流し「初心に帰れる」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-watanabe-shunsuke-nagoya-dome-mound.html</loc>
     <news:news>
       <news:publication>
