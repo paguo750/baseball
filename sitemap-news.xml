@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-kanemaru-yumeto-koshikawa-kaito-kandai-celebration.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:00:00+09:00</news:publication_date>
+      <news:title>中日・金丸夢斗、関大優勝祝賀会で阪神ドラ6越川海翔に「抑える自信ある」　大学時代のバッテリーがセ・リーグで対戦へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-giants-tawa-ren-oda-shoki-first-junior.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・田和廉、ドラ1織田翔希は初の後輩で「新たな刺激」　球団新人記録の16試合連続無失点、今季防御率1.91の右腕が兄貴分に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-yakult-yamada-tetsuto-make-milmil-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・山田哲人、“メイクミルミル”で復活誓う　左内腹斜筋肉離れで今季30試合、オフは3勤1休で「結果出すだけ」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-hiraishi-nomi-junk-sports-rakuten-bonus-orix-kabuto.html</loc>
     <news:news>
       <news:publication>
