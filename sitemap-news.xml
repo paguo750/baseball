@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-oda-shoki-giants-draft-fairness-ohtani.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:00:00+09:00</news:publication_date>
+      <news:title>織田翔希の逆転巨人入りで問われるドラフトの公平性　14年前の大谷翔平・日本ハム入りでは星野仙一氏が苦言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ryan-ward-chunichi-dodgers-nation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:00:00+09:00</news:publication_date>
+      <news:title>中日・ライアン・ウォードの日本挑戦を米メディアが「きわめて異例」と解説　ドジャース40人枠からマイナー通算168発の左の大砲</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-shigenobu-shinnosuke-yoroi-company.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:00:00+09:00</news:publication_date>
+      <news:title>元巨人・重信慎之介、33歳で車の会社「YOROI」を創業　585試合出場のセカンドキャリア、内装はジャイアンツカラー</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-hiroshima-nabara-norihiko-newlywed-kiai-konjo.html</loc>
     <news:news>
       <news:publication>
