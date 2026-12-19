@@ -11,5 +11,6 @@
 - [球団ハブ](https://baseball.pug-o.jp/team/): セ・パ12球団とMLBへの入口
 - [球団一覧](https://baseball.pug-o.jp/teams.html): 12球団の記事一覧
 - [参加ハブ](https://baseball.pug-o.jp/join/): 投票・掲示板・マイスタジアム・順位予想の入口
+- [アマチュア野球](https://baseball.pug-o.jp/amateur/): 社会人・大学・高校の最新ニュース・注目選手（ドラフト候補）・試合結果
 - [選手名鑑](https://baseball.pug-o.jp/players/): 選手プロフィール
 - [運営者情報](https://baseball.pug-o.jp/about.html): サイト概要
