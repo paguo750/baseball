@@ -43,7 +43,7 @@
 </head>
 <body>
 <header class="hb hb--navy">
-<div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/players/"><span class="hb-p-full">選手名鑑</span><span class="hb-p-short">名鑑</span></a><a href="/column/"><span class="hb-p-full">コラム</span><span class="hb-p-short">コラム</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/standings/">順位表</a><a href="/scores.html">試合結果</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/players/salary.html">年俸</a><a href="/draft/">ドラフト</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/metrics/">野球指標</a><a href="/cards/">カード図鑑</a><a href="/column/">コラム</a><a href="/youtubers.html">プロ野球YouTuber</a><a href="/season2027/">2027年シーズン</a><a href="/games/">ゲーム一覧</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/vote.html">投票</a><a href="/board.html">掲示板</a><a href="/mystadium/">マイスタジアム</a><a href="/wakate.html">期待の若手</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
+<div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/games/"><span class="hb-p-full">ゲーム一覧</span><span class="hb-p-short">ゲーム</span></a><a href="/board.html"><span class="hb-p-full">掲示板</span><span class="hb-p-short">掲示板</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/standings/">順位表</a><a href="/scores.html">試合結果</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/players/salary.html">年俸</a><a href="/draft/">ドラフト</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/metrics/">野球指標</a><a href="/cards/">カード図鑑</a><a href="/column/">コラム</a><a href="/youtubers.html">プロ野球YouTuber</a><a href="/season2027/">2027年シーズン</a><a href="/games/">ゲーム一覧</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/vote.html">投票</a><a href="/board.html">掲示板</a><a href="/mystadium/">マイスタジアム</a><a href="/wakate.html">期待の若手</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
 
 
@@ -87,6 +87,9 @@
 .bdm-others details{border:1px solid var(--line,#dde3e9);border-radius:10px;padding:8px 12px;margin:8px 0}
 .bdm-others summary{cursor:pointer;font-weight:700}
 .bdm-others ul{margin:8px 0;padding-left:1.2em;font-size:.9rem;line-height:1.7}
+.bdm-team-scores{margin:10px 0}
+.bdm-team-scores .bdm-me-row{background:#fdf3d7;color:#12283f;font-weight:700}
+@media (prefers-color-scheme: dark){.bdm-team-scores .bdm-me-row{background:#3a2f10;color:#ffe9a8}}
 .bdm-share{background:#12283f;color:#fff}
 .bdm-board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
 .bdm-cell{border:2px solid #12283f;border-radius:10px;padding:8px 6px;text-align:center;background:#12283f;color:#fff;min-height:64px}
@@ -305,7 +308,8 @@ function metaText(){
 // （式の詳細は fetch_stats.py）。一軍成績が確認できない選手は10点。
 var SCORE_NOTE = "点数は、各選手の一番いい年の成績から付けています" +
   "（野手はOPSと打席数、投手は防御率・投球回・セーブ／ホールド・奪三振率。" +
-  "一軍成績が確認できない選手は10点）。大谷翔平は野手・投手それぞれのベスト年で評価します。";
+  "一軍成績が確認できない選手は10点）。大谷翔平は野手・投手それぞれのベスト年で評価します。" +
+  "球団の点数は、指名した選手の点数の平均です（自チームも他球団も同じ出し方です）。";
 function scoreOf(name, kind){
   var st = STATS[name];
   if (st) {
@@ -321,6 +325,16 @@ function scoreOf(name, kind){
   }
   return {score: 10, text: "一軍成績なし"};
 }
+// 球団の点数（Ikeda 2026-12-19）：自チームも他球団も、指名選手の点数の平均。
+// 指名が0名の球団は平均を出さず null（表示は「―」）。
+function avgScoreOf(list){
+  if (!list || !list.length) return null;
+  var total = list.reduce(function(a, p){
+    return a + scoreOf(p.name, p.pos === "投手" ? "p" : "b").score;
+  }, 0);
+  return Math.round(total / list.length * 10) / 10;
+}
+function fmtAvg(avg){ return avg === null ? "―" : avg.toFixed(1) + "点"; }
 function renderRecords(){
   var box = $("bdm-records");
   if (!box) return;
@@ -1022,25 +1036,53 @@ gaEv('game_complete',{mode:mode10?'5year':'1year',year:year,team:team,picks:(typ
       "<span class='bdm-note'>" + sc.text + "</span></td><td>" + p.pos +
       "</td><td class='bdm-score'>" + sc.score + "点</td><td>実際は" + p.team + p.label + "</td></tr>";
   }).join("");
-  var avgScore = picks.length ? Math.round(totalScore / picks.length * 10) / 10 : 0;
+  var avgScore = avgScoreOf(picks);
+  // 12球団の平均点（自チーム含む）。平均の高い順、同点は同順位。
+  var teamScores = TEAMS.map(function(t, i){
+    var list = t === team ? picks : (teamPicks[t] || []);
+    return {team: t, count: list.length, avg: avgScoreOf(list), order: i};
+  }).sort(function(a, b){
+    if (a.avg === null && b.avg === null) return a.order - b.order;
+    if (a.avg === null) return 1;
+    if (b.avg === null) return -1;
+    if (b.avg !== a.avg) return b.avg - a.avg;
+    if (b.count !== a.count) return b.count - a.count;
+    return a.order - b.order;
+  });
+  var rank = 0, prevAvg = null;
+  var teamScoreRows = teamScores.map(function(r, i){
+    if (r.avg === null) { rank = null; }
+    else if (prevAvg === null || r.avg !== prevAvg) { rank = i + 1; prevAvg = r.avg; }
+    return "<tr" + (r.team === team ? " class='bdm-me-row'" : "") + "><td>" +
+      (rank === null ? "―" : rank + "位") + "</td><td>" + r.team +
+      (r.team === team ? "（自チーム）" : "") + "</td><td class='bdm-score'>" +
+      fmtAvg(r.avg) + "</td><td>" + r.count + "名</td></tr>";
+  }).join("");
+  var teamScoreHtml = "<h3>12球団の平均点</h3>" +
+    "<p class='bdm-note'>各球団の点数は、指名した選手の点数の平均です。</p>" +
+    "<div class='bdm-team-scores'><table><tr><th>順位</th><th>球団</th>" +
+    "<th>平均点</th><th>指名人数</th></tr>" + teamScoreRows + "</table></div>";
   var others = waiver().filter(function(t){ return t !== team; }).map(function(t){
     var list = teamPicks[t] || [];
     var items = list.map(function(p){
+      var sc = scoreOf(p.name, p.pos === "投手" ? "p" : "b");
       return "<li>" + p.label + " " + p.name + "（" + p.pos + "・" + p.school + "）" +
+        " <span class='bdm-score'>" + sc.score + "点</span>" +
         (p.hidden ? "【隠し球指名！】" : "") + "</li>";
     }).join("");
-    return "<details><summary>" + t + "（" + list.length + "名）</summary><ul>" +
+    return "<details><summary>" + t + "（" + list.length + "名・平均" +
+      fmtAvg(avgScoreOf(list)) + "）</summary><ul>" +
       (items || "<li>指名なし</li>") + "</ul></details>";
   }).join("");
   var gemCount = 0;
   Object.keys(teamPicks).forEach(function(t){
     teamPicks[t].forEach(function(p){ if (p.hidden) gemCount++; });
   });
-  $("bdm-result-body").innerHTML = "<p class='bdm-note'><b>チーム点数：合計" + totalScore + "点／平均" + avgScore + "点</b>（" + picks.length + "名）</p>" +
+  $("bdm-result-body").innerHTML = "<p class='bdm-note'><b>自チーム（" + team + "）の点数：平均" + fmtAvg(avgScore) + "</b>（" + picks.length + "名）</p>" +
     "<div class='bdm-scroll'><table><tr><th>指名</th><th>選手（ベスト年の成績）</th><th>守備</th><th>点数</th><th>実際の指名</th></tr>" +
     rows + "</table></div><p class='bdm-note'>ポジション内訳：" + posText +
     "／他球団の隠し球指名：" + gemCount + "件／本家" + team + "が実際に指名した選手との一致：" + sameTeam + "名（うち順位まで一致 " + exact + "名）</p>" +
-    "<p class='bdm-note'>" + SCORE_NOTE + "</p>" +
+    "<p class='bdm-note'>" + SCORE_NOTE + "</p>" + teamScoreHtml +
     "<h3>他11球団の指名結果</h3><div class='bdm-others'>" + others + "</div>";
     save.plays++;
   save.clears[year + "-" + team] = (save.clears[year + "-" + team] || 0) + 1;
@@ -1110,10 +1152,8 @@ function resultCanvas(){
   x.fillStyle = "#ffffff"; x.font = "bold 44px sans-serif";
   x.fillText("ベストドラフトメーカー", 60, 80);
   x.font = "32px sans-serif"; x.fillStyle = "#e8f1f7";
-  var canvasTotal = picks.reduce(function(a, p){
-    return a + scoreOf(p.name, p.pos === "投手" ? "p" : "b").score; }, 0);
   x.fillText(year + "年 " + team + "のドラフトをやり直しました（" + picks.length +
-    "名指名・合計" + canvasTotal + "点）", 60, 135);
+    "名指名・平均" + fmtAvg(avgScoreOf(picks)) + "）", 60, 135);
   var colW = 1080 / cols;
   picks.forEach(function(p, i){
     var col = 40 + Math.floor(i / perCol) * colW, row = 205 + (i % perCol) * rowH;
@@ -1316,7 +1356,7 @@ var sc = scoreOf(m.player.name, i < 9 ? "b" : "p");
 m.score = sc; total += sc.score;
 });
 var avg = Math.round(total / members.length * 10) / 10;
-html += "<p><b>チーム点数：合計" + total + "点／平均" + avg + "点</b>（18人）</p>";
+html += "<p><b>チーム点数：平均" + avg.toFixed(1) + "点</b>（18人）</p>";
 members.forEach(function(m){
 if (m.slot.group!== group) { group = m.slot.group; html += "<h3>" + group + "</h3>";}
 html += "<p><b>" + m.slot.label + "</b>　" + m.player.name +
@@ -1352,8 +1392,9 @@ members.forEach(function(m, i){
 m.score = scoreOf(m.player.name, i < 9 ? "b" : "p");
 canvasTotal += m.score.score;
 });
+var canvasAvg = members.length ? Math.round(canvasTotal / members.length * 10) / 10 : null;
 x.fillText(decadeYears[0] + "〜" + decadeYears[4] + "年 " + team +
-"のベストメンバー（合計" + canvasTotal + "点）", 60, 140);
+"のベストメンバー（平均" + fmtAvg(canvasAvg) + "）", 60, 140);
 var y = 215, group = "";
 members.forEach(function(m){
 if (m.slot.group!== group) {
