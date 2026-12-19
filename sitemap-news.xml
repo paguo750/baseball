@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ono-kazuo-softbank-morishita-fa-compensation-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・大野稼頭央、森下暢仁FAの人的補償候補に浮上か　22歳左腕は2軍先発で防御率2.53、左肘手術からの回復が焦点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-sato-teruaki-hanshin-farewell-ceremony-koshien-january.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明の壮行会、阪神が1月・甲子園有力で計画　カブス移籍の三冠王へ感謝の場、球団社長は早くも再獲得にラブコール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-tsutsugo-yoshitomo-contract-renewal-january-dena.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T07:00:00+09:00</news:publication_date>
+      <news:title>DeNA・筒香嘉智、契約更改は1月へ　「心に引っかかるものがあるままではプレーできない」残留決断の胸中と牧秀悟も未更改</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-oda-shoki-giants-yamada-sakakibara-oyokawa-voices.html</loc>
     <news:news>
       <news:publication>
