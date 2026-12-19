@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-hanshin-sakakibara-nanato-hotoku-encouragement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ1榊原七斗、母校・報徳学園の激励会で誓い　ヤクルト佐藤悠太、日本ハム岡田光平と約100人の前で門出</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-chunichi-vantelin-home-run-wing-toriya-sobue.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:00:00+09:00</news:publication_date>
+      <news:title>中日バンテリンドームのホームランウイングは「自分で首を絞めた」　鳥谷敬氏と祖父江大輔氏が語る最下位と満員の裏側</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ohtani-shohei-nhk-special-2026-two-way.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平「悔しかった。消化不良の1年」　NHKスペシャルは今夜21時放送、岐路に立つ二刀流の苦悩に迫る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-oda-shoki-giants-draft-fairness-ohtani.html</loc>
     <news:news>
       <news:publication>
