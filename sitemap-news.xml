@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-latin-prospects-npb-lockout-pacheco-softbank.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:00:00+09:00</news:publication_date>
+      <news:title>中南米の逸材がNPBへ流出か　ロックアウトで国際アマチュア契約に暗雲、ソフトバンクの15歳パチェコ獲得に米球界が懸念</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-taguchi-kazuto-rangers-minor-imanaga.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T13:00:00+09:00</news:publication_date>
+      <news:title>田口麗斗、レンジャーズとマイナー契約へ　ヤクルト戦力外からプエルトリコWL経由で再出発、昇格すれば今永昇太と共闘</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-giants-masuda-riku-number-61-sakamoto.html</loc>
     <news:news>
       <news:publication>
