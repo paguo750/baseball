@@ -655,3 +655,14 @@ body.top-page .fv4-hero .wrap > :last-child{margin-bottom:0}
 .affiliate-box p{color:#444}
 .affiliate-box a{color:#12283f;font-weight:700}
 .pr-badge{display:inline-block;background:#8a6a3b;color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:2px 8px}
+
+/* ===== 2026-12-19 Ikeda指示：トップ モバイル最上部の余白を約半分に =====
+   実測（390px）ヘッダー下端→キッカー 72px（広告枠余白16＋main上16＋
+   ヒーロー上28＋キッカー上12）。main上16→6／ヒーロー上28→12／
+   キッカー上12→2 で合計36px削り、72px→36px（約半分）。PC不変。
+   ヘッダー・ヒーローのネイビー面と白色基調は維持。 */
+@media (max-width:759px){
+  body.top-page main{padding-top:6px}
+  body.top-page .fv4-hero{padding-top:12px}
+  body.top-page .fv4-hero .fv4-kicker{margin-top:2px}
+}
