@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
 <title>2027年シーズン順位予想｜みんなの予想を集めよう | ぱぐスタ</title>
-<meta name="description" content="2027年シーズンのセ・リーグとパ・リーグの順位（1位〜6位）を予想して投票するコーナーです。みんなの予想の集計結果は、締め切り後にこのページと記事、Xで発表します。">
+<meta name="description" content="2027年シーズンのセ・リーグとパ・リーグの順位（1位〜6位）を予想して投票するコーナーです。回答すると、みんなの予想の途中経過（割合）が見られます。最終結果は締め切り後にこのページと記事、Xで発表します。">
 <link rel="canonical" href="https://baseball.pug-o.jp/yosou/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="2027年シーズン順位予想｜みんなの予想を集めよう | ぱぐスタ">
-<meta property="og:description" content="2027年シーズンのセ・リーグとパ・リーグの順位（1位〜6位）を予想して投票するコーナーです。みんなの予想の集計結果は、締め切り後にこのページと記事、Xで発表します。">
+<meta property="og:description" content="2027年シーズンのセ・リーグとパ・リーグの順位（1位〜6位）を予想して投票するコーナーです。回答すると、みんなの予想の途中経過（割合）が見られます。最終結果は締め切り後にこのページと記事、Xで発表します。">
 <meta property="og:url" content="https://baseball.pug-o.jp/yosou/">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-yosou.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="2027年シーズン順位予想｜みんなの予想を集めよう | ぱぐスタ">
-<meta name="twitter:description" content="2027年シーズンのセ・リーグとパ・リーグの順位（1位〜6位）を予想して投票するコーナーです。みんなの予想の集計結果は、締め切り後にこのページと記事、Xで発表します。">
+<meta name="twitter:description" content="2027年シーズンのセ・リーグとパ・リーグの順位（1位〜6位）を予想して投票するコーナーです。回答すると、みんなの予想の途中経過（割合）が見られます。最終結果は締め切り後にこのページと記事、Xで発表します。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-yosou.png">
 <meta name="twitter:image:alt" content="2027年シーズン順位予想｜みんなの予想を集めよう | ぱぐスタ">
 <link rel="stylesheet" href="../style.css?v=20261213a">
@@ -45,6 +45,17 @@
 .yosou-btn.sub { background: #8a7a6a; font-size: .95rem; padding: 10px 26px; }
 .yosou-mine { display: none; }
 .yosou-status { color: #8a7a6a; font-size: .9rem; margin-top: 8px; }
+.yosou-progress { display: none; }
+.yosou-prog-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.yosou-prog-table { border-collapse: collapse; width: 100%; min-width: 300px; margin: 10px 0; background: #fffdf8; color: #3a2f28; font-size: .92rem; }
+.yosou-prog-table th, .yosou-prog-table td { border: 1px solid #e8ddd8; padding: 7px 4px; text-align: center; white-space: nowrap; }
+.yosou-prog-table th { background: #fdf6e3; color: #3a2f28; }
+.yosou-prog-table td.team { text-align: left; font-weight: 700; }
+.yosou-prog-table td.mine { background: #fdeeda; color: #8a5a12; font-weight: 800; box-shadow: inset 0 0 0 2px #d9a441; }
+.yosou-prog-note { color: #8a7a6a; font-size: .9rem; }
+.yosou-prog-table td.dist { white-space: normal; text-align: left; background: #fffdf8; color: #3a2f28; font-size: .88rem; }
+.yosou-prog-table td.dist span { display: inline-block; margin: 2px 6px 2px 0; }
+.yosou-prog-table td.dist span.mine { background: #fdeeda; color: #8a5a12; font-weight: 800; border: 2px solid #d9a441; border-radius: 6px; padding: 0 4px; }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
@@ -57,13 +68,19 @@
     <span class="badge">順位予想</span>
     <h1>2027年シーズン順位予想</h1>
     <p>セ・リーグとパ・リーグ、それぞれ1位〜6位を予想して投票するコーナーです。贔屓の球団への期待でも、冷静な戦力分析でもOK。あなたの予想を聞かせてください。</p>
-    <p>予想の受け付けは、<strong>2027年シーズン開幕の前日18:00まで</strong>（正確な日付は、日程が確定したらこのページでお知らせします）。締め切り後に集計して、結果はこのページと結果発表の記事、Xで発表します。シーズン終了後には、実際の順位との答え合わせも行います。</p>
+    <p>予想の受け付けは、<strong>2027年シーズン開幕の前日18:00まで</strong>（正確な日付は、日程が確定したらこのページでお知らせします）。回答すると、みんなの予想の途中経過（どの球団が何位に予想されているかの割合）がその場で見られます。最終結果は締め切り後に集計して、このページと結果発表の記事、Xで発表します。シーズン終了後には、実際の順位との答え合わせも行います。</p>
   </div>
 
   <section class="card yosou-mine" id="yosou-mine">
     <h2>あなたの予想（送信済み）</h2>
     <div id="yosou-mine-body"></div>
     <p>予想は下のフォームから締め切りまで変更できます。取り消しもできます。</p>
+  </section>
+
+  <section class="card yosou-progress" id="yosou-progress">
+    <h2>みんなの予想（途中経過）</h2>
+    <div id="yosou-progress-body"></div>
+    <p><button type="button" class="yosou-btn sub" id="yosou-progress-refresh">途中経過を更新する</button></p>
   </section>
 
   <section class="card">
@@ -99,7 +116,7 @@
       <button type="button" class="yosou-btn sub" id="yosou-cancel" style="display:none;">予想を取り消す</button>
     </p>
     <p class="yosou-status" id="yosou-status"></p>
-    <p>受付中は、みんなの予想の集計（どの球団が何位に予想されているか）は表示しません。結果は締め切り後に発表します。</p>
+    <p>送信すると、その場でみんなの予想の途中経過（割合のみ）が見られます。取り消すと途中経過も見えなくなります。最終結果は締め切り後に発表します。</p>
   </section>
 
   <section class="card">
@@ -112,7 +129,7 @@
   <div class="inner">
     <div>baseball.pug-o.jp</div>
     <div><a href="../about.html">飼い主について</a>／<a href="../board.html">みんなの掲示板</a>／<a href="../privacy.html">プライバシーポリシー</a>／<a href="../contact.html">お問い合わせ</a>／<a href="../wakate.html">期待の若手</a>／<a href="../players.html">選手一覧</a></div>
-    <div class="hb-footer-links"><a href="https://baseball.pug-o.jp/transfers.html">移籍まとめ</a>／<a href="https://baseball.pug-o.jp/records/">記録</a>／<a href="https://baseball.pug-o.jp/metrics/">指標解説</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/players/compare.html">選手比較</a>／<a href="https://baseball.pug-o.jp/wakate.html">期待の若手</a>／<a href="https://baseball.pug-o.jp/youtubers.html">YouTuber</a>／<a href="https://baseball.pug-o.jp/draft/">ドラフト</a>／<a href="https://baseball.pug-o.jp/yosou/">順位予想</a>／<a href="https://baseball.pug-o.jp/quiz/">クイズ</a>／<a href="https://baseball.pug-o.jp/cards/">カード図鑑</a>／<a href="https://baseball.pug-o.jp/#fav-team-news">推し球団ニュース</a>／<a href="https://baseball.pug-o.jp/tags/前田悠伍.html">前田悠伍</a>／<a href="https://baseball.pug-o.jp/tags/柴田獅子.html">柴田獅子</a>／<a href="https://baseball.pug-o.jp/game/board.html">ゲーム掲示板</a>／<a href="https://baseball.pug-o.jp/cards/rookie.html">ルーキーカード</a>／<a href="https://baseball.pug-o.jp/cards/calendar.html">発売カレンダー</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a></div>
+    <div class="hb-footer-links"><a href="https://baseball.pug-o.jp/transfers.html">移籍まとめ</a>／<a href="https://baseball.pug-o.jp/records/">記録</a>／<a href="https://baseball.pug-o.jp/metrics/">指標解説</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/players/compare.html">選手比較</a>／<a href="https://baseball.pug-o.jp/wakate.html">期待の若手</a>／<a href="https://baseball.pug-o.jp/youtubers.html">YouTuber</a>／<a href="https://baseball.pug-o.jp/draft/">ドラフト</a>／<a href="https://baseball.pug-o.jp/yosou/">順位予想</a>／<a href="https://baseball.pug-o.jp/quiz/">クイズ</a>／<a href="https://baseball.pug-o.jp/cards/">カード図鑑</a>／<a href="https://baseball.pug-o.jp/mystadium/#fav-team-news">推し球団ニュース</a>／<a href="https://baseball.pug-o.jp/tags/前田悠伍.html">前田悠伍</a>／<a href="https://baseball.pug-o.jp/tags/柴田獅子.html">柴田獅子</a>／<a href="https://baseball.pug-o.jp/game/board.html">ゲーム掲示板</a>／<a href="https://baseball.pug-o.jp/cards/rookie.html">ルーキーカード</a>／<a href="https://baseball.pug-o.jp/cards/calendar.html">発売カレンダー</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a></div>
     <div>© 2026 ぱぐお</div>
   </div>
 </footer>
@@ -124,12 +141,17 @@
   var TEAMS = {"cl": ["giants", "tigers", "baystars", "carp", "dragons", "swallows"], "pl": ["hawks", "fighters", "buffaloes", "eagles", "lions", "marines"]};
   var NAMES = {"giants": "読売ジャイアンツ", "tigers": "阪神タイガース", "baystars": "横浜DeNAベイスターズ", "carp": "広島東洋カープ", "dragons": "中日ドラゴンズ", "swallows": "東京ヤクルトスワローズ", "hawks": "福岡ソフトバンクホークス", "fighters": "北海道日本ハムファイターズ", "buffaloes": "オリックス・バファローズ", "eagles": "東北楽天ゴールデンイーグルス", "lions": "埼玉西武ライオンズ", "marines": "千葉ロッテマリーンズ"};
   var LEAGUES = ['cl', 'pl'];
+  var SHORT = { giants: '巨人', tigers: '阪神', baystars: 'DeNA', carp: '広島', dragons: '中日', swallows: 'ヤクルト',
+                hawks: 'ホークス', fighters: '日本ハム', buffaloes: 'オリックス', eagles: '楽天', lions: '西武', marines: 'ロッテ' };
   var sels = Array.prototype.slice.call(document.querySelectorAll('.yosou-sel'));
   var submitBtn = document.getElementById('yosou-submit');
   var cancelBtn = document.getElementById('yosou-cancel');
   var statusEl = document.getElementById('yosou-status');
   var mineEl = document.getElementById('yosou-mine');
   var mineBody = document.getElementById('yosou-mine-body');
+  var progEl = document.getElementById('yosou-progress');
+  var progBody = document.getElementById('yosou-progress-body');
+  var progBtn = document.getElementById('yosou-progress-refresh');
   function path(lg, slug, rank){ return '/yosou/2027/' + lg + '-' + slug + '-' + rank; }
   function load(){ try { var v = localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch(e){ return null; } }
   function save(pred){ try { if (pred) localStorage.setItem(KEY, JSON.stringify(pred)); else localStorage.removeItem(KEY); } catch(e){} }
@@ -184,6 +206,64 @@
     });
     return html;
   }
+  function getCounts(lg){
+    var qs = [];
+    TEAMS[lg].forEach(function(slug){
+      for (var rank = 1; rank <= 6; rank++) qs.push('path=' + encodeURIComponent(path(lg, slug, rank)));
+    });
+    return fetch(API + '?' + qs.join('&'))
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var rows = (d && d.data) || [], dist = {}, i = 0;
+        TEAMS[lg].forEach(function(slug){
+          dist[slug] = [];
+          for (var rank = 1; rank <= 6; rank++){ dist[slug].push(rows[i] ? (rows[i].time || 0) : 0); i++; }
+        });
+        return dist;
+      });
+  }
+  function renderLeague(lg, dist, mine){
+    var label = lg === 'cl' ? 'セ・リーグ' : 'パ・リーグ';
+    var ballots = 0;
+    TEAMS[lg].forEach(function(slug){ ballots += dist[slug][0]; });
+    if (!ballots) return '<h3>' + label + '</h3><p class="yosou-prog-note">まだ集計できる予想がありません。</p>';
+    var rows = TEAMS[lg].map(function(slug){
+      var total = 0, weighted = 0;
+      dist[slug].forEach(function(c, i){ total += c; weighted += c * (i + 1); });
+      return { slug: slug, dist: dist[slug], avg: total ? weighted / total : 0,
+               first: Math.round(dist[slug][0] * 100 / ballots) };
+    });
+    rows.sort(function(a, b){ return (a.avg - b.avg) || (b.first - a.first); });
+    var html = '<h3>' + label + '（途中経過）</h3><div class="yosou-prog-wrap"><table class="yosou-prog-table">'
+      + '<tr><th>球団</th><th>1位予想率</th><th>平均順位</th></tr>';
+    rows.forEach(function(r){
+      html += '<tr><td class="team">' + (SHORT[r.slug] || NAMES[r.slug]) + '</td>'
+        + '<td><strong>' + r.first + '%</strong></td><td>' + r.avg.toFixed(2) + '</td></tr>';
+      html += '<tr><td class="dist" colspan="3">';
+      r.dist.forEach(function(c, i){
+        var isMine = mine && mine[lg] && mine[lg][r.slug] === i + 1;
+        html += '<span' + (isMine ? ' class="mine" title="あなたの予想"' : '') + '>'
+          + (i + 1) + '位 ' + Math.round(c * 100 / ballots) + '%' + (isMine ? ' ★' : '') + '</span>';
+      });
+      html += '</td></tr>';
+    });
+    return html + '</table></div>';
+  }
+  function refreshProgress(scroll){
+    var mine = load();
+    if (!mine){ progEl.style.display = 'none'; progBody.innerHTML = ''; return; }
+    progEl.style.display = 'block';
+    progBody.innerHTML = '<p class="yosou-prog-note">途中経過を読み込んでいます…</p>';
+    Promise.all(LEAGUES.map(function(lg){ return getCounts(lg); }))
+      .then(function(dists){
+        progBody.innerHTML = LEAGUES.map(function(lg, i){ return renderLeague(lg, dists[i], mine); }).join('')
+          + '<p class="yosou-prog-note">★はあなたの予想です。割合は予想した人の中での割合で、票数は表示していません。各球団の下の行が順位ごとの予想割合です。平均順位が小さい順に並べています。最終結果は締め切り後に発表します。</p>';
+        if (scroll) progEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      })
+      .catch(function(){
+        progBody.innerHTML = '<p class="yosou-prog-note">途中経過を読み込めませんでした。「途中経過を更新する」を押してもう一度お試しください。</p>';
+      });
+  }
   function paint(){
     var mine = load();
     if (mine){
@@ -193,6 +273,7 @@
       cancelBtn.style.display = 'inline-block';
     } else {
       mineEl.style.display = 'none';
+      progEl.style.display = 'none';
       submitBtn.textContent = '予想を送信する';
       cancelBtn.style.display = 'none';
     }
@@ -216,7 +297,7 @@
     chain.then(function(){ return applyAll(next, 'inc'); })
       .then(function(){ save(next); statusEl.textContent = '予想を受け付けました。ありがとうございます！'; })
       .catch(function(){ statusEl.textContent = '送信に失敗しました。時間をおいてもう一度お試しください。'; })
-      .then(function(){ cancelBtn.disabled = false; validate(); paint(); });
+      .then(function(){ cancelBtn.disabled = false; validate(); paint(); if (load()) refreshProgress(true); });
   });
   cancelBtn.addEventListener('click', function(){
     var prev = load();
@@ -228,9 +309,11 @@
       .catch(function(){ statusEl.textContent = '取り消しに失敗しました。時間をおいてもう一度お試しください。'; })
       .then(function(){ cancelBtn.disabled = false; validate(); paint(); });
   });
+  progBtn.addEventListener('click', function(){ refreshProgress(false); });
   fillFrom(load());
   validate();
   paint();
+  refreshProgress(false);
 })();
 </script>
 </body>
