@@ -46,16 +46,23 @@
 .yosou-mine { display: none; }
 .yosou-status { color: #8a7a6a; font-size: .9rem; margin-top: 8px; }
 .yosou-progress { display: none; }
-.yosou-prog-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.yosou-prog-table { border-collapse: collapse; width: 100%; min-width: 300px; margin: 10px 0; background: #fffdf8; color: #3a2f28; font-size: .92rem; }
-.yosou-prog-table th, .yosou-prog-table td { border: 1px solid #e8ddd8; padding: 7px 4px; text-align: center; white-space: nowrap; }
-.yosou-prog-table th { background: #fdf6e3; color: #3a2f28; }
-.yosou-prog-table td.team { text-align: left; font-weight: 700; }
-.yosou-prog-table td.mine { background: #fdeeda; color: #8a5a12; font-weight: 800; box-shadow: inset 0 0 0 2px #d9a441; }
-.yosou-prog-note { color: #8a7a6a; font-size: .9rem; }
-.yosou-prog-table td.dist { white-space: normal; text-align: left; background: #fffdf8; color: #3a2f28; font-size: .88rem; }
-.yosou-prog-table td.dist span { display: inline-block; margin: 2px 6px 2px 0; }
-.yosou-prog-table td.dist span.mine { background: #fdeeda; color: #8a5a12; font-weight: 800; border: 2px solid #d9a441; border-radius: 6px; padding: 0 4px; }
+.yosou-prog-note { color: #8a7a6a; font-size: .88rem; }
+.yosou-prog-lg { margin: 18px 0 4px; font-size: 1.15rem; }
+.yosou-prog-legend { color: #8a7a6a; font-size: .82rem; margin: 0 0 8px; }
+.yp-team { background: #fffdf8; color: #3a2f28; border: 1px solid #e8ddd8; border-radius: 12px; padding: 10px 12px 12px; margin: 8px 0; }
+.yp-head { display: flex; align-items: center; gap: 8px; }
+.yp-order { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: #12283f; color: #fff; font-weight: 800; font-size: .9rem; display: flex; align-items: center; justify-content: center; }
+.yp-name { font-weight: 800; font-size: 1.08rem; }
+.yp-stats { margin-left: auto; text-align: right; font-size: .82rem; color: #8a7a6a; line-height: 1.35; white-space: nowrap; }
+.yp-stats b { color: #3a2f28; font-size: 1rem; }
+.yp-bar { height: 6px; background: #f0e6da; border-radius: 3px; margin: 8px 0 10px; overflow: hidden; }
+.yp-bar i { display: block; height: 100%; background: #c23a32; border-radius: 3px; }
+.yp-dist { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.yp-cell { background: #fdf6e3; color: #3a2f28; border: 1px solid #e8ddd8; border-radius: 8px; padding: 4px 0 5px; text-align: center; }
+.yp-cell small { display: block; color: #8a7a6a; font-size: .72rem; line-height: 1.2; }
+.yp-cell b { font-size: .95rem; }
+.yp-cell.mine { background: #fdeeda; color: #8a5a12; border: 2px solid #d9a441; padding: 3px 0 4px; }
+.yp-cell.mine small { color: #8a5a12; font-weight: 700; }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
@@ -118,6 +125,19 @@
     <p class="yosou-status" id="yosou-status"></p>
     <p>送信すると、その場でみんなの予想の途中経過（割合のみ）が見られます。取り消すと途中経過も見えなくなります。最終結果は締め切り後に発表します。</p>
   </section>
+
+  <!-- 送信待ち（約10秒）に見える位置の既存形スロット。送信をきっかけに
+       動的表示・差し込みはしない（誤クリック・レイアウトずれ回避）。
+       ページ表示時から固定高さで置き、ボタンとは距離を取る。 -->
+  <div class="pug-ad-slot" style="margin:24px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+  <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+  <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+  <div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2194126794" data-full-width-responsive="false"></ins></div>
+  <div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="4066058778" data-full-width-responsive="false"></ins></div>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
 
   <section class="card">
     <h2>感想は掲示板・コメントへ</h2>
@@ -186,14 +206,15 @@
       .then(function(r){ return r.json(); });
   }
   function applyAll(pred, action){
-    var chain = Promise.resolve();
+    // 対象パスは全て異なるので並列送信して待ち時間を短くする。
+    // 変更時は呼び出し側で desc 完了後に inc を始めるため、同一パスの競合はない。
+    var jobs = [];
     LEAGUES.forEach(function(lg){
       Object.keys(pred[lg] || {}).forEach(function(slug){
-        var p = path(lg, slug, pred[lg][slug]);
-        chain = chain.then(function(){ return post(p, action); });
+        jobs.push(post(path(lg, slug, pred[lg][slug]), action));
       });
     });
-    return chain;
+    return Promise.all(jobs);
   }
   function describe(pred){
     var html = '';
@@ -234,20 +255,23 @@
                first: Math.round(dist[slug][0] * 100 / ballots) };
     });
     rows.sort(function(a, b){ return (a.avg - b.avg) || (b.first - a.first); });
-    var html = '<h3>' + label + '（途中経過）</h3><div class="yosou-prog-wrap"><table class="yosou-prog-table">'
-      + '<tr><th>球団</th><th>1位予想率</th><th>平均順位</th></tr>';
-    rows.forEach(function(r){
-      html += '<tr><td class="team">' + (SHORT[r.slug] || NAMES[r.slug]) + '</td>'
-        + '<td><strong>' + r.first + '%</strong></td><td>' + r.avg.toFixed(2) + '</td></tr>';
-      html += '<tr><td class="dist" colspan="3">';
+    var html = '<h3 class="yosou-prog-lg">' + label + '</h3>'
+      + '<p class="yosou-prog-legend">平均順位が小さい順／バーは1位予想率／★はあなたの予想</p>';
+    rows.forEach(function(r, idx){
+      html += '<div class="yp-team"><div class="yp-head">'
+        + '<span class="yp-order">' + (idx + 1) + '</span>'
+        + '<span class="yp-name">' + (SHORT[r.slug] || NAMES[r.slug]) + '</span>'
+        + '<span class="yp-stats">1位予想 <b>' + r.first + '%</b><br>平均順位 <b>' + r.avg.toFixed(2) + '</b></span>'
+        + '</div><div class="yp-bar"><i style="width:' + r.first + '%"></i></div>'
+        + '<div class="yp-dist">';
       r.dist.forEach(function(c, i){
         var isMine = mine && mine[lg] && mine[lg][r.slug] === i + 1;
-        html += '<span' + (isMine ? ' class="mine" title="あなたの予想"' : '') + '>'
-          + (i + 1) + '位 ' + Math.round(c * 100 / ballots) + '%' + (isMine ? ' ★' : '') + '</span>';
+        html += '<div class="yp-cell' + (isMine ? ' mine' : '') + '"' + (isMine ? ' title="あなたの予想"' : '') + '>'
+          + '<small>' + (i + 1) + '位' + (isMine ? ' ★' : '') + '</small><b>' + Math.round(c * 100 / ballots) + '%</b></div>';
       });
-      html += '</td></tr>';
+      html += '</div></div>';
     });
-    return html + '</table></div>';
+    return html;
   }
   function refreshProgress(scroll){
     var mine = load();
@@ -257,7 +281,7 @@
     Promise.all(LEAGUES.map(function(lg){ return getCounts(lg); }))
       .then(function(dists){
         progBody.innerHTML = LEAGUES.map(function(lg, i){ return renderLeague(lg, dists[i], mine); }).join('')
-          + '<p class="yosou-prog-note">★はあなたの予想です。割合は予想した人の中での割合で、票数は表示していません。各球団の下の行が順位ごとの予想割合です。平均順位が小さい順に並べています。最終結果は締め切り後に発表します。</p>';
+          + '<p class="yosou-prog-note">割合は予想した人の中での割合で、票数は表示していません。最終結果は締め切り後に発表します。</p>';
         if (scroll) progEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
       })
       .catch(function(){
@@ -292,7 +316,7 @@
     if (!validate()) return;
     var next = current(), prev = load();
     submitBtn.disabled = true; cancelBtn.disabled = true;
-    statusEl.textContent = '送信しています…';
+    statusEl.textContent = '送信しています…そのままお待ちください。';
     var chain = prev ? applyAll(prev, 'desc') : Promise.resolve();
     chain.then(function(){ return applyAll(next, 'inc'); })
       .then(function(){ save(next); statusEl.textContent = '予想を受け付けました。ありがとうございます！'; })
