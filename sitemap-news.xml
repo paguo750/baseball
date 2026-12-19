@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-watanabe-shunsuke-nagoya-dome-mound.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:00:00+09:00</news:publication_date>
+      <news:title>元ロッテ・渡辺俊介氏、中日ナゴヤドームのマウンド傾斜に「15センチ削ったんじゃないか」　祖父江大輔氏は「ズルしてたらもっと強い」と爆笑反論</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-kanemaru-yumeto-curve-first-pitch-routine.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:00:00+09:00</news:publication_date>
+      <news:title>中日・金丸夢斗、投球練習の1球目にカーブを選ぶ理由　関大時代からのルーティンは「横振り」修正と縦振りの意識づけ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-karakawa-yuki-keisei-narita-station-master.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T03:00:00+09:00</news:publication_date>
+      <news:title>元ロッテ・唐川侑己、地元・京成成田駅で一日駅長　引退試合から77日、「唐川選手」から「唐川さん」へ変わった呼び方に実感</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-hanshin-sakakibara-nanato-hotoku-encouragement.html</loc>
     <news:news>
       <news:publication>
