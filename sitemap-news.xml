@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-imai-astros-fanfest-boras-salary-cap.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T10:00:00+09:00</news:publication_date>
+      <news:title>今井達也のアストロズ、1月ファンフェス延期　ボラス氏はサラリーキャップ不要論、吉田正尚・平良海馬・岡本和真ら日本人選手にも影</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-bauer-dominican-wl-ejected-sticky.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T10:00:00+09:00</news:publication_date>
+      <news:title>元DeNAバウアー、ドミニカWLで粘着物質疑惑の退場処分　本人はSNSで猛反論「手に何もついていなかった」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-ohtani-npb-return-lockout-rosenthal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T10:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の日本復帰は「制度上」可能と米記者　ロックアウト長期化なら他リーグ出場可、立ちはだかる10年7億ドル契約と故障リスク</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-enatsu-yutaka-memorial-game.html</loc>
     <news:news>
       <news:publication>
