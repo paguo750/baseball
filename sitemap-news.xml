@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-hiraishi-nomi-junk-sports-rakuten-bonus-orix-kabuto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T18:00:00+09:00</news:publication_date>
+      <news:title>平石洋介氏の楽天「ニンジン作戦」と能見篤史氏のオリックス「クワガタ」　ジャンクSPORTSで明かされた球界裏話</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-watanabe-riku-softbank-back-swing-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・渡邉陸、長打力アップへ「背中」に全集中　5球ごとに映像で見えない動きを確認する打ち込み</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-yoshida-masataka-angels-trade-candidate-rebuild.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T18:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚、エンゼルス再建案の移籍候補に浮上　残り1860万ドルを引き受け有望株も獲得する構想を米記者が提案</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-ohtani-shohei-ap-athlete-award-brunson.html</loc>
     <news:news>
       <news:publication>
