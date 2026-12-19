@@ -84,6 +84,14 @@
   </section>
   <section class="card">
     <h2>📜 更新履歴</h2>
+    <p class="upd-date">2026年12月19日</p>
+    <ul class="upd-list">
+      <li>結果画面に12球団の平均点を出すようにしました（自チームも他球団も、指名した選手の点数の平均で比べられます。他11球団の指名結果にも各球団の平均点と選手ごとの点数が付きます）</li>
+      <li>チーム点数は合計ではなく平均点で出す形にそろえました（結果カード画像と5年版のベストメンバーも平均点です）</li>
+    </ul>
+    <button type="button" class="hist-toggle" id="histBtn" aria-expanded="false">過去の更新履歴を見る ▼</button>
+    <div id="histPast" hidden>
+      <div class="upd-group">
     <p class="upd-date">2026年12月15日</p>
     <ul class="upd-list">
       <li>ベストドラフトメーカーを公開しました（2005〜2026年の全22年度・全球団で、その年のドラフトを自分でやり直せます）</li>
@@ -98,6 +106,11 @@
       <li>ドラフト画面にポジション別指名人数を表示しました（5年版は今年分と累計の両方）</li>
       <li>過去の記録（クリアした年度×球団・指名した選手コレクション）とドラフト指名選手データベースへの導線を追加しました</li>
     </ul>
+      </div>
+    </div>
+    <script>
+    document.getElementById('histBtn').addEventListener('click',function(){var p=document.getElementById('histPast');var b=document.getElementById('histBtn');var open=p.hidden;p.hidden=!open;b.setAttribute('aria-expanded',String(open));b.textContent=open?'過去の更新履歴を閉じる ▲':'過去の更新履歴を見る ▼'});
+    </script>
   </section>
   <section class="card">
     <h2>🎮 遊び方</h2>
@@ -108,7 +121,7 @@
       <li><strong>2位以降も巡ごとに指名</strong>：支配下・育成それぞれ「指名終了」ボタンを押すまで、選手が残っている限り指名を続けられます。</li>
       <li><strong>5年版はチーム編成へ</strong>：5年分終わったら、指名した選手の中からベストナイン（指名打者含む9人）・ローテーション6人・中継ぎ2人・守護神1人の計18人を選びます。</li>
       <li><strong>結果をシェア</strong>：結果はカード画像で保存したり、Xに画像でシェアしたりできます。</li>
-      <li><strong>点数つけ</strong>：選んだ選手の一番いい年の成績（野手は打率・本塁打・打点・OPS、投手は防御率・勝敗・セーブ／ホールドなど）を表示して点数化し、チームの合計・平均点が出ます。大谷翔平だけは二刀流として野手枠と投手枠の両方に入れられ、それぞれのベスト年で評価されます。</li>
+      <li><strong>点数つけ</strong>：選んだ選手の一番いい年の成績（野手は打率・本塁打・打点・OPS、投手は防御率・勝敗・セーブ／ホールドなど）を表示して点数化し、自チームも他球団も指名選手の平均点で比べられます（結果画面に12球団の平均点が出ます）。大谷翔平だけは二刀流として野手枠と投手枠の両方に入れられ、それぞれのベスト年で評価されます。</li>
       <li><strong>記録を見返す</strong>：セットアップ画面で、クリアした年度×球団と指名した選手コレクションを見返せます。実際の指名は<a href="../">ドラフト指名選手データベース</a>（<a href="../2026.html">2026年</a>／<a href="../2025.html">2025年</a>／<a href="../2024.html">2024年</a>）でも確認できます。</li>
     </ol>
   </section>
