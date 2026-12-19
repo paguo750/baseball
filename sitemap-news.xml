@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-ohtani-mvp-ranking-since-2000.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T11:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、「2000年以降最高のMVP」ランキングで最高6位　米メディア選出、1・2位はボンズが独占</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-yakult-takeoka-ryusei-mizuno-ideal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T11:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・武岡龍世、理想像は日本ハム水野達稀「守備がうまいし長打も」　98試合出場の飛躍から圧倒的なレギュラー奪取へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-dena-sano-keita-trajekt-arc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T11:00:00+09:00</news:publication_date>
+      <news:title>DeNA・佐野恵太、最新打撃装置トラジェクトアーク導入に感謝　日本シリーズ4連敗で痛感したソフトバンクとの差を埋める新兵器</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-imai-astros-fanfest-boras-salary-cap.html</loc>
     <news:news>
       <news:publication>
