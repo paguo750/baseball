@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ochiai-hiromitsu-doala-contract-bread-620g.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T08:00:00+09:00</news:publication_date>
+      <news:title>落合博満氏、中日ドアラの契約更改「食パン620グラム」現状維持に異議　「ドラゴンズで一番の稼ぎ頭」来季は10倍・100倍交渉を提案</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-hanshin-koshikawa-kanemaru-yamashita-kandai-naruto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T08:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ6越川海翔、関大同期の中日・金丸夢斗撃ちに「油断をつければ」　育成1位山下健信は鳴門凱旋と“工藤ロード”で支配下狙う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-ono-kazuo-softbank-morishita-fa-compensation-candidate.html</loc>
     <news:news>
       <news:publication>
