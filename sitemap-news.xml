@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-enatsu-yutaka-memorial-game.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:00:00+09:00</news:publication_date>
+      <news:title>阪神、江夏豊さんの追悼試合を来季実施へ　甲子園の巨人戦で「黄金左腕」を送る舞台を検討</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-giants-mata-samsung-lions-kbo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:00:00+09:00</news:publication_date>
+      <news:title>前巨人ブライアン・マタ、韓国サムスン入りが正式発表　総額90万ドル、巨人の残留要請を振り切り新天地へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-19-dodgers-sasaki-roki-takano-shuta-baseball-class.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・佐々木朗希、オフの相棒はロッテ高野修汰　1年目は会話ゼロ、熊本の野球教室で2年連続の共演</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-19-hanshin-oyama-32nd-birthday-hawaii.html</loc>
     <news:news>
       <news:publication>
