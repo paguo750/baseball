@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-kobayashi-tessaburo-oda-shoki-giants-yokohama-taiwan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T17:00:00+09:00</news:publication_date>
+      <news:title>横浜のエース小林鉄三郎、巨人入りの織田翔希に「いつかまた勝負したい」　神奈川選抜で22日から台湾遠征へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-yamazato-takara-sakakibara-nanato-takasago-draft1-rivals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T17:00:00+09:00</news:publication_date>
+      <news:title>広島ドラ1山里宝と阪神ドラ1榊原七斗、高砂市の同郷ライバルが表敬訪問　「いつも先を行く存在」にプロでは「足を止めていただいて」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-mune-yuma-dena-yokohama-hayato-baseball-clinic-hometown.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T17:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宗佑磨、母校・横浜隼人で野球教室　FA移籍で地元横浜へ「うれしく思う」、背番号1のユニホームはお預けでジャージー姿</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-bauer-sticky-ball-video-dominican-winter-league-suspension.html</loc>
     <news:news>
       <news:publication>
