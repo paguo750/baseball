@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-dena-maki-shugo-contract-january-ishida-yutaro-18.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:00:00+09:00</news:publication_date>
+      <news:title>DeNA・牧秀悟、越年更改の理由を説明「初めて腹を割って話せている」　石田裕太郎は背番号18で来季へ決意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-hiroshima-higashihama-nick-okinawa-camp-carp-fes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:00:00+09:00</news:publication_date>
+      <news:title>広島・東浜巨、カープフェス初参加で約600人の前でトーク　地元沖縄キャンプへ「暖かい所でできるのはメリット」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-seibu-kaino-hiroshi-164-sato-shunsuke-driveline-samurai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:00:00+09:00</news:publication_date>
+      <news:title>西武・甲斐野央、164キロと侍ジャパン復帰へ意欲　佐藤隼輔は初の渡米自主トレから帰国し「人生観が変わった」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-kobayashi-tessaburo-oda-shoki-giants-yokohama-taiwan.html</loc>
     <news:news>
       <news:publication>
