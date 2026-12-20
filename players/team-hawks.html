@@ -175,10 +175,12 @@ tr.sal-hide{display:none}
     var rs=rows();
     rs.forEach(function(r,i){r.classList.toggle("sal-hide",!expanded&&i>=limit);});
     var btn=document.getElementById("sal-team-more");
-    if(btn) btn.style.display=(!expanded&&rs.length>limit)?"":"none";
+    if(btn){btn.style.display=(rs.length>limit)?"":"none";
+      btn.textContent=expanded?"閉じる":"もっと見る";
+      btn.setAttribute("aria-expanded",String(expanded));}
   }
   var more=document.getElementById("sal-team-more");
-  if(more) more.addEventListener("click",function(){expanded=true;applyLimit();});
+  if(more) more.addEventListener("click",function(){expanded=!expanded;applyLimit();});
   var bar=document.querySelector('.sal-sort[data-target="sal-team"]');
   if(bar) bar.addEventListener("click",function(e){
     var b=e.target.closest("button[data-sort]"); if(!b) return;
