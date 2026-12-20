@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-tanaka-masahiro-markun-lab-2026-koshien.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・田中将大、マー君ラボ5回目で中学3年生6人を指導　教え子・北田莉玖の甲子園決勝登板に「うれしい」、40歳超えの現役へ「それなりにやります」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-okamoto-kazuma-kato-gosuke-analyst-tsunematsu-kotaro-cubs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:00:00+09:00</news:publication_date>
+      <news:title>岡本和真の33本塁打を支えた加藤豪将アナリスト、修正秘話は「プレートに近く立つ」　カブス傘下・常松広太郎は「この道を選んで良かった」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-softbank-morishita-compensation-protect-jojima-kokubo-maeda-rotation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、森下暢仁FA人的補償のプロテクト28人は「決まってはいます」　城島健司CBOが明かし、小久保裕紀監督は前田悠伍ら先発競争の激化を歓迎</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-dena-maki-shugo-contract-january-ishida-yutaro-18.html</loc>
     <news:news>
       <news:publication>
