@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-takagi-yutaka-hanshin-not-one-strong-sato-hole-kojima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:00:00+09:00</news:publication_date>
+      <news:title>高木豊氏、FA3人獲得の阪神は「1強にはならない」　佐藤輝明の穴は森下翔太だけでは埋まらず、小島和哉には10勝を要求</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-mlb-fa-contract-top10-sato-suzuki-taira-japanese.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:00:00+09:00</news:publication_date>
+      <news:title>MLB・FA契約総額トップ10に日本人3選手、佐藤輝明は野手最高の6年1億2000万ドル、鈴木誠也は平均年俸アジア最高、平良海馬も8位</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-sunday-morning-ochiai-nakahata-martinez-takemaru-sugiyama.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:00:00+09:00</news:publication_date>
+      <news:title>サンモニ落合博満氏と中畑清氏の今季投手総括、巨人マルティネスは「500セーブまで」、竹丸和幸は屋台骨、ソフトバンク杉山一樹には唯一の喝</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-fa-compensation-candidates-noto-shuto-watanabe-riku.html</loc>
     <news:news>
       <news:publication>
