@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hiroshima-saito-yuta-kuroda-ultra-nakamura-shosei-miyoshi-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T05:00:00+09:00</news:publication_date>
+      <news:title>広島・斉藤優汰、黒田博樹氏の「7勝して規定に乗れ」に応える誓い　中村奨成らと三次の野球教室で来季へ刺激</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-okabayashi-ishizuka-ajitani-mie-symposium-yume-no-mukou.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T05:00:00+09:00</news:publication_date>
+      <news:title>中日・岡林勇希「大事なのは基礎と継続」　巨人・石塚裕惺、味谷大誠らと三重シンポジウムで高校球児約360人を指導</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-koshien-ginsan-expansion-lighting-tower-removal-150-oku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T05:00:00+09:00</news:publication_date>
+      <news:title>甲子園球場、銀傘拡張工事で一塁側照明塔が姿を消す　総工費150億円、2028年3月完成へ甲子園ボウルでも骨組みあらわに</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-orix-yamaoka-taisuke-sushi-event-starter-preparation.html</loc>
     <news:news>
       <news:publication>
