@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-takahashi-yoshinobu-daiei-gyakushimei-ikenoue.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T02:00:00+09:00</news:publication_date>
+      <news:title>慶大・高橋由伸を逆指名で狙ったダイエーが断念した理由、元スカウト池之上格氏が明かす　後藤寿彦監督から「関東のチームに行きたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-team-amagi-mugitani-yusuke-orix-kondo-kensuke.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T02:00:00+09:00</news:publication_date>
+      <news:title>オリックス・麦谷祐介、近藤健介率いるチーム天城へ来年1月から参加　西川龍馬は「人間的にたたき直す」と厳しい指導を予告</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-jojima-kenji-oda-shoki-giants-softbank-evaluation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T02:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・城島健司CBO、織田翔希の巨人入りに「日本のプロ野球のために頑張ってもらいたい」　ドラフト前日は強行指名も示唆した高評価</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-oscar-colas-softbank-mexico-winter-league-venados.html</loc>
     <news:news>
       <news:publication>
