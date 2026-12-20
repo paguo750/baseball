@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-fujii-kensho-winter-league-oda-shoki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:00:00+09:00</news:publication_date>
+      <news:title>巨人・藤井健翔、ウィンターリーグ16試合で打率.351・2本塁打13打点　LINE友達の織田翔希には「尊敬です、先に1軍に行かれないように」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-oda-shoki-giants-takahashi-yoshinobu-uehara-koji-ace.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:00:00+09:00</news:publication_date>
+      <news:title>織田翔希の巨人入りに高橋由伸ヘッドと上原浩治氏が期待　「まずはジャイアンツのエースに」「素質は間違いなくある」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-imanaga-shota-sunrise-project-taguchi-reito-rangers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T13:00:00+09:00</news:publication_date>
+      <news:title>今永昇太、SUNRISEプロジェクト発足イベントで子供たちと交流　レンジャーズで田口麗斗との共闘も「ノウハウを聞けたらうれしい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-hummel-cubs-minor-contract-spring-training-invite.html</loc>
     <news:news>
       <news:publication>
