@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-mlb-lockout-free-agents-japan-possibility-arozarena-happ.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト長期化なら大物FAの来日も　アロザレーナ、ハップ、イグレシアスら市場に残る10人の動向にFull-Countが注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-hiroshima-tamura-shogo-run-support-158.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:00:00+09:00</news:publication_date>
+      <news:title>広島・玉村昇悟、防御率2.64でも2勝6敗　援護率1.58は70回以上で12球団唯一の1点台、7回投げ切った4試合も白星なし</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ochiai-nakahata-sunday-morning-oda-shoki-sato-teruaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:00:00+09:00</news:publication_date>
+      <news:title>落合博満氏と中畑清氏、サンモニで織田翔希の巨人入りと佐藤輝明の三冠王を総括　開幕一軍の条件は「キャンプとオープン戦を乗り切ること」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-ohtani-shohei-deferred-money-dodgers-funding-deadline.html</loc>
     <news:news>
       <news:publication>
