@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-orix-yamaoka-taisuke-sushi-event-starter-preparation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:00:00+09:00</news:publication_date>
+      <news:title>オリックス・山岡泰輔、すしイベントの“大将スタイル”が話題　杉本裕太郎らと参加し「上手くなりません」、来季は先発準備で巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-lee-seung-yeop-seoul-building-valuation-104-oku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:00:00+09:00</news:publication_date>
+      <news:title>元巨人イ・スンヨプ、ソウル聖水洞のビル評価額は約140億円　2009年取得から約104億円増、韓国メディアが「先見の明」と注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-giants-ogasawara-shinnosuke-fujisawa-baseball-school-zero-distance.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:00:00+09:00</news:publication_date>
+      <news:title>巨人・小笠原慎之介、故郷・藤沢で「ゼロ距離」野球教室　小学生の「なんで巨人？」に中日は「最後までオファーがなかった」と舞台裏</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-rakuten-eagles-spring-camp-2027-kin-hyuga-schedule.html</loc>
     <news:news>
       <news:publication>
