@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-oscar-colas-softbank-mexico-winter-league-venados.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T01:00:00+09:00</news:publication_date>
+      <news:title>元ソフトバンク・オスカー・コラス、メキシコウインターリーグのベナドス加入　今季は打率.307・16本塁打、MLBデビューから3年の現在地</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-nolan-gorman-sato-teruaki-replacement-fan-talk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T01:00:00+09:00</news:publication_date>
+      <news:title>阪神、佐藤輝明の後釜候補にメジャー通算83発のノーラン・ゴーマンの名前　ファンの間で浮上も獲得報道はまだなし</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-sugano-tomoyuki-food-ramen-6500-mother-gohan-no-tomo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T01:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、米国ではラーメン一杯約6500円に驚き　母の「ご飯のお供」を持ち歩き、巨人復帰の去就はなお未定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-imanaga-shota-rangers-espn-al-west-second.html</loc>
     <news:news>
       <news:publication>
