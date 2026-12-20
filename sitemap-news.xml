@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-fukushima-kein-skips-hawaii-trip-outfield-battle.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・福島圭音、優勝旅行を返上して1日約6時間の「自分磨き」　中川圭太・上林誠知ら加入の外野サバイバルへ打撃改造</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-kudo-taisei-kinoshita-rito-velocity-rivalry-hawaii.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・工藤泰成と木下里都、来季は最速163キロ対161キロの球速勝負　ハワイ対談で「ホールド数以外で負けない」と同期の意地</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-sugano-tomoyuki-rockies-unsung-hero-fan-vote-giants-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T06:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、ロッキーズ専門メディアの「陰のヒーロー」ファン投票で41.1％の1位　巨人復帰も含め去就はロックアウト明けの決断待ち</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-hiroshima-saito-yuta-kuroda-ultra-nakamura-shosei-miyoshi-school.html</loc>
     <news:news>
       <news:publication>
