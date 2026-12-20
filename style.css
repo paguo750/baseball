@@ -666,3 +666,34 @@ body.top-page .fv4-hero .wrap > :last-child{margin-bottom:0}
   body.top-page .fv4-hero{padding-top:12px}
   body.top-page .fv4-hero .fv4-kicker{margin-top:2px}
 }
+
+/* more-fold-close-20261220: 「もっと見る」は開いたら末尾へ移って「閉じる」になる（Ikeda指示2026-12-20、全サイト標準）。
+   summary を flex の order で一覧の末尾へ送り、文言を「閉じる」に差し替える。閉じれば元の位置・文言に戻る。
+   情報はHTML内に全部残る（SEO・内部リンク不変）。色は既存 summary の指定を継ぐ（ダークモード含む）。 */
+details.list-more[open],
+details.more-list[open],
+details.tag-more[open],
+details.subj-fold[open],
+details.more[open],
+details.hub-more[open],
+details.news-day-fold[open],
+details.plans-area[open],
+details:not([class])[open]{display:flex;flex-direction:column}
+details.list-more[open]>summary,
+details.more-list[open]>summary,
+details.tag-more[open]>summary,
+details.subj-fold[open]>summary,
+details.more[open]>summary,
+details.hub-more[open]>summary,
+details.news-day-fold[open]>summary,
+details.plans-area[open]>summary,
+details:not([class])[open]>summary{order:9999;align-self:flex-start;margin-top:8px;margin-bottom:0;font-size:0}
+details.list-more[open]>summary::after,
+details.more-list[open]>summary::after,
+details.tag-more[open]>summary::after,
+details.subj-fold[open]>summary::after,
+details.more[open]>summary::after,
+details.hub-more[open]>summary::after,
+details.news-day-fold[open]>summary::after,
+details.plans-area[open]>summary::after,
+details:not([class])[open]>summary::after{content:"閉じる";font-size:.9rem}
