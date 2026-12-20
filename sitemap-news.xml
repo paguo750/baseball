@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-kokugakuin-ogata-ren-captain-pro-draft-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:00:00+09:00</news:publication_date>
+      <news:title>国学院大・緒方漣、新主将で進路は「プロ1本」と表明　春打率.432で首位打者の来秋ドラフト候補、横浜の後輩・織田翔希へエールも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-hirayama-kota-australia-winter-league-387.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・平山功太、豪州ウィンターリーグで打率.387・OPS1.020　ブルーソックス戦で適時打を放ち、帰国直前まで好調を維持</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-dena-miyashita-asahi-naruse-shuto-shortstop-30-homeruns.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宮下朝陽＆成瀬脩人、同期で「二遊間を」も遊撃は譲らず　来季2人で計30発宣言、クリスマストークショーは“デニム兄弟”で登場</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-tanaka-masahiro-markun-lab-2026-koshien.html</loc>
     <news:news>
       <news:publication>
