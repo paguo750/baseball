@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-ohtani-shohei-betts-support-dodgers-2026-struggle.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平を支えたベッツの言葉「僕はここで支える」　故障と不振の2026年、116打席ぶり本塁打に復活を確信</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-motoyama-hiyu-moanalua-garden-hawaii-shortstop.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・元山飛優、ハワイの「この木なんの木」を20年ぶり再訪　「主役じゃなくても根を張って支える」遊撃手の決意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-chunichi-nakanishi-masaki-miura-daisuke-advice-nara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:00:00+09:00</news:publication_date>
+      <news:title>中日・中西聖輝、同郷の三浦大輔氏から飛躍への金言　「軸になる球」「工夫力」「体力」で2年目の先発ローテ定着へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-ohtake-kotaro-candle-meditation-hawaii-zone.html</loc>
     <news:news>
       <news:publication>
