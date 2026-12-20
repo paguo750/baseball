@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-rakuten-eagles-spring-camp-2027-kin-hyuga-schedule.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:00:00+09:00</news:publication_date>
+      <news:title>楽天、2027年春季キャンプ日程を発表　1軍は沖縄・金武で2月1〜28日、2軍は宮崎・日向に統一し久米島開催なし</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-samurai-japan-iguchi-tadahito-wbc-three-strategies.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン・井口資仁監督、世界一奪還へ「足は一番必要」「国際ルールに早く近づく」　WBC準々決勝敗退の検証番組で3つの戦略</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-kikuchi-yusei-koh-hanamaki-lockout-training-base.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、岩手・花巻の野球施設K.O.Hに大リーガー集結の可能性　MLBロックアウト長期化なら「2、3月はあそこ中心に練習」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-takahashi-yoshinobu-daiei-gyakushimei-ikenoue.html</loc>
     <news:news>
       <news:publication>
