@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-ohtake-kotaro-candle-meditation-hawaii-zone.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・大竹耕太郎、ハワイ優勝旅行でキャンドル瞑想を初体験　自己肯定感を高めて「ゾーン」の再現性向上へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-giants-oda-shoki-inoue-naoya-monster-sawamura-cy-young.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:00:00+09:00</news:publication_date>
+      <news:title>巨人ドラ1・織田翔希が追う井上尚弥の背中　大橋ジム訪問と甲子園156キロ、沢村賞＆サイ・ヤング賞への怪物化計画</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-orix-teranishi-naruki-matsui-hideki-reunion-open-rotation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:00:00+09:00</news:publication_date>
+      <news:title>オリックス・寺西成騎、松井秀喜監督との13年ぶり再会へ「覚えてもらえるように」　3月5・6日の巨人戦オープン戦で先発ローテ猛アピール</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-fukushima-kein-skips-hawaii-trip-outfield-battle.html</loc>
     <news:news>
       <news:publication>
