@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-kita-ryusuke-retirement-catcher.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:00:00+09:00</news:publication_date>
+      <news:title>巨人・喜多隆介が28歳で現役引退を報告　育成から支配下、プロ初安打も右膝手術と戦力外を経て「本当に幸せな日々でした」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-yakult-ogawa-masuda-miyamoto-tahara-baseball-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・小川泰弘、増田珠、宮本丈が田原市の野球教室で小学生136人を指導　小川は先発ローテ復帰、増田は山田哲人への憧れ、宮本は「勝負どころでもっと一本」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-sugano-tomoyuki-giants-return-radio-nagano-future.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰の可能性に「まだ何とも言えない」　長野久義氏のラジオで古巣から「ありがたい言葉」、松井巨人は「夢のような体制」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-kokugakuin-ogata-ren-captain-pro-draft-2027.html</loc>
     <news:news>
       <news:publication>
