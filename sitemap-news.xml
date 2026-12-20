@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-inoue-haruto-baseball-school-gunma-morishita.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T22:00:00+09:00</news:publication_date>
+      <news:title>巨人・井上温大、地元群馬で小学生約100人と野球教室　一番怖い打者は阪神・森下翔太、今季10勝左腕の原点回帰</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-carp-fes-2026-endo-moriura-omori-mori-goals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T22:00:00+09:00</news:publication_date>
+      <news:title>広島カープフェス2026、遠藤淳志はセットアッパー、森浦大輔は進化、大盛穂と森翔平はそろって2ケタ宣言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ohtani-shohei-cy-young-two-way-balance-nhk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T22:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、サイ・ヤング賞は「第1の目標ではもちろんない」　NHKスペシャルで語る二刀流の最高到達点と全体のバランス</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-kita-ryusuke-retirement-catcher.html</loc>
     <news:news>
       <news:publication>
