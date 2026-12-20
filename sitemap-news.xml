@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-softbank-tsumori-suzuki-ota-100-games-weight-gain.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク投手陣の来季目標、津森宥紀と鈴木豪太は師弟で計100試合登板　大津亮介は67キロから食トレで70キロ超えとノーモア離脱を誓う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ohtani-shohei-lockout-loss-per-game-59-million.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T11:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、ロックアウトで失う報酬は1試合約5940万円でメジャー1位　開幕から1か月続けば約17億6000万円超の減収試算</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-sugano-tomoyuki-gondo-birthday-lockout-giants-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T11:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の去就、権藤博氏が88歳の誕生会で対面し「何か決まったら連絡します」　日本復帰も選択肢、巨人復帰の行方はロックアウト次第</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-mlb-lockout-free-agents-japan-possibility-arozarena-happ.html</loc>
     <news:news>
       <news:publication>
