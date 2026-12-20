@@ -697,3 +697,22 @@ details.hub-more[open]>summary::after,
 details.news-day-fold[open]>summary::after,
 details.plans-area[open]>summary::after,
 details:not([class])[open]>summary::after{content:"閉じる";font-size:.9rem}
+
+/* 甲子園の記憶 年選択チップ（Ikeda指示 2026-12-20: モバイルで何年か分かりにくい）。
+   年代区切り＋年を大きく表示。白色基調のため固定の明背景＋濃文字でダークでも不変。 */
+.ky-decade{margin:18px 0 8px;font-size:15px;color:#12283f;border-left:4px solid #c9a227;padding-left:8px;line-height:1.4}
+.ky-decade:first-of-type{margin-top:6px}
+.ky-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ky-chip{display:flex;flex-direction:column;gap:2px;background:#eef2f7;color:#12283f;border:1.5px solid #c9d4e2;border-radius:12px;padding:12px 14px;text-decoration:none;min-height:64px;justify-content:center}
+.ky-chip:hover{border-color:#c9a227;background:#fdf6dd;color:#12283f}
+.ky-year{font-size:26px;font-weight:800;line-height:1.15;letter-spacing:.02em}
+.ky-year small{font-size:14px;font-weight:700;margin-left:2px}
+.ky-sub{font-size:12.5px;line-height:1.5;color:#44566b}
+.ky-current{background:#12283f;border-color:#12283f;color:#ffffff;position:relative}
+.ky-current .ky-sub{color:#c8d6e6}
+.ky-now{position:absolute;top:8px;right:10px;font-size:11px;font-weight:700;background:#c9a227;color:#12283f;border-radius:999px;padding:1px 8px;line-height:1.6}
+@media (max-width:640px){
+  .ky-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+  .ky-chip{padding:12px;min-height:72px}
+  .ky-year{font-size:28px}
+}
