@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-hummel-cubs-minor-contract-spring-training-invite.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:00:00+09:00</news:publication_date>
+      <news:title>元DeNA・ヒュンメル、カブスとマイナー契約合意と米報道　キャンプ招待選手として佐藤輝明・伊藤大海と共闘の可能性</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-nipponham-tatsu-kota-contract-opening-day-starter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・達孝太、増額で契約更改　来季開幕投手が「まずは開幕戦の一勝を」先発と救援を行き来した5年目を糧に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ito-hiromi-cubs-farewell-press-conference-escon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:00:00+09:00</news:publication_date>
+      <news:title>伊藤大海、カブス移籍会見で感極まる　エスコンの公開会見で「もう1年ファイターズでというのもあった」息子への思いが決断の支え</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-softbank-tsumori-suzuki-ota-100-games-weight-gain.html</loc>
     <news:news>
       <news:publication>
