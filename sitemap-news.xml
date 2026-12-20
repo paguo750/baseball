@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-rissho-university-miyoshi-genki-captain-nita-haruhito-ace.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T23:00:00+09:00</news:publication_date>
+      <news:title>立正大、新主将は聖光学院出身の三好元気で副主将に藤崎凌太郎ら3人　エース仁田陽翔は防御率1点台を掲げ、東都1部で来秋ドラフト候補2人が軸に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-hanada-yuki-australia-winter-league-third-win.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T23:00:00+09:00</news:publication_date>
+      <news:title>巨人育成・花田侑樹、豪州ウィンターリーグで3勝目　91球で7回途中3失点・5奪三振、防御率2.30で支配下復帰へアピール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-rakuten-maeda-kenta-top-title-most-wins-era.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T23:00:00+09:00</news:publication_date>
+      <news:title>楽天・前田健太、来季の漢字は「頂」で最多勝か最優秀防御率を狙う　11年ぶりNPB復帰で6勝4敗・防御率2.19、38歳のタイトル奪還宣言</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-giants-inoue-haruto-baseball-school-gunma-morishita.html</loc>
     <news:news>
       <news:publication>
