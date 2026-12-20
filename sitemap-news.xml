@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-ohtani-shohei-deferred-money-dodgers-funding-deadline.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の後払い1088億円、ドジャースはすでに資金確保の期限を迎えていた　2024年分の現在価値は今年7月1日が期限</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-rakuten-murabayashi-kazuki-second-base-yoshii.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:00:00+09:00</news:publication_date>
+      <news:title>楽天・村林一輝、来季は二塁で起用へ　吉井理人監督が方針明かし、宗山塁の遊撃復帰と小深田大翔との競争が焦点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-bauer-dominican-league-suspension-fine-sticky-substance.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:00:00+09:00</news:publication_date>
+      <news:title>元DeNAバウアー、ドミニカで1試合出場停止と罰金約5万2000円が確定　粘着物質疑惑、2度目違反は永久追放の可能性も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-20-mogi-eigoro-retirement-yakult-rakuten.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T09:00:00+09:00</news:publication_date>
+      <news:title>茂木栄五郎が現役引退を決断　ヤクルト戦力外から1か月、楽天主将も務めた11年・通算858試合80本塁打に幕</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-20-ochiai-hiromitsu-doala-contract-bread-620g.html</loc>
     <news:news>
       <news:publication>
