@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-shoji-yudai-softbank-golden-glove-shortstop.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T04:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・庄子雄大、来季は遊撃でゴールデングラブ賞初受賞へ　108試合出場の2年目、20票から今宮健太らの系譜を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-nakagomi-shin-hanshin-number-55-shinjo-oda.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T04:00:00+09:00</news:publication_date>
+      <news:title>元阪神・中込伸、背番号1を新庄剛志に譲って55へ　織田翔希の背番号55にまつわる「メジャー行きます」のオチ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-ito-sho-seibu-tbs-senryokugai-tsukoku-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T04:00:00+09:00</news:publication_date>
+      <news:title>元西武・伊藤翔、TBS「プロ野球戦力外通告」に2年ぶり出演へ　美容師の妻が支える2度目のトライアウト挑戦</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-yanagi-yuya-nakachi-reia-orix-geneki-draft-sendoff.html</loc>
     <news:news>
       <news:publication>
