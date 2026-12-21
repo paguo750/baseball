@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-nishidate-kikuchi-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T05:00:00+09:00</news:publication_date>
+      <news:title>巨人・西舘勇陽、花巻東の先輩・菊池雄星との合同トレ8日間を終え「すごく有意義」　来季は開幕ローテから規定投球回143イニングへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-hanshin-saiki-los-angeles-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・才木浩人、ハワイ優勝旅行からロサンゼルスへとんぼ帰り　初の米国自主トレで年末年始も「一日を丸々野球のために」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-hanshin-fujikawa-morishita-oyama-lineup-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川球児監督、来季打線は「森下翔太で攻めて大山悠輔で待つ」　佐藤輝明カブス移籍後も中軸の骨格は不変、森下の独り立ちに期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-shoji-yudai-softbank-golden-glove-shortstop.html</loc>
     <news:news>
       <news:publication>
