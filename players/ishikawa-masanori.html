@@ -49,8 +49,15 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "石川雅規の成績・プロフィール", "description": "石川雅規（東京ヤクルトスワローズ・投手）のプロフィール、NPB通算成績と主なシーズン、年俸、経歴を公表情報をもとに整理しました。身長167cmの小柄な体格ながら、変化球のキレと制球力で長く先発ローテーションを守った左腕。「カツオ」の愛称で親しまれた。", "url": "https://baseball.pug-o.jp/players/ishikawa-masanori.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/ishikawa-masanori.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "石川雅規", "item": "https://baseball.pug-o.jp/players/ishikawa-masanori.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "石川雅規の所属と背番号は？", "acceptedAnswer": {"@type": "Answer", "text": "東京ヤクルトスワローズ所属、背番号は19、ポジションは投手です（確認日：2026年12月6日）。"}}, {"@type": "Question", "name": "石川雅規は甲子園に出場した？", "acceptedAnswer": {"@type": "Answer", "text": "はい。1997年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。"}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "石川雅規の成績・プロフィール", "description": "石川雅規（東京ヤクルトスワローズ・投手）のプロフィール、NPB通算成績と主なシーズン、年俸、経歴を公表情報をもとに整理しました。身長167cmの小柄な体格ながら、変化球のキレと制球力で長く先発ローテーションを守った左腕。「カツオ」の愛称で親しまれた。", "url": "https://baseball.pug-o.jp/players/ishikawa-masanori.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/ishikawa-masanori.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "石川雅規", "item": "https://baseball.pug-o.jp/players/ishikawa-masanori.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "石川雅規の所属と背番号は？", "acceptedAnswer": {"@type": "Answer", "text": "東京ヤクルトスワローズ所属（状態：OB）、背番号は19、ポジションは投手です（確認日：2026年12月6日）。"}}, {"@type": "Question", "name": "石川雅規は甲子園に出場した？", "acceptedAnswer": {"@type": "Answer", "text": "はい。1997年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。"}}]}]}</script>
 </head>
 <body class="players-page">
 <header class="hb hb--navy">
@@ -70,26 +77,35 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 石川雅規</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（東京ヤクルトスワローズ・OB）</span>
+    <span class="badge">東京ヤクルトスワローズ・OB</span>
     <h1>石川雅規（いしかわ まさのり）</h1>
     <p>身長167cmの小柄な体格ながら、変化球のキレと制球力で長く先発ローテーションを守った左腕。「カツオ」の愛称で親しまれた。</p>
   </div>
 
   <section class="card">
-    <h2>要点</h2>
+    <h2>要点と入口</h2>
     <p>石川雅規は東京ヤクルトスワローズの投手、背番号19、甲子園出場（1997年）です。</p>
-  </section>
-  <section class="card">
-    <h2>この選手の入口</h2>
-    <ul><li><a href="#news">石川雅規の最新ニュース（10件）</a>／<a href="../tags/石川雅規.html">ニュース一覧</a></li><li><a href="#koshien">甲子園出場歴</a>／<a href="../amateur/koukou/koshien/">甲子園の記憶</a></li><li><a href="#stats">成績（年度別）</a></li><li><a href="#salary">年俸</a>／<a href="salary.html">年俸ランキング</a></li><li><a href="teams/swallows.html">東京ヤクルトスワローズの選手一覧（球団別）</a></li></ul>
+    <div class="pl-chips"><a class="pl-chip" href="#news"><span>最新ニュース</span><span class="pl-chip-n">10件</span></a><a class="pl-chip" href="#stats"><span>成績</span><span class="pl-chip-n">成績表</span></a><a class="pl-chip" href="compare.html?a=ishikawa-masanori"><span>この選手を比較する</span><span class="pl-chip-n">比較ツール</span></a><a class="pl-chip" href="#salary"><span>年俸</span><span class="pl-chip-n">未公表</span></a><a class="pl-chip" href="#koshien"><span>甲子園出場歴</span><span class="pl-chip-n">1大会</span></a><a class="pl-chip" href="teams/swallows.html"><span>球団別選手一覧</span><span class="pl-chip-n">東京ヤクルトスワローズ</span></a></div>
+    <p class="pl-entry-sub">一覧へ：<a href="../tags/石川雅規.html">ニュース一覧</a>／<a href="salary.html">年俸ランキング</a>／<a href="../amateur/koukou/koshien/">甲子園の記憶</a></p>
   </section>
 
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">東京ヤクルトスワローズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">19</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1980年1月22日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">167cm・73kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">左投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">秋田県</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">秋田商、青山学院大を経て、2001年ドラフト自由枠でヤクルトスワローズに入団。ヤクルト一筋で25年間プレーし、2026年シーズン限りで現役を引退した。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">東京ヤクルトスワローズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">OB</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">19</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1980年1月22日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">167cm・73kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">左投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">秋田県</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">秋田商、青山学院大を経て、2001年ドラフト自由枠でヤクルトスワローズに入団。ヤクルト一筋で25年間プレーし、2026年シーズン限りで現役を引退した。</td></tr>    </table>
   </section>
 
+  <section class="card" id="news">
+    <h2>石川雅規の最新ニュース</h2>
+    <ul>
+      <li class="pl-news-item"><a href="../news/2026-12-19-igawa-kei-hanshin-fans-date-nagoya.html">井川慶氏、阪神時代は妻とのデートに車で名古屋へ　ファンの追跡を警戒し「家がバレないように」チェックしていた苦悩</a> <span class="pl-news-date">2026年12月19日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-18-iguchi-ishikawa-new-year-talk-2027.html">侍ジャパン・井口資仁監督×石川雅規氏が新春対談　ヤクルト臨時コーチ就任に「どういう指導をするのか楽しみ」、青学大の先輩後輩が元日に共演</a> <span class="pl-news-date">2026年12月18日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-13-softbank-maeda-yugo-perfect-comment-ishikawa-igarashi.html">ソフトバンク・前田悠伍は「コメントが完璧すぎて面白くない」　石川雅規氏と五十嵐亮太氏が絶賛する自己分析力</a> <span class="pl-news-date">2026年12月13日（日）</span></li>
+    </ul>
+    <details class="list-more"><summary>もっと見る（残り7件）</summary>
+    <ul>
+      <li class="pl-news-item"><a href="../news/2026-12-13-yakult-ishiyama-ishikawa-talk-show-tsubame.html">ヤクルト・石山泰稚と石川雅規さん、巨人・中日の新体制に「楽しみ」　燕市トークショーに680人</a> <span class="pl-news-date">2026年12月13日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-11-swallows-shimizu-contract-87m.html">ヤクルト・清水昇、1200万円増の年俸8700万円で契約更改　3年ぶり50登板、「初志貫徹」で完走目指す</a> <span class="pl-news-date">2026年12月11日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-11-dena-azuma-young-players-ambition-ishikawa-record.html">DeNA・東克樹、4年総額20億円契約の裏で若手に「貪欲に野心を持て」　メジャー断念し石川雅規氏超えの現役生活を目指す</a> <span class="pl-news-date">2026年12月11日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-10-ishiyama-taichi-yakult-contract-comeback.html">ヤクルト・石山泰稚、4500万円減の7500万円で契約更改　14年目で初の1軍登板なしから復活へ</a> <span class="pl-news-date">2026年12月10日（木）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-08-ishikawa-masanori-advisor-2026.html">石川雅規氏、ヤクルト球団アドバイザーに就任　来年1月1日付、通算188勝のレジェンド左腕が来春キャンプで臨時コーチ</a> <span class="pl-news-date">2026年12月8日（火）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-28-ishikawa-alma-mater-special-class.html">ヤクルト・石川雅規、閉校する母校で特別授業　後輩へ「感謝の言葉を忘れないで」</a> <span class="pl-news-date">2026年11月28日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-25-npb-awards-korosho-ishikawa-kuriyama-hirano.html">NPBアワードで引退の3人に功労賞　石川雅規・栗山巧・平野佳寿の25年を称える</a> <span class="pl-news-date">2026年11月25日（水）</span></li>
+    </ul></details>
+    <p><a href="../tags/石川雅規.html">石川雅規のニュース一覧へ →</a></p>
+  </section>
   <section class="card" id="stats">
     <h2>NPB通算成績と主なシーズン</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
@@ -109,17 +125,6 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     <p>—（確認できる年俸情報がありません）</p>
     <p><a href="salary.html">年俸ランキングへ →</a></p>
   </section>
-  <section class="card" id="news">
-    <h2>石川雅規の最新ニュース</h2>
-    <ul>
-      <li class="pl-news-item"><a href="../news/2026-12-19-igawa-kei-hanshin-fans-date-nagoya.html">井川慶氏、阪神時代は妻とのデートに車で名古屋へ　ファンの追跡を警戒し「家がバレないように」チェックしていた苦悩</a> <span class="pl-news-date">2026年12月19日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-18-iguchi-ishikawa-new-year-talk-2027.html">侍ジャパン・井口資仁監督×石川雅規氏が新春対談　ヤクルト臨時コーチ就任に「どういう指導をするのか楽しみ」、青学大の先輩後輩が元日に共演</a> <span class="pl-news-date">2026年12月18日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-13-softbank-maeda-yugo-perfect-comment-ishikawa-igarashi.html">ソフトバンク・前田悠伍は「コメントが完璧すぎて面白くない」　石川雅規氏と五十嵐亮太氏が絶賛する自己分析力</a> <span class="pl-news-date">2026年12月13日（日）</span></li>
-    </ul>
-    <details class="list-more"><summary>もっと見る（残り7件）</summary>
-    <ul>
-      <li class="pl-news-item"><a href="../news/2026-12-13-yakult-ishiyama-ishikawa-talk-show-tsubame.html">ヤクルト・石山泰稚と石川雅規さん、巨人・中日の新体制に「楽しみ」　燕市トークショーに680人</a> <span class="pl-news-date">2026年12月13日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-11-swallows-shimizu-contract-87m.html">ヤクルト・清水昇、1200万円増の年俸8700万円で契約更改　3年ぶり50登板、「初志貫徹」で完走目指す</a> <span class="pl-news-date">2026年12月11日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-11-dena-azuma-young-players-ambition-ishikawa-record.html">DeNA・東克樹、4年総額20億円契約の裏で若手に「貪欲に野心を持て」　メジャー断念し石川雅規氏超えの現役生活を目指す</a> <span class="pl-news-date">2026年12月11日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-10-ishiyama-taichi-yakult-contract-comeback.html">ヤクルト・石山泰稚、4500万円減の7500万円で契約更改　14年目で初の1軍登板なしから復活へ</a> <span class="pl-news-date">2026年12月10日（木）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-08-ishikawa-masanori-advisor-2026.html">石川雅規氏、ヤクルト球団アドバイザーに就任　来年1月1日付、通算188勝のレジェンド左腕が来春キャンプで臨時コーチ</a> <span class="pl-news-date">2026年12月8日（火）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-28-ishikawa-alma-mater-special-class.html">ヤクルト・石川雅規、閉校する母校で特別授業　後輩へ「感謝の言葉を忘れないで」</a> <span class="pl-news-date">2026年11月28日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-25-npb-awards-korosho-ishikawa-kuriyama-hirano.html">NPBアワードで引退の3人に功労賞　石川雅規・栗山巧・平野佳寿の25年を称える</a> <span class="pl-news-date">2026年11月25日（水）</span></li>
-    </ul></details>
-    <p><a href="../tags/石川雅規.html">石川雅規のニュース一覧へ →</a></p>
-  </section>
   <section class="card" id="koshien">
     <h2>甲子園出場歴</h2>
     <ul>
@@ -130,7 +135,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card" id="faq">
     <h2>よくある質問</h2>
     <h3>石川雅規の所属と背番号は？</h3>
-    <p>東京ヤクルトスワローズ所属、背番号は19、ポジションは投手です（確認日：2026年12月6日）。</p>
+    <p>東京ヤクルトスワローズ所属（状態：OB）、背番号は19、ポジションは投手です（確認日：2026年12月6日）。</p>
     <h3>石川雅規は甲子園に出場した？</h3>
     <p>はい。1997年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。</p>
   </section>
@@ -151,11 +156,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月6日）</summary>
     <ul>
 <li><a href="https://npb.jp/bis/players/11315115.html" target="_blank" rel="noopener">NPB公式 個人年度別成績 石川雅規</a></li>
     </ul>
     <p>データ確認日：2026年12月6日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "山村崇嘉の成績・プロフィール", "description": "山村崇嘉（埼玉西武ライオンズ・内野手）のプロフィール、2026年シーズン成績、年俸、経歴を公表情報をもとに整理しました。埼玉西武ライオンズの内野手で、背番号32、右投左打。", "url": "https://baseball.pug-o.jp/players/yamamura-takayoshi.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/yamamura-takayoshi.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "山村崇嘉", "item": "https://baseball.pug-o.jp/players/yamamura-takayoshi.html"}]}]}</script>
 </head>
@@ -70,7 +77,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 山村崇嘉</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（埼玉西武ライオンズ・現役）</span>
+    <span class="badge">埼玉西武ライオンズ・現役</span>
     <h1>山村崇嘉（やまむら たかよし）</h1>
     <p>埼玉西武ライオンズの内野手で、背番号32、右投左打。</p>
   </div>
@@ -79,14 +86,9 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">埼玉西武ライオンズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">32</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">内野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">2002年9月28日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">183cm・89kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">—</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">—</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">埼玉西武ライオンズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">現役</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">32</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">内野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">2002年9月28日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">183cm・89kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">—</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">—</td></tr>    </table>
   </section>
 
-  <section class="card" id="salary">
-    <h2>年俸</h2>
-    <p>—（確認できる年俸情報がありません）</p>
-    <p><a href="salary.html">年俸ランキングへ →</a></p>
-  </section>
   <section class="card" id="news">
     <h2>山村崇嘉の最新ニュース</h2>
     <ul>
@@ -97,6 +99,11 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
       <li class="pl-news-item"><a href="../news/2026-12-11-hanshin-motoyama-newcomers-pipe-role.html">阪神・元山飛優、新加入組の“パイプ役”に名乗り　現役ドラフト加入の山村崇嘉へ「最初の印象が大事」と助言</a> <span class="pl-news-date">2026年12月11日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-10-yamamura-takayoshi-hanshin-acquisition-reason.html">阪神・山村崇嘉の獲得理由は「一番の魅力は打撃」　現役ドラフトで西武から加入、佐藤輝明離脱後の三塁争いへ</a> <span class="pl-news-date">2026年12月10日（木）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-09-yamamura-hanshin-tsuda-seibu-geneki.html">阪神が西武・山村崇嘉を現役ドラフトで獲得　津田淳哉は西武へ、野手補強を続ける阪神の底上げ</a> <span class="pl-news-date">2026年12月9日（水）</span></li>
     </ul></details>
     <p><a href="../tags/山村崇嘉.html">山村崇嘉のニュース一覧へ →</a></p>
+  </section>
+  <section class="card" id="salary">
+    <h2>年俸</h2>
+    <p>—（確認できる年俸情報がありません）</p>
+    <p><a href="salary.html">年俸ランキングへ →</a></p>
   </section>
   <section class="card">
     <h2>あわせてどうぞ</h2>
@@ -115,11 +122,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月16日）</summary>
     <ul>
 <li><a href="https://npb.jp/bis/teams/rst_l.html" target="_blank" rel="noopener">NPB公式 2026年度選手一覧（埼玉西武ライオンズ）</a></li>
     </ul>
     <p>データ確認日：2026年12月16日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

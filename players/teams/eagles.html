@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "東北楽天ゴールデンイーグルスの選手一覧", "item": "https://baseball.pug-o.jp/players/teams/eagles.html"}]}</script>
 </head>
@@ -71,12 +78,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <div class="hero">
     <span class="badge">選手名鑑（球団別）</span>
     <h1>東北楽天ゴールデンイーグルスの選手一覧</h1>
-    <p>要点：東北楽天ゴールデンイーグルスの現役選手72名（投手36名、捕手9名、内野手17名、外野手10名）をポジション別・背番号順で収録しています。OB5名は末尾にまとめています。各選手のプロフィール・成績・年俸・経歴は選手名からどうぞ。年俸は報道ベースの推定額で、確認できない項目は推測で埋めず「—」と表示しています。</p>
+    <p>要点：東北楽天ゴールデンイーグルスの現役選手72名（投手36名、捕手8名、内野手18名、外野手10名）をポジション別・背番号順で収録しています。入団前1名、OB5名は末尾にまとめています。各選手のプロフィール・成績・年俸・経歴は選手名からどうぞ。年俸は報道ベースの推定額で、確認できない項目は推測で埋めず「—」と表示しています。</p>
+    <p>更新日・出典：この一覧の収録選手の最新データ確認日：2026年12月21日。所属・背番号・状態はNPB公式選手一覧等の公表情報に基づき、各選手の出典と確認日は選手ページの「出典・確認日」欄に記載しています。年俸は報道ベースの推定額です。</p>
+
   </div>
 
   <section class="card">
     <h2>東北楽天ゴールデンイーグルスの選手を探す</h2>
-    <p>名前（読みがな可）の部分一致検索、ポジション・投打・年俸帯・背番号帯の絞り込み、名前順・年俸順・背番号順の並び替えができます。条件を指定すると該当する選手が全件表示されます（現役72名＋OB5名収録）。年俸は報道ベースの推定額です。</p>
+    <p>名前（読みがな可）の部分一致検索、ポジション・投打・年俸帯・背番号帯の絞り込み、名前順・年俸順・背番号順の並び替えができます。条件を指定すると該当する選手が全件表示されます（現役72名＋入団前1名＋OB5名収録）。年俸は報道ベースの推定額です。</p>
 
 <style>
 .pl-tools{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
@@ -90,7 +99,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 </style>
     <div class="pl-tools">
       <label class="pl-q">名前で検索<input type="search" id="pl-q" placeholder="例：柴田／しばた" autocomplete="off"></label>
-      <label>ポジション<select id="pl-pos"><option value="">すべて</option><option value="投手">投手</option><option value="捕手">捕手</option><option value="内野手">内野手</option><option value="外野手">外野手</option><option value="OB">OB</option></select></label>
+      <label>ポジション<select id="pl-pos"><option value="">すべて</option><option value="投手">投手</option><option value="捕手">捕手</option><option value="内野手">内野手</option><option value="外野手">外野手</option><option value="入団前">入団前</option><option value="OB">OB</option></select></label>
       <label>並び替え<select id="pl-sort">
         <option value="default">ポジション別・背番号順（初期表示）</option>
         <option value="reading">名前順（読み）</option>
@@ -158,15 +167,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </details>
   </section>
   <section class="card player-sec">
-    <h2>捕手（9名・背番号順）</h2>
+    <h2>捕手（8名・背番号順）</h2>
     <ul>
       <li class="player-item" data-search="太田光 おおた ひかる 東北楽天ゴールデンイーグルス 捕手" data-reading="おおた ひかる" data-team="東北楽天ゴールデンイーグルス" data-pos="捕手" data-throws="右" data-bats="右" data-salary="" data-number="2"><a href="../ota-hikaru.html">太田光</a>（東北楽天ゴールデンイーグルス・捕手・背番号2）</li>
-      <li class="player-item" data-search="渡部海 わたべ かい 東北楽天ゴールデンイーグルス 捕手" data-reading="わたべ かい" data-team="東北楽天ゴールデンイーグルス" data-pos="捕手" data-throws="右" data-bats="右" data-salary="" data-number="2"><a href="../watabe-kai.html">渡部海</a>（東北楽天ゴールデンイーグルス・捕手・背番号2）</li>
       <li class="player-item" data-search="伊藤光 いとう ひかる 東北楽天ゴールデンイーグルス 捕手" data-reading="いとう ひかる" data-team="東北楽天ゴールデンイーグルス" data-pos="捕手" data-throws="右" data-bats="右" data-salary="" data-number="27"><a href="../ito-hikaru.html">伊藤光</a>（東北楽天ゴールデンイーグルス・捕手・背番号27）</li>
-    </ul>
-    <details class="list-more"><summary>もっと見る（残り6件）</summary>
-    <ul>
       <li class="player-item" data-search="甲斐拓也 かい たくや 東北楽天ゴールデンイーグルス 捕手" data-reading="かい たくや" data-team="東北楽天ゴールデンイーグルス" data-pos="捕手" data-throws="右" data-bats="右" data-salary="" data-number="37"><a href="../kai-takuya.html">甲斐拓也</a>（東北楽天ゴールデンイーグルス・捕手・背番号37）</li>
+    </ul>
+    <details class="list-more"><summary>もっと見る（残り5件）</summary>
+    <ul>
       <li class="player-item" data-search="田中貴也 たなか たかや 東北楽天ゴールデンイーグルス 捕手" data-reading="たなか たかや" data-team="東北楽天ゴールデンイーグルス" data-pos="捕手" data-throws="右" data-bats="左" data-salary="" data-number="44"><a href="../tanaka-takaya.html">田中貴也</a>（東北楽天ゴールデンイーグルス・捕手・背番号44）</li>
       <li class="player-item" data-search="YG安田 わいじー やすだ 東北楽天ゴールデンイーグルス 捕手" data-reading="わいじー やすだ" data-team="東北楽天ゴールデンイーグルス" data-pos="捕手" data-throws="右" data-bats="左" data-salary="" data-number="55"><a href="../yasuda-yg.html">YG安田</a>（東北楽天ゴールデンイーグルス・捕手・背番号55）</li>
       <li class="player-item" data-search="堀内謙伍 ほりうち けんご 東北楽天ゴールデンイーグルス 捕手" data-reading="ほりうち けんご" data-team="東北楽天ゴールデンイーグルス" data-pos="捕手" data-throws="右" data-bats="左" data-salary="" data-number="65"><a href="../horiuchi-kengo.html">堀内謙伍</a>（東北楽天ゴールデンイーグルス・捕手・背番号65）</li>
@@ -176,13 +184,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </details>
   </section>
   <section class="card player-sec">
-    <h2>内野手（17名・背番号順）</h2>
+    <h2>内野手（18名・背番号順）</h2>
     <ul>
       <li class="player-item" data-search="小深田大翔 こぶかた ひろと 東北楽天ゴールデンイーグルス 内野手" data-reading="こぶかた ひろと" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="0"><a href="../kobukata-hiroto.html">小深田大翔</a>（東北楽天ゴールデンイーグルス・内野手・背番号0）</li>
       <li class="player-item" data-search="宗山塁 むねやま るい 東北楽天ゴールデンイーグルス 内野手" data-reading="むねやま るい" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="1"><a href="../muneyama-rui.html">宗山塁</a>（東北楽天ゴールデンイーグルス・内野手・背番号1）</li>
       <li class="player-item" data-search="浅村栄斗 あさむら ひでと 東北楽天ゴールデンイーグルス 内野手" data-reading="あさむら ひでと" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="3"><a href="../asamura-hideto.html">浅村栄斗</a>（東北楽天ゴールデンイーグルス・内野手・背番号3）</li>
     </ul>
-    <details class="list-more"><summary>もっと見る（残り14件）</summary>
+    <details class="list-more"><summary>もっと見る（残り15件）</summary>
     <ul>
       <li class="player-item" data-search="村林一輝 むらばやし いつき 東北楽天ゴールデンイーグルス 内野手" data-reading="むらばやし いつき" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="6"><a href="../murabayashi-itsuki.html">村林一輝</a>（東北楽天ゴールデンイーグルス・内野手・背番号6）</li>
       <li class="player-item" data-search="鈴木大地 すずき だいち 東北楽天ゴールデンイーグルス 内野手" data-reading="すずき だいち" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="7"><a href="../suzuki-daichi.html">鈴木大地</a>（東北楽天ゴールデンイーグルス・内野手・背番号7）</li>
@@ -198,11 +206,11 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
       <li class="player-item" data-search="小森航大郎 こもり こうたろう 東北楽天ゴールデンイーグルス 内野手" data-reading="こもり こうたろう" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="73"><a href="../komori-kotaro.html">小森航大郎</a>（東北楽天ゴールデンイーグルス・内野手・背番号73）</li>
       <li class="player-item" data-search="陽柏翔  東北楽天ゴールデンイーグルス 内野手" data-reading="" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="75"><a href="../yang-po-hsiang.html">陽柏翔</a>（東北楽天ゴールデンイーグルス・内野手・背番号75）</li>
       <li class="player-item" data-search="金子京介 かねこ きょうすけ 東北楽天ゴールデンイーグルス 内野手" data-reading="かねこ きょうすけ" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="98"><a href="../kaneko-kyosuke.html">金子京介</a>（東北楽天ゴールデンイーグルス・内野手・背番号98）</li>
+      <li class="player-item" data-search="ソト そと 東北楽天ゴールデンイーグルス 内野手" data-reading="そと" data-team="東北楽天ゴールデンイーグルス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../soto.html">ソト</a>（東北楽天ゴールデンイーグルス・内野手）</li>
     </ul>
     </details>
   </section>
-  <section class="card player-sec">
-    <!-- pug-adsense-slot-long-mid -->
+  <!-- pug-adsense-slot-long-mid -->
 <div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -212,7 +220,8 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-long-mid -->
-<h2>外野手（10名・背番号順）</h2>
+<section class="card player-sec">
+    <h2>外野手（10名・背番号順）</h2>
     <ul>
       <li class="player-item" data-search="辰己涼介 たつみ りょうすけ 東北楽天ゴールデンイーグルス 外野手" data-reading="たつみ りょうすけ" data-team="東北楽天ゴールデンイーグルス" data-pos="外野手" data-throws="右" data-bats="左" data-salary="" data-number="8"><a href="../tatsumi-ryosuke.html">辰己涼介</a>（東北楽天ゴールデンイーグルス・外野手・背番号8）</li>
       <li class="player-item" data-search="田中和基 たなか かずき 東北楽天ゴールデンイーグルス 外野手" data-reading="たなか かずき" data-team="東北楽天ゴールデンイーグルス" data-pos="外野手" data-throws="右" data-bats="両" data-salary="" data-number="25"><a href="../tanaka-kazuki.html">田中和基</a>（東北楽天ゴールデンイーグルス・外野手・背番号25）</li>
@@ -231,16 +240,23 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </details>
   </section>
   <section class="card player-sec">
+    <h2>入団前（1名）</h2>
+    <p>ドラフト指名を受け、入団を控えた選手です。</p>
+    <ul>
+      <li class="player-item" data-search="渡部海 わたべ かい 東北楽天ゴールデンイーグルス 捕手" data-reading="わたべ かい" data-team="東北楽天ゴールデンイーグルス" data-pos="入団前" data-throws="右" data-bats="右" data-salary="" data-number="2"><a href="../watabe-kai.html">渡部海</a>（東北楽天ゴールデンイーグルス・捕手・入団前・背番号2）</li>
+    </ul>
+  </section>
+  <section class="card player-sec">
     <h2>OB（5名）</h2>
     <ul>
-      <li class="player-item" data-search="今江敏晃 いまえ としあき 東北楽天ゴールデンイーグルス 三塁手・一塁手" data-reading="いまえ としあき" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../imae-toshiaki.html">今江敏晃</a>（東北楽天ゴールデンイーグルス・三塁手・一塁手）</li>
-      <li class="player-item" data-search="内田靖人 うちだ やすひと 東北楽天ゴールデンイーグルス 一塁手・三塁手・捕手" data-reading="うちだ やすひと" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../uchida-yasuhito.html">内田靖人</a>（東北楽天ゴールデンイーグルス・一塁手・三塁手・捕手）</li>
-      <li class="player-item" data-search="和田恋 わだ れん 東北楽天ゴールデンイーグルス 外野手・内野手" data-reading="わだ れん" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../wada-ren.html">和田恋</a>（東北楽天ゴールデンイーグルス・外野手・内野手）</li>
+      <li class="player-item" data-search="今江敏晃 いまえ としあき 東北楽天ゴールデンイーグルス 三塁手・一塁手" data-reading="いまえ としあき" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../imae-toshiaki.html">今江敏晃</a>（東北楽天ゴールデンイーグルス・三塁手・一塁手・OB）</li>
+      <li class="player-item" data-search="内田靖人 うちだ やすひと 東北楽天ゴールデンイーグルス 一塁手・三塁手・捕手" data-reading="うちだ やすひと" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../uchida-yasuhito.html">内田靖人</a>（東北楽天ゴールデンイーグルス・一塁手・三塁手・捕手・OB）</li>
+      <li class="player-item" data-search="和田恋 わだ れん 東北楽天ゴールデンイーグルス 外野手・内野手" data-reading="わだ れん" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../wada-ren.html">和田恋</a>（東北楽天ゴールデンイーグルス・外野手・内野手・OB）</li>
     </ul>
     <details class="list-more"><summary>もっと見る（残り2件）</summary>
     <ul>
-      <li class="player-item" data-search="島内宏明 しまうち ひろあき 東北楽天ゴールデンイーグルス 外野手" data-reading="しまうち ひろあき" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="左" data-bats="左" data-salary="" data-number="35"><a href="../shimauchi-hiroaki.html">島内宏明</a>（東北楽天ゴールデンイーグルス・外野手・背番号35）</li>
-      <li class="player-item" data-search="横尾俊建 よこお としたけ 東北楽天ゴールデンイーグルス 内野手・外野手" data-reading="よこお としたけ" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../yokoo-toshitake.html">横尾俊建</a>（東北楽天ゴールデンイーグルス・内野手・外野手）</li>
+      <li class="player-item" data-search="島内宏明 しまうち ひろあき 東北楽天ゴールデンイーグルス 外野手" data-reading="しまうち ひろあき" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="左" data-bats="左" data-salary="" data-number="35"><a href="../shimauchi-hiroaki.html">島内宏明</a>（東北楽天ゴールデンイーグルス・外野手・OB・背番号35）</li>
+      <li class="player-item" data-search="横尾俊建 よこお としたけ 東北楽天ゴールデンイーグルス 内野手・外野手" data-reading="よこお としたけ" data-team="東北楽天ゴールデンイーグルス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../yokoo-toshitake.html">横尾俊建</a>（東北楽天ゴールデンイーグルス・内野手・外野手・OB）</li>
     </ul>
     </details>
   </section>
@@ -266,7 +282,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 .team-card .tc-count{font-size:13px;color:#1c232b}
 @media (max-width:640px){.team-cards{grid-template-columns:1fr 1fr}}
 </style>
-    <div class="team-cards"><a class="team-card" href="hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span></a><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="marines.html"><span class="tc-name">千葉ロッテマリーンズ</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">日本人メジャーリーガー・6名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
+    <div class="team-cards"><a class="team-card" href="hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span></a><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="marines.html"><span class="tc-name">千葉ロッテマリーンズ</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">MLB所属選手・5名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
   </section>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">

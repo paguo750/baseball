@@ -49,8 +49,15 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "安樂智大の成績・プロフィール", "description": "安樂智大（メキシコシティ・レッドデビルズ・投手）のプロフィール、2026年（メキシカンリーグ）、年俸、経歴を公表情報をもとに整理しました。高校時代に最速157キロを記録した剛腕で、メキシコでは守護神として「皇帝」の愛称で呼ばれる。", "url": "https://baseball.pug-o.jp/players/anraku-tomohiro.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/anraku-tomohiro.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "安樂智大", "item": "https://baseball.pug-o.jp/players/anraku-tomohiro.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "安樂智大の所属と背番号は？", "acceptedAnswer": {"@type": "Answer", "text": "メキシコシティ・レッドデビルズ所属、背番号は20、ポジションは投手です（確認日：2026年12月20日）。"}}, {"@type": "Question", "name": "安樂智大はドラフト何位指名？", "acceptedAnswer": {"@type": "Answer", "text": "2014年ドラフトで東北楽天ゴールデンイーグルスから1位指名を受けました。"}}, {"@type": "Question", "name": "安樂智大は甲子園に出場した？", "acceptedAnswer": {"@type": "Answer", "text": "はい。2013年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。"}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "安樂智大の成績・プロフィール", "description": "安樂智大（メキシコシティ・レッドデビルズ・投手）のプロフィール、2026年（メキシカンリーグ）、年俸、経歴を公表情報をもとに整理しました。高校時代に最速157キロを記録した剛腕で、メキシコでは守護神として「皇帝」の愛称で呼ばれる。", "url": "https://baseball.pug-o.jp/players/anraku-tomohiro.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/anraku-tomohiro.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "安樂智大", "item": "https://baseball.pug-o.jp/players/anraku-tomohiro.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "安樂智大の所属と背番号は？", "acceptedAnswer": {"@type": "Answer", "text": "メキシコシティ・レッドデビルズ所属（状態：海外）、背番号は20、ポジションは投手です（確認日：2026年12月20日）。"}}, {"@type": "Question", "name": "安樂智大はドラフト何位指名？", "acceptedAnswer": {"@type": "Answer", "text": "2014年ドラフトで東北楽天ゴールデンイーグルスから1位指名を受けました。"}}, {"@type": "Question", "name": "安樂智大は甲子園に出場した？", "acceptedAnswer": {"@type": "Answer", "text": "はい。2013年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。"}}]}]}</script>
 </head>
 <body class="players-page">
 <header class="hb hb--navy">
@@ -70,26 +77,31 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 安樂智大</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（メキシコシティ・レッドデビルズ・現役）</span>
+    <span class="badge">メキシコシティ・レッドデビルズ・海外</span>
     <h1>安樂智大（あんらく ともひろ）</h1>
     <p>高校時代に最速157キロを記録した剛腕で、メキシコでは守護神として「皇帝」の愛称で呼ばれる。</p>
   </div>
 
   <section class="card">
-    <h2>要点</h2>
+    <h2>要点と入口</h2>
     <p>安樂智大はメキシコシティ・レッドデビルズの投手、背番号20、2014年ドラフト1位指名、甲子園出場（2013年）です。</p>
-  </section>
-  <section class="card">
-    <h2>この選手の入口</h2>
-    <ul><li><a href="#news">安樂智大の最新ニュース（1件）</a>／<a href="../tags/安樂智大.html">ニュース一覧</a></li><li><a href="#koshien">甲子園出場歴</a>／<a href="../amateur/koukou/koshien/">甲子園の記憶</a></li><li><a href="#draft">ドラフト（2014年）</a>／<a href="../draft/2014.html">2014年ドラフト指名選手一覧</a></li><li><a href="#stats">成績（年度別）</a></li><li><a href="#salary">年俸</a>／<a href="salary.html">年俸ランキング</a></li></ul>
+    <div class="pl-chips"><a class="pl-chip" href="#news"><span>最新ニュース</span><span class="pl-chip-n">1件</span></a><a class="pl-chip" href="#stats"><span>成績</span><span class="pl-chip-n">1年度分</span></a><a class="pl-chip" href="compare.html?a=anraku-tomohiro"><span>この選手を比較する</span><span class="pl-chip-n">比較ツール</span></a><a class="pl-chip" href="#salary"><span>年俸</span><span class="pl-chip-n">未公表</span></a><a class="pl-chip" href="#koshien"><span>甲子園出場歴</span><span class="pl-chip-n">2大会</span></a><a class="pl-chip" href="#draft"><span>ドラフト</span><span class="pl-chip-n">2014年</span></a></div>
+    <p class="pl-entry-sub">一覧へ：<a href="../tags/安樂智大.html">ニュース一覧</a>／<a href="salary.html">年俸ランキング</a>／<a href="../amateur/koukou/koshien/">甲子園の記憶</a>／<a href="../draft/2014.html">2014年ドラフト指名選手一覧</a></p>
   </section>
 
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">メキシコシティ・レッドデビルズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">20</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1996年11月4日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">186cm・87kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">愛媛県松山市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">済美高校から2014年ドラフト1位で東北楽天ゴールデンイーグルスに入団し、中継ぎとして活躍した。後輩選手へのハラスメント問題で2023年限りで楽天を退団し、2024年からメキシカンリーグのメキシコシティ・レッドデビルズでプレーしている。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">メキシコシティ・レッドデビルズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">海外</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">20</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1996年11月4日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">186cm・87kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">愛媛県松山市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">済美高校から2014年ドラフト1位で東北楽天ゴールデンイーグルスに入団し、中継ぎとして活躍した。後輩選手へのハラスメント問題で2023年限りで楽天を退団し、2024年からメキシカンリーグのメキシコシティ・レッドデビルズでプレーしている。</td></tr>    </table>
   </section>
 
+  <section class="card" id="news">
+    <h2>安樂智大の最新ニュース</h2>
+    <ul>
+      <li class="pl-news-item"><a href="../news/2026-12-18-anraku-tomohiro-venezuela-winter-league-departure.html">元楽天・安樂智大、ベネズエラで防御率8.10と苦戦し退団　メキシコではセーブ王も短期契約で結果残せず</a> <span class="pl-news-date">2026年12月18日（金）</span></li>
+    </ul>
+    <p><a href="../tags/安樂智大.html">安樂智大のニュース一覧へ →</a></p>
+  </section>
   <section class="card" id="stats">
     <h2>成績（年度別）</h2>
     <h3>2026年（メキシカンリーグ）</h3>
@@ -110,13 +122,6 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     <p>—（確認できる年俸情報がありません）</p>
     <p><a href="salary.html">年俸ランキングへ →</a></p>
   </section>
-  <section class="card" id="news">
-    <h2>安樂智大の最新ニュース</h2>
-    <ul>
-      <li class="pl-news-item"><a href="../news/2026-12-18-anraku-tomohiro-venezuela-winter-league-departure.html">元楽天・安樂智大、ベネズエラで防御率8.10と苦戦し退団　メキシコではセーブ王も短期契約で結果残せず</a> <span class="pl-news-date">2026年12月18日（金）</span></li>
-    </ul>
-    <p><a href="../tags/安樂智大.html">安樂智大のニュース一覧へ →</a></p>
-  </section>
   <section class="card" id="koshien">
     <h2>甲子園出場歴</h2>
     <ul>
@@ -133,7 +138,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card" id="faq">
     <h2>よくある質問</h2>
     <h3>安樂智大の所属と背番号は？</h3>
-    <p>メキシコシティ・レッドデビルズ所属、背番号は20、ポジションは投手です（確認日：2026年12月20日）。</p>
+    <p>メキシコシティ・レッドデビルズ所属（状態：海外）、背番号は20、ポジションは投手です（確認日：2026年12月20日）。</p>
     <h3>安樂智大はドラフト何位指名？</h3>
     <p>2014年ドラフトで東北楽天ゴールデンイーグルスから1位指名を受けました。</p>
     <h3>安樂智大は甲子園に出場した？</h3>
@@ -146,11 +151,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月20日）</summary>
     <ul>
 <li><a href="https://news.yahoo.co.jp/articles/67a02005c9efb414e9aab96a39293ac56d8b7419" target="_blank" rel="noopener">Full-Count（Yahoo!ニュース、2026年12月）</a></li><li><a href="https://www.nikkansports.com/baseball/news/202611150001174.html" target="_blank" rel="noopener">日刊スポーツ（2026年11月15日）</a></li><li><a href="http://npb.jp/bis/players/71175130.html" target="_blank" rel="noopener">NPB.jp 個人年度別成績 安樂智大</a></li>
     </ul>
     <p>データ確認日：2026年12月20日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

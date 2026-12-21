@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "平良海馬の成績・プロフィール", "description": "平良海馬（埼玉西武ライオンズ・投手）のプロフィール、2026年シーズン成績、年俸、経歴を公表情報をもとに整理しました。2026年は先発に本格転向し、23試合で12勝5敗、防御率1.36を記録して最優秀防御率を獲得した。", "url": "https://baseball.pug-o.jp/players/taira-kaima.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/taira-kaima.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "平良海馬", "item": "https://baseball.pug-o.jp/players/taira-kaima.html"}]}]}</script>
 </head>
@@ -70,7 +77,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 平良海馬</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（埼玉西武ライオンズ・現役）</span>
+    <span class="badge">埼玉西武ライオンズ・現役</span>
     <h1>平良海馬（たいら かいま）</h1>
     <p>2026年は先発に本格転向し、23試合で12勝5敗、防御率1.36を記録して最優秀防御率を獲得した。救援時代には最速160キロの直球を武器に新人王や最多セーブに輝いており、先発・救援の双方で実績を持つ右腕。</p>
   </div>
@@ -79,28 +86,9 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">埼玉西武ライオンズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">61</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1999年11月15日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">173cm・99kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">沖縄県石垣市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">八重山商工高から2017年ドラフト4位で埼玉西武ライオンズに入団した。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">埼玉西武ライオンズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">現役</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">61</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1999年11月15日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">173cm・99kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">沖縄県石垣市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">八重山商工高から2017年ドラフト4位で埼玉西武ライオンズに入団した。</td></tr>    </table>
   </section>
 
-  <section class="card" id="stats">
-    <h2>2026年シーズン成績</h2>
-    <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">登板</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">23</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">勝利</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">12</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">敗北</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">5</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">セーブ</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">0</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ホールド</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">0</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">完投</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">完封勝</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投球回</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">146</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">安打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">95</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">四球</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">45</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">奪三振</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">141</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">防御率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1.36</td></tr>    </table>
-  </section>
-  <section class="card">
-    <h2>数字で見る平良海馬</h2>
-    <ul><li>登板は23試合。</li><li>防御率は1.36で、失点の少なさを示す指標です。</li><li>奪三振は141個で、9イニング換算では約8.7個（奪三振率）になります。</li><li>勝利は12勝を挙げています。</li><li>1イニングあたりの走者は約0.96人（WHIP）で、走者を出す少なさの目安になります。</li><li>勝敗のついた登板での勝率は0.706です。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の投手139人の中では、防御率は低い方から10番目です（中央値は2.90）。投球回数の少ない投手も含むため、単純な優劣比較ではありません。</li></ul>
-    <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
-  </section>
-  <section class="card">
-    <h2>通算成績・タイトル</h2>
-    <p>NPB通算325試合に登板し、37勝24敗、62セーブ、111ホールド、防御率1.78。2020年に新人王を獲得し、最優秀中継ぎ（2022年）、最多セーブ（2025年）、最優秀防御率（2026年）と役割の異なる3つの投手タイトルを獲得した。2026年オフにはポスティングシステムによるトロント・ブルージェイズへの移籍合意が報じられた。</p>
-  </section>
-  <section class="card" id="salary">
-    <h2>年俸</h2>
-    <p>2026年 年俸3億円（報道）</p><p>年俸は報道で公表された推定額です。球団からの公式発表ではありません。</p>
-    <p><a href="salary.html">年俸ランキングへ →</a></p>
-  </section>
   <section class="card" id="news">
     <h2>平良海馬の最新ニュース</h2>
     <ul>
@@ -112,13 +100,32 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </ul></details>
     <p><a href="../tags/平良海馬.html">平良海馬のニュース一覧へ →</a></p>
   </section>
+  <section class="card" id="stats">
+    <h2>2026年シーズン成績</h2>
+    <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">登板</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">23</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">勝利</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">12</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">敗北</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">5</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">セーブ</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">0</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ホールド</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">0</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">完投</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">完封勝</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投球回</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">146</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">安打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">95</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">四球</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">45</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">奪三振</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">141</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">防御率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1.36</td></tr>    </table>
+    <p><a href="compare.html?a=taira-kaima" data-players-compare="player">この選手を比較する →</a></p>
+  </section>
+  <section class="card">
+    <h2>数字で見る平良海馬</h2>
+    <ul><li>登板は23試合。</li><li>防御率は1.36で、失点の少なさを示す指標です。</li><li>奪三振は141個で、9イニング換算では約8.7個（奪三振率）になります。</li><li>勝利は12勝を挙げています。</li><li>1イニングあたりの走者は約0.96人（WHIP）で、走者を出す少なさの目安になります。</li><li>勝敗のついた登板での勝率は0.706です。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の投手135人の中では、防御率は低い方から9番目です（中央値は2.91）。投球回数の少ない投手も含むため、単純な優劣比較ではありません。</li></ul>
+    <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
+  </section>
+  <section class="card">
+    <h2>通算成績・タイトル</h2>
+    <p>NPB通算325試合に登板し、37勝24敗、62セーブ、111ホールド、防御率1.78。2020年に新人王を獲得し、最優秀中継ぎ（2022年）、最多セーブ（2025年）、最優秀防御率（2026年）と役割の異なる3つの投手タイトルを獲得した。2026年オフにはポスティングシステムによるトロント・ブルージェイズへの移籍合意が報じられた。</p>
+  </section>
+  <section class="card" id="salary">
+    <h2>年俸</h2>
+    <p>2026年 年俸3億円（報道）</p><p>年俸は報道で公表された推定額です。球団からの公式発表ではありません。</p>
+    <p><a href="salary.html">年俸ランキングへ →</a></p>
+  </section>
   <section class="card">
     <h2>あわせてどうぞ</h2>
     <ul><li><a href="teams/lions.html">埼玉西武ライオンズの選手一覧（球団別）</a></li><li><a href="../tags/平良海馬.html">平良海馬のニュース一覧</a></li><li><a href="salary.html">年俸ランキング（名鑑収録選手）</a></li></ul>
     <details class="list-more"><summary>もっと見る（残り10件）</summary><ul><li><a href="team-lions.html">埼玉西武ライオンズの球団別データ（平均年齢・年俸集計）</a></li><li><a href="index.html?team=埼玉西武ライオンズ">埼玉西武ライオンズの選手を名鑑で絞り込み</a></li><li><a href="salary-guide.html">年俸の仕組み解説</a></li><li><a href="index.html?sort=number">背番号順で選手を探す</a></li><li><a href="index.html?sort=salary-desc">年俸順で選手を探す</a></li><li><a href="../teams.html">球団別ページ一覧</a></li><li><a href="../standings/">順位表</a>／<a href="../scores.html">試合結果</a></li><li><a href="../team/seibu.html">埼玉西武ライオンズのニュースまとめ</a></li><li><a href="../draft/2017.html">2017年ドラフト指名選手一覧</a></li><li><a href="../cards/">カードは資産（野球カード図鑑）</a></li></ul></details>
   </section>
-  <section class="card">
-    <!-- pug-adsense-slot-long-mid -->
+  <!-- pug-adsense-slot-long-mid -->
 <div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -128,7 +135,8 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-long-mid -->
-<h2>同じ球団の選手</h2>
+<section class="card">
+    <h2>同じ球団の選手</h2>
     <p>同じポジションの選手を先に、背番号順で並べています。</p>
     <ul>
       <li><a href="ueda-taiga.html">上田大河</a>（投手・背番号11）</li>      <li><a href="watanabe-yutaro.html">渡邉勇太朗</a>（投手・背番号12）</li>      <li><a href="takahashi-kona.html">髙橋光成</a>（投手・背番号13）</li>    </ul>
@@ -139,11 +147,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月3日）</summary>
     <ul>
 <li><a href="https://npb.jp/bis/players/31035136.html" target="_blank" rel="noopener">NPB公式 選手ページ</a></li><li><a href="https://pacificleague.com/news/2026/11/87351" target="_blank" rel="noopener">パ・リーグ.com 2026年シーズン回顧</a></li>
     </ul>
     <p>データ確認日：2026年12月3日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

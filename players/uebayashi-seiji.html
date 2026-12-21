@@ -49,8 +49,15 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "上林誠知の成績・プロフィール", "description": "上林誠知（阪神タイガース・外野手）のプロフィール、2026年シーズン成績（中日ドラゴンズ）、年俸、経歴を公表情報をもとに整理しました。走攻守の三拍子がそろった外野手。2026年は中日で25試合に出場し、打率.230、2本塁打、4打点、2盗塁を記録した。", "url": "https://baseball.pug-o.jp/players/uebayashi-seiji.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/uebayashi-seiji.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "上林誠知", "item": "https://baseball.pug-o.jp/players/uebayashi-seiji.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "上林誠知の所属と背番号は？", "acceptedAnswer": {"@type": "Answer", "text": "阪神タイガース所属、背番号は51、ポジションは外野手です（確認日：2026年12月6日）。"}}, {"@type": "Question", "name": "上林誠知はドラフト何位指名？", "acceptedAnswer": {"@type": "Answer", "text": "2013年ドラフトで福岡ソフトバンクホークスから4位指名を受けました。"}}, {"@type": "Question", "name": "上林誠知は甲子園に出場した？", "acceptedAnswer": {"@type": "Answer", "text": "はい。2013年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。"}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "上林誠知の成績・プロフィール", "description": "上林誠知（阪神タイガース・外野手）のプロフィール、2026年シーズン成績（中日ドラゴンズ）、年俸、経歴を公表情報をもとに整理しました。走攻守の三拍子がそろった外野手。2026年は中日で25試合に出場し、打率.230、2本塁打、4打点、2盗塁を記録した。", "url": "https://baseball.pug-o.jp/players/uebayashi-seiji.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/uebayashi-seiji.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "上林誠知", "item": "https://baseball.pug-o.jp/players/uebayashi-seiji.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "上林誠知の所属と背番号は？", "acceptedAnswer": {"@type": "Answer", "text": "阪神タイガース所属（状態：現役）、背番号は51、ポジションは外野手です（確認日：2026年12月6日）。"}}, {"@type": "Question", "name": "上林誠知はドラフト何位指名？", "acceptedAnswer": {"@type": "Answer", "text": "2013年ドラフトで福岡ソフトバンクホークスから4位指名を受けました。"}}, {"@type": "Question", "name": "上林誠知は甲子園に出場した？", "acceptedAnswer": {"@type": "Answer", "text": "はい。2013年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。"}}]}]}</script>
 </head>
 <body class="players-page">
 <header class="hb hb--navy">
@@ -70,26 +77,35 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 上林誠知</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（阪神タイガース・現役）</span>
+    <span class="badge">阪神タイガース・現役</span>
     <h1>上林誠知（うえばやし せいじ）</h1>
     <p>走攻守の三拍子がそろった外野手。2026年は中日で25試合に出場し、打率.230、2本塁打、4打点、2盗塁を記録した。2027年からは阪神で背番号51を付けてプレーする。</p>
   </div>
 
   <section class="card">
-    <h2>要点</h2>
+    <h2>要点と入口</h2>
     <p>上林誠知は阪神タイガースの外野手、背番号51、2013年ドラフト4位指名、甲子園出場（2013年）です。</p>
-  </section>
-  <section class="card">
-    <h2>この選手の入口</h2>
-    <ul><li><a href="#news">上林誠知の最新ニュース（16件）</a>／<a href="../tags/上林誠知.html">ニュース一覧</a></li><li><a href="#koshien">甲子園出場歴</a>／<a href="../amateur/koukou/koshien/">甲子園の記憶</a></li><li><a href="#draft">ドラフト（2013年）</a>／<a href="../draft/2013.html">2013年ドラフト指名選手一覧</a></li><li><a href="#stats">成績（年度別）</a></li><li><a href="#salary">年俸</a>／<a href="salary.html">年俸ランキング</a></li><li><a href="teams/tigers.html">阪神タイガースの選手一覧（球団別）</a></li></ul>
+    <div class="pl-chips"><a class="pl-chip" href="#news"><span>最新ニュース</span><span class="pl-chip-n">16件</span></a><a class="pl-chip" href="#stats"><span>成績</span><span class="pl-chip-n">成績表</span></a><a class="pl-chip" href="compare.html?a=uebayashi-seiji"><span>この選手を比較する</span><span class="pl-chip-n">比較ツール</span></a><a class="pl-chip" href="#salary"><span>年俸</span><span class="pl-chip-n">未公表</span></a><a class="pl-chip" href="#koshien"><span>甲子園出場歴</span><span class="pl-chip-n">1大会</span></a><a class="pl-chip" href="#draft"><span>ドラフト</span><span class="pl-chip-n">2013年</span></a><a class="pl-chip" href="teams/tigers.html"><span>球団別選手一覧</span><span class="pl-chip-n">阪神タイガース</span></a></div>
+    <p class="pl-entry-sub">一覧へ：<a href="../tags/上林誠知.html">ニュース一覧</a>／<a href="salary.html">年俸ランキング</a>／<a href="../amateur/koukou/koshien/">甲子園の記憶</a>／<a href="../draft/2013.html">2013年ドラフト指名選手一覧</a></p>
   </section>
 
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">阪神タイガース</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">51</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">外野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1995年8月1日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">185cm・90kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">埼玉県</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">仙台育英高から2013年ドラフト4位で福岡ソフトバンクホークスに入団。2024年に中日ドラゴンズへ移籍し、2026年オフに国内FA権を行使して阪神タイガースと契約合意した。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">阪神タイガース</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">現役</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">51</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">外野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1995年8月1日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">185cm・90kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">埼玉県</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">仙台育英高から2013年ドラフト4位で福岡ソフトバンクホークスに入団。2024年に中日ドラゴンズへ移籍し、2026年オフに国内FA権を行使して阪神タイガースと契約合意した。</td></tr>    </table>
   </section>
 
+  <section class="card" id="news">
+    <h2>上林誠知の最新ニュース</h2>
+    <ul>
+      <li class="pl-news-item"><a href="../news/2026-12-21-hanshin-fukushima-kein-skips-hawaii-trip-outfield-battle.html">阪神・福島圭音、優勝旅行を返上して1日約6時間の「自分磨き」　中川圭太・上林誠知ら加入の外野サバイバルへ打撃改造</a> <span class="pl-news-date">2026年12月21日（月）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-20-takagi-yutaka-hanshin-not-one-strong-sato-hole-kojima.html">高木豊氏、FA3人獲得の阪神は「1強にはならない」　佐藤輝明の穴は森下翔太だけでは埋まらず、小島和哉には10勝を要求</a> <span class="pl-news-date">2026年12月20日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-16-hanshin-fa-three-signings-sato-hole.html">阪神FA3人補強の死角、佐藤輝明39本塁打の穴は埋まるか　中川圭太・上林誠知は今季計8発、小島和哉加入で投手陣はさらに厚く</a> <span class="pl-news-date">2026年12月16日（水）</span></li>
+    </ul>
+    <details class="list-more"><summary>もっと見る（残り13件）</summary>
+    <ul>
+      <li class="pl-news-item"><a href="../news/2026-12-07-hanshin-morishita-shota-ubayashi-mentor-fujikawa.html">阪神・森下翔太に「教育係」上林誠知　藤川球児監督がFA加入選手へ異例のお願い、3連覇へリーダー育成が鍵</a> <span class="pl-news-date">2026年12月7日（月）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-05-ohtake-kotaro-sewayaku-koshin.html">阪神・大竹耕太郎が1億4500万円で更改　球団からの要望はFA加入の小島と上林の「お世話役」</a> <span class="pl-news-date">2026年12月5日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-chikamoto-koji-5oku-genjo-iji.html">阪神・近本光司、現状維持の5億円で更改　上林＆中川加入も「やることは変わらない」5年契約2年目へ</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-02-hanshin-uebayashi-wedding-announcement.html">阪神・上林誠知、入団会見で結婚をサプライズ発表　「奥さんに一番相談しました」</a> <span class="pl-news-date">2026年12月2日（水）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-01-uebayashi-51-hayakawa-57.html">阪神・上林誠知の背番号は「51」に決定　早川太貴は「57」へ、2年で3度目の変更</a> <span class="pl-news-date">2026年12月1日（火）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-29-sato-hanshin-lefty-homer-hole.html">佐藤輝明が抜けた阪神、左打者の本塁打72.2％が消える　上林にかかる期待とDHの選択肢</a> <span class="pl-news-date">2026年11月29日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-27-hanshin-owner-hata-reinforcement.html">阪神・秦オーナー、FA・外国人補強の方針を説明　「選手層を厚くすることが不可欠」</a> <span class="pl-news-date">2026年11月27日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-27-hanshin-morishita-team-uebayashi.html">阪神・森下翔太、「チーム上林」で共闘誓う　GG賞は2年連続2度目の受賞</a> <span class="pl-news-date">2026年11月27日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-27-hanshin-fushimi-uebayashi-welcome.html">阪神・伏見寅威、FA加入の上林を歓迎　アキレス腱断裂を乗り越えた者同士の絆</a> <span class="pl-news-date">2026年11月27日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-25-chunichi-uebayashi-hanshin-hatsugen.html">上林誠知、阪神移籍の決断に初言及　「最後の最後までめちゃくちゃ悩んだ」</a> <span class="pl-news-date">2026年11月25日（水）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-25-tigers-kumagai-uebayashi.html">阪神・熊谷敬宥、仙台育英の同期・上林誠知の加入を喜ぶ「ずっと僕につきっきり」</a> <span class="pl-news-date">2026年11月25日（水）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a> <span class="pl-news-date">2026年11月24日（火）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-24-hanshin-uebayashi-fa-deal.html">阪神、上林誠知の獲得で合意　チーム8年ぶりのFA補強</a> <span class="pl-news-date">2026年11月24日（火）</span></li>
+    </ul></details>
+    <p><a href="../tags/上林誠知.html">上林誠知のニュース一覧へ →</a></p>
+  </section>
   <section class="card" id="stats">
     <h2>2026年シーズン成績（中日ドラゴンズ）</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
@@ -109,17 +125,6 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     <p>—（確認できる年俸情報がありません）</p>
     <p><a href="salary.html">年俸ランキングへ →</a></p>
   </section>
-  <section class="card" id="news">
-    <h2>上林誠知の最新ニュース</h2>
-    <ul>
-      <li class="pl-news-item"><a href="../news/2026-12-21-hanshin-fukushima-kein-skips-hawaii-trip-outfield-battle.html">阪神・福島圭音、優勝旅行を返上して1日約6時間の「自分磨き」　中川圭太・上林誠知ら加入の外野サバイバルへ打撃改造</a> <span class="pl-news-date">2026年12月21日（月）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-20-takagi-yutaka-hanshin-not-one-strong-sato-hole-kojima.html">高木豊氏、FA3人獲得の阪神は「1強にはならない」　佐藤輝明の穴は森下翔太だけでは埋まらず、小島和哉には10勝を要求</a> <span class="pl-news-date">2026年12月20日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-16-hanshin-fa-three-signings-sato-hole.html">阪神FA3人補強の死角、佐藤輝明39本塁打の穴は埋まるか　中川圭太・上林誠知は今季計8発、小島和哉加入で投手陣はさらに厚く</a> <span class="pl-news-date">2026年12月16日（水）</span></li>
-    </ul>
-    <details class="list-more"><summary>もっと見る（残り13件）</summary>
-    <ul>
-      <li class="pl-news-item"><a href="../news/2026-12-07-hanshin-morishita-shota-ubayashi-mentor-fujikawa.html">阪神・森下翔太に「教育係」上林誠知　藤川球児監督がFA加入選手へ異例のお願い、3連覇へリーダー育成が鍵</a> <span class="pl-news-date">2026年12月7日（月）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-05-ohtake-kotaro-sewayaku-koshin.html">阪神・大竹耕太郎が1億4500万円で更改　球団からの要望はFA加入の小島と上林の「お世話役」</a> <span class="pl-news-date">2026年12月5日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-chikamoto-koji-5oku-genjo-iji.html">阪神・近本光司、現状維持の5億円で更改　上林＆中川加入も「やることは変わらない」5年契約2年目へ</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-02-hanshin-uebayashi-wedding-announcement.html">阪神・上林誠知、入団会見で結婚をサプライズ発表　「奥さんに一番相談しました」</a> <span class="pl-news-date">2026年12月2日（水）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-01-uebayashi-51-hayakawa-57.html">阪神・上林誠知の背番号は「51」に決定　早川太貴は「57」へ、2年で3度目の変更</a> <span class="pl-news-date">2026年12月1日（火）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-29-sato-hanshin-lefty-homer-hole.html">佐藤輝明が抜けた阪神、左打者の本塁打72.2％が消える　上林にかかる期待とDHの選択肢</a> <span class="pl-news-date">2026年11月29日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-27-hanshin-owner-hata-reinforcement.html">阪神・秦オーナー、FA・外国人補強の方針を説明　「選手層を厚くすることが不可欠」</a> <span class="pl-news-date">2026年11月27日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-27-hanshin-morishita-team-uebayashi.html">阪神・森下翔太、「チーム上林」で共闘誓う　GG賞は2年連続2度目の受賞</a> <span class="pl-news-date">2026年11月27日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-27-hanshin-fushimi-uebayashi-welcome.html">阪神・伏見寅威、FA加入の上林を歓迎　アキレス腱断裂を乗り越えた者同士の絆</a> <span class="pl-news-date">2026年11月27日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-25-chunichi-uebayashi-hanshin-hatsugen.html">上林誠知、阪神移籍の決断に初言及　「最後の最後までめちゃくちゃ悩んだ」</a> <span class="pl-news-date">2026年11月25日（水）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-25-tigers-kumagai-uebayashi.html">阪神・熊谷敬宥、仙台育英の同期・上林誠知の加入を喜ぶ「ずっと僕につきっきり」</a> <span class="pl-news-date">2026年11月25日（水）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-24-hanshin-uebayashi-official-announcement.html">阪神、上林誠知の獲得を正式発表　8年ぶりのFA補強</a> <span class="pl-news-date">2026年11月24日（火）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-24-hanshin-uebayashi-fa-deal.html">阪神、上林誠知の獲得で合意　チーム8年ぶりのFA補強</a> <span class="pl-news-date">2026年11月24日（火）</span></li>
-    </ul></details>
-    <p><a href="../tags/上林誠知.html">上林誠知のニュース一覧へ →</a></p>
-  </section>
   <section class="card" id="koshien">
     <h2>甲子園出場歴</h2>
     <ul>
@@ -136,7 +141,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card" id="faq">
     <h2>よくある質問</h2>
     <h3>上林誠知の所属と背番号は？</h3>
-    <p>阪神タイガース所属、背番号は51、ポジションは外野手です（確認日：2026年12月6日）。</p>
+    <p>阪神タイガース所属（状態：現役）、背番号は51、ポジションは外野手です（確認日：2026年12月6日）。</p>
     <h3>上林誠知はドラフト何位指名？</h3>
     <p>2013年ドラフトで福岡ソフトバンクホークスから4位指名を受けました。</p>
     <h3>上林誠知は甲子園に出場した？</h3>
@@ -147,8 +152,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     <ul><li><a href="teams/tigers.html">阪神タイガースの選手一覧（球団別）</a></li><li><a href="../tags/上林誠知.html">上林誠知のニュース一覧</a></li><li><a href="salary.html">年俸ランキング（名鑑収録選手）</a></li></ul>
     <details class="list-more"><summary>もっと見る（残り10件）</summary><ul><li><a href="team-tigers.html">阪神タイガースの球団別データ（平均年齢・年俸集計）</a></li><li><a href="index.html?team=阪神タイガース">阪神タイガースの選手を名鑑で絞り込み</a></li><li><a href="salary-guide.html">年俸の仕組み解説</a></li><li><a href="index.html?sort=number">背番号順で選手を探す</a></li><li><a href="index.html?sort=salary-desc">年俸順で選手を探す</a></li><li><a href="../teams.html">球団別ページ一覧</a></li><li><a href="../standings/">順位表</a>／<a href="../scores.html">試合結果</a></li><li><a href="../team/hanshin.html">阪神タイガースのニュースまとめ</a></li><li><a href="../draft/2013.html">2013年ドラフト指名選手一覧</a></li><li><a href="../cards/">カードは資産（野球カード図鑑）</a></li></ul></details>
   </section>
-  <section class="card">
-    <!-- pug-adsense-slot-long-mid -->
+  <!-- pug-adsense-slot-long-mid -->
 <div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -158,7 +162,8 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-long-mid -->
-<h2>同じ球団の選手</h2>
+<section class="card">
+    <h2>同じ球団の選手</h2>
     <p>同じポジションの選手を先に、背番号順で並べています。</p>
     <ul>
       <li><a href="morishita-shota.html">森下翔太</a>（外野手・背番号1）</li>      <li><a href="chikamoto-koji.html">近本光司</a>（外野手・背番号5）</li>      <li><a href="hamada-taiki.html">濱田太貴</a>（外野手・背番号32）</li>    </ul>
@@ -169,11 +174,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月6日）</summary>
     <ul>
 <li><a href="https://score.hanshintigers.jp/news/topics/info_11474.html" target="_blank" rel="noopener">阪神タイガース公式 上林誠知選手入団会見</a></li>
     </ul>
     <p>データ確認日：2026年12月6日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

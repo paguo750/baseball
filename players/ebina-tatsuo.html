@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "蝦名達夫の成績・プロフィール", "description": "蝦名達夫（横浜DeNAベイスターズ・外野手）のプロフィール、2026年シーズン成績、年俸、経歴を公表情報をもとに整理しました。パンチ力のある打撃が持ち味の外野手。2026年は104試合に出場し、打率.240、5本塁打、27打点を記録した。", "url": "https://baseball.pug-o.jp/players/ebina-tatsuo.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/ebina-tatsuo.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "蝦名達夫", "item": "https://baseball.pug-o.jp/players/ebina-tatsuo.html"}]}]}</script>
 </head>
@@ -70,7 +77,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 蝦名達夫</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（横浜DeNAベイスターズ・現役）</span>
+    <span class="badge">横浜DeNAベイスターズ・現役</span>
     <h1>蝦名達夫（えびな たつお）</h1>
     <p>パンチ力のある打撃が持ち味の外野手。2026年は104試合に出場し、打率.240、5本塁打、27打点を記録した。</p>
   </div>
@@ -79,17 +86,25 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">横浜DeNAベイスターズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">61</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">外野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1997年9月20日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">185cm・93kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投右打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">青森県</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">青森商高、青森大を経て、2019年ドラフト6位で横浜DeNAベイスターズに入団。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">横浜DeNAベイスターズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">現役</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">61</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">外野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1997年9月20日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">185cm・93kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投右打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">青森県</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">青森商高、青森大を経て、2019年ドラフト6位で横浜DeNAベイスターズに入団。</td></tr>    </table>
   </section>
 
+  <section class="card" id="news">
+    <h2>蝦名達夫の最新ニュース</h2>
+    <ul>
+      <li class="pl-news-item"><a href="../news/2026-11-28-ebina-tatsuo-alma-mater-championship-vow.html">DeNA・蝦名達夫、母校で来季の日本一を誓う　「納得がいかずに終わったシーズン」</a> <span class="pl-news-date">2026年11月28日（土）</span></li>
+    </ul>
+    <p><a href="../tags/蝦名達夫.html">蝦名達夫のニュース一覧へ →</a></p>
+  </section>
   <section class="card" id="stats">
     <h2>2026年シーズン成績</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
 <tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">安打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">83</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打点</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">27</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">.240</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">本塁打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">5</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">盗塁</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">6</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">試合</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">104</td></tr>    </table>
+    <p><a href="compare.html?a=ebina-tatsuo" data-players-compare="player">この選手を比較する →</a></p>
   </section>
   <section class="card">
     <h2>数字で見る蝦名達夫</h2>
-    <ul><li>出場は104試合。</li><li>打率は.240です。</li><li>安打は83本を放っています。</li><li>本塁打は5本で、長打力の目安になります。</li><li>打点は27点を記録しています。</li><li>盗塁は6個で、走塁面の数字も残しています。</li><li>1試合あたりの安打は約0.80本です。</li><li>本塁打は10試合あたり約0.5本のペースです。</li><li>盗塁は10試合あたり約0.6個のペースです。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の野手155人の中では、打率は高い方から79番目です（中央値は0.241）。出場試合数の少ない選手も含むため、単純な優劣比較ではありません。</li></ul>
+    <ul><li>出場は104試合。</li><li>打率は.240です。</li><li>安打は83本を放っています。</li><li>本塁打は5本で、長打力の目安になります。</li><li>打点は27点を記録しています。</li><li>盗塁は6個で、走塁面の数字も残しています。</li><li>1試合あたりの安打は約0.80本です。</li><li>本塁打は10試合あたり約0.5本のペースです。</li><li>盗塁は10試合あたり約0.6個のペースです。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の野手154人の中では、打率は高い方から79番目です（中央値は0.241）。出場試合数の少ない選手も含むため、単純な優劣比較ではありません。</li></ul>
     <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
   </section>
   <section class="card">
@@ -100,13 +115,6 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     <h2>年俸</h2>
     <p>—（確認できる年俸情報がありません）</p>
     <p><a href="salary.html">年俸ランキングへ →</a></p>
-  </section>
-  <section class="card" id="news">
-    <h2>蝦名達夫の最新ニュース</h2>
-    <ul>
-      <li class="pl-news-item"><a href="../news/2026-11-28-ebina-tatsuo-alma-mater-championship-vow.html">DeNA・蝦名達夫、母校で来季の日本一を誓う　「納得がいかずに終わったシーズン」</a> <span class="pl-news-date">2026年11月28日（土）</span></li>
-    </ul>
-    <p><a href="../tags/蝦名達夫.html">蝦名達夫のニュース一覧へ →</a></p>
   </section>
   <section class="card">
     <h2>あわせてどうぞ</h2>
@@ -125,11 +133,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月6日）</summary>
     <ul>
 <li><a href="https://npb.jp/bis/players/51555151.html" target="_blank" rel="noopener">NPB公式 個人年度別成績 蝦名達夫</a></li>
     </ul>
     <p>データ確認日：2026年12月6日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

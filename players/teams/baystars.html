@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "横浜DeNAベイスターズの選手一覧", "item": "https://baseball.pug-o.jp/players/teams/baystars.html"}]}</script>
 </head>
@@ -71,7 +78,9 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <div class="hero">
     <span class="badge">選手名鑑（球団別）</span>
     <h1>横浜DeNAベイスターズの選手一覧</h1>
-    <p>要点：横浜DeNAベイスターズの現役選手72名（投手39名、捕手6名、内野手16名、外野手11名）をポジション別・背番号順で収録しています。OB4名は末尾にまとめています。各選手のプロフィール・成績・年俸・経歴は選手名からどうぞ。年俸は報道ベースの推定額で、確認できない項目は推測で埋めず「—」と表示しています。</p>
+    <p>要点：横浜DeNAベイスターズの現役選手72名（投手39名、捕手6名、内野手16名、外野手11名）をポジション別・背番号順で収録しています、OB4名は末尾にまとめています。各選手のプロフィール・成績・年俸・経歴は選手名からどうぞ。年俸は報道ベースの推定額で、確認できない項目は推測で埋めず「—」と表示しています。</p>
+    <p>更新日・出典：この一覧の収録選手の最新データ確認日：2026年12月21日。所属・背番号・状態はNPB公式選手一覧等の公表情報に基づき、各選手の出典と確認日は選手ページの「出典・確認日」欄に記載しています。年俸は報道ベースの推定額です。</p>
+
   </div>
 
   <section class="card">
@@ -200,8 +209,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </ul>
     </details>
   </section>
-  <section class="card player-sec">
-    <!-- pug-adsense-slot-long-mid -->
+  <!-- pug-adsense-slot-long-mid -->
 <div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -211,7 +219,8 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-long-mid -->
-<h2>外野手（11名・背番号順）</h2>
+<section class="card player-sec">
+    <h2>外野手（11名・背番号順）</h2>
     <ul>
       <li class="player-item" data-search="度会隆輝 わたらい りゅうき 横浜DeNAベイスターズ 外野手" data-reading="わたらい りゅうき" data-team="横浜DeNAベイスターズ" data-pos="外野手" data-throws="右" data-bats="左" data-salary="3500" data-number="4"><a href="../watarai-ryuki.html">度会隆輝</a>（横浜DeNAベイスターズ・外野手・背番号4・年俸3,500万円）</li>
       <li class="player-item" data-search="佐野恵太 さの けいた 横浜DeNAベイスターズ 外野手" data-reading="さの けいた" data-team="横浜DeNAベイスターズ" data-pos="外野手" data-throws="" data-bats="" data-salary="" data-number="7"><a href="../sano-keita.html">佐野恵太</a>（横浜DeNAベイスターズ・外野手・背番号7）</li>
@@ -233,13 +242,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card player-sec">
     <h2>OB（4名）</h2>
     <ul>
-      <li class="player-item" data-search="ビシエド びしえど 横浜DeNAベイスターズ 内野手" data-reading="びしえど" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="66"><a href="../viciedo.html">ビシエド</a>（横浜DeNAベイスターズ・内野手・背番号66）</li>
-      <li class="player-item" data-search="前田大和 まえだ やまと 横浜DeNAベイスターズ 内野手・外野手" data-reading="まえだ やまと" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../maeda-yamato.html">前田大和</a>（横浜DeNAベイスターズ・内野手・外野手）</li>
-      <li class="player-item" data-search="石川雄洋 いしかわ たけひろ 横浜DeNAベイスターズ 二塁手・遊撃手" data-reading="いしかわ たけひろ" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右投" data-bats="左打" data-salary="" data-number=""><a href="../ishikawa-takehiro.html">石川雄洋</a>（横浜DeNAベイスターズ・二塁手・遊撃手）</li>
+      <li class="player-item" data-search="ビシエド びしえど 横浜DeNAベイスターズ 内野手" data-reading="びしえど" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="66"><a href="../viciedo.html">ビシエド</a>（横浜DeNAベイスターズ・内野手・OB・背番号66）</li>
+      <li class="player-item" data-search="前田大和 まえだ やまと 横浜DeNAベイスターズ 内野手・外野手" data-reading="まえだ やまと" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../maeda-yamato.html">前田大和</a>（横浜DeNAベイスターズ・内野手・外野手・OB）</li>
+      <li class="player-item" data-search="石川雄洋 いしかわ たけひろ 横浜DeNAベイスターズ 二塁手・遊撃手" data-reading="いしかわ たけひろ" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右投" data-bats="左打" data-salary="" data-number=""><a href="../ishikawa-takehiro.html">石川雄洋</a>（横浜DeNAベイスターズ・二塁手・遊撃手・OB）</li>
     </ul>
     <details class="list-more"><summary>もっと見る（残り1件）</summary>
     <ul>
-      <li class="player-item" data-search="髙城俊人 たかじょう しゅうと 横浜DeNAベイスターズ 捕手" data-reading="たかじょう しゅうと" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../takajo-shuto.html">髙城俊人</a>（横浜DeNAベイスターズ・捕手）</li>
+      <li class="player-item" data-search="髙城俊人 たかじょう しゅうと 横浜DeNAベイスターズ 捕手" data-reading="たかじょう しゅうと" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../takajo-shuto.html">髙城俊人</a>（横浜DeNAベイスターズ・捕手・OB）</li>
     </ul>
     </details>
   </section>
@@ -265,7 +274,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 .team-card .tc-count{font-size:13px;color:#1c232b}
 @media (max-width:640px){.team-cards{grid-template-columns:1fr 1fr}}
 </style>
-    <div class="team-cards"><a class="team-card" href="hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span></a><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="marines.html"><span class="tc-name">千葉ロッテマリーンズ</span></a><a class="team-card" href="eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">日本人メジャーリーガー・6名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
+    <div class="team-cards"><a class="team-card" href="hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span></a><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="marines.html"><span class="tc-name">千葉ロッテマリーンズ</span></a><a class="team-card" href="eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">MLB所属選手・5名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
   </section>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">

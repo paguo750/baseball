@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "近本光司の成績・プロフィール", "description": "近本光司（阪神タイガース・外野手）のプロフィール、2026年シーズン成績、年俸、経歴を公表情報をもとに整理しました。2026年は90試合の出場にとどまったが、打率.306、114安打、5本塁打、17打点、12盗塁と打率は前年の.279から上昇した。", "url": "https://baseball.pug-o.jp/players/chikamoto-koji.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/chikamoto-koji.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "近本光司", "item": "https://baseball.pug-o.jp/players/chikamoto-koji.html"}]}]}</script>
 </head>
@@ -70,7 +77,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 近本光司</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（阪神タイガース・現役）</span>
+    <span class="badge">阪神タイガース・現役</span>
     <h1>近本光司（ちかもと こうじ）</h1>
     <p>2026年は90試合の出場にとどまったが、打率.306、114安打、5本塁打、17打点、12盗塁と打率は前年の.279から上昇した。出塁率.374、長打率.392でOPSは.767だった。</p>
   </div>
@@ -79,28 +86,9 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">阪神タイガース</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">5</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">外野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1994年11月9日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">171cm・71kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">左投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">兵庫県淡路市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">社高、関西学院大、大阪ガスを経て、2018年ドラフト1位で阪神タイガースに入団した。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">阪神タイガース</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">現役</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">5</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">外野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1994年11月9日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">171cm・71kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">左投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">兵庫県淡路市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">社高、関西学院大、大阪ガスを経て、2018年ドラフト1位で阪神タイガースに入団した。</td></tr>    </table>
   </section>
 
-  <section class="card" id="stats">
-    <h2>2026年シーズン成績</h2>
-    <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打点</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">17</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">.306</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">本塁打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">5</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">盗塁</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">12</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">試合</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">90</td></tr>    </table>
-  </section>
-  <section class="card">
-    <h2>数字で見る近本光司</h2>
-    <ul><li>出場は90試合。</li><li>打率は.306です。</li><li>本塁打は5本で、長打力の目安になります。</li><li>打点は17点を記録しています。</li><li>盗塁は12個で、走塁面の数字も残しています。</li><li>本塁打は10試合あたり約0.6本のペースです。</li><li>盗塁は10試合あたり約1.3個のペースです。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の野手155人の中では、打率は高い方から4番目です（中央値は0.241）。出場試合数の少ない選手も含むため、単純な優劣比較ではありません。</li></ul>
-    <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
-  </section>
-  <section class="card">
-    <h2>通算成績・タイトル</h2>
-    <p>NPB通算1034試合に出場し、1207安打、53本塁打、321打点、212盗塁、打率.290を記録（2026年シーズン終了時点）。盗塁王を6回、最多安打を1回獲得し、ベストナインとゴールデングラブ賞にも複数回選ばれている。2025年には通算1000安打と通算200盗塁を達成した。</p>
-  </section>
-  <section class="card" id="salary">
-    <h2>年俸</h2>
-    <p>2026年 年俸5億円（報道）</p><p>年俸は報道で公表された推定額です。球団からの公式発表ではありません。</p>
-    <p><a href="salary.html">年俸ランキングへ →</a></p>
-  </section>
   <section class="card" id="news">
     <h2>近本光司の最新ニュース</h2>
     <ul>
@@ -111,6 +99,26 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
       <li class="pl-news-item"><a href="../news/2026-12-15-murakami-shoki-chikamoto-ism-ku.html">阪神・村上頌樹、今年の漢字は「苦」で10勝9敗を反省　近本光司との合同自主トレで来季は明るい1字へ</a> <span class="pl-news-date">2026年12月15日（火）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-14-hanshin-chikamoto-kanji-yasumi.html">阪神・近本光司、今年の1字は「休」　左手首骨折で2カ月半離脱「骨休め、今に合うなと思った」</a> <span class="pl-news-date">2026年12月14日（月）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-13-hanshin-chikamoto-koji-fourth-batter.html">阪神・近本光司、佐藤輝明移籍で空く4番に名乗り　109代4番が「いつでも待ってます」、来季は骨折離脱ゼロへ</a> <span class="pl-news-date">2026年12月13日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-11-hanshin-2027-new-uniform-brown-khaki.html">阪神、2027年新ユニホームを発表　ホームは胸番号復活、ビジターはブラウンカーキに一新</a> <span class="pl-news-date">2026年12月11日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-11-hanshin-chikamoto-radio-podcast-fans.html">阪神・近本光司、ラジオ収録でファンとの距離感を語る　ポッドキャスト「CHIKA BLEND」で自然体を発信</a> <span class="pl-news-date">2026年12月11日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-06-chikamoto-yashiro-trial-baseball.html">阪神・近本光司の母校・社高校で野球体験会　地元の小学生約200人が参加、秋山拓巳BAらが指導</a> <span class="pl-news-date">2026年12月6日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-05-okada-akinobu-morishita-yonban-dajun.html">阪神・岡田顧問が来季打順予想「森下に4番を」　3番は近本、1番にドラ1立石を指名</a> <span class="pl-news-date">2026年12月5日（土）</span></li>
     </ul></details>
     <p><a href="../tags/近本光司.html">近本光司のニュース一覧へ →</a></p>
+  </section>
+  <section class="card" id="stats">
+    <h2>2026年シーズン成績</h2>
+    <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打点</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">17</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">.306</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">本塁打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">5</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">盗塁</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">12</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">試合</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">90</td></tr>    </table>
+    <p><a href="compare.html?a=chikamoto-koji" data-players-compare="player">この選手を比較する →</a></p>
+  </section>
+  <section class="card">
+    <h2>数字で見る近本光司</h2>
+    <ul><li>出場は90試合。</li><li>打率は.306です。</li><li>本塁打は5本で、長打力の目安になります。</li><li>打点は17点を記録しています。</li><li>盗塁は12個で、走塁面の数字も残しています。</li><li>本塁打は10試合あたり約0.6本のペースです。</li><li>盗塁は10試合あたり約1.3個のペースです。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の野手154人の中では、打率は高い方から4番目です（中央値は0.241）。出場試合数の少ない選手も含むため、単純な優劣比較ではありません。</li></ul>
+    <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
+  </section>
+  <section class="card">
+    <h2>通算成績・タイトル</h2>
+    <p>NPB通算1034試合に出場し、1207安打、53本塁打、321打点、212盗塁、打率.290を記録（2026年シーズン終了時点）。盗塁王を6回、最多安打を1回獲得し、ベストナインとゴールデングラブ賞にも複数回選ばれている。2025年には通算1000安打と通算200盗塁を達成した。</p>
+  </section>
+  <section class="card" id="salary">
+    <h2>年俸</h2>
+    <p>2026年 年俸5億円（報道）</p><p>年俸は報道で公表された推定額です。球団からの公式発表ではありません。</p>
+    <p><a href="salary.html">年俸ランキングへ →</a></p>
   </section>
   <section class="card">
     <h2>あわせてどうぞ</h2>
@@ -129,11 +137,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月3日）</summary>
     <ul>
 <li><a href="https://npb.jp/bis/players/71075138.html" target="_blank" rel="noopener">NPB公式 選手ページ</a></li>
     </ul>
     <p>データ確認日：2026年12月3日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

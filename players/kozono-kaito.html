@@ -49,8 +49,15 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "小園海斗の成績・プロフィール", "description": "小園海斗（広島東洋カープ・内野手）のプロフィール、2026年シーズン成績、年俸、経歴を公表情報をもとに整理しました。2026年は101試合に出場し、打率.257、1本塁打、23打点。前年に首位打者を獲得した左打者で、広島の内野の中心選手。", "url": "https://baseball.pug-o.jp/players/kozono-kaito.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/kozono-kaito.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "小園海斗", "item": "https://baseball.pug-o.jp/players/kozono-kaito.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "小園海斗の所属と背番号は？", "acceptedAnswer": {"@type": "Answer", "text": "広島東洋カープ所属、背番号は51、ポジションは内野手です（確認日：2026年12月3日）。"}}, {"@type": "Question", "name": "小園海斗はドラフト何位指名？", "acceptedAnswer": {"@type": "Answer", "text": "2018年ドラフトで広島東洋カープから1位指名を受けました。"}}, {"@type": "Question", "name": "小園海斗は甲子園に出場した？", "acceptedAnswer": {"@type": "Answer", "text": "はい。2017年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。"}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "小園海斗の成績・プロフィール", "description": "小園海斗（広島東洋カープ・内野手）のプロフィール、2026年シーズン成績、年俸、経歴を公表情報をもとに整理しました。2026年は101試合に出場し、打率.257、1本塁打、23打点。前年に首位打者を獲得した左打者で、広島の内野の中心選手。", "url": "https://baseball.pug-o.jp/players/kozono-kaito.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/kozono-kaito.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "小園海斗", "item": "https://baseball.pug-o.jp/players/kozono-kaito.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "小園海斗の所属と背番号は？", "acceptedAnswer": {"@type": "Answer", "text": "広島東洋カープ所属（状態：現役）、背番号は51、ポジションは内野手です（確認日：2026年12月3日）。"}}, {"@type": "Question", "name": "小園海斗はドラフト何位指名？", "acceptedAnswer": {"@type": "Answer", "text": "2018年ドラフトで広島東洋カープから1位指名を受けました。"}}, {"@type": "Question", "name": "小園海斗は甲子園に出場した？", "acceptedAnswer": {"@type": "Answer", "text": "はい。2017年の甲子園で活躍選手として当サイトの「甲子園の記憶」に掲載しています。"}}]}]}</script>
 </head>
 <body class="players-page">
 <header class="hb hb--navy">
@@ -70,45 +77,24 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 小園海斗</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（広島東洋カープ・現役）</span>
+    <span class="badge">広島東洋カープ・現役</span>
     <h1>小園海斗（こぞの かいと）</h1>
     <p>2026年は101試合に出場し、打率.257、1本塁打、23打点。前年に首位打者を獲得した左打者で、広島の内野の中心選手。</p>
   </div>
 
   <section class="card">
-    <h2>要点</h2>
+    <h2>要点と入口</h2>
     <p>小園海斗は広島東洋カープの内野手、背番号51、2018年ドラフト1位指名、甲子園出場（2017年）です。</p>
-  </section>
-  <section class="card">
-    <h2>この選手の入口</h2>
-    <ul><li><a href="#news">小園海斗の最新ニュース（23件）</a>／<a href="../tags/小園海斗.html">ニュース一覧</a></li><li><a href="#koshien">甲子園出場歴</a>／<a href="../amateur/koukou/koshien/">甲子園の記憶</a></li><li><a href="#draft">ドラフト（2018年）</a>／<a href="../draft/2018.html">2018年ドラフト指名選手一覧</a></li><li><a href="#stats">成績（年度別）</a></li><li><a href="#salary">年俸</a>／<a href="salary.html">年俸ランキング</a></li><li><a href="teams/carp.html">広島東洋カープの選手一覧（球団別）</a></li></ul>
+    <div class="pl-chips"><a class="pl-chip" href="#news"><span>最新ニュース</span><span class="pl-chip-n">23件</span></a><a class="pl-chip" href="#stats"><span>成績</span><span class="pl-chip-n">成績表</span></a><a class="pl-chip" href="compare.html?a=kozono-kaito"><span>この選手を比較する</span><span class="pl-chip-n">比較ツール</span></a><a class="pl-chip" href="#salary"><span>年俸</span><span class="pl-chip-n">未公表</span></a><a class="pl-chip" href="#koshien"><span>甲子園出場歴</span><span class="pl-chip-n">1大会</span></a><a class="pl-chip" href="#draft"><span>ドラフト</span><span class="pl-chip-n">2018年</span></a><a class="pl-chip" href="teams/carp.html"><span>球団別選手一覧</span><span class="pl-chip-n">広島東洋カープ</span></a></div>
+    <p class="pl-entry-sub">一覧へ：<a href="../tags/小園海斗.html">ニュース一覧</a>／<a href="salary.html">年俸ランキング</a>／<a href="../amateur/koukou/koshien/">甲子園の記憶</a>／<a href="../draft/2018.html">2018年ドラフト指名選手一覧</a></p>
   </section>
 
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">広島東洋カープ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">51</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">内野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">2000年6月7日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">178cm・92kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">兵庫県宝塚市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">報徳学園高から2018年ドラフト1位で広島東洋カープに入団した。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">広島東洋カープ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">現役</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">51</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">内野手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">2000年6月7日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">178cm・92kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投左打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">兵庫県宝塚市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">報徳学園高から2018年ドラフト1位で広島東洋カープに入団した。</td></tr>    </table>
   </section>
 
-  <section class="card" id="stats">
-    <h2>2026年シーズン成績</h2>
-    <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">試合</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">101</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">.257</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">本塁打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打点</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">23</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">盗塁</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">4</td></tr>    </table>
-  </section>
-  <section class="card">
-    <h2>数字で見る小園海斗</h2>
-    <ul><li>出場は101試合。</li><li>打率は.257です。</li><li>本塁打は1本で、長打力の目安になります。</li><li>打点は23点を記録しています。</li><li>盗塁は4個で、走塁面の数字も残しています。</li><li>本塁打は10試合あたり約0.1本のペースです。</li><li>盗塁は10試合あたり約0.4個のペースです。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の野手155人の中では、打率は高い方から47番目です（中央値は0.241）。出場試合数の少ない選手も含むため、単純な優劣比較ではありません。</li></ul>
-    <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
-  </section>
-  <section class="card">
-    <h2>通算成績・タイトル</h2>
-    <p>NPB通算763試合に出場し、790安打、28本塁打、251打点、打率.279。2025年には打率.309で首位打者を獲得した。2026年のワールド・ベースボール・クラシック日本代表にも選ばれた。</p>
-  </section>
-  <section class="card" id="salary">
-    <h2>年俸</h2>
-    <p>—（確認できる年俸情報がありません）</p>
-    <p><a href="salary.html">年俸ランキングへ →</a></p>
-  </section>
   <section class="card" id="news">
     <h2>小園海斗の最新ニュース</h2>
     <ul>
@@ -119,6 +105,25 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
       <li class="pl-news-item"><a href="../news/2026-12-13-lotte-kozono-kaito-donation-continue.html">ロッテ移籍の小園海斗、広島被害者支援センターへの寄付を来季も継続　安打数に応じた支援は3年で407本分</a> <span class="pl-news-date">2026年12月13日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-08-lotte-sakakura-kozono-lineup-sakaguchi.html">ロッテ来季打線は坂倉将吾5番・小園海斗2番　坂口智隆氏が予想オーダーに「これは強い」</a> <span class="pl-news-date">2026年12月8日（火）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-06-iguchi-kozono-samurai-mikiwame.html">ロッテ小園海斗の侍ジャパン復帰は？　井口監督「しっかり見極めたい」来季成績で判断へ</a> <span class="pl-news-date">2026年12月6日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-06-kozono-kaito-instagram-lotte-report.html">小園海斗がインスタでロッテ入団を「ご報告」　ユニ型ケーキとともに「サブロー監督を胴上げしたい」</a> <span class="pl-news-date">2026年12月6日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-05-kozono-kaito-lotte-dilemma-uzr.html">ロッテ、小園海斗獲得も「-8.9」の守備がジレンマ　昨季2冠の打撃と二遊間の守備力、どう両立</a> <span class="pl-news-date">2026年12月5日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-05-chris-paddack-lotte-signing.html">ロッテ、メジャー通算32勝パダック獲得　巨人最有力報道から一転、小園に続く連日の大物補強</a> <span class="pl-news-date">2026年12月5日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-offseason-reunion-combos-2026.html">今オフは「再コンビ」結成が頻発　小園海斗と藤原恭大、藤浪晋太郎と森友哉ら旧バッテリー・同級生が再会</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-ogawa-ryusei-kozono-competition.html">ロッテ・小川龍成、小園海斗加入に「層も厚く、チーム力も上がる」　GG賞受賞者も「競争に負けない」</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-kozono-kaito-lotte-keii-setsumei.html">ロッテ・松本球団本部長が小園海斗獲得の経緯説明「彼の言葉を信じて決断」</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-kozono-double-signing.html">ロッテが「小園」2人獲得　海斗に続き健太も　ともにドラ1競合の逸材、ファン「登録名どうする」</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-kozono-kaito-lotte-official.html">ロッテが小園海斗の獲得を正式発表　本人は「絶対に結果を」、サブロー監督「責任を持って指導」</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-lotte-2027-lineup-samurai-top6.html">ロッテ来季オーダーは1～6番まで侍ジャパン　坂倉将吾と小園海斗加入で「超強力打線」へ</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-04-kozono-kaito-lotte-move.html">小園海斗の新天地はロッテ　広島戦力外から2か月、サブロー監督の熱意で再起へ</a> <span class="pl-news-date">2026年12月4日（金）</span></li>      <li class="pl-news-item"><a href="../news/2026-12-02-hiroshima-12-free-agents-ozono-yano-tamura.html">広島、小園海斗・矢野雅哉・田村俊介ら12人が自由契約に　NPBが保留者名簿を公示</a> <span class="pl-news-date">2026年12月2日（水）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-30-yano-masaya-multiple-offers.html">広島戦力外の矢野雅哉、国内外の複数球団からオファー明かす　「韓国かNPBか台湾か」</a> <span class="pl-news-date">2026年11月30日（月）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-30-senryokugai-taimono-kyoshu-mitei.html">戦力外の大物たち、去就決まらぬまま師走へ　小園・矢野・中村奨吾ら実績組も新天地未定</a> <span class="pl-news-date">2026年11月30日（月）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-29-kozono-kaito-first-event-free-agent.html">自由契約の小園海斗、退団後初のサイン会で笑顔　「野球で恩返しができるように」</a> <span class="pl-news-date">2026年11月29日（日）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-28-senryokugai-veterans-still-undecided.html">戦力外から2か月、去就未定の大物たち　小園海斗・中村奨吾・青柳晃洋らの新天地は</a> <span class="pl-news-date">2026年11月28日（土）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-26-sato-best-nine-manpyo-nogashi.html">佐藤輝明、ベストナインは満票ならず　小園海斗への1票にSNSで議論過熱</a> <span class="pl-news-date">2026年11月26日（木）</span></li>      <li class="pl-news-item"><a href="../news/2026-11-25-sato-bestnine-manpyo-ichibyo-kosono.html">佐藤輝明は248票、満票にあと1票　残る1票は広島・小園海斗に、SNSで疑問の声も</a> <span class="pl-news-date">2026年11月25日（水）</span></li>
     </ul></details>
     <p><a href="../tags/小園海斗.html">小園海斗のニュース一覧へ →</a></p>
+  </section>
+  <section class="card" id="stats">
+    <h2>2026年シーズン成績</h2>
+    <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">試合</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">101</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">.257</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">本塁打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">打点</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">23</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">盗塁</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">4</td></tr>    </table>
+  </section>
+  <section class="card">
+    <h2>数字で見る小園海斗</h2>
+    <ul><li>出場は101試合。</li><li>打率は.257です。</li><li>本塁打は1本で、長打力の目安になります。</li><li>打点は23点を記録しています。</li><li>盗塁は4個で、走塁面の数字も残しています。</li><li>本塁打は10試合あたり約0.1本のペースです。</li><li>盗塁は10試合あたり約0.4個のペースです。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の野手154人の中では、打率は高い方から47番目です（中央値は0.241）。出場試合数の少ない選手も含むため、単純な優劣比較ではありません。</li></ul>
+    <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
+  </section>
+  <section class="card">
+    <h2>通算成績・タイトル</h2>
+    <p>NPB通算763試合に出場し、790安打、28本塁打、251打点、打率.279。2025年には打率.309で首位打者を獲得した。2026年のワールド・ベースボール・クラシック日本代表にも選ばれた。</p>
+  </section>
+  <section class="card" id="salary">
+    <h2>年俸</h2>
+    <p>—（確認できる年俸情報がありません）</p>
+    <p><a href="salary.html">年俸ランキングへ →</a></p>
   </section>
   <section class="card" id="koshien">
     <h2>甲子園出場歴</h2>
@@ -136,7 +141,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card" id="faq">
     <h2>よくある質問</h2>
     <h3>小園海斗の所属と背番号は？</h3>
-    <p>広島東洋カープ所属、背番号は51、ポジションは内野手です（確認日：2026年12月3日）。</p>
+    <p>広島東洋カープ所属（状態：現役）、背番号は51、ポジションは内野手です（確認日：2026年12月3日）。</p>
     <h3>小園海斗はドラフト何位指名？</h3>
     <p>2018年ドラフトで広島東洋カープから1位指名を受けました。</p>
     <h3>小園海斗は甲子園に出場した？</h3>
@@ -147,8 +152,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     <ul><li><a href="teams/carp.html">広島東洋カープの選手一覧（球団別）</a></li><li><a href="../tags/小園海斗.html">小園海斗のニュース一覧</a></li><li><a href="salary.html">年俸ランキング（名鑑収録選手）</a></li></ul>
     <details class="list-more"><summary>もっと見る（残り10件）</summary><ul><li><a href="team-carp.html">広島東洋カープの球団別データ（平均年齢・年俸集計）</a></li><li><a href="index.html?team=広島東洋カープ">広島東洋カープの選手を名鑑で絞り込み</a></li><li><a href="salary-guide.html">年俸の仕組み解説</a></li><li><a href="index.html?sort=number">背番号順で選手を探す</a></li><li><a href="index.html?sort=salary-desc">年俸順で選手を探す</a></li><li><a href="../teams.html">球団別ページ一覧</a></li><li><a href="../standings/">順位表</a>／<a href="../scores.html">試合結果</a></li><li><a href="../team/hiroshima.html">広島東洋カープのニュースまとめ</a></li><li><a href="../draft/2018.html">2018年ドラフト指名選手一覧</a></li><li><a href="../cards/">カードは資産（野球カード図鑑）</a></li></ul></details>
   </section>
-  <section class="card">
-    <!-- pug-adsense-slot-long-mid -->
+  <!-- pug-adsense-slot-long-mid -->
 <div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -158,7 +162,8 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-long-mid -->
-<h2>同じ球団の選手</h2>
+<section class="card">
+    <h2>同じ球団の選手</h2>
     <p>同じポジションの選手を先に、背番号順で並べています。</p>
     <ul>
       <li><a href="katsuda-naru.html">勝田成</a>（内野手・背番号0）</li>      <li><a href="yano-masaya.html">矢野雅哉</a>（内野手・背番号4）</li>      <li><a href="dobayashi-shota.html">堂林翔太</a>（内野手・背番号7）</li>    </ul>
@@ -169,11 +174,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月3日）</summary>
     <ul>
 <li><a href="https://npb.jp/bis/players/01705138.html" target="_blank" rel="noopener">NPB公式 選手ページ</a></li>
     </ul>
     <p>データ確認日：2026年12月3日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

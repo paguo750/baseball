@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "水上由伸の成績・プロフィール", "description": "水上由伸（埼玉西武ライオンズ・投手）のプロフィール、NPB通算成績と主なシーズン、年俸、経歴を公表情報をもとに整理しました。育成ドラフト出身から勝ちパターンの一角に上り詰めた右腕。2022年の活躍で新人王と最優秀中継ぎ投手賞を同時に受賞した。", "url": "https://baseball.pug-o.jp/players/mizukami-yoshinobu.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/mizukami-yoshinobu.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "水上由伸", "item": "https://baseball.pug-o.jp/players/mizukami-yoshinobu.html"}]}]}</script>
 </head>
@@ -70,7 +77,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 水上由伸</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（埼玉西武ライオンズ・OB）</span>
+    <span class="badge">埼玉西武ライオンズ・OB</span>
     <h1>水上由伸（みずかみ よしのぶ）</h1>
     <p>育成ドラフト出身から勝ちパターンの一角に上り詰めた右腕。2022年の活躍で新人王と最優秀中継ぎ投手賞を同時に受賞した。</p>
   </div>
@@ -79,13 +86,21 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">埼玉西武ライオンズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">69</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1998年7月13日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">176cm・79kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投右打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">長野県</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">帝京第三高、四国学院大を経て、2020年育成ドラフト5位で埼玉西武ライオンズに入団。2021年に支配下登録され、2025年シーズン限りで西武を戦力外となり、その後は社会人野球の三菱重工Westでプレーした。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">埼玉西武ライオンズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">OB</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">69</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1998年7月13日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">176cm・79kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投右打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">長野県</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">帝京第三高、四国学院大を経て、2020年育成ドラフト5位で埼玉西武ライオンズに入団。2021年に支配下登録され、2025年シーズン限りで西武を戦力外となり、その後は社会人野球の三菱重工Westでプレーした。</td></tr>    </table>
   </section>
 
+  <section class="card" id="news">
+    <h2>水上由伸の最新ニュース</h2>
+    <ul>
+      <li class="pl-news-item"><a href="../news/2026-12-16-mizukami-konno-fukuda-retirement.html">水上由伸・今野龍太が現役引退、福田光輝は六花亭を勇退　新人王右腕と日本一リリーフ、甲子園制覇内野手が区切り</a> <span class="pl-news-date">2026年12月16日（水）</span></li>
+    </ul>
+    <p><a href="../tags/水上由伸.html">水上由伸のニュース一覧へ →</a></p>
+  </section>
   <section class="card" id="stats">
     <h2>NPB通算成績と主なシーズン</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
 <tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">主なシーズン（2022年）</th><td style="padding:5px 8px; border:1px solid #e8ddd8;"></td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">セーブ</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ホールド</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">31</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">勝利</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">4</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">敗北</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">4</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">登板</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">60</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">防御率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1.77</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">通算成績</th><td style="padding:5px 8px; border:1px solid #e8ddd8;"></td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">セーブ</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">2</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ホールド</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">46</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">勝利</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">5</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">奪三振</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">91</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投球回</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">134.2</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">敗北</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">8</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">登板</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">146</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">防御率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">2.61</td></tr>    </table>
+    <p><a href="compare.html?a=mizukami-yoshinobu" data-players-compare="player">この選手を比較する →</a></p>
   </section>
   <section class="card">
     <h2>数字で見る水上由伸</h2>
@@ -101,13 +116,6 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     <p>—（確認できる年俸情報がありません）</p>
     <p><a href="salary.html">年俸ランキングへ →</a></p>
   </section>
-  <section class="card" id="news">
-    <h2>水上由伸の最新ニュース</h2>
-    <ul>
-      <li class="pl-news-item"><a href="../news/2026-12-16-mizukami-konno-fukuda-retirement.html">水上由伸・今野龍太が現役引退、福田光輝は六花亭を勇退　新人王右腕と日本一リリーフ、甲子園制覇内野手が区切り</a> <span class="pl-news-date">2026年12月16日（水）</span></li>
-    </ul>
-    <p><a href="../tags/水上由伸.html">水上由伸のニュース一覧へ →</a></p>
-  </section>
   <section class="card">
     <h2>あわせてどうぞ</h2>
     <ul><li><a href="teams/lions.html">埼玉西武ライオンズの選手一覧（球団別）</a></li><li><a href="../tags/水上由伸.html">水上由伸のニュース一覧</a></li><li><a href="salary.html">年俸ランキング（名鑑収録選手）</a></li></ul>
@@ -122,11 +130,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月6日）</summary>
     <ul>
 <li><a href="https://www.sponichi.co.jp/baseball/news/2026/02/16/articles/20260216s00001003295000c.html" target="_blank" rel="noopener">スポーツニッポン 三菱重工West入団報道（水上由伸）</a></li>
     </ul>
     <p>データ確認日：2026年12月6日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

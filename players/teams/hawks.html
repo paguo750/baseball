@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
 <title>福岡ソフトバンクホークスの選手一覧｜背番号・ポジション・年俸 | ぱぐスタ</title>
-<meta name="description" content="福岡ソフトバンクホークスの選手一覧（現役70名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
+<meta name="description" content="福岡ソフトバンクホークスの選手一覧（現役66名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
 <link rel="canonical" href="https://baseball.pug-o.jp/players/teams/hawks.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="福岡ソフトバンクホークスの選手一覧｜背番号・ポジション・年俸 | ぱぐスタ">
-<meta property="og:description" content="福岡ソフトバンクホークスの選手一覧（現役70名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
+<meta property="og:description" content="福岡ソフトバンクホークスの選手一覧（現役66名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
 <meta property="og:url" content="https://baseball.pug-o.jp/players/teams/hawks.html">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-players.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="福岡ソフトバンクホークスの選手一覧｜背番号・ポジション・年俸 | ぱぐスタ">
-<meta name="twitter:description" content="福岡ソフトバンクホークスの選手一覧（現役70名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
+<meta name="twitter:description" content="福岡ソフトバンクホークスの選手一覧（現役66名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-players.png">
 <meta name="twitter:image:alt" content="福岡ソフトバンクホークスの選手一覧｜背番号・ポジション・年俸 | ぱぐスタ">
 <link rel="stylesheet" href="../../style.css?v=20261216b">
@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "福岡ソフトバンクホークスの選手一覧", "item": "https://baseball.pug-o.jp/players/teams/hawks.html"}]}</script>
 </head>
@@ -71,12 +78,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <div class="hero">
     <span class="badge">選手名鑑（球団別）</span>
     <h1>福岡ソフトバンクホークスの選手一覧</h1>
-    <p>要点：福岡ソフトバンクホークスの現役選手70名（投手39名、捕手7名、内野手15名、外野手9名）をポジション別・背番号順で収録しています。OB13名は末尾にまとめています。各選手のプロフィール・成績・年俸・経歴は選手名からどうぞ。年俸は報道ベースの推定額で、確認できない項目は推測で埋めず「—」と表示しています。</p>
+    <p>要点：福岡ソフトバンクホークスの現役選手66名（投手36名、捕手7名、内野手14名、外野手9名）をポジション別・背番号順で収録しています、OB12名は末尾にまとめています。各選手のプロフィール・成績・年俸・経歴は選手名からどうぞ。年俸は報道ベースの推定額で、確認できない項目は推測で埋めず「—」と表示しています。</p>
+    <p>更新日・出典：この一覧の収録選手の最新データ確認日：2026年12月21日。所属・背番号・状態はNPB公式選手一覧等の公表情報に基づき、各選手の出典と確認日は選手ページの「出典・確認日」欄に記載しています。年俸は報道ベースの推定額です。</p>
+
   </div>
 
   <section class="card">
     <h2>福岡ソフトバンクホークスの選手を探す</h2>
-    <p>名前（読みがな可）の部分一致検索、ポジション・投打・年俸帯・背番号帯の絞り込み、名前順・年俸順・背番号順の並び替えができます。条件を指定すると該当する選手が全件表示されます（現役70名＋OB13名収録）。年俸は報道ベースの推定額です。</p>
+    <p>名前（読みがな可）の部分一致検索、ポジション・投打・年俸帯・背番号帯の絞り込み、名前順・年俸順・背番号順の並び替えができます。条件を指定すると該当する選手が全件表示されます（現役66名＋OB12名収録）。年俸は報道ベースの推定額です。</p>
 
 <style>
 .pl-tools{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
@@ -113,16 +122,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
 
   <section class="card player-sec">
-    <h2>投手（39名・背番号順）</h2>
+    <h2>投手（36名・背番号順）</h2>
     <ul>
-      <li class="player-item" data-search="カーター・スチュワート・ジュニア かーたー すちゅわーと じゅにあ 福岡ソフトバンクホークス 投手" data-reading="かーたー すちゅわーと じゅにあ" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="2"><a href="../stewart-jr.html">カーター・スチュワート・ジュニア</a>（福岡ソフトバンクホークス・投手・背番号2）</li>
       <li class="player-item" data-search="上沢直之 うわさわ なおゆき 福岡ソフトバンクホークス 投手" data-reading="うわさわ なおゆき" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="25000" data-number="10"><a href="../uwasawa-naoyuki.html">上沢直之</a>（福岡ソフトバンクホークス・投手・背番号10・年俸25,000万円）</li>
       <li class="player-item" data-search="津森宥紀 つもり ゆうき 福岡ソフトバンクホークス 投手" data-reading="つもり ゆうき" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="6000" data-number="11"><a href="../tsumori-yuki.html">津森宥紀</a>（福岡ソフトバンクホークス・投手・背番号11・年俸6,000万円）</li>
-    </ul>
-    <details class="list-more"><summary>もっと見る（残り36件）</summary>
-    <ul>
       <li class="player-item" data-search="稲川竜汰 いながわ りゅうた 福岡ソフトバンクホークス 投手" data-reading="いながわ りゅうた" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="13"><a href="../inagawa-ryuta.html">稲川竜汰</a>（福岡ソフトバンクホークス・投手・背番号13）</li>
-      <li class="player-item" data-search="ラトリッジ じゃくそん・らとりっじ 福岡ソフトバンクホークス 投手" data-reading="じゃくそん・らとりっじ" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="14"><a href="../rutledge-jackson.html">ラトリッジ</a>（福岡ソフトバンクホークス・投手・背番号14）</li>
+    </ul>
+    <details class="list-more"><summary>もっと見る（残り33件）</summary>
+    <ul>
       <li class="player-item" data-search="東浜巨 ひがしはま なお 福岡ソフトバンクホークス 投手" data-reading="ひがしはま なお" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="11000" data-number="16"><a href="../higashihama-nao.html">東浜巨</a>（福岡ソフトバンクホークス・投手・背番号16・年俸11,000万円）</li>
       <li class="player-item" data-search="張峻ウェイ ちゃん じゅんうぇい 福岡ソフトバンクホークス 投手" data-reading="ちゃん じゅんうぇい" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="17"><a href="../chang-chun-wei.html">張峻ウェイ</a>（福岡ソフトバンクホークス・投手・背番号17）</li>
       <li class="player-item" data-search="徐若熙 しゅー るおしー 福岡ソフトバンクホークス 投手" data-reading="しゅー るおしー" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="18"><a href="../hsu-jo-hsi.html">徐若熙</a>（福岡ソフトバンクホークス・投手・背番号18）</li>
@@ -154,7 +161,6 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
       <li class="player-item" data-search="松本裕樹 まつもと ゆうき 福岡ソフトバンクホークス 投手" data-reading="まつもと ゆうき" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="左" data-salary="18000" data-number="66"><a href="../matsumoto-yuki.html">松本裕樹</a>（福岡ソフトバンクホークス・投手・背番号66・年俸18,000万円）</li>
       <li class="player-item" data-search="木村光 きむら ひかる 福岡ソフトバンクホークス 投手" data-reading="きむら ひかる" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="左" data-salary="1300" data-number="68"><a href="../kimura-hikaru.html">木村光</a>（福岡ソフトバンクホークス・投手・背番号68・年俸1,300万円）</li>
       <li class="player-item" data-search="岩崎峻典 いわさき しゅんすけ 福岡ソフトバンクホークス 投手" data-reading="いわさき しゅんすけ" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="69"><a href="../iwasaki-shunsuke.html">岩崎峻典</a>（福岡ソフトバンクホークス・投手・背番号69）</li>
-      <li class="player-item" data-search="ロドリゲス ろどりげす 福岡ソフトバンクホークス 投手" data-reading="ろどりげす" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="85"><a href="../rodriguez-luis.html">ロドリゲス</a>（福岡ソフトバンクホークス・投手・背番号85）</li>
       <li class="player-item" data-search="小林樹斗 こばやし たつと 福岡ソフトバンクホークス 投手" data-reading="こばやし たつと" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="95"><a href="../kobayashi-tatsuto.html">小林樹斗</a>（福岡ソフトバンクホークス・投手・背番号95）</li>
       <li class="player-item" data-search="森下暢仁 もりした まさと 福岡ソフトバンクホークス 投手" data-reading="もりした まさと" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../morishita-masahito.html">森下暢仁</a>（福岡ソフトバンクホークス・投手）</li>
     </ul>
@@ -177,15 +183,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </details>
   </section>
   <section class="card player-sec">
-    <h2>内野手（15名・背番号順）</h2>
+    <h2>内野手（14名・背番号順）</h2>
     <ul>
       <li class="player-item" data-search="川瀬晃 かわせ ひかる 福岡ソフトバンクホークス 内野手" data-reading="かわせ ひかる" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="5000" data-number="0"><a href="../kawase-hikaru.html">川瀬晃</a>（福岡ソフトバンクホークス・内野手・背番号0・年俸5,000万円）</li>
-      <li class="player-item" data-search="ジーター・ダウンズ じーたー だうんず 福岡ソフトバンクホークス 内野手" data-reading="じーたー だうんず" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="4"><a href="../downs-jeter.html">ジーター・ダウンズ</a>（福岡ソフトバンクホークス・内野手・背番号4）</li>
       <li class="player-item" data-search="今宮健太 いまみや けんた 福岡ソフトバンクホークス 内野手" data-reading="いまみや けんた" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="20000" data-number="6"><a href="../imamiya-kenta.html">今宮健太</a>（福岡ソフトバンクホークス・内野手・背番号6・年俸20,000万円）</li>
-    </ul>
-    <details class="list-more"><summary>もっと見る（残り12件）</summary>
-    <ul>
       <li class="player-item" data-search="中村晃 なかむら あきら 福岡ソフトバンクホークス 内野手" data-reading="なかむら あきら" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="左" data-bats="左" data-salary="" data-number="7"><a href="../nakamura-akira.html">中村晃</a>（福岡ソフトバンクホークス・内野手・背番号7）</li>
+    </ul>
+    <details class="list-more"><summary>もっと見る（残り11件）</summary>
+    <ul>
       <li class="player-item" data-search="牧原大成 まきはら たいせい 福岡ソフトバンクホークス 内野手" data-reading="まきはら たいせい" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="15000" data-number="8"><a href="../makihara-taisei.html">牧原大成</a>（福岡ソフトバンクホークス・内野手・背番号8・年俸15,000万円）</li>
       <li class="player-item" data-search="栗原陵矢 くりはら りょうや 福岡ソフトバンクホークス 内野手" data-reading="くりはら りょうや" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="14000" data-number="24"><a href="../kurihara-ryoya.html">栗原陵矢</a>（福岡ソフトバンクホークス・内野手・背番号24・年俸14,000万円）</li>
       <li class="player-item" data-search="庄子雄大 しょうじ ゆうだい 福岡ソフトバンクホークス 内野手" data-reading="しょうじ ゆうだい" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="25"><a href="../shoji-yudai.html">庄子雄大</a>（福岡ソフトバンクホークス・内野手・背番号25）</li>
@@ -200,8 +205,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </ul>
     </details>
   </section>
-  <section class="card player-sec">
-    <!-- pug-adsense-slot-long-mid -->
+  <!-- pug-adsense-slot-long-mid -->
 <div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -211,7 +215,8 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-long-mid -->
-<h2>外野手（9名・背番号順）</h2>
+<section class="card player-sec">
+    <h2>外野手（9名・背番号順）</h2>
     <ul>
       <li class="player-item" data-search="近藤健介 こんどう けんすけ 福岡ソフトバンクホークス 外野手" data-reading="こんどう けんすけ" data-team="福岡ソフトバンクホークス" data-pos="外野手" data-throws="右" data-bats="左" data-salary="55000" data-number="3"><a href="../kondo-kensuke.html">近藤健介</a>（福岡ソフトバンクホークス・外野手・背番号3・年俸55,000万円）</li>
       <li class="player-item" data-search="柳町達 やなぎまち たつる 福岡ソフトバンクホークス 外野手" data-reading="やなぎまち たつる" data-team="福岡ソフトバンクホークス" data-pos="外野手" data-throws="右" data-bats="左" data-salary="11000" data-number="7"><a href="../yanagimachi-tatsuru.html">柳町達</a>（福岡ソフトバンクホークス・外野手・背番号7・年俸11,000万円）</li>
@@ -229,24 +234,23 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </details>
   </section>
   <section class="card player-sec">
-    <h2>OB（13名）</h2>
+    <h2>OB（12名）</h2>
     <ul>
-      <li class="player-item" data-search="五十嵐亮太 いがらし りょうた 福岡ソフトバンクホークス 投手" data-reading="いがらし りょうた" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="4000" data-number="53"><a href="../igarashi-ryota.html">五十嵐亮太</a>（福岡ソフトバンクホークス・投手・背番号53・年俸4,000万円）</li>
-      <li class="player-item" data-search="内川聖一 うちかわ せいいち 福岡ソフトバンクホークス 内野手・外野手" data-reading="うちかわ せいいち" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="4000" data-number="1"><a href="../uchikawa-seiichi.html">内川聖一</a>（福岡ソフトバンクホークス・内野手・外野手・背番号1・年俸4,000万円）</li>
-      <li class="player-item" data-search="和田毅 わだ つよし 福岡ソフトバンクホークス 投手" data-reading="わだ つよし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="左" data-bats="左" data-salary="20000" data-number="21"><a href="../wada-tsuyoshi.html">和田毅</a>（福岡ソフトバンクホークス・投手・背番号21・年俸20,000万円）</li>
+      <li class="player-item" data-search="五十嵐亮太 いがらし りょうた 福岡ソフトバンクホークス 投手" data-reading="いがらし りょうた" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="4000" data-number="53"><a href="../igarashi-ryota.html">五十嵐亮太</a>（福岡ソフトバンクホークス・投手・OB・背番号53・年俸4,000万円）</li>
+      <li class="player-item" data-search="内川聖一 うちかわ せいいち 福岡ソフトバンクホークス 内野手・外野手" data-reading="うちかわ せいいち" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="4000" data-number="1"><a href="../uchikawa-seiichi.html">内川聖一</a>（福岡ソフトバンクホークス・内野手・外野手・OB・背番号1・年俸4,000万円）</li>
+      <li class="player-item" data-search="和田毅 わだ つよし 福岡ソフトバンクホークス 投手" data-reading="わだ つよし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="左" data-bats="左" data-salary="20000" data-number="21"><a href="../wada-tsuyoshi.html">和田毅</a>（福岡ソフトバンクホークス・投手・OB・背番号21・年俸20,000万円）</li>
     </ul>
-    <details class="list-more"><summary>もっと見る（残り10件）</summary>
+    <details class="list-more"><summary>もっと見る（残り9件）</summary>
     <ul>
-      <li class="player-item" data-search="島袋洋奨 しまぶくろ ようすけ 福岡ソフトバンクホークス 投手" data-reading="しまぶくろ ようすけ" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="左" data-bats="左" data-salary="" data-number=""><a href="../shimabukuro-yosuke.html">島袋洋奨</a>（福岡ソフトバンクホークス・投手）</li>
-      <li class="player-item" data-search="攝津正 せっつ ただし 福岡ソフトバンクホークス 投手" data-reading="せっつ ただし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="40000" data-number="50"><a href="../settsu-tadashi.html">攝津正</a>（福岡ソフトバンクホークス・投手・背番号50・年俸40,000万円）</li>
-      <li class="player-item" data-search="攝津正 せっつ ただし 福岡ソフトバンクホークス（OB） 投手" data-reading="せっつ ただし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="50"><a href="../settsu-sho.html">攝津正</a>（福岡ソフトバンクホークス（OB）・投手・背番号50）</li>
-      <li class="player-item" data-search="明石健志 あかし けんじ 福岡ソフトバンクホークス 内野手" data-reading="あかし けんじ" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="左" data-salary="6500" data-number="8"><a href="../akashi-kenji.html">明石健志</a>（福岡ソフトバンクホークス・内野手・背番号8・年俸6,500万円）</li>
-      <li class="player-item" data-search="本多雄一 ほんだ ゆういち 福岡ソフトバンクホークス 内野手" data-reading="ほんだ ゆういち" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="左" data-salary="18000" data-number="46"><a href="../honda-yuichi.html">本多雄一</a>（福岡ソフトバンクホークス・内野手・背番号46・年俸18,000万円）</li>
-      <li class="player-item" data-search="松田宣浩 まつだ のぶひろ 福岡ソフトバンクホークス 内野手" data-reading="まつだ のぶひろ" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="2000" data-number="5"><a href="../matsuda-nobuhiro.html">松田宣浩</a>（福岡ソフトバンクホークス・内野手・背番号5・年俸2,000万円）</li>
-      <li class="player-item" data-search="板東湧梧 ばんどう ゆうご 福岡ソフトバンクホークス 投手" data-reading="ばんどう ゆうご" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="50"><a href="../bando-yugo.html">板東湧梧</a>（福岡ソフトバンクホークス・投手・背番号50）</li>
-      <li class="player-item" data-search="田浦文丸 たうら ふみまる 福岡ソフトバンクホークス 投手" data-reading="たうら ふみまる" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="左" data-bats="左" data-salary="" data-number=""><a href="../taura-fumimaru.html">田浦文丸</a>（福岡ソフトバンクホークス・投手）</li>
-      <li class="player-item" data-search="長谷川勇也 はせがわ ゆうや 福岡ソフトバンクホークス 外野手" data-reading="はせがわ ゆうや" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="左" data-salary="7000" data-number="24"><a href="../hasegawa-yuya.html">長谷川勇也</a>（福岡ソフトバンクホークス・外野手・背番号24・年俸7,000万円）</li>
-      <li class="player-item" data-search="風間球打  福岡ソフトバンクホークス 投手" data-reading="" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="" data-bats="" data-salary="" data-number=""><a href="../kazama-kyuta.html">風間球打</a>（福岡ソフトバンクホークス・投手）</li>
+      <li class="player-item" data-search="島袋洋奨 しまぶくろ ようすけ 福岡ソフトバンクホークス 投手" data-reading="しまぶくろ ようすけ" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="左" data-bats="左" data-salary="" data-number=""><a href="../shimabukuro-yosuke.html">島袋洋奨</a>（福岡ソフトバンクホークス・投手・OB）</li>
+      <li class="player-item" data-search="攝津正 せっつ ただし 福岡ソフトバンクホークス 投手" data-reading="せっつ ただし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="40000" data-number="50"><a href="../settsu-tadashi.html">攝津正</a>（福岡ソフトバンクホークス・投手・OB・背番号50・年俸40,000万円）</li>
+      <li class="player-item" data-search="明石健志 あかし けんじ 福岡ソフトバンクホークス 内野手" data-reading="あかし けんじ" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="左" data-salary="6500" data-number="8"><a href="../akashi-kenji.html">明石健志</a>（福岡ソフトバンクホークス・内野手・OB・背番号8・年俸6,500万円）</li>
+      <li class="player-item" data-search="本多雄一 ほんだ ゆういち 福岡ソフトバンクホークス 内野手" data-reading="ほんだ ゆういち" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="左" data-salary="18000" data-number="46"><a href="../honda-yuichi.html">本多雄一</a>（福岡ソフトバンクホークス・内野手・OB・背番号46・年俸18,000万円）</li>
+      <li class="player-item" data-search="松田宣浩 まつだ のぶひろ 福岡ソフトバンクホークス 内野手" data-reading="まつだ のぶひろ" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="2000" data-number="5"><a href="../matsuda-nobuhiro.html">松田宣浩</a>（福岡ソフトバンクホークス・内野手・OB・背番号5・年俸2,000万円）</li>
+      <li class="player-item" data-search="板東湧梧 ばんどう ゆうご 福岡ソフトバンクホークス 投手" data-reading="ばんどう ゆうご" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="50"><a href="../bando-yugo.html">板東湧梧</a>（福岡ソフトバンクホークス・投手・OB・背番号50）</li>
+      <li class="player-item" data-search="田浦文丸 たうら ふみまる 福岡ソフトバンクホークス 投手" data-reading="たうら ふみまる" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="左" data-bats="左" data-salary="" data-number=""><a href="../taura-fumimaru.html">田浦文丸</a>（福岡ソフトバンクホークス・投手・OB）</li>
+      <li class="player-item" data-search="長谷川勇也 はせがわ ゆうや 福岡ソフトバンクホークス 外野手" data-reading="はせがわ ゆうや" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="左" data-salary="7000" data-number="24"><a href="../hasegawa-yuya.html">長谷川勇也</a>（福岡ソフトバンクホークス・外野手・OB・背番号24・年俸7,000万円）</li>
+      <li class="player-item" data-search="風間球打  福岡ソフトバンクホークス 投手" data-reading="" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="" data-bats="" data-salary="" data-number=""><a href="../kazama-kyuta.html">風間球打</a>（福岡ソフトバンクホークス・投手・OB）</li>
     </ul>
     </details>
   </section>
@@ -272,7 +276,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 .team-card .tc-count{font-size:13px;color:#1c232b}
 @media (max-width:640px){.team-cards{grid-template-columns:1fr 1fr}}
 </style>
-    <div class="team-cards"><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="marines.html"><span class="tc-name">千葉ロッテマリーンズ</span></a><a class="team-card" href="eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">日本人メジャーリーガー・6名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
+    <div class="team-cards"><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="marines.html"><span class="tc-name">千葉ロッテマリーンズ</span></a><a class="team-card" href="eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">MLB所属選手・5名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
   </section>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">

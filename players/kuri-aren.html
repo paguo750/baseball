@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "九里亜蓮の成績・プロフィール", "description": "九里亜蓮（オリックス・バファローズ・投手）のプロフィール、2026年シーズン成績、年俸、経歴を公表情報をもとに整理しました。移籍2年目の2026年も27試合に登板し、163回2/3を投げた。9勝12敗、防御率3.19で、150奪三振を記録。", "url": "https://baseball.pug-o.jp/players/kuri-aren.html", "image": ["https://baseball.pug-o.jp/images/ogp-sec-players.png"], "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "mainEntityOfPage": "https://baseball.pug-o.jp/players/kuri-aren.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "九里亜蓮", "item": "https://baseball.pug-o.jp/players/kuri-aren.html"}]}]}</script>
 </head>
@@ -70,7 +77,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 <main>
   <nav aria-label="パンくず"><p><a href="../">トップ</a> ＞ <a href="index.html">選手名鑑</a> ＞ 九里亜蓮</p></nav>
   <div class="hero">
-    <span class="badge">選手名鑑（オリックス・バファローズ・現役）</span>
+    <span class="badge">オリックス・バファローズ・現役</span>
     <h1>九里亜蓮（くり あれん）</h1>
     <p>移籍2年目の2026年も27試合に登板し、163回2/3を投げた。9勝12敗、防御率3.19で、150奪三振を記録。シーズンを通して先発を守り切る安定感は健在だった。</p>
   </div>
@@ -79,28 +86,9 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card">
     <h2>プロフィール</h2>
     <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">オリックス・バファローズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">22</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1991年9月1日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">188cm・98kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投右打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">鳥取県米子市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">岡山理大付高、亜細亜大を経て、2013年ドラフト2位で広島東洋カープに入団。2024年オフにFA権を行使し、オリックス・バファローズへ移籍した。</td></tr>    </table>
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">所属</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">オリックス・バファローズ</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">状態</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">現役</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">背番号</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">22</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ポジション</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">投手</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">生年月日</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1991年9月1日</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">身長・体重</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">188cm・98kg</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">右投右打</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">出身地</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">鳥取県米子市</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">経歴</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">岡山理大付高、亜細亜大を経て、2013年ドラフト2位で広島東洋カープに入団。2024年オフにFA権を行使し、オリックス・バファローズへ移籍した。</td></tr>    </table>
   </section>
 
-  <section class="card" id="stats">
-    <h2>2026年シーズン成績</h2>
-    <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
-<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">セーブ</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">0</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ホールド</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">0</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">勝利</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">9</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">四球</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">65</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">奪三振</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">150</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">安打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">138</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">完封勝</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">完投</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投球回</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">163.2</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">敗北</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">12</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">登板</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">27</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">防御率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">3.19</td></tr>    </table>
-  </section>
-  <section class="card">
-    <h2>数字で見る九里亜蓮</h2>
-    <ul><li>登板は27試合。</li><li>防御率は3.19で、失点の少なさを示す指標です。</li><li>奪三振は150個で、9イニング換算では約8.2個（奪三振率）になります。</li><li>勝利は9勝を挙げています。</li><li>1イニングあたりの走者は約1.24人（WHIP）で、走者を出す少なさの目安になります。</li><li>勝敗のついた登板での勝率は0.429です。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の投手139人の中では、防御率は低い方から83番目です（中央値は2.90）。投球回数の少ない投手も含むため、単純な優劣比較ではありません。</li></ul>
-    <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
-  </section>
-  <section class="card">
-    <h2>通算成績・タイトル</h2>
-    <p>NPB通算312試合に登板し、91勝87敗、防御率3.35を記録（2026年シーズン終了時点）。広島時代の2021年に最多勝を獲得した。長年にわたり先発ローテーションを守り続けてきたベテラン右腕。</p>
-  </section>
-  <section class="card" id="salary">
-    <h2>年俸</h2>
-    <p>—（確認できる年俸情報がありません）</p>
-    <p><a href="salary.html">年俸ランキングへ →</a></p>
-  </section>
   <section class="card" id="news">
     <h2>九里亜蓮の最新ニュース</h2>
     <ul>
@@ -111,6 +99,26 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
       <li class="pl-news-item"><a href="../news/2026-12-12-buffaloes-kuri-aren-176km-knuckle-patele.html">オリックス・九里亜蓮の176キロ表示ナックルがパテレアワード受賞　76キロの超遅球がスピードガンを惑わせた</a> <span class="pl-news-date">2026年12月12日（土）</span></li>
     </ul></details>
     <p><a href="../tags/九里亜蓮.html">九里亜蓮のニュース一覧へ →</a></p>
+  </section>
+  <section class="card" id="stats">
+    <h2>2026年シーズン成績</h2>
+    <table class="pl-table" style="border-collapse:collapse; width:100%; max-width:720px; margin:10px 0;">
+<tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">セーブ</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">0</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">ホールド</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">0</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">勝利</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">9</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">四球</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">65</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">奪三振</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">150</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">安打</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">138</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">完封勝</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">完投</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">1</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">投球回</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">163.2</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">敗北</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">12</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">登板</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">27</td></tr><tr><th style="text-align:left; padding:5px 8px; background:#fdf6e3; color:#1c232b; border:1px solid #e8ddd8; width:28%;">防御率</th><td style="padding:5px 8px; border:1px solid #e8ddd8;">3.19</td></tr>    </table>
+    <p><a href="compare.html?a=kuri-aren" data-players-compare="player">この選手を比較する →</a></p>
+  </section>
+  <section class="card">
+    <h2>数字で見る九里亜蓮</h2>
+    <ul><li>登板は27試合。</li><li>防御率は3.19で、失点の少なさを示す指標です。</li><li>奪三振は150個で、9イニング換算では約8.2個（奪三振率）になります。</li><li>勝利は9勝を挙げています。</li><li>1イニングあたりの走者は約1.24人（WHIP）で、走者を出す少なさの目安になります。</li><li>勝敗のついた登板での勝率は0.429です。</li><li>名鑑収録で同じ対象（2026年シーズン成績）の投手135人の中では、防御率は低い方から80番目です（中央値は2.91）。投球回数の少ない投手も含むため、単純な優劣比較ではありません。</li></ul>
+    <p>いずれも2026年シーズン成績として公表された数字そのものから読み取れる事実です。指標の詳しい意味は<a href="../metrics/">指標解説</a>にまとめています。</p>
+  </section>
+  <section class="card">
+    <h2>通算成績・タイトル</h2>
+    <p>NPB通算312試合に登板し、91勝87敗、防御率3.35を記録（2026年シーズン終了時点）。広島時代の2021年に最多勝を獲得した。長年にわたり先発ローテーションを守り続けてきたベテラン右腕。</p>
+  </section>
+  <section class="card" id="salary">
+    <h2>年俸</h2>
+    <p>—（確認できる年俸情報がありません）</p>
+    <p><a href="salary.html">年俸ランキングへ →</a></p>
   </section>
   <section class="card">
     <h2>あわせてどうぞ</h2>
@@ -129,11 +137,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   </section>
   <section class="card">
     <h2>出典・確認日</h2>
+    <details class="pl-sources">
+      <summary>出典・確認日を開く（データ確認日：2026年12月3日）</summary>
     <ul>
 <li><a href="https://npb.jp/bis/players/71775139.html" target="_blank" rel="noopener">NPB公式 選手ページ</a></li>
     </ul>
     <p>データ確認日：2026年12月3日</p>
     <p>内容は上の公表情報をもとに確認しました。成績・年俸は各欄の対象・年度表記のとおりです。</p>
+    </details>
     <p><a href="index.html">選手名鑑のトップへ →</a>／<a href="../players.html">選手一覧（ニュース）へ →</a></p>
   </section>
 <!-- pug-adsense-slot -->

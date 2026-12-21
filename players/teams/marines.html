@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
 <title>千葉ロッテマリーンズの選手一覧｜背番号・ポジション・年俸 | ぱぐスタ</title>
-<meta name="description" content="千葉ロッテマリーンズの選手一覧（現役71名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
+<meta name="description" content="千葉ロッテマリーンズの選手一覧（現役69名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
 <link rel="canonical" href="https://baseball.pug-o.jp/players/teams/marines.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="千葉ロッテマリーンズの選手一覧｜背番号・ポジション・年俸 | ぱぐスタ">
-<meta property="og:description" content="千葉ロッテマリーンズの選手一覧（現役71名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
+<meta property="og:description" content="千葉ロッテマリーンズの選手一覧（現役69名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
 <meta property="og:url" content="https://baseball.pug-o.jp/players/teams/marines.html">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-players.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="千葉ロッテマリーンズの選手一覧｜背番号・ポジション・年俸 | ぱぐスタ">
-<meta name="twitter:description" content="千葉ロッテマリーンズの選手一覧（現役71名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
+<meta name="twitter:description" content="千葉ロッテマリーンズの選手一覧（現役69名収録）。投手・捕手・内野手・外野手ごとに背番号順で並べ、名前検索、ポジション・投打・年俸帯・背番号帯の絞り込み、年俸順・背番号順ソートつき。プロフィール・成績・年俸・経歴は各選手ページへ。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-players.png">
 <meta name="twitter:image:alt" content="千葉ロッテマリーンズの選手一覧｜背番号・ポジション・年俸 | ぱぐスタ">
 <link rel="stylesheet" href="../../style.css?v=20261216b">
@@ -49,6 +49,13 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   body.players-page section.card{padding:16px 14px;margin-bottom:12px}
   body.players-page section.card h2{margin-bottom:8px}
 }
+/* 入口チップ2列（2026-12-21系統A B2案3+案2）：タップ44px以上、項目名＋件数 */
+body.players-page .pl-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 2px}
+body.players-page .pl-chip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:44px;padding:8px 12px;background:#fdf6e3;color:#12283f;border:1px solid #d8c9a3;border-radius:10px;text-decoration:none;font-weight:700;line-height:1.4;word-break:keep-all}
+body.players-page .pl-chip .pl-chip-n{font-size:.85em;font-weight:400;color:#44566b;white-space:nowrap}
+body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
+/* 出典・確認日はdetailsで畳む（2026-12-21系統A B3案2） */
+body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "千葉ロッテマリーンズの選手一覧", "item": "https://baseball.pug-o.jp/players/teams/marines.html"}]}</script>
 </head>
@@ -71,12 +78,14 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <div class="hero">
     <span class="badge">選手名鑑（球団別）</span>
     <h1>千葉ロッテマリーンズの選手一覧</h1>
-    <p>要点：千葉ロッテマリーンズの現役選手71名（投手38名、捕手7名、内野手14名、外野手12名）をポジション別・背番号順で収録しています。OB3名は末尾にまとめています。各選手のプロフィール・成績・年俸・経歴は選手名からどうぞ。年俸は報道ベースの推定額で、確認できない項目は推測で埋めず「—」と表示しています。</p>
+    <p>要点：千葉ロッテマリーンズの現役選手69名（投手38名、捕手7名、内野手12名、外野手12名）をポジション別・背番号順で収録しています、OB3名は末尾にまとめています。各選手のプロフィール・成績・年俸・経歴は選手名からどうぞ。年俸は報道ベースの推定額で、確認できない項目は推測で埋めず「—」と表示しています。</p>
+    <p>更新日・出典：この一覧の収録選手の最新データ確認日：2026年12月20日。所属・背番号・状態はNPB公式選手一覧等の公表情報に基づき、各選手の出典と確認日は選手ページの「出典・確認日」欄に記載しています。年俸は報道ベースの推定額です。</p>
+
   </div>
 
   <section class="card">
     <h2>千葉ロッテマリーンズの選手を探す</h2>
-    <p>名前（読みがな可）の部分一致検索、ポジション・投打・年俸帯・背番号帯の絞り込み、名前順・年俸順・背番号順の並び替えができます。条件を指定すると該当する選手が全件表示されます（現役71名＋OB3名収録）。年俸は報道ベースの推定額です。</p>
+    <p>名前（読みがな可）の部分一致検索、ポジション・投打・年俸帯・背番号帯の絞り込み、名前順・年俸順・背番号順の並び替えができます。条件を指定すると該当する選手が全件表示されます（現役69名＋OB3名収録）。年俸は報道ベースの推定額です。</p>
 
 <style>
 .pl-tools{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
@@ -176,16 +185,15 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
     </details>
   </section>
   <section class="card player-sec">
-    <h2>内野手（14名・背番号順）</h2>
+    <h2>内野手（12名・背番号順）</h2>
     <ul>
       <li class="player-item" data-search="池田来翔 いけだ らいと 千葉ロッテマリーンズ 内野手" data-reading="いけだ らいと" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="00"><a href="../ikeda-raito.html">池田来翔</a>（千葉ロッテマリーンズ・内野手・背番号00）</li>
       <li class="player-item" data-search="友杉篤輝 ともすぎ あつき 千葉ロッテマリーンズ 内野手" data-reading="ともすぎ あつき" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="4"><a href="../tomosugi-atsuki.html">友杉篤輝</a>（千葉ロッテマリーンズ・内野手・背番号4）</li>
       <li class="player-item" data-search="安田尚憲 やすだ ひさのり 千葉ロッテマリーンズ 内野手" data-reading="やすだ ひさのり" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="5"><a href="../yasuda-hisanori.html">安田尚憲</a>（千葉ロッテマリーンズ・内野手・背番号5）</li>
     </ul>
-    <details class="list-more"><summary>もっと見る（残り11件）</summary>
+    <details class="list-more"><summary>もっと見る（残り9件）</summary>
     <ul>
       <li class="player-item" data-search="藤岡裕大 ふじおか ゆうだい 千葉ロッテマリーンズ 内野手" data-reading="ふじおか ゆうだい" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="7"><a href="../fujioka-yudai.html">藤岡裕大</a>（千葉ロッテマリーンズ・内野手・背番号7）</li>
-      <li class="player-item" data-search="中村奨吾 なかむら しょうご 千葉ロッテマリーンズ 内野手" data-reading="なかむら しょうご" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="8"><a href="../nakamura-shogo.html">中村奨吾</a>（千葉ロッテマリーンズ・内野手・背番号8）</li>
       <li class="player-item" data-search="上田希由翔 うえだ きゅうと 千葉ロッテマリーンズ 内野手" data-reading="うえだ きゅうと" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="10"><a href="../ueda-kyuto.html">上田希由翔</a>（千葉ロッテマリーンズ・内野手・背番号10）</li>
       <li class="player-item" data-search="山﨑剛 やまさき つよし 千葉ロッテマリーンズ 内野手" data-reading="やまさき つよし" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="38"><a href="../yamasaki-tsuyoshi.html">山﨑剛</a>（千葉ロッテマリーンズ・内野手・背番号38）</li>
       <li class="player-item" data-search="石垣勝海 いしがき まさみ 千葉ロッテマリーンズ 内野手" data-reading="いしがき まさみ" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="43"><a href="../ishigaki-masami.html">石垣勝海</a>（千葉ロッテマリーンズ・内野手・背番号43）</li>
@@ -194,7 +202,6 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
       <li class="player-item" data-search="櫻井ユウヤ さくらい ゆうや 千葉ロッテマリーンズ 内野手" data-reading="さくらい ゆうや" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="55"><a href="../sakurai-yuya.html">櫻井ユウヤ</a>（千葉ロッテマリーンズ・内野手・背番号55）</li>
       <li class="player-item" data-search="小川龍成 おがわ りゅうせい 千葉ロッテマリーンズ 内野手" data-reading="おがわ りゅうせい" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="57"><a href="../ogawa-ryusei.html">小川龍成</a>（千葉ロッテマリーンズ・内野手・背番号57）</li>
       <li class="player-item" data-search="茶谷健太 ちゃたに けんた 千葉ロッテマリーンズ 内野手" data-reading="ちゃたに けんた" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="67"><a href="../chatani-kenta.html">茶谷健太</a>（千葉ロッテマリーンズ・内野手・背番号67）</li>
-      <li class="player-item" data-search="ソト そと 千葉ロッテマリーンズ 内野手" data-reading="そと" data-team="千葉ロッテマリーンズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="99"><a href="../soto.html">ソト</a>（千葉ロッテマリーンズ・内野手・背番号99）</li>
     </ul>
     </details>
   </section>
@@ -222,9 +229,9 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
   <section class="card player-sec">
     <h2>OB（3名）</h2>
     <ul>
-      <li class="player-item" data-search="大谷智久 おおたに ともひさ 千葉ロッテマリーンズ 投手" data-reading="おおたに ともひさ" data-team="千葉ロッテマリーンズ" data-pos="OB" data-throws="右投" data-bats="右打" data-salary="" data-number=""><a href="../otani-tomohisa.html">大谷智久</a>（千葉ロッテマリーンズ・投手）</li>
-      <li class="player-item" data-search="小窪哲也 こくぼ てつや 千葉ロッテマリーンズ 内野手" data-reading="こくぼ てつや" data-team="千葉ロッテマリーンズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../kokubo-tetsuya.html">小窪哲也</a>（千葉ロッテマリーンズ・内野手）</li>
-      <li class="player-item" data-search="荻野貴司 おぎの たかし 千葉ロッテマリーンズ 外野手" data-reading="おぎの たかし" data-team="千葉ロッテマリーンズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="0"><a href="../ogino-takashi.html">荻野貴司</a>（千葉ロッテマリーンズ・外野手・背番号0）</li>
+      <li class="player-item" data-search="大谷智久 おおたに ともひさ 千葉ロッテマリーンズ 投手" data-reading="おおたに ともひさ" data-team="千葉ロッテマリーンズ" data-pos="OB" data-throws="右投" data-bats="右打" data-salary="" data-number=""><a href="../otani-tomohisa.html">大谷智久</a>（千葉ロッテマリーンズ・投手・OB）</li>
+      <li class="player-item" data-search="小窪哲也 こくぼ てつや 千葉ロッテマリーンズ 内野手" data-reading="こくぼ てつや" data-team="千葉ロッテマリーンズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="../kokubo-tetsuya.html">小窪哲也</a>（千葉ロッテマリーンズ・内野手・OB）</li>
+      <li class="player-item" data-search="荻野貴司 おぎの たかし 千葉ロッテマリーンズ 外野手" data-reading="おぎの たかし" data-team="千葉ロッテマリーンズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="0"><a href="../ogino-takashi.html">荻野貴司</a>（千葉ロッテマリーンズ・外野手・OB・背番号0）</li>
     </ul>
   </section>
   <section class="card">
@@ -249,7 +256,7 @@ body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap
 .team-card .tc-count{font-size:13px;color:#1c232b}
 @media (max-width:640px){.team-cards{grid-template-columns:1fr 1fr}}
 </style>
-    <div class="team-cards"><a class="team-card" href="hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span></a><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">日本人メジャーリーガー・6名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
+    <div class="team-cards"><a class="team-card" href="hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span></a><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">MLB所属選手・5名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
   </section>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
