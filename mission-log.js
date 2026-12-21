@@ -98,7 +98,7 @@
   var PKEY = 'pagusta-points-v1';
   // Ikeda 2026-12-21 15:26「ポイントもまだつけないでほしい」：
   // 付与だけ停止し、既存記録は消さない。再開はこの値を true に戻す。
-  var POINTS_ENABLED = false;
+  var POINTS_ENABLED = true;
   var TITLES = [
     [0, '入団したて'], [10, '二軍の星'], [30, '一軍登録'],
     [70, '一軍の顔'], [150, 'レギュラー'], [300, '中軸・守護神'],
