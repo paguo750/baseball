@@ -37,9 +37,22 @@
   gtag('js', new Date());
   gtag('config', 'G-669BYPTSKL');
 </script>
+<style>
+/* 選手名鑑 見やすさ整理（2026-12-21監査A4/A5/A6/A11）：選手頁限定 */
+body.players-page section.card h3{font-size:16px;margin:14px 0 6px;line-height:1.5;color:#12283f}
+body.players-page table.pl-table{display:table;width:100%;border-collapse:collapse}
+body.players-page table.pl-table th{width:28%}
+body.players-page table.pl-table th,body.players-page table.pl-table td{padding:5px 8px;font-variant-numeric:tabular-nums}
+body.players-page .pl-news-item{margin:8px 0}
+body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap}
+@media (max-width:640px){
+  body.players-page section.card{padding:16px 14px;margin-bottom:12px}
+  body.players-page section.card h2{margin-bottom:8px}
+}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}]}</script>
 </head>
-<body>
+<body class="players-page">
 <header class="hb hb--navy">
 <div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/games/"><span class="hb-p-full">ゲーム一覧</span><span class="hb-p-short">ゲーム</span></a><a href="/board.html"><span class="hb-p-full">掲示板</span><span class="hb-p-short">掲示板</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/standings/">順位表</a><a href="/scores.html">試合結果</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/players/salary.html">年俸</a><a href="/draft/">ドラフト</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/metrics/">野球指標</a><a href="/cards/">カード図鑑</a><a href="/column/">コラム</a><a href="/youtubers.html">プロ野球YouTuber</a><a href="/season2027/">2027年シーズン</a><a href="/games/">ゲーム一覧</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/vote.html">投票</a><a href="/board.html">掲示板</a><a href="/mystadium/">マイスタジアム</a><a href="/wakate.html">期待の若手</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
@@ -63,7 +76,7 @@
 
   <section class="card">
     <h2>球団ごとに選手を見る</h2>
-    <p>要点：全947名（現役866名・OB81名）を12球団とMLB・プロ入団前に分けました。球団を選ぶと、その球団の選手全員をポジション別・背番号順で見られます。プロ入団前は甲子園の記憶とつながるアーカイブハブです。名前が分かっている場合は下の検索が早いです。</p>
+    <p>要点：全947名（現役865名・OB82名）を12球団とMLB・プロ入団前に分けました。球団を選ぶと、その球団の選手全員をポジション別・背番号順で見られます。プロ入団前は甲子園の記憶とつながるアーカイブハブです。名前が分かっている場合は下の検索が早いです。</p>
 
 <style>
 .team-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0 4px}
@@ -74,7 +87,7 @@
 .team-card .tc-count{font-size:13px;color:#1c232b}
 @media (max-width:640px){.team-cards{grid-template-columns:1fr 1fr}}
 </style>
-    <div class="team-cards"><a class="team-card" href="teams/hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span><span class="tc-count">現役72名・OB13名</span></a><a class="team-card" href="teams/fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span><span class="tc-count">現役72名・OB5名</span></a><a class="team-card" href="teams/buffaloes.html"><span class="tc-name">オリックス・バファローズ</span><span class="tc-count">現役71名・OB3名</span></a><a class="team-card" href="teams/lions.html"><span class="tc-name">埼玉西武ライオンズ</span><span class="tc-count">現役74名・OB2名</span></a><a class="team-card" href="teams/marines.html"><span class="tc-name">千葉ロッテマリーンズ</span><span class="tc-count">現役71名・OB3名</span></a><a class="team-card" href="teams/eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span><span class="tc-count">現役73名・OB5名</span></a><a class="team-card" href="teams/tigers.html"><span class="tc-name">阪神タイガース</span><span class="tc-count">現役70名・OB4名</span></a><a class="team-card" href="teams/giants.html"><span class="tc-name">読売ジャイアンツ</span><span class="tc-count">現役75名・OB7名</span></a><a class="team-card" href="teams/baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span><span class="tc-count">現役74名・OB3名</span></a><a class="team-card" href="teams/dragons.html"><span class="tc-name">中日ドラゴンズ</span><span class="tc-count">現役70名・OB6名</span></a><a class="team-card" href="teams/swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span><span class="tc-count">現役68名・OB9名</span></a><a class="team-card" href="teams/carp.html"><span class="tc-name">広島東洋カープ</span><span class="tc-count">現役67名・OB11名</span></a><a class="team-card" href="teams/mlb.html"><span class="tc-name">MLB</span><span class="tc-count">日本人メジャーリーガー・4名</span></a><a class="team-card" href="teams/pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
+    <div class="team-cards"><a class="team-card" href="teams/hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span><span class="tc-count">現役70名・OB13名</span></a><a class="team-card" href="teams/fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span><span class="tc-count">現役72名・OB5名</span></a><a class="team-card" href="teams/buffaloes.html"><span class="tc-name">オリックス・バファローズ</span><span class="tc-count">現役71名・OB3名</span></a><a class="team-card" href="teams/lions.html"><span class="tc-name">埼玉西武ライオンズ</span><span class="tc-count">現役73名・OB2名</span></a><a class="team-card" href="teams/marines.html"><span class="tc-name">千葉ロッテマリーンズ</span><span class="tc-count">現役71名・OB3名</span></a><a class="team-card" href="teams/eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span><span class="tc-count">現役72名・OB5名</span></a><a class="team-card" href="teams/tigers.html"><span class="tc-name">阪神タイガース</span><span class="tc-count">現役70名・OB4名</span></a><a class="team-card" href="teams/giants.html"><span class="tc-name">読売ジャイアンツ</span><span class="tc-count">現役75名・OB7名</span></a><a class="team-card" href="teams/baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span><span class="tc-count">現役72名・OB4名</span></a><a class="team-card" href="teams/dragons.html"><span class="tc-name">中日ドラゴンズ</span><span class="tc-count">現役70名・OB6名</span></a><a class="team-card" href="teams/swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span><span class="tc-count">現役67名・OB9名</span></a><a class="team-card" href="teams/carp.html"><span class="tc-name">広島東洋カープ</span><span class="tc-count">現役66名・OB11名</span></a><a class="team-card" href="teams/mlb.html"><span class="tc-name">MLB</span><span class="tc-count">日本人メジャーリーガー・6名</span></a><a class="team-card" href="teams/pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
   </section>
 
   <section class="card">
@@ -93,7 +106,7 @@
 </style>
     <div class="pl-tools">
       <label class="pl-q">名前で検索<input type="search" id="pl-q" placeholder="例：柴田／しばた" autocomplete="off"></label>
-      <label>球団<select id="pl-team"><option value="">すべての球団</option><option value="福岡ソフトバンクホークス">福岡ソフトバンクホークス</option><option value="北海道日本ハムファイターズ">北海道日本ハムファイターズ</option><option value="オリックス・バファローズ">オリックス・バファローズ</option><option value="埼玉西武ライオンズ">埼玉西武ライオンズ</option><option value="千葉ロッテマリーンズ">千葉ロッテマリーンズ</option><option value="東北楽天ゴールデンイーグルス">東北楽天ゴールデンイーグルス</option><option value="阪神タイガース">阪神タイガース</option><option value="読売ジャイアンツ">読売ジャイアンツ</option><option value="横浜DeNAベイスターズ">横浜DeNAベイスターズ</option><option value="中日ドラゴンズ">中日ドラゴンズ</option><option value="東京ヤクルトスワローズ">東京ヤクルトスワローズ</option><option value="広島東洋カープ">広島東洋カープ</option><option value="JR東日本">JR東日本</option><option value="くふうハヤテベンチャーズ静岡">くふうハヤテベンチャーズ静岡</option><option value="オイシックス新潟アルビレックスBC">オイシックス新潟アルビレックスBC</option><option value="オリックス・ブルーウェーブ">オリックス・ブルーウェーブ</option><option value="サンディエゴ・パドレス（MLB）">サンディエゴ・パドレス（MLB）</option><option value="マーリンズ（MLBドラフト指名）">マーリンズ（MLBドラフト指名）</option><option value="メキシコシティ・レッドデビルズ">メキシコシティ・レッドデビルズ</option><option value="ロサンゼルス・エンゼルス（MLB）">ロサンゼルス・エンゼルス（MLB）</option><option value="ロサンゼルス・ドジャース（MLB）">ロサンゼルス・ドジャース（MLB）</option><option value="北九州下関フェニックス">北九州下関フェニックス</option><option value="埼玉武蔵ヒートベアーズ">埼玉武蔵ヒートベアーズ</option><option value="栃木ゴールデンブレーブス">栃木ゴールデンブレーブス</option><option value="無所属（最後の所属：キンタナロー・タイガース）">無所属（最後の所属：キンタナロー・タイガース）</option><option value="石川ミリオンスターズ">石川ミリオンスターズ</option><option value="福島レッドホープス">福島レッドホープス</option><option value="西武ライオンズ">西武ライオンズ</option><option value="香川オリーブガイナーズ">香川オリーブガイナーズ</option></select></label>
+      <label>球団<select id="pl-team"><option value="">すべての球団</option><option value="福岡ソフトバンクホークス">福岡ソフトバンクホークス</option><option value="北海道日本ハムファイターズ">北海道日本ハムファイターズ</option><option value="オリックス・バファローズ">オリックス・バファローズ</option><option value="埼玉西武ライオンズ">埼玉西武ライオンズ</option><option value="千葉ロッテマリーンズ">千葉ロッテマリーンズ</option><option value="東北楽天ゴールデンイーグルス">東北楽天ゴールデンイーグルス</option><option value="阪神タイガース">阪神タイガース</option><option value="読売ジャイアンツ">読売ジャイアンツ</option><option value="横浜DeNAベイスターズ">横浜DeNAベイスターズ</option><option value="中日ドラゴンズ">中日ドラゴンズ</option><option value="東京ヤクルトスワローズ">東京ヤクルトスワローズ</option><option value="広島東洋カープ">広島東洋カープ</option><option value="JR東日本">JR東日本</option><option value="くふうハヤテベンチャーズ静岡">くふうハヤテベンチャーズ静岡</option><option value="オイシックス新潟アルビレックスBC">オイシックス新潟アルビレックスBC</option><option value="オリックス・ブルーウェーブ">オリックス・ブルーウェーブ</option><option value="サンディエゴ・パドレス（MLB）">サンディエゴ・パドレス（MLB）</option><option value="タバスコ・オルメクス（メキシカンリーグ）">タバスコ・オルメクス（メキシカンリーグ）</option><option value="ティグレス・デ・アラグア（ベネズエラ・ウインターリーグ）">ティグレス・デ・アラグア（ベネズエラ・ウインターリーグ）</option><option value="ニューヨーク・メッツ（MLB）">ニューヨーク・メッツ（MLB）</option><option value="マーリンズ（MLBドラフト指名）">マーリンズ（MLBドラフト指名）</option><option value="メキシコシティ・レッドデビルズ">メキシコシティ・レッドデビルズ</option><option value="ロサンゼルス・エンゼルス（MLB）">ロサンゼルス・エンゼルス（MLB）</option><option value="ロサンゼルス・ドジャース（MLB）">ロサンゼルス・ドジャース（MLB）</option><option value="北九州下関フェニックス">北九州下関フェニックス</option><option value="埼玉武蔵ヒートベアーズ">埼玉武蔵ヒートベアーズ</option><option value="栃木ゴールデンブレーブス">栃木ゴールデンブレーブス</option><option value="無所属（最後の所属：キンタナロー・タイガース）">無所属（最後の所属：キンタナロー・タイガース）</option><option value="無所属（最後の所属：広島東洋カープ）">無所属（最後の所属：広島東洋カープ）</option><option value="無所属（最後の所属：東京ヤクルトスワローズ）">無所属（最後の所属：東京ヤクルトスワローズ）</option><option value="無所属（最後の所属：横浜DeNAベイスターズ）">無所属（最後の所属：横浜DeNAベイスターズ）</option><option value="石川ミリオンスターズ">石川ミリオンスターズ</option><option value="福島レッドホープス">福島レッドホープス</option><option value="西武ライオンズ">西武ライオンズ</option><option value="香川オリーブガイナーズ">香川オリーブガイナーズ</option></select></label>
       <label>ポジション<select id="pl-pos"><option value="">すべて</option><option value="投手">現役・投手</option><option value="捕手">現役・捕手</option><option value="内野手">現役・内野手</option><option value="外野手">現役・外野手</option><option value="OB">OB</option></select></label>
       <label>並び替え<select id="pl-sort">
         <option value="default">ポジション別（初期表示）</option>
@@ -119,7 +132,7 @@
     <h2>選手データで遊ぶツール</h2>
     <ul>
       <li><a href="bestnine.html">俺の最強スタメン作成ツール</a>：名鑑の現役選手で打順と守備位置を選んで、自分だけの最強スタメンを組めます（合計成績の自動集計・Xシェアつき）</li>
-      <li><a href="compare.html">選手の成績比較ツール</a>：2人の選手の成績を横に並べて比べられます</li>
+      <li><a href="compare.html" data-players-compare="hub">選手の成績比較ツール</a>：2人の選手の成績を横に並べて比べられます</li>
     </ul>
   </section>
 
@@ -159,7 +172,7 @@
       <li class="player-item" data-search="藤井皓哉 ふじい こうや 福岡ソフトバンクホークス 投手" data-reading="ふじい こうや" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="左" data-salary="12000" data-number="48"><a href="fujii-koya.html">藤井皓哉</a>（福岡ソフトバンクホークス・投手・背番号48・年俸12,000万円）</li>
       <li class="player-item" data-search="松本晴 まつもと はる 福岡ソフトバンクホークス 投手" data-reading="まつもと はる" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="左" data-bats="左" data-salary="3600" data-number="49"><a href="matsumoto-haru.html">松本晴</a>（福岡ソフトバンクホークス・投手・背番号49・年俸3,600万円）</li>
       <li class="player-item" data-search="ロベルト・オスナ ろべると おすな 福岡ソフトバンクホークス 投手" data-reading="ろべると おすな" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="100000" data-number="54"><a href="osuna.html">ロベルト・オスナ</a>（福岡ソフトバンクホークス・投手・背番号54・年俸100,000万円）</li>
-      <li class="player-item" data-search="ダーウィンゾン・ヘルナンデス だーうぃんぞん へるなんです 福岡ソフトバンクホークス 投手" data-reading="だーうぃんぞん へるなんです" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="63"><a href="hernandez.html">ダーウィンゾン・ヘルナンデス</a>（福岡ソフトバンクホークス・投手・背番号63）</li>
+      <li class="player-item" data-search="ダーウィンゾン・ヘルナンデス だーうぃんぞん へるなんです ニューヨーク・メッツ（MLB） 投手" data-reading="だーうぃんぞん へるなんです" data-team="ニューヨーク・メッツ（MLB）" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number=""><a href="hernandez.html">ダーウィンゾン・ヘルナンデス</a>（ニューヨーク・メッツ（MLB）・投手）</li>
       <li class="player-item" data-search="上茶谷大河 かみちゃたに たいが 福岡ソフトバンクホークス 投手" data-reading="かみちゃたに たいが" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="3100" data-number="64"><a href="kamichatani-taiga.html">上茶谷大河</a>（福岡ソフトバンクホークス・投手・背番号64・年俸3,100万円）</li>
       <li class="player-item" data-search="松本裕樹 まつもと ゆうき 福岡ソフトバンクホークス 投手" data-reading="まつもと ゆうき" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="左" data-salary="18000" data-number="66"><a href="matsumoto-yuki.html">松本裕樹</a>（福岡ソフトバンクホークス・投手・背番号66・年俸18,000万円）</li>
       <li class="player-item" data-search="木村光 きむら ひかる 福岡ソフトバンクホークス 投手" data-reading="きむら ひかる" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="左" data-salary="1300" data-number="68"><a href="kimura-hikaru.html">木村光</a>（福岡ソフトバンクホークス・投手・背番号68・年俸1,300万円）</li>
@@ -293,13 +306,13 @@
       <li class="player-item" data-search="柴田獅子 しばた れお 北海道日本ハムファイターズ 投手・一塁手" data-reading="しばた れお" data-team="北海道日本ハムファイターズ" data-pos="投手" data-throws="右" data-bats="左" data-salary="990" data-number="31"><a href="shibata-shishi.html">柴田獅子</a>（北海道日本ハムファイターズ・投手・一塁手・背番号31・年俸990万円）</li>
       <li class="player-item" data-search="徐若熙 しゅー るおしー 福岡ソフトバンクホークス 投手" data-reading="しゅー るおしー" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="18"><a href="hsu-jo-hsi.html">徐若熙</a>（福岡ソフトバンクホークス・投手・背番号18）</li>
       <li class="player-item" data-search="ラトリッジ じゃくそん・らとりっじ 福岡ソフトバンクホークス 投手" data-reading="じゃくそん・らとりっじ" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="14"><a href="rutledge-jackson.html">ラトリッジ</a>（福岡ソフトバンクホークス・投手・背番号14）</li>
-      <li class="player-item" data-search="ヘルナンデス だーうぃんぞん・へるなんです 福岡ソフトバンクホークス 投手" data-reading="だーうぃんぞん・へるなんです" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="63"><a href="hernandez-darwinzon.html">ヘルナンデス</a>（福岡ソフトバンクホークス・投手・背番号63）</li>
+      <li class="player-item" data-search="ヘルナンデス だーうぃんぞん・へるなんです ニューヨーク・メッツ（MLB） 投手" data-reading="だーうぃんぞん・へるなんです" data-team="ニューヨーク・メッツ（MLB）" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number=""><a href="hernandez-darwinzon.html">ヘルナンデス</a>（ニューヨーク・メッツ（MLB）・投手）</li>
       <li class="player-item" data-search="中村稔弥 なかむら としや 福岡ソフトバンクホークス 投手" data-reading="なかむら としや" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="30"><a href="nakamura-toshiya.html">中村稔弥</a>（福岡ソフトバンクホークス・投手・背番号30）</li>
       <li class="player-item" data-search="藤原大翔 ふじわら はると 福岡ソフトバンクホークス 投手" data-reading="ふじわら はると" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="22"><a href="fujiwara-haruto.html">藤原大翔</a>（福岡ソフトバンクホークス・投手・背番号22）</li>
       <li class="player-item" data-search="北斗 ほくと 福岡ソフトバンクホークス 投手" data-reading="ほくと" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="43"><a href="hokuto.html">北斗</a>（福岡ソフトバンクホークス・投手・背番号43）</li>
       <li class="player-item" data-search="前田純 まえだ じゅん 福岡ソフトバンクホークス 投手" data-reading="まえだ じゅん" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="51"><a href="maeda-jun.html">前田純</a>（福岡ソフトバンクホークス・投手・背番号51）</li>
       <li class="player-item" data-search="村上泰斗 むらかみ たいと 福岡ソフトバンクホークス 投手" data-reading="むらかみ たいと" data-team="福岡ソフトバンクホークス" data-pos="投手" data-throws="右" data-bats="両" data-salary="" data-number="20"><a href="murakami-taito.html">村上泰斗</a>（福岡ソフトバンクホークス・投手・背番号20）</li>
-      <li class="player-item" data-search="デュプランティエ でゅぷらんてぃえ 横浜DeNAベイスターズ 投手" data-reading="でゅぷらんてぃえ" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="左" data-salary="" data-number="0"><a href="duplantier.html">デュプランティエ</a>（横浜DeNAベイスターズ・投手・背番号0）</li>
+      <li class="player-item" data-search="デュプランティエ でゅぷらんてぃえ 無所属（最後の所属：横浜DeNAベイスターズ） 投手" data-reading="でゅぷらんてぃえ" data-team="無所属（最後の所属：横浜DeNAベイスターズ）" data-pos="投手" data-throws="右" data-bats="左" data-salary="" data-number="0"><a href="duplantier.html">デュプランティエ</a>（無所属（最後の所属：横浜DeNAベイスターズ）・投手・背番号0）</li>
       <li class="player-item" data-search="島田舜也 しまだ しゅんや 横浜DeNAベイスターズ 投手" data-reading="しまだ しゅんや" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="15"><a href="shimada-shunya.html">島田舜也</a>（横浜DeNAベイスターズ・投手・背番号15）</li>
       <li class="player-item" data-search="大貫晋一 おおぬき しんいち 横浜DeNAベイスターズ 投手" data-reading="おおぬき しんいち" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="16"><a href="ohnuki-shinichi.html">大貫晋一</a>（横浜DeNAベイスターズ・投手・背番号16）</li>
       <li class="player-item" data-search="小園健太 こぞの けんた 横浜DeNAベイスターズ 投手" data-reading="こぞの けんた" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="18"><a href="kozono-kenta.html">小園健太</a>（横浜DeNAベイスターズ・投手・背番号18）</li>
@@ -310,7 +323,7 @@
       <li class="player-item" data-search="松本凌人 まつもと りょうと 横浜DeNAベイスターズ 投手" data-reading="まつもと りょうと" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="38"><a href="matsumoto-ryoto.html">松本凌人</a>（横浜DeNAベイスターズ・投手・背番号38）</li>
       <li class="player-item" data-search="若松尚輝 わかまつ なおき 横浜DeNAベイスターズ 投手" data-reading="わかまつ なおき" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="39"><a href="wakamatsu-naoki.html">若松尚輝</a>（横浜DeNAベイスターズ・投手・背番号39）</li>
       <li class="player-item" data-search="佐々木千隼 ささき ちはや 横浜DeNAベイスターズ 投手" data-reading="ささき ちはや" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="41"><a href="sasaki-chihaya.html">佐々木千隼</a>（横浜DeNAベイスターズ・投手・背番号41）</li>
-      <li class="player-item" data-search="コックス こっくす 横浜DeNAベイスターズ 投手" data-reading="こっくす" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="42"><a href="cox.html">コックス</a>（横浜DeNAベイスターズ・投手・背番号42）</li>
+      <li class="player-item" data-search="コックス こっくす 横浜DeNAベイスターズ 投手" data-reading="こっくす" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="042"><a href="cox.html">コックス</a>（横浜DeNAベイスターズ・投手・背番号042）</li>
       <li class="player-item" data-search="ビド びど 横浜DeNAベイスターズ 投手" data-reading="びど" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="42"><a href="bido.html">ビド</a>（横浜DeNAベイスターズ・投手・背番号42）</li>
       <li class="player-item" data-search="深沢鳳介 ふかざわ おうすけ 横浜DeNAベイスターズ 投手" data-reading="ふかざわ おうすけ" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="43"><a href="fukazawa-osuke.html">深沢鳳介</a>（横浜DeNAベイスターズ・投手・背番号43）</li>
       <li class="player-item" data-search="森原康平 もりはら こうへい 横浜DeNAベイスターズ 投手" data-reading="もりはら こうへい" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="右" data-bats="左" data-salary="" data-number="45"><a href="morihara-kohei.html">森原康平</a>（横浜DeNAベイスターズ・投手・背番号45）</li>
@@ -496,7 +509,7 @@
       <li class="player-item" data-search="山田陽翔 やまだ はると 埼玉西武ライオンズ 投手" data-reading="やまだ はると" data-team="埼玉西武ライオンズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="36"><a href="yamada-haruto.html">山田陽翔</a>（埼玉西武ライオンズ・投手・背番号36）</li>
       <li class="player-item" data-search="堀越啓太 ほりこし けいた 埼玉西武ライオンズ 投手" data-reading="ほりこし けいた" data-team="埼玉西武ライオンズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="40"><a href="horikoshi-keita.html">堀越啓太</a>（埼玉西武ライオンズ・投手・背番号40）</li>
       <li class="player-item" data-search="成田晴風 なりた はるせ 埼玉西武ライオンズ 投手" data-reading="なりた はるせ" data-team="埼玉西武ライオンズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="41"><a href="narita-haruse.html">成田晴風</a>（埼玉西武ライオンズ・投手・背番号41）</li>
-      <li class="player-item" data-search="ボー・タカハシ ぼー たかはし 埼玉西武ライオンズ 投手" data-reading="ぼー たかはし" data-team="埼玉西武ライオンズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="42"><a href="takahashi-bo.html">ボー・タカハシ</a>（埼玉西武ライオンズ・投手・背番号42）</li>
+      <li class="player-item" data-search="ボー・タカハシ ぼー たかはし ティグレス・デ・アラグア（ベネズエラ・ウインターリーグ） 投手" data-reading="ぼー たかはし" data-team="ティグレス・デ・アラグア（ベネズエラ・ウインターリーグ）" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="takahashi-bo.html">ボー・タカハシ</a>（ティグレス・デ・アラグア（ベネズエラ・ウインターリーグ）・投手）</li>
       <li class="player-item" data-search="羽田慎之介 はだ しんのすけ 埼玉西武ライオンズ 投手" data-reading="はだ しんのすけ" data-team="埼玉西武ライオンズ" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="43"><a href="hada-shinnosuke.html">羽田慎之介</a>（埼玉西武ライオンズ・投手・背番号43）</li>
       <li class="player-item" data-search="ウィンゲンター うぃんげんたー 埼玉西武ライオンズ 投手" data-reading="うぃんげんたー" data-team="埼玉西武ライオンズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="45"><a href="wingenter-trey.html">ウィンゲンター</a>（埼玉西武ライオンズ・投手・背番号45）</li>
       <li class="player-item" data-search="狩生聖真 かりう しょうま 埼玉西武ライオンズ 投手" data-reading="かりう しょうま" data-team="埼玉西武ライオンズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="46"><a href="kariu-shoma.html">狩生聖真</a>（埼玉西武ライオンズ・投手・背番号46）</li>
@@ -584,10 +597,10 @@
       <li class="player-item" data-search="森下瑠大  横浜DeNAベイスターズ 投手" data-reading="" data-team="横浜DeNAベイスターズ" data-pos="投手" data-throws="" data-bats="" data-salary="" data-number=""><a href="morishita-ryuta.html">森下瑠大</a>（横浜DeNAベイスターズ・投手）</li>
       <li class="player-item" data-search="ダルビッシュ有 だるびっしゅ ゆう サンディエゴ・パドレス（MLB） 投手" data-reading="だるびっしゅ ゆう" data-team="サンディエゴ・パドレス（MLB）" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="11"><a href="darvish-yu.html">ダルビッシュ有</a>（サンディエゴ・パドレス（MLB）・投手・背番号11）</li>
       <li class="player-item" data-search="織田翔希 おだ しょうき 読売ジャイアンツ 投手" data-reading="おだ しょうき" data-team="読売ジャイアンツ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="55"><a href="oda-shoki.html">織田翔希</a>（読売ジャイアンツ・投手・背番号55）</li>
-      <li class="player-item" data-search="菰田陽生 こもだ はるき 北海道日本ハムファイターズ 投手・内野手" data-reading="こもだ はるき" data-team="北海道日本ハムファイターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="" data-number="22"><a href="komoda-haruki.html">菰田陽生</a>（北海道日本ハムファイターズ・投手・内野手・背番号22）</li>
+      <li class="player-item" data-search="菰田陽生 こもだ はるき 北海道日本ハムファイターズ 投手・内野手" data-reading="こもだ はるき" data-team="北海道日本ハムファイターズ" data-pos="投手" data-throws="右" data-bats="右" data-salary="1500" data-number="22"><a href="komoda-haruki.html">菰田陽生</a>（北海道日本ハムファイターズ・投手・内野手・背番号22・年俸1,500万円）</li>
       <li class="player-item" data-search="菊池雄星 きくち ゆうせい ロサンゼルス・エンゼルス（MLB） 投手" data-reading="きくち ゆうせい" data-team="ロサンゼルス・エンゼルス（MLB）" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="16"><a href="kikuchi-yusei.html">菊池雄星</a>（ロサンゼルス・エンゼルス（MLB）・投手・背番号16）</li>
       <li class="player-item" data-search="松井裕樹 まつい ゆうき サンディエゴ・パドレス（MLB） 投手" data-reading="まつい ゆうき" data-team="サンディエゴ・パドレス（MLB）" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="1"><a href="matsui-yuki.html">松井裕樹</a>（サンディエゴ・パドレス（MLB）・投手・背番号1）</li>
-      <li class="player-item" data-search="末吉良丞 すえよし りょうすけ 北海道日本ハムファイターズ 投手" data-reading="すえよし りょうすけ" data-team="北海道日本ハムファイターズ" data-pos="投手" data-throws="左" data-bats="左" data-salary="" data-number="43"><a href="sueyoshi-ryosuke.html">末吉良丞</a>（北海道日本ハムファイターズ・投手・背番号43）</li>
+      <li class="player-item" data-search="末吉良丞 すえよし りょうすけ 北海道日本ハムファイターズ 投手" data-reading="すえよし りょうすけ" data-team="北海道日本ハムファイターズ" data-pos="投手" data-throws="左" data-bats="左" data-salary="600" data-number="43"><a href="sueyoshi-ryosuke.html">末吉良丞</a>（北海道日本ハムファイターズ・投手・背番号43・年俸600万円）</li>
       <li class="player-item" data-search="安樂智大 あんらく ともひろ メキシコシティ・レッドデビルズ 投手" data-reading="あんらく ともひろ" data-team="メキシコシティ・レッドデビルズ" data-pos="投手" data-throws="右" data-bats="左" data-salary="" data-number="20"><a href="anraku-tomohiro.html">安樂智大</a>（メキシコシティ・レッドデビルズ・投手・背番号20）</li>
       <li class="player-item" data-search="大谷翔平 おおたに しょうへい ロサンゼルス・ドジャース（MLB） 投手・指名打者" data-reading="おおたに しょうへい" data-team="ロサンゼルス・ドジャース（MLB）" data-pos="投手" data-throws="右" data-bats="左" data-salary="" data-number="17"><a href="ohtani-shohei.html">大谷翔平</a>（ロサンゼルス・ドジャース（MLB）・投手・指名打者・背番号17）</li>
       <li class="player-item" data-search="杉本真滉 すぎもと まひろ 読売ジャイアンツ 投手" data-reading="すぎもと まひろ" data-team="読売ジャイアンツ" data-pos="投手" data-throws="左投" data-bats="左打" data-salary="" data-number="64"><a href="sugimoto-mahiro.html">杉本真滉</a>（読売ジャイアンツ・投手・背番号64）</li>
@@ -693,13 +706,13 @@
     </details>
   </section>
   <section class="card player-sec">
-    <h2>現役・内野手（190名）</h2>
+    <h2>現役・内野手（189名）</h2>
     <ul>
       <li class="player-item" data-search="今宮健太 いまみや けんた 福岡ソフトバンクホークス 内野手" data-reading="いまみや けんた" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="20000" data-number="6"><a href="imamiya-kenta.html">今宮健太</a>（福岡ソフトバンクホークス・内野手・背番号6・年俸20,000万円）</li>
       <li class="player-item" data-search="牧原大成 まきはら たいせい 福岡ソフトバンクホークス 内野手" data-reading="まきはら たいせい" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="15000" data-number="8"><a href="makihara-taisei.html">牧原大成</a>（福岡ソフトバンクホークス・内野手・背番号8・年俸15,000万円）</li>
       <li class="player-item" data-search="山川穂高 やまかわ ほたか 福岡ソフトバンクホークス 内野手" data-reading="やまかわ ほたか" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="45000" data-number="81"><a href="yamakawa-hotaka.html">山川穂高</a>（福岡ソフトバンクホークス・内野手・背番号81・年俸45,000万円）</li>
     </ul>
-    <details class="list-more"><summary>もっと見る（残り187件）</summary>
+    <details class="list-more"><summary>もっと見る（残り186件）</summary>
     <ul>
       <li class="player-item" data-search="栗原陵矢 くりはら りょうや 福岡ソフトバンクホークス 内野手" data-reading="くりはら りょうや" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="左" data-salary="14000" data-number="24"><a href="kurihara-ryoya.html">栗原陵矢</a>（福岡ソフトバンクホークス・内野手・背番号24・年俸14,000万円）</li>
       <li class="player-item" data-search="野村勇 のむら いさみ 福岡ソフトバンクホークス 内野手" data-reading="のむら いさみ" data-team="福岡ソフトバンクホークス" data-pos="内野手" data-throws="右" data-bats="右" data-salary="5200" data-number="99"><a href="nomura-isamu.html">野村勇</a>（福岡ソフトバンクホークス・内野手・背番号99・年俸5,200万円）</li>
@@ -778,7 +791,6 @@
       <li class="player-item" data-search="成瀬脩人 なるせ しゅうと 横浜DeNAベイスターズ 内野手" data-reading="なるせ しゅうと" data-team="横浜DeNAベイスターズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="48"><a href="naruse-shuto.html">成瀬脩人</a>（横浜DeNAベイスターズ・内野手・背番号48）</li>
       <li class="player-item" data-search="田内真翔 たない まなと 横浜DeNAベイスターズ 内野手" data-reading="たない まなと" data-team="横浜DeNAベイスターズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="56"><a href="tanai-manato.html">田内真翔</a>（横浜DeNAベイスターズ・内野手・背番号56）</li>
       <li class="player-item" data-search="高見澤郁魅 たかみざわ いくみ 横浜DeNAベイスターズ 内野手" data-reading="たかみざわ いくみ" data-team="横浜DeNAベイスターズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="66"><a href="takamizawa-ikumi.html">高見澤郁魅</a>（横浜DeNAベイスターズ・内野手・背番号66）</li>
-      <li class="player-item" data-search="ビシエド びしえど 横浜DeNAベイスターズ 内野手" data-reading="びしえど" data-team="横浜DeNAベイスターズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="66"><a href="viciedo.html">ビシエド</a>（横浜DeNAベイスターズ・内野手・背番号66）</li>
       <li class="player-item" data-search="西野真弘 にしの まさひろ オリックス・バファローズ 内野手" data-reading="にしの まさひろ" data-team="オリックス・バファローズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="5"><a href="nishino-masahiro.html">西野真弘</a>（オリックス・バファローズ・内野手・背番号5）</li>
       <li class="player-item" data-search="野口智哉 のぐち ともや オリックス・バファローズ 内野手" data-reading="のぐち ともや" data-team="オリックス・バファローズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="9"><a href="noguchi-tomoya.html">野口智哉</a>（オリックス・バファローズ・内野手・背番号9）</li>
       <li class="player-item" data-search="大城滉二 おおしろ こうじ オリックス・バファローズ 内野手" data-reading="おおしろ こうじ" data-team="オリックス・バファローズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="10"><a href="ohshiro-koji.html">大城滉二</a>（オリックス・バファローズ・内野手・背番号10）</li>
@@ -787,7 +799,7 @@
       <li class="player-item" data-search="横山聖哉 よこやま せいや オリックス・バファローズ 内野手" data-reading="よこやま せいや" data-team="オリックス・バファローズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="34"><a href="yokoyama-seiya.html">横山聖哉</a>（オリックス・バファローズ・内野手・背番号34）</li>
       <li class="player-item" data-search="シーモア しーもあ オリックス・バファローズ 内野手" data-reading="しーもあ" data-team="オリックス・バファローズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="45"><a href="seymour.html">シーモア</a>（オリックス・バファローズ・内野手・背番号45）</li>
       <li class="player-item" data-search="宜保翔 ぎぼ しょう オリックス・バファローズ 内野手" data-reading="ぎぼ しょう" data-team="オリックス・バファローズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="53"><a href="gibo-sho.html">宜保翔</a>（オリックス・バファローズ・内野手・背番号53）</li>
-      <li class="player-item" data-search="羽月隆太郎 はつき りゅうたろう 広島東洋カープ 内野手" data-reading="はつき りゅうたろう" data-team="広島東洋カープ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="00"><a href="hatsuki-ryutaro.html">羽月隆太郎</a>（広島東洋カープ・内野手・背番号00）</li>
+      <li class="player-item" data-search="羽月隆太郎 はつき りゅうたろう 無所属（最後の所属：広島東洋カープ） 内野手" data-reading="はつき りゅうたろう" data-team="無所属（最後の所属：広島東洋カープ）" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="00"><a href="hatsuki-ryutaro.html">羽月隆太郎</a>（無所属（最後の所属：広島東洋カープ）・内野手・背番号00）</li>
       <li class="player-item" data-search="勝田成 かつだ なる 広島東洋カープ 内野手" data-reading="かつだ なる" data-team="広島東洋カープ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="0"><a href="katsuda-naru.html">勝田成</a>（広島東洋カープ・内野手・背番号0）</li>
       <li class="player-item" data-search="林晃汰 はやし こうた 広島東洋カープ 内野手" data-reading="はやし こうた" data-team="広島東洋カープ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="44"><a href="hayashi-kota.html">林晃汰</a>（広島東洋カープ・内野手・背番号44）</li>
       <li class="player-item" data-search="渡邉悠斗 わたなべ ゆうと 広島東洋カープ 内野手" data-reading="わたなべ ゆうと" data-team="広島東洋カープ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="49"><a href="watanabe-yuto.html">渡邉悠斗</a>（広島東洋カープ・内野手・背番号49）</li>
@@ -877,7 +889,7 @@
       <li class="player-item" data-search="田中陽翔 たなか はると 東京ヤクルトスワローズ 内野手" data-reading="たなか はると" data-team="東京ヤクルトスワローズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="54"><a href="tanaka-haruto.html">田中陽翔</a>（東京ヤクルトスワローズ・内野手・背番号54）</li>
       <li class="player-item" data-search="武岡龍世 たけおか りゅうせい 東京ヤクルトスワローズ 内野手" data-reading="たけおか りゅうせい" data-team="東京ヤクルトスワローズ" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="60"><a href="takeoka-ryusei.html">武岡龍世</a>（東京ヤクルトスワローズ・内野手・背番号60）</li>
       <li class="player-item" data-search="伊藤琉偉 いとう りゅうい 東京ヤクルトスワローズ 内野手" data-reading="いとう りゅうい" data-team="東京ヤクルトスワローズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="67"><a href="ito-ryui.html">伊藤琉偉</a>（東京ヤクルトスワローズ・内野手・背番号67）</li>
-      <li class="player-item" data-search="セデーニョ せでーにょ 東京ヤクルトスワローズ 内野手" data-reading="せでーにょ" data-team="東京ヤクルトスワローズ" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="98"><a href="cedeno.html">セデーニョ</a>（東京ヤクルトスワローズ・内野手・背番号98）</li>
+      <li class="player-item" data-search="セデーニョ せでーにょ 無所属（最後の所属：東京ヤクルトスワローズ） 内野手" data-reading="せでーにょ" data-team="無所属（最後の所属：東京ヤクルトスワローズ）" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="98"><a href="cedeno.html">セデーニョ</a>（無所属（最後の所属：東京ヤクルトスワローズ）・内野手・背番号98）</li>
       <li class="player-item" data-search="元山飛優 もとやま ひゆう 阪神タイガース 内野手" data-reading="もとやま ひゆう" data-team="阪神タイガース" data-pos="内野手" data-throws="右" data-bats="左" data-salary="" data-number="00"><a href="motoyama-hiyu.html">元山飛優</a>（阪神タイガース・内野手・背番号00）</li>
       <li class="player-item" data-search="立石正広 たていし まさひろ 阪神タイガース 内野手" data-reading="たていし まさひろ" data-team="阪神タイガース" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="9"><a href="tateishi-masahiro.html">立石正広</a>（阪神タイガース・内野手・背番号9）</li>
       <li class="player-item" data-search="ディベイニー でぃべいにー 阪神タイガース 内野手" data-reading="でぃべいにー" data-team="阪神タイガース" data-pos="内野手" data-throws="右" data-bats="右" data-salary="" data-number="24"><a href="devanney.html">ディベイニー</a>（阪神タイガース・内野手・背番号24）</li>
@@ -983,7 +995,7 @@
       <li class="player-item" data-search="川越誠司 かわごえ せいじ 中日ドラゴンズ 外野手" data-reading="かわごえ せいじ" data-team="中日ドラゴンズ" data-pos="外野手" data-throws="左" data-bats="左" data-salary="" data-number="44"><a href="kawagoe-seiji.html">川越誠司</a>（中日ドラゴンズ・外野手・背番号44）</li>
       <li class="player-item" data-search="花田旭 はなだ あさひ 中日ドラゴンズ 外野手" data-reading="はなだ あさひ" data-team="中日ドラゴンズ" data-pos="外野手" data-throws="右" data-bats="右" data-salary="" data-number="57"><a href="hanada-asahi.html">花田旭</a>（中日ドラゴンズ・外野手・背番号57）</li>
       <li class="player-item" data-search="能戸輝夢 のと きらむ 中日ドラゴンズ 外野手" data-reading="のと きらむ" data-team="中日ドラゴンズ" data-pos="外野手" data-throws="右" data-bats="左" data-salary="" data-number="67"><a href="noto-kiramu.html">能戸輝夢</a>（中日ドラゴンズ・外野手・背番号67）</li>
-      <li class="player-item" data-search="ゴンザレス ごんざれす 東北楽天ゴールデンイーグルス 外野手" data-reading="ごんざれす" data-team="東北楽天ゴールデンイーグルス" data-pos="外野手" data-throws="右" data-bats="右" data-salary="" data-number="12"><a href="gonzalez-oscar.html">ゴンザレス</a>（東北楽天ゴールデンイーグルス・外野手・背番号12）</li>
+      <li class="player-item" data-search="ゴンザレス ごんざれす タバスコ・オルメクス（メキシカンリーグ） 外野手" data-reading="ごんざれす" data-team="タバスコ・オルメクス（メキシカンリーグ）" data-pos="外野手" data-throws="右" data-bats="右" data-salary="" data-number=""><a href="gonzalez-oscar.html">ゴンザレス</a>（タバスコ・オルメクス（メキシカンリーグ）・外野手）</li>
       <li class="player-item" data-search="田中和基 たなか かずき 東北楽天ゴールデンイーグルス 外野手" data-reading="たなか かずき" data-team="東北楽天ゴールデンイーグルス" data-pos="外野手" data-throws="右" data-bats="両" data-salary="" data-number="25"><a href="tanaka-kazuki.html">田中和基</a>（東北楽天ゴールデンイーグルス・外野手・背番号25）</li>
       <li class="player-item" data-search="吉納翼 よしの つばさ 東北楽天ゴールデンイーグルス 外野手" data-reading="よしの つばさ" data-team="東北楽天ゴールデンイーグルス" data-pos="外野手" data-throws="右" data-bats="左" data-salary="" data-number="36"><a href="yoshino-tsubasa.html">吉納翼</a>（東北楽天ゴールデンイーグルス・外野手・背番号36）</li>
       <li class="player-item" data-search="佐藤直樹 さとう なおき 東北楽天ゴールデンイーグルス 外野手" data-reading="さとう なおき" data-team="東北楽天ゴールデンイーグルス" data-pos="外野手" data-throws="右" data-bats="右" data-salary="" data-number="38"><a href="sato-naoki.html">佐藤直樹</a>（東北楽天ゴールデンイーグルス・外野手・背番号38）</li>
@@ -1040,13 +1052,13 @@
     </details>
   </section>
   <section class="card player-sec">
-    <h2>OB（81名）</h2>
+    <h2>OB（82名）</h2>
     <ul>
       <li class="player-item" data-search="和田毅 わだ つよし 福岡ソフトバンクホークス 投手" data-reading="わだ つよし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="左" data-bats="左" data-salary="20000" data-number="21"><a href="wada-tsuyoshi.html">和田毅</a>（福岡ソフトバンクホークス・投手・背番号21・年俸20,000万円）</li>
       <li class="player-item" data-search="松田宣浩 まつだ のぶひろ 福岡ソフトバンクホークス 内野手" data-reading="まつだ のぶひろ" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="2000" data-number="5"><a href="matsuda-nobuhiro.html">松田宣浩</a>（福岡ソフトバンクホークス・内野手・背番号5・年俸2,000万円）</li>
       <li class="player-item" data-search="内川聖一 うちかわ せいいち 福岡ソフトバンクホークス 内野手・外野手" data-reading="うちかわ せいいち" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="4000" data-number="1"><a href="uchikawa-seiichi.html">内川聖一</a>（福岡ソフトバンクホークス・内野手・外野手・背番号1・年俸4,000万円）</li>
     </ul>
-    <details class="list-more"><summary>もっと見る（残り78件）</summary>
+    <details class="list-more"><summary>もっと見る（残り79件）</summary>
     <ul>
       <li class="player-item" data-search="本多雄一 ほんだ ゆういち 福岡ソフトバンクホークス 内野手" data-reading="ほんだ ゆういち" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="左" data-salary="18000" data-number="46"><a href="honda-yuichi.html">本多雄一</a>（福岡ソフトバンクホークス・内野手・背番号46・年俸18,000万円）</li>
       <li class="player-item" data-search="長谷川勇也 はせがわ ゆうや 福岡ソフトバンクホークス 外野手" data-reading="はせがわ ゆうや" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="左" data-salary="7000" data-number="24"><a href="hasegawa-yuya.html">長谷川勇也</a>（福岡ソフトバンクホークス・外野手・背番号24・年俸7,000万円）</li>
@@ -1061,6 +1073,7 @@
       <li class="player-item" data-search="水上由伸 みずかみ よしのぶ 埼玉西武ライオンズ 投手" data-reading="みずかみ よしのぶ" data-team="埼玉西武ライオンズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="69"><a href="mizukami-yoshinobu.html">水上由伸</a>（埼玉西武ライオンズ・投手・背番号69）</li>
       <li class="player-item" data-search="荻野貴司 おぎの たかし 千葉ロッテマリーンズ 外野手" data-reading="おぎの たかし" data-team="千葉ロッテマリーンズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="0"><a href="ogino-takashi.html">荻野貴司</a>（千葉ロッテマリーンズ・外野手・背番号0）</li>
       <li class="player-item" data-search="攝津正 せっつ ただし 福岡ソフトバンクホークス（OB） 投手" data-reading="せっつ ただし" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="50"><a href="settsu-sho.html">攝津正</a>（福岡ソフトバンクホークス（OB）・投手・背番号50）</li>
+      <li class="player-item" data-search="ビシエド びしえど 横浜DeNAベイスターズ 内野手" data-reading="びしえど" data-team="横浜DeNAベイスターズ" data-pos="OB" data-throws="右" data-bats="右" data-salary="" data-number="66"><a href="viciedo.html">ビシエド</a>（横浜DeNAベイスターズ・内野手・背番号66）</li>
       <li class="player-item" data-search="石田隼都  読売ジャイアンツ 投手" data-reading="" data-team="読売ジャイアンツ" data-pos="OB" data-throws="" data-bats="" data-salary="" data-number=""><a href="ishida-shunto.html">石田隼都</a>（読売ジャイアンツ・投手）</li>
       <li class="player-item" data-search="風間球打  福岡ソフトバンクホークス 投手" data-reading="" data-team="福岡ソフトバンクホークス" data-pos="OB" data-throws="" data-bats="" data-salary="" data-number=""><a href="kazama-kyuta.html">風間球打</a>（福岡ソフトバンクホークス・投手）</li>
       <li class="player-item" data-search="韮澤雄也  広島東洋カープ 内野手" data-reading="" data-team="広島東洋カープ" data-pos="OB" data-throws="" data-bats="" data-salary="" data-number=""><a href="nirasawa-yuya.html">韮澤雄也</a>（広島東洋カープ・内野手）</li>
@@ -1082,7 +1095,7 @@
       <li class="player-item" data-search="西村健太朗 にしむら けんたろう 読売ジャイアンツ 投手" data-reading="にしむら けんたろう" data-team="読売ジャイアンツ" data-pos="OB" data-throws="右投" data-bats="右打" data-salary="" data-number=""><a href="nishimura-kentaro.html">西村健太朗</a>（読売ジャイアンツ・投手）</li>
       <li class="player-item" data-search="西岡剛 にしおか つよし 北九州下関フェニックス 内野手" data-reading="にしおか つよし" data-team="北九州下関フェニックス" data-pos="OB" data-throws="右投" data-bats="両打" data-salary="" data-number=""><a href="nishioka-tsuyoshi.html">西岡剛</a>（北九州下関フェニックス・内野手）</li>
       <li class="player-item" data-search="柿木蓮 かきぎ れん 北海道日本ハムファイターズ 投手" data-reading="かきぎ れん" data-team="北海道日本ハムファイターズ" data-pos="OB" data-throws="右投" data-bats="右打" data-salary="" data-number=""><a href="kakigi-ren.html">柿木蓮</a>（北海道日本ハムファイターズ・投手）</li>
-      <li class="player-item" data-search="川上竜平 かわかみ りゅうへい 東京ヤクルトスワローズ 外野手・内野手" data-reading="かわかみ りゅうへい" data-team="東京ヤクルトスワローズ" data-pos="OB" data-throws="右投" data-bats="右打" data-salary="" data-number=""><a href="kawakami-ryuhei.html">川上竜平</a>（東京ヤクルトスワローズ・外野手・内野手）</li>
+      <li class="player-item" data-search="川上竜平 かわかみ りゅうへい 東京ヤクルトスワローズ 外野手・内野手" data-reading="かわかみ りゅうへい" data-team="東京ヤクルトスワローズ" data-pos="OB" data-throws="右投" data-bats="右打" data-salary="720" data-number=""><a href="kawakami-ryuhei.html">川上竜平</a>（東京ヤクルトスワローズ・外野手・内野手・年俸720万円）</li>
       <li class="player-item" data-search="尾崎匡哉 おざき まさや 北海道日本ハムファイターズ 捕手・内野手" data-reading="おざき まさや" data-team="北海道日本ハムファイターズ" data-pos="OB" data-throws="右投" data-bats="右打" data-salary="" data-number=""><a href="ozaki-masaya.html">尾崎匡哉</a>（北海道日本ハムファイターズ・捕手・内野手）</li>
       <li class="player-item" data-search="寺原隼人 てらはら はやと 東京ヤクルトスワローズ 投手" data-reading="てらはら はやと" data-team="東京ヤクルトスワローズ" data-pos="OB" data-throws="右投" data-bats="右打" data-salary="" data-number=""><a href="terahara-hayato.html">寺原隼人</a>（東京ヤクルトスワローズ・投手）</li>
       <li class="player-item" data-search="坂口智隆 さかぐち ともたか 東京ヤクルトスワローズ 外野手・一塁手" data-reading="さかぐち ともたか" data-team="東京ヤクルトスワローズ" data-pos="OB" data-throws="右投" data-bats="左打" data-salary="" data-number=""><a href="sakaguchi-tomotaka.html">坂口智隆</a>（東京ヤクルトスワローズ・外野手・一塁手）</li>
@@ -1202,8 +1215,31 @@
     count.textContent='該当 '+hit.length+'名（全'+items.length+'名）'
       +(hit.length===0?'。条件を変えてお試しください。':'');
   }
+  // KPI計測（2026-12-21監査）：イベント名＋種別のみ送る。
+  // 検索語・選択値・選手名は送らない。
+  function track(name,kind){
+    if(typeof gtag==='function')gtag('event',name,{filter_type:kind});}
+  var kinds={};kinds[q.id]='search';
+  if(team)kinds[team.id]='team';
+  kinds[pos.id]='pos';kinds[sort.id]='sort';kinds[thr.id]='throws';
+  kinds[bat.id]='bats';kinds[salb.id]='salary';kinds[numb.id]='number';
+  var searchTimer=null;
   [q,team,pos,sort,thr,bat,salb,numb].filter(Boolean).forEach(function(el){
-    el.addEventListener('input',apply);el.addEventListener('change',apply);});
+    el.addEventListener('input',apply);el.addEventListener('change',apply);
+    if(el===q){
+      el.addEventListener('input',function(){
+        clearTimeout(searchTimer);
+        searchTimer=setTimeout(function(){
+          if(q.value.trim()!=='')track('players_search','search');},500);});
+    }else{
+      el.addEventListener('change',function(){
+        track('players_filter',kinds[el.id]);});
+    }});
+  [].slice.call(document.querySelectorAll('a[data-players-compare]'))
+    .forEach(function(a){a.addEventListener('click',function(){
+      if(typeof gtag==='function')
+        gtag('event','players_compare_click',
+             {from:a.getAttribute('data-players-compare')});});});
   document.getElementById('pl-reset').addEventListener('click',function(){
     q.value='';if(team)team.value='';pos.value='';sort.value='default';thr.value='';bat.value='';salb.value='';numb.value='';apply();});
   var params=new URLSearchParams(location.search);

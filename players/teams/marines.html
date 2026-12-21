@@ -37,9 +37,22 @@
   gtag('js', new Date());
   gtag('config', 'G-669BYPTSKL');
 </script>
+<style>
+/* 選手名鑑 見やすさ整理（2026-12-21監査A4/A5/A6/A11）：選手頁限定 */
+body.players-page section.card h3{font-size:16px;margin:14px 0 6px;line-height:1.5;color:#12283f}
+body.players-page table.pl-table{display:table;width:100%;border-collapse:collapse}
+body.players-page table.pl-table th{width:28%}
+body.players-page table.pl-table th,body.players-page table.pl-table td{padding:5px 8px;font-variant-numeric:tabular-nums}
+body.players-page .pl-news-item{margin:8px 0}
+body.players-page .pl-news-date{font-size:.85em;color:#44566b;white-space:nowrap}
+@media (max-width:640px){
+  body.players-page section.card{padding:16px 14px;margin-bottom:12px}
+  body.players-page section.card h2{margin-bottom:8px}
+}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "選手名鑑", "item": "https://baseball.pug-o.jp/players/"}, {"@type": "ListItem", "position": 3, "name": "千葉ロッテマリーンズの選手一覧", "item": "https://baseball.pug-o.jp/players/teams/marines.html"}]}</script>
 </head>
-<body>
+<body class="players-page">
 <header class="hb hb--navy">
 <div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/games/"><span class="hb-p-full">ゲーム一覧</span><span class="hb-p-short">ゲーム</span></a><a href="/board.html"><span class="hb-p-full">掲示板</span><span class="hb-p-short">掲示板</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/standings/">順位表</a><a href="/scores.html">試合結果</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/players/salary.html">年俸</a><a href="/draft/">ドラフト</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/metrics/">野球指標</a><a href="/cards/">カード図鑑</a><a href="/column/">コラム</a><a href="/youtubers.html">プロ野球YouTuber</a><a href="/season2027/">2027年シーズン</a><a href="/games/">ゲーム一覧</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/vote.html">投票</a><a href="/board.html">掲示板</a><a href="/mystadium/">マイスタジアム</a><a href="/wakate.html">期待の若手</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
@@ -236,7 +249,7 @@
 .team-card .tc-count{font-size:13px;color:#1c232b}
 @media (max-width:640px){.team-cards{grid-template-columns:1fr 1fr}}
 </style>
-    <div class="team-cards"><a class="team-card" href="hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span></a><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">日本人メジャーリーガー・4名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
+    <div class="team-cards"><a class="team-card" href="hawks.html"><span class="tc-name">福岡ソフトバンクホークス</span></a><a class="team-card" href="fighters.html"><span class="tc-name">北海道日本ハムファイターズ</span></a><a class="team-card" href="buffaloes.html"><span class="tc-name">オリックス・バファローズ</span></a><a class="team-card" href="lions.html"><span class="tc-name">埼玉西武ライオンズ</span></a><a class="team-card" href="eagles.html"><span class="tc-name">東北楽天ゴールデンイーグルス</span></a><a class="team-card" href="tigers.html"><span class="tc-name">阪神タイガース</span></a><a class="team-card" href="giants.html"><span class="tc-name">読売ジャイアンツ</span></a><a class="team-card" href="baystars.html"><span class="tc-name">横浜DeNAベイスターズ</span></a><a class="team-card" href="dragons.html"><span class="tc-name">中日ドラゴンズ</span></a><a class="team-card" href="swallows.html"><span class="tc-name">東京ヤクルトスワローズ</span></a><a class="team-card" href="carp.html"><span class="tc-name">広島東洋カープ</span></a><a class="team-card" href="mlb.html"><span class="tc-name">MLB</span><span class="tc-count">日本人メジャーリーガー・6名</span></a><a class="team-card" href="pre-pro.html"><span class="tc-name">プロ入団前</span><span class="tc-count">甲子園の記憶アーカイブ・42名</span></a></div>
   </section>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
@@ -309,8 +322,31 @@
     count.textContent='該当 '+hit.length+'名（全'+items.length+'名）'
       +(hit.length===0?'。条件を変えてお試しください。':'');
   }
+  // KPI計測（2026-12-21監査）：イベント名＋種別のみ送る。
+  // 検索語・選択値・選手名は送らない。
+  function track(name,kind){
+    if(typeof gtag==='function')gtag('event',name,{filter_type:kind});}
+  var kinds={};kinds[q.id]='search';
+  if(team)kinds[team.id]='team';
+  kinds[pos.id]='pos';kinds[sort.id]='sort';kinds[thr.id]='throws';
+  kinds[bat.id]='bats';kinds[salb.id]='salary';kinds[numb.id]='number';
+  var searchTimer=null;
   [q,team,pos,sort,thr,bat,salb,numb].filter(Boolean).forEach(function(el){
-    el.addEventListener('input',apply);el.addEventListener('change',apply);});
+    el.addEventListener('input',apply);el.addEventListener('change',apply);
+    if(el===q){
+      el.addEventListener('input',function(){
+        clearTimeout(searchTimer);
+        searchTimer=setTimeout(function(){
+          if(q.value.trim()!=='')track('players_search','search');},500);});
+    }else{
+      el.addEventListener('change',function(){
+        track('players_filter',kinds[el.id]);});
+    }});
+  [].slice.call(document.querySelectorAll('a[data-players-compare]'))
+    .forEach(function(a){a.addEventListener('click',function(){
+      if(typeof gtag==='function')
+        gtag('event','players_compare_click',
+             {from:a.getAttribute('data-players-compare')});});});
   document.getElementById('pl-reset').addEventListener('click',function(){
     q.value='';if(team)team.value='';pos.value='';sort.value='default';thr.value='';bat.value='';salb.value='';numb.value='';apply();});
   var params=new URLSearchParams(location.search);
