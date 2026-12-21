@@ -90,7 +90,7 @@
       <li><a href="../games/">ゲーム一覧（球団運営ゲーム・ベストドラフトメーカー）へ →</a></li>
     </ul>
     </nav>
-    <p class="comment-jump"><a href="#comments">💬 コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-17-softbank-shuto-ukyo-los-angeles-olympics-2028.html">0</span>件）</span>を見る・書く ↓</a> <span class="pv-note count-guard" data-kind="pv">（👁 <span class="waline-pageview-count" data-path="/news/2026-12-17-softbank-shuto-ukyo-los-angeles-olympics-2028.html">0</span>回読まれています）</span></p>
+    <p class="comment-jump"><a href="#comments">💬 コメントを見る・書く ↓</a> </p>
     <p class="share-row"><a class="share-x" href="https://x.com/intent/post?text=%E3%82%BD%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF%E3%83%BB%E5%91%A8%E6%9D%B1%E4%BD%91%E4%BA%AC%E3%80%812028%E5%B9%B4%E3%83%AD%E3%82%B9%E4%BA%94%E8%BC%AA%E5%87%BA%E5%A0%B4%E3%81%AB%E5%BC%B7%E3%81%84%E6%84%8F%E6%AC%B2%E3%80%80WBC2%E5%A4%A7%E4%BC%9A%E5%87%BA%E5%A0%B4%E3%81%A7%E3%82%82%E3%80%8C%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E3%81%A0%E3%81%91%E3%81%AF%E5%87%BA%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%80%8D%E3%80%812027%E5%B9%B4%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A212%E3%81%8B%E3%82%89%E7%8B%99%E3%81%86&url=https%3A//baseball.pug-o.jp/news/2026-12-17-softbank-shuto-ukyo-los-angeles-olympics-2028.html" target="_blank" rel="noopener">Xでシェアする</a></p>
   </section>
 
@@ -129,27 +129,49 @@
 
 
   <section class="card comments-card" id="comments">
-    <h2>コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-17-softbank-shuto-ukyo-los-angeles-olympics-2028.html">0</span>件）</span></h2>
+    <h2>コメント</h2>
     <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
-    <div id="waline"></div>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
-    <script type="module">
-      import { init, commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
-      init({
-        el: '#waline',
-        serverURL: 'https://paguo-waline.vercel.app',
-        path: '/news/2026-12-17-softbank-shuto-ukyo-los-angeles-olympics-2028.html',
-        lang: 'ja',
-        meta: [],
-        requiredMeta: [],
-        login: 'disable',
-        imageUploader: false,
-        search: false,
-        pageSize: 100,
-        commentSorting: 'oldest',
-        pageview: true,
-      });
-      commentCount({ serverURL: 'https://paguo-waline.vercel.app' });
+    <div id="waline"><p><button type="button" id="waline-load-btn">コメントを見る・書く</button></p></div>
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return; loaded = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css';
+          document.head.appendChild(css);
+          import('https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js').then(function (m) {
+            document.getElementById('waline').innerHTML = '';
+            m.init({
+              el: '#waline',
+              serverURL: 'https://paguo-waline.vercel.app',
+              path: '/news/2026-12-17-softbank-shuto-ukyo-los-angeles-olympics-2028.html',
+              lang: 'ja',
+              meta: [],
+              requiredMeta: [],
+              login: 'disable',
+              imageUploader: false,
+              search: false,
+              pageSize: 100,
+              commentSorting: 'oldest',
+              pageview: false,
+            });
+          });
+        }
+        var btn = document.getElementById('waline-load-btn');
+        if (btn) btn.addEventListener('click', load);
+        var sec = document.getElementById('comments') ||
+                  document.getElementById('manga-comments');
+        if (sec && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es.some(function (e) { return e.isIntersecting; })) {
+              io.disconnect(); load();
+            }
+          }, { rootMargin: '600px' });
+          io.observe(sec);
+        }
+      })();
     </script>
     <script>
       (function () {

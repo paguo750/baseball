@@ -95,7 +95,7 @@
       </ul>
     </details>
     </nav>
-    <p class="comment-jump"><a href="#comments">💬 コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-17-oda-shoki-giants-hara-kuriyama-mlb-risk.html">0</span>件）</span>を見る・書く ↓</a> <span class="pv-note count-guard" data-kind="pv">（👁 <span class="waline-pageview-count" data-path="/news/2026-12-17-oda-shoki-giants-hara-kuriyama-mlb-risk.html">0</span>回読まれています）</span></p>
+    <p class="comment-jump"><a href="#comments">💬 コメントを見る・書く ↓</a> </p>
     <p class="share-row"><a class="share-x" href="https://x.com/intent/post?text=%E7%B9%94%E7%94%B0%E7%BF%94%E5%B8%8C%E3%81%AE%E5%B7%A8%E4%BA%BA%E6%B1%BA%E6%96%AD%E3%82%92%E5%8E%9F%E8%BE%B0%E5%BE%B3%E6%B0%8F%E3%83%BB%E6%A0%97%E5%B1%B1%E8%8B%B1%E6%A8%B9%E6%B0%8F%E3%81%8C%E6%AD%93%E8%BF%8E%E3%80%80%E6%9D%BE%E4%BA%95%E7%A7%80%E5%96%9C%E7%9B%A3%E7%9D%A3%E3%81%AE%E5%BC%BE%E4%B8%B8%E4%BA%A4%E6%B8%89%E3%81%AF%E3%80%8C100%E7%82%B9%E6%BA%80%E7%82%B9%E3%80%8D%E3%80%81MLB%E5%81%B4%E3%81%AB%E3%81%AF%E4%BD%90%E3%80%85%E6%9C%A8%E6%9C%97%E5%B8%8C%E4%BA%89%E5%A5%AA%E3%81%AE%E4%BB%A3%E5%84%9F%E3%81%A8%E3%81%84%E3%81%86%E5%BD%B1&url=https%3A//baseball.pug-o.jp/news/2026-12-17-oda-shoki-giants-hara-kuriyama-mlb-risk.html" target="_blank" rel="noopener">Xでシェアする</a></p>
   </section>
 
@@ -134,27 +134,49 @@
 
 
   <section class="card comments-card" id="comments">
-    <h2>コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-17-oda-shoki-giants-hara-kuriyama-mlb-risk.html">0</span>件）</span></h2>
+    <h2>コメント</h2>
     <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
-    <div id="waline"></div>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
-    <script type="module">
-      import { init, commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
-      init({
-        el: '#waline',
-        serverURL: 'https://paguo-waline.vercel.app',
-        path: '/news/2026-12-17-oda-shoki-giants-hara-kuriyama-mlb-risk.html',
-        lang: 'ja',
-        meta: [],
-        requiredMeta: [],
-        login: 'disable',
-        imageUploader: false,
-        search: false,
-        pageSize: 100,
-        commentSorting: 'oldest',
-        pageview: true,
-      });
-      commentCount({ serverURL: 'https://paguo-waline.vercel.app' });
+    <div id="waline"><p><button type="button" id="waline-load-btn">コメントを見る・書く</button></p></div>
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return; loaded = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css';
+          document.head.appendChild(css);
+          import('https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js').then(function (m) {
+            document.getElementById('waline').innerHTML = '';
+            m.init({
+              el: '#waline',
+              serverURL: 'https://paguo-waline.vercel.app',
+              path: '/news/2026-12-17-oda-shoki-giants-hara-kuriyama-mlb-risk.html',
+              lang: 'ja',
+              meta: [],
+              requiredMeta: [],
+              login: 'disable',
+              imageUploader: false,
+              search: false,
+              pageSize: 100,
+              commentSorting: 'oldest',
+              pageview: false,
+            });
+          });
+        }
+        var btn = document.getElementById('waline-load-btn');
+        if (btn) btn.addEventListener('click', load);
+        var sec = document.getElementById('comments') ||
+                  document.getElementById('manga-comments');
+        if (sec && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es.some(function (e) { return e.isIntersecting; })) {
+              io.disconnect(); load();
+            }
+          }, { rootMargin: '600px' });
+          io.observe(sec);
+        }
+      })();
     </script>
     <script>
       (function () {

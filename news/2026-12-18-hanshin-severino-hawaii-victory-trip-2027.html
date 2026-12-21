@@ -90,7 +90,7 @@
       <li><a href="../games/">ゲーム一覧（球団運営ゲーム・ベストドラフトメーカー）へ →</a></li>
     </ul>
     </nav>
-    <p class="comment-jump"><a href="#comments">💬 コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-18-hanshin-severino-hawaii-victory-trip-2027.html">0</span>件）</span>を見る・書く ↓</a> <span class="pv-note count-guard" data-kind="pv">（👁 <span class="waline-pageview-count" data-path="/news/2026-12-18-hanshin-severino-hawaii-victory-trip-2027.html">0</span>回読まれています）</span></p>
+    <p class="comment-jump"><a href="#comments">💬 コメントを見る・書く ↓</a> </p>
     <p class="share-row"><a class="share-x" href="https://x.com/intent/post?text=%E9%98%AA%E7%A5%9E%E3%83%BB%E3%82%BB%E3%83%99%E3%83%AA%E3%83%BC%E3%83%8E%E3%80%81%E5%8A%A9%E3%81%A3%E4%BA%BA%E3%81%A7%E5%94%AF%E4%B8%80%E3%83%8F%E3%83%AF%E3%82%A4%E5%84%AA%E5%8B%9D%E6%97%85%E8%A1%8C%E3%81%AB%E5%90%88%E6%B5%81%E3%80%80%E5%8D%98%E5%B9%B4%E5%A5%91%E7%B4%84%E3%81%A7%E6%AE%8B%E7%95%99%E3%81%97%E3%80%8C3%E9%80%A3%E8%A6%87%E3%81%AE%E4%B8%80%E9%83%A8%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%E3%80%8D%E3%80%8122%E8%A9%A6%E5%90%88%E9%98%B2%E5%BE%A1%E7%8E%872.35%E3%81%AE%E5%B7%A6%E8%85%95%E3%81%8C%E6%B1%BA%E6%84%8F%E6%96%B0%E3%81%9F&url=https%3A//baseball.pug-o.jp/news/2026-12-18-hanshin-severino-hawaii-victory-trip-2027.html" target="_blank" rel="noopener">Xでシェアする</a></p>
   </section>
 
@@ -129,27 +129,49 @@
 
 
   <section class="card comments-card" id="comments">
-    <h2>コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-18-hanshin-severino-hawaii-victory-trip-2027.html">0</span>件）</span></h2>
+    <h2>コメント</h2>
     <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
-    <div id="waline"></div>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
-    <script type="module">
-      import { init, commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
-      init({
-        el: '#waline',
-        serverURL: 'https://paguo-waline.vercel.app',
-        path: '/news/2026-12-18-hanshin-severino-hawaii-victory-trip-2027.html',
-        lang: 'ja',
-        meta: [],
-        requiredMeta: [],
-        login: 'disable',
-        imageUploader: false,
-        search: false,
-        pageSize: 100,
-        commentSorting: 'oldest',
-        pageview: true,
-      });
-      commentCount({ serverURL: 'https://paguo-waline.vercel.app' });
+    <div id="waline"><p><button type="button" id="waline-load-btn">コメントを見る・書く</button></p></div>
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return; loaded = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css';
+          document.head.appendChild(css);
+          import('https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js').then(function (m) {
+            document.getElementById('waline').innerHTML = '';
+            m.init({
+              el: '#waline',
+              serverURL: 'https://paguo-waline.vercel.app',
+              path: '/news/2026-12-18-hanshin-severino-hawaii-victory-trip-2027.html',
+              lang: 'ja',
+              meta: [],
+              requiredMeta: [],
+              login: 'disable',
+              imageUploader: false,
+              search: false,
+              pageSize: 100,
+              commentSorting: 'oldest',
+              pageview: false,
+            });
+          });
+        }
+        var btn = document.getElementById('waline-load-btn');
+        if (btn) btn.addEventListener('click', load);
+        var sec = document.getElementById('comments') ||
+                  document.getElementById('manga-comments');
+        if (sec && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es.some(function (e) { return e.isIntersecting; })) {
+              io.disconnect(); load();
+            }
+          }, { rootMargin: '600px' });
+          io.observe(sec);
+        }
+      })();
     </script>
     <script>
       (function () {

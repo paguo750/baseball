@@ -91,7 +91,7 @@
       <li><a href="../games/">ゲーム一覧（球団運営ゲーム・ベストドラフトメーカー）へ →</a></li>
     </ul>
     </nav>
-    <p class="comment-jump"><a href="#comments">💬 コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-17-softbank-maeda-yugo-catchers-watanabe-umino-yamamoto.html">0</span>件）</span>を見る・書く ↓</a> <span class="pv-note count-guard" data-kind="pv">（👁 <span class="waline-pageview-count" data-path="/news/2026-12-17-softbank-maeda-yugo-catchers-watanabe-umino-yamamoto.html">0</span>回読まれています）</span></p>
+    <p class="comment-jump"><a href="#comments">💬 コメントを見る・書く ↓</a> </p>
     <p class="share-row"><a class="share-x" href="https://x.com/intent/post?text=%E3%82%BD%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF%E3%83%BB%E5%89%8D%E7%94%B0%E6%82%A0%E4%BC%8D%E3%80%81%E6%8D%95%E6%89%8B3%E4%BA%BA%E3%81%B8%E3%81%AE%E6%84%9F%E8%AC%9D%E3%82%92%E8%AA%9E%E3%82%8B%E3%80%80%E6%B8%A1%E9%82%89%E9%99%B8%E3%81%A8%E3%81%AE%E5%87%BA%E7%99%BA%E3%80%81%E6%B5%B7%E9%87%8E%E9%9A%86%E5%8F%B8%E3%81%8C%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97%E3%81%9F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%80%81%E5%B1%B1%E6%9C%AC%E7%A5%90%E5%A4%A7%E3%81%AE%E3%80%8C%E4%BD%99%E8%A3%95%E3%81%A7%E3%81%97%E3%82%87%EF%BC%9F%E3%80%8D&url=https%3A//baseball.pug-o.jp/news/2026-12-17-softbank-maeda-yugo-catchers-watanabe-umino-yamamoto.html" target="_blank" rel="noopener">Xでシェアする</a></p>
   </section>
 
@@ -130,27 +130,49 @@
 
 
   <section class="card comments-card" id="comments">
-    <h2>コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-17-softbank-maeda-yugo-catchers-watanabe-umino-yamamoto.html">0</span>件）</span></h2>
+    <h2>コメント</h2>
     <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
-    <div id="waline"></div>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
-    <script type="module">
-      import { init, commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
-      init({
-        el: '#waline',
-        serverURL: 'https://paguo-waline.vercel.app',
-        path: '/news/2026-12-17-softbank-maeda-yugo-catchers-watanabe-umino-yamamoto.html',
-        lang: 'ja',
-        meta: [],
-        requiredMeta: [],
-        login: 'disable',
-        imageUploader: false,
-        search: false,
-        pageSize: 100,
-        commentSorting: 'oldest',
-        pageview: true,
-      });
-      commentCount({ serverURL: 'https://paguo-waline.vercel.app' });
+    <div id="waline"><p><button type="button" id="waline-load-btn">コメントを見る・書く</button></p></div>
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return; loaded = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css';
+          document.head.appendChild(css);
+          import('https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js').then(function (m) {
+            document.getElementById('waline').innerHTML = '';
+            m.init({
+              el: '#waline',
+              serverURL: 'https://paguo-waline.vercel.app',
+              path: '/news/2026-12-17-softbank-maeda-yugo-catchers-watanabe-umino-yamamoto.html',
+              lang: 'ja',
+              meta: [],
+              requiredMeta: [],
+              login: 'disable',
+              imageUploader: false,
+              search: false,
+              pageSize: 100,
+              commentSorting: 'oldest',
+              pageview: false,
+            });
+          });
+        }
+        var btn = document.getElementById('waline-load-btn');
+        if (btn) btn.addEventListener('click', load);
+        var sec = document.getElementById('comments') ||
+                  document.getElementById('manga-comments');
+        if (sec && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es.some(function (e) { return e.isIntersecting; })) {
+              io.disconnect(); load();
+            }
+          }, { rootMargin: '600px' });
+          io.observe(sec);
+        }
+      })();
     </script>
     <script>
       (function () {

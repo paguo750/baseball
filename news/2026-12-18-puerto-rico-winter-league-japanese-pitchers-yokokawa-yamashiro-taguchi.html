@@ -98,7 +98,7 @@
       </ul>
     </details>
     </nav>
-    <p class="comment-jump"><a href="#comments">💬 コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-18-puerto-rico-winter-league-japanese-pitchers-yokokawa-yamashiro-taguchi.html">0</span>件）</span>を見る・書く ↓</a> <span class="pv-note count-guard" data-kind="pv">（👁 <span class="waline-pageview-count" data-path="/news/2026-12-18-puerto-rico-winter-league-japanese-pitchers-yokokawa-yamashiro-taguchi.html">0</span>回読まれています）</span></p>
+    <p class="comment-jump"><a href="#comments">💬 コメントを見る・書く ↓</a> </p>
     <p class="share-row"><a class="share-x" href="https://x.com/intent/post?text=%E3%83%97%E3%82%A8%E3%83%AB%E3%83%88%E3%83%AA%E3%82%B3WL%E3%81%A7%E6%97%A5%E6%9C%AC%E4%BA%BA%E6%8A%95%E6%89%8B%E3%81%8C%E9%98%B2%E5%BE%A1%E7%8E%87%E4%B8%8A%E4%BD%8D5%E4%BA%BA%E3%81%AE%E3%81%86%E3%81%A14%E4%BA%BA%E3%82%92%E5%8D%A0%E3%82%81%E3%82%8B%E3%80%80%E5%B7%A8%E4%BA%BA%E3%83%BB%E6%A8%AA%E5%B7%9D%E5%87%B1%E3%81%A8%E5%B1%B1%E5%9F%8E%E4%BA%AC%E5%B9%B3%E3%81%AF%E5%B8%B0%E5%9B%BD%E3%80%81%E7%94%B0%E5%8F%A3%E9%BA%97%E6%96%97%E3%81%A8%E5%86%85%E9%87%8E%E6%B5%B7%E6%96%97%E3%82%82%E8%BA%8D%E5%8B%95&url=https%3A//baseball.pug-o.jp/news/2026-12-18-puerto-rico-winter-league-japanese-pitchers-yokokawa-yamashiro-taguchi.html" target="_blank" rel="noopener">Xでシェアする</a></p>
   </section>
 
@@ -137,27 +137,49 @@
 
 
   <section class="card comments-card" id="comments">
-    <h2>コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-18-puerto-rico-winter-league-japanese-pitchers-yokokawa-yamashiro-taguchi.html">0</span>件）</span></h2>
+    <h2>コメント</h2>
     <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
-    <div id="waline"></div>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
-    <script type="module">
-      import { init, commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
-      init({
-        el: '#waline',
-        serverURL: 'https://paguo-waline.vercel.app',
-        path: '/news/2026-12-18-puerto-rico-winter-league-japanese-pitchers-yokokawa-yamashiro-taguchi.html',
-        lang: 'ja',
-        meta: [],
-        requiredMeta: [],
-        login: 'disable',
-        imageUploader: false,
-        search: false,
-        pageSize: 100,
-        commentSorting: 'oldest',
-        pageview: true,
-      });
-      commentCount({ serverURL: 'https://paguo-waline.vercel.app' });
+    <div id="waline"><p><button type="button" id="waline-load-btn">コメントを見る・書く</button></p></div>
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return; loaded = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css';
+          document.head.appendChild(css);
+          import('https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js').then(function (m) {
+            document.getElementById('waline').innerHTML = '';
+            m.init({
+              el: '#waline',
+              serverURL: 'https://paguo-waline.vercel.app',
+              path: '/news/2026-12-18-puerto-rico-winter-league-japanese-pitchers-yokokawa-yamashiro-taguchi.html',
+              lang: 'ja',
+              meta: [],
+              requiredMeta: [],
+              login: 'disable',
+              imageUploader: false,
+              search: false,
+              pageSize: 100,
+              commentSorting: 'oldest',
+              pageview: false,
+            });
+          });
+        }
+        var btn = document.getElementById('waline-load-btn');
+        if (btn) btn.addEventListener('click', load);
+        var sec = document.getElementById('comments') ||
+                  document.getElementById('manga-comments');
+        if (sec && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es.some(function (e) { return e.isIntersecting; })) {
+              io.disconnect(); load();
+            }
+          }, { rootMargin: '600px' });
+          io.observe(sec);
+        }
+      })();
     </script>
     <script>
       (function () {
