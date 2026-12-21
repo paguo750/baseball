@@ -64,6 +64,7 @@
     <h2>あなたのぱぐスタP</h2>
     <p id="pp-total" style="font-size:2rem;font-weight:800;margin:.2em 0">― P</p>
     <p id="pp-title" style="font-weight:700"></p>
+    <p id="pp-earned" class="bdm-note"></p>
     <div style="background:#e8edf2;border-radius:999px;height:14px;overflow:hidden" role="progressbar" aria-label="次の称号までの進み具合">
       <div id="pp-bar" style="background:#c9a227;height:100%;width:0%"></div>
     </div>
@@ -93,19 +94,18 @@
 
   <section class="card">
     <h2>称号の階段</h2>
-    <p>最初はすぐ上がり、後半は長く目指せる刻みです。貯まる場面が増えていく前提で、上の称号ほど遠くに置いています。</p>
+    <p>称号は<b>累計で貯めたポイント</b>で判定されます。ポイントを使って交換しても、称号は下がりません。最初はすぐ上がり、後半は長く目指せる刻みです。貯まる場面が増えていく前提で、上の称号ほど遠くに置いています。</p>
     <div id="pp-titles"></div>
   </section>
 
   <section class="card">
-    <h2>ポイントの使い道（順次展開）</h2>
-    <p>貯めたぱぐスタPの使い道は、これから順次展開していきます。楽しみにしていてください。</p>
+    <h2>ポイントの使い道</h2>
+    <p>貯めたぱぐスタPは、<b>ポイントを使って交換</b>できます。交換すると残高は減りますが、<b>称号は累計で判定されるため、使っても下がりません</b>。</p>
     <ul>
-      <li><b>ポイントが貯まった人だけ遊べる限定ゲーム</b>（必要ポイント：順次展開）</li>
-      <li><b>サイト内の追加コンテンツ</b>（必要ポイント：順次展開）</li>
-      <li><b>壁紙などの交換</b>（必要ポイント：順次展開）</li>
+      <li><b>ベストドラフトメーカー 2011年以前のドラフト解放</b>（1年分30Pで個別に交換できます。2026年12月31日までは2005〜2026年を期間限定で無料解放中です。2027年1月1日からは2012〜2026年の15年分だけ無料で、2011年以前は1年分30Pで購入すると年度選択に追加されます（2000〜2004年は期間中も購入制です））</li>
     </ul>
-    <p>展開の時期や必要ポイント数は未定です。決まり次第このページでお知らせしますが、内容によっては実施しない場合もあります。</p>
+    <p><a href="/draft/about/#shop">ぱぐスタPショップで交換する →</a></p>
+    <p>使い道はこれから順次増やしていきます。時期や必要ポイント数は決まり次第お知らせしますが、内容によっては実施しない場合もあります。</p>
   </section>
 
   <section class="card">
@@ -174,7 +174,7 @@
     return ('0000000' + h.toString(16)).slice(-8);
   }
   function encodeCode(s) {
-    var payload = JSON.stringify({ v: 1, t: s.total, d: s.days, l: s.login, m: s.missions });
+    var payload = JSON.stringify({ v: 1, t: s.total, e: s.earned, u: s.unlocks, d: s.days, l: s.login, m: s.missions });
     var b64 = btoa(unescape(encodeURIComponent(payload)))
       .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     return 'PAGUSTAP1.' + b64 + '.' + checksum(b64);
@@ -188,7 +188,11 @@
       while (b64.length % 4) b64 += '=';
       var o = JSON.parse(decodeURIComponent(escape(atob(b64))));
       if (!o || o.v !== 1 || typeof o.t !== 'number') return null;
-      return { total: Math.max(0, Math.floor(o.t)),
+      var total = Math.max(0, Math.floor(o.t));
+      return { total: total,
+               earned: (typeof o.e === 'number' && o.e >= total)
+                 ? Math.floor(o.e) : total,
+               unlocks: (o.u && typeof o.u === 'object') ? o.u : {},
                days: o.d || {}, login: o.l || {}, missions: o.m || {} };
     } catch (e) { return null; }
   }
@@ -199,7 +203,7 @@
     }
     var P = window.PagustaP;
     var s = P.refresh();
-    var t = P.titleOf(s.total);
+    var t = P.titleOf(s.earned);
     if (!P.enabled) {
       document.getElementById('pp-total').textContent = '準備中';
       document.getElementById('pp-title').textContent =
@@ -207,19 +211,25 @@
       document.getElementById('pp-bar').style.width = '0%';
       document.getElementById('pp-next').textContent =
         '既に貯まった記録がある場合、その記録は消えずに残ります。';
-      document.getElementById('pp-streak').textContent = '';
+      document.getElementById('pp-earned').textContent =
+      '累計で貯めたポイント：' + s.earned.toLocaleString('ja-JP') +
+      'P（称号は累計で判定され、ポイントを使っても下がりません）';
+    document.getElementById('pp-streak').textContent = '';
     } else {
     document.getElementById('pp-total').textContent =
       s.total.toLocaleString('ja-JP') + ' P';
     document.getElementById('pp-title').textContent = '称号：' + t.name;
     var pct = t.nextAt
-      ? Math.min(100, Math.round((s.total - t.at) / (t.nextAt - t.at) * 100))
+      ? Math.min(100, Math.round((s.earned - t.at) / (t.nextAt - t.at) * 100))
       : 100;
     document.getElementById('pp-bar').style.width = pct + '%';
     document.getElementById('pp-next').textContent = t.nextAt
       ? '次の称号「' + t.nextName + '」（' + t.nextAt.toLocaleString('ja-JP') +
         'P）まであと ' + t.toNext.toLocaleString('ja-JP') + 'P'
       : '最高の称号に到達しています。';
+    document.getElementById('pp-earned').textContent =
+      '累計で貯めたポイント：' + s.earned.toLocaleString('ja-JP') +
+      'P（称号は累計で判定され、ポイントを使っても下がりません）';
     document.getElementById('pp-streak').textContent =
       '連続ログイン ' + (s.login.streak || 0) + '日（最高 ' +
       (s.login.best || 0) + '日）';
@@ -288,7 +298,7 @@
   });
   document.getElementById('pp-card-btn').addEventListener('click', function () {
     var s = window.__ppState || window.PagustaP.refresh();
-    var t = window.PagustaP.titleOf(s.total);
+    var t = window.PagustaP.titleOf(s.earned);
     var c = document.createElement('canvas');
     c.width = 1200; c.height = 630;
     var x = c.getContext('2d');
