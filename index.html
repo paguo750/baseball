@@ -124,6 +124,17 @@
   <div class="wrap">
     <p class="fv4-kicker">PICK UP</p>
     <h2 class="fv4-h2">PICK UP</h2>
+    <style>.fv4-pp{display:flex;align-items:center;gap:14px;max-width:560px;height:110px;box-sizing:border-box;margin:0 0 18px;padding:14px 18px;border-radius:16px;background:linear-gradient(100deg,#0d1f33,#16324f 55%,#1d4066);border:2px solid #c9a227;color:#fdf3d7;text-decoration:none;box-shadow:0 3px 10px rgba(13,31,51,.25)}.fv4-pp-paw{font-size:34px;line-height:1}.fv4-pp-main{flex:1;min-width:0}.fv4-pp-name{display:block;font-size:13px;font-weight:800;letter-spacing:.08em;color:#ffd968}.fv4-pp-pt{display:block;font-size:30px;font-weight:800;line-height:1.15;color:#fff}.fv4-pp-sub{display:block;font-size:12.5px;font-weight:700;color:#fdf3d7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fv4-pp-btn{background:#c9a227;color:#12283f;font-weight:800;font-size:13px;border-radius:999px;padding:8px 14px;white-space:nowrap}@media(max-width:759px){.fv4-pp{width:min(300px,100%);height:100px;padding:12px 14px;gap:10px}.fv4-pp-paw{font-size:26px}.fv4-pp-pt{font-size:24px}.fv4-pp-btn{font-size:12px;padding:7px 10px}}</style>
+    <a class="fv4-pp" href="points/" aria-label="ぱぐスタPのハブへ">
+      <span class="fv4-pp-paw" aria-hidden="true">🐾</span>
+      <span class="fv4-pp-main">
+        <span class="fv4-pp-name">ぱぐスタP</span>
+        <span class="fv4-pp-pt" id="fv4-pp-pt">― P</span>
+        <span class="fv4-pp-sub" id="fv4-pp-sub">ミッションとゲームで貯めよう</span>
+      </span>
+      <span class="fv4-pp-btn">貯める →</span>
+    </a>
+    <script>(function(){function f(){if(!window.PagustaP){f.t=(f.t||0)+1;if(f.t<50)setTimeout(f,100);return;}var P=window.PagustaP,s=P.refresh(),t=P.titleOf(s.total),d=P.missionDefs(s),c=d.filter(function(m){return m.done;}).length;document.getElementById('fv4-pp-pt').textContent=s.total.toLocaleString('ja-JP')+' P';document.getElementById('fv4-pp-sub').textContent=t.name+'／ミッション '+c+'/'+d.length+'個達成';}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();})();</script>
     <div class="fv4-gb">
       <a class="fv4-gb-row" href="games/"><span class="fv4-gb-name">ゲーム一覧</span><span class="fv4-gb-desc">球団運営ゲームとベストドラフトメーカー。球団を運営するか、ドラフトをやり直すか。ぱぐスタのゲームはここから。</span><span class="fv4-focus-arrow">→</span></a>
       <a class="fv4-gb-row" href="amateur/koukou/koshien/"><span class="fv4-gb-name">甲子園の記憶</span><span class="fv4-gb-desc">1980〜2026年の春センバツ・夏選手権を年ごとに振り返る。優勝校、活躍した選手とその進路、話題の試合。</span><span class="fv4-focus-arrow">→</span></a>
