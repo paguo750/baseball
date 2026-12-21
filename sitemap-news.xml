@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-mlb-international-amateur-signing-freeze-lockout-oda.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:00:00+09:00</news:publication_date>
+      <news:title>MLB国際アマチュア契約、2027年1月15日からの手続き停止が決定　ロックアウトの余波で中南米の有望株100人超に影響、織田翔希の進路にも波及</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-sasaki-rintaro-marlins-spanish-food-self-cooking.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:00:00+09:00</news:publication_date>
+      <news:title>佐々木麟太郎、マーリンズ傘下で直面したスペイン語の壁「6割ぐらいがスペイン語」　食事も自炊で栄養管理、帰国後もラーメンはまだ我慢</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-bando-yugo-last-pitch-uebayashi-kubo-coach-retirement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:00:00+09:00</news:publication_date>
+      <news:title>板東湧梧、ラストピッチで上林誠知と最後の対決　巨人・久保コーチへの電話では「ごめん、ごめん、ごめんな」、引退の区切りに感謝あふれる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-rakuten-nakashima-daisuke-knee-surgery-evolution-watabe-kai.html</loc>
     <news:news>
       <news:publication>
