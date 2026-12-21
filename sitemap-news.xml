@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-sasaki-roki-salary-minimum-lockout-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:00:00+09:00</news:publication_date>
+      <news:title>佐々木朗希、年俸約1億2900万円のまま越年へ　MLB最低年俸100万ドル案で3200万円増の行方はロックアウト次第</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-rakuten-yoshino-soshi-australia-winter-league-first-homer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:00:00+09:00</news:publication_date>
+      <news:title>楽天・吉野創士、豪州ウインターリーグで待望の1号2ラン　2021年ドラ1ロマン砲が左翼席へ豪快アーチで覚醒気配</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-ohtani-shohei-betts-support-dodgers-2026-struggle.html</loc>
     <news:news>
       <news:publication>
