@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-imanaga-shota-samurai-japan-taiwan-premier12.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:00:00+09:00</news:publication_date>
+      <news:title>今永昇太、侍ジャパン台湾交流試合への参加は「まだプランニングできていない」　ロックアウト下で例年通りの調整、プレミア12にも慎重</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-dazn-awards-fujikawa-igarashi-oda-shoki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:00:00+09:00</news:publication_date>
+      <news:title>DAZN AWARDSで藤川球児監督が野球熱狂賞、トラッキーが代理登壇　五十嵐亮太氏は織田翔希の巨人入りを「明るい未来」と歓迎</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-hawaii-victory-trip-return-sato-teruaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:00:00+09:00</news:publication_date>
+      <news:title>阪神、ハワイ優勝旅行から約400人で帰国　カブス移籍の佐藤輝明も関空に姿、来季は球団初のリーグ3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-softbank-masaki-tomoya-takagi-major-league.html</loc>
     <news:news>
       <news:publication>
