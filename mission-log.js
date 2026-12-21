@@ -91,7 +91,7 @@
 /* ぱぐスタP（Ikeda 2026-12-21）：ポイント・称号・デイリーミッション・
  * 連続ログイン。保存は端末内のみ（キー pagusta-points-v1、ドラフト
  * メーカーの加算記録 total/days と同じ器を拡張する。既存データは消さない）。
- * ヘッダーのすぐ下に細い固定帯を出し、タップで個人ハブ /points/ へ。
+ * ヘッダーのすぐ下に細い固定帯を出し、タップで個人ページ /points/ へ。
  * 個人を特定する情報は送らない・保存しない。 */
 (function () {
   'use strict';
@@ -263,7 +263,7 @@
     bar.innerHTML =
       '<a href="/points/" style="color:#fdf3d7;text-decoration:none;' +
       'white-space:nowrap;overflow:hidden;text-overflow:ellipsis" ' +
-      'aria-label="ぱぐスタPのハブへ">' + left + '</a>' +
+      'aria-label="ぱぐスタPページへ">' + left + '</a>' +
       '<a href="/points/earn/" style="background:#c9a227;color:#12283f;' +
       'text-decoration:none;border-radius:999px;padding:.18em .9em;' +
       'white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35)" ' +
@@ -277,7 +277,7 @@
   } else {
     strip(state);
   }
-  // 個人ハブ（/points/）用API
+  // 個人ページ（/points/）用API
   window.PagustaP = {
     load: load, save: save, refresh: refresh, titleOf: titleOf,
     missionDefs: missionDefs, todayKey: todayKey, TITLES: TITLES,
