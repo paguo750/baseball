@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-tigersgirls-2027-members-nonoa-18.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T15:00:00+09:00</news:publication_date>
+      <news:title>阪神「TigersGirls」2027シーズンメンバー決定、新加入6人を加えた18人で活動　6年目キャプテンNonoa「虎道を極め、熱いシーズンを」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-mannami-chusei-takagi-yutaka-major-league-arm.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T15:00:00+09:00</news:publication_date>
+      <news:title>高木豊氏、日本ハム・万波中正は「メジャー向き」　あの肩をメジャーで見たい、直球に強い打撃と守備の不安のなさを評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-egawa-suguru-giants-milk-ramen-incident-blank-day.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T15:00:00+09:00</news:publication_date>
+      <news:title>江川卓氏、巨人入団時の「牛乳・ラーメン事件」の真相を明かす　空白の一日後の24時間張り込み、母親の仲裁で昼休み協定へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-giants-urada-shunsuke-3gal-goods-fan-festa.html</loc>
     <news:news>
       <news:publication>
