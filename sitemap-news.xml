@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-nipponham-yanagawa-taisei-sleep-routine-40-saves.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柳川大晟、田中瑛斗流「寝ルーティン」で守護神完走へ　53試合30セーブから球団新40セーブ＆失敗ゼロを狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-yakult-yamazaki-taiyo-sakamoto-takumi-winter-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・山崎太陽＆坂本拓己、沖縄ウインターリーグ終了を報告　山崎は13回無失点16奪三振、坂本は左肘手術明けに最速151キロ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-softbank-kamikawabata-daigo-nyudan-kaiken-number4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・上川畑大悟、現役ドラフト移籍で入団会見　背番号4は福岡でも継続、家族旅行中の連絡から「4連覇に貢献したい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-hanshin-tigersgirls-2027-members-nonoa-18.html</loc>
     <news:news>
       <news:publication>
