@@ -40,6 +40,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 
 
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "ドラフト", "item": "https://baseball.pug-o.jp/draft/"}, {"@type": "ListItem", "position": 3, "name": "ベストドラフトメーカー", "item": "https://baseball.pug-o.jp/draft/maker.html"}]}, {"@type": "VideoGame", "name": "ベストドラフトメーカー", "description": "年度と球団を選んで、その年のプロ野球ドラフトを自分でやり直すゲーム。2005年から2026年までの実際に指名された選手の中から、自分の指名を選んでいきます。", "url": "https://baseball.pug-o.jp/draft/maker.html", "image": "https://baseball.pug-o.jp/images/ogp-sec-draft.png", "inLanguage": "ja", "gamePlatform": "Web browser", "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}}]}</script>
 </head>
 <body>
 <header class="hb hb--navy">
@@ -61,6 +62,8 @@
 .bdm-btn{appearance:none;border:2px solid #12283f;background:#fff;color:#12283f;border-radius:999px;padding:8px 16px;min-height:44px;box-sizing:border-box;font-size:.95rem;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 .hb-burger{min-width:44px;min-height:44px}
 .bdm-save-warn{color:#c23a32;font-weight:700}
+.bdm-records-list{margin:8px 0;padding-left:1.2em;font-size:.9rem;line-height:1.7}
+.bdm-records-list li{overflow-wrap:anywhere}
 @media (prefers-color-scheme: dark){.bdm-save-warn{color:#ff9d94}}
 .bdm-btn[aria-pressed="true"]{background:#12283f;color:#fff}
 .bdm-btn .bdm-clear{color:#c9a227;font-size:.8rem}
@@ -168,6 +171,13 @@
 <button class="bdm-btn" id="bdm-resume-discard">保存を消す</button>
 </div>
 </div>
+<div id="bdm-resume-single" hidden>
+<p class="bdm-note" id="bdm-resume-single-text"></p>
+<div class="bdm-actions">
+<button class="bdm-btn bdm-start" id="bdm-resume-single-btn">1年版の途中から再開する</button>
+<button class="bdm-btn" id="bdm-resume-single-discard">保存を消す</button>
+</div>
+</div>
 <div id="bdm-records"></div>
 <p class="bdm-note">過去のドラフトを見返したい方は<a href="index.html">ドラフト指名選手データベース</a>へ（<a href="2026.html">2026年</a>／<a href="2025.html">2025年</a>／<a href="2024.html">2024年</a>の指名一覧もあります）。</p>
 <p class="bdm-note">指名の順番は現実の指名順と同じです。支配下指名は「支配下指名終了」、育成指名は「育成指名終了」ボタンを押すまで続けられます（現実の巡数を超えても指名できます。他球団は現実の指名が終わったら選択終了です）。候補は、その年に指名された支配下・育成の全選手です。2005〜2007年は高校生ドラフトと大学生・社会人ドラフトが分かれていたため、高校生1位入札→高校生指名→希望入団枠（2007年は大学・社会人1位入札）→大学・社会人指名→育成指名の順に進みます。選手データはNPB公式のドラフト会議結果等で確認しています。</p>
@@ -243,7 +253,7 @@ var STATS = {"竹丸和幸": {"p": [54, "2026年 防御率3.27・11勝9敗・0�
 var TEAMS = ["巨人","阪神","DeNA","広島","ヤクルト","中日","ソフトバンク","日本ハム","オリックス","楽天","西武","ロッテ"];
 var KEY = "paguo-best-draft-maker-v1";
 var $ = function(id){ return document.getElementById(id); };
-var save = {clears:{}, collection:[], plays:0, decadeClears:0};
+var save = {clears:{}, collection:[], plays:0, decadeClears:0, history:[], bests:{}};
 var saveLoadFailed = false;
 try {
   var raw = localStorage.getItem(KEY);
@@ -278,6 +288,76 @@ if (save.decadeResume) {
   if (!okResume) delete save.decadeResume;  // 壊れた途中保存だけ外す（記録は残す）
   else r0.idx = Math.floor(r0.idx);
 }
+// 結果履歴（直近20件）と自己ベスト（年度×球団ごと）。項目追加のみで
+// 既存データと互換。壊れた項目だけ外し、記録全体は消さない。
+if (!Array.isArray(save.history)) save.history = [];
+save.history = save.history.filter(function(h){
+  return h && typeof h === "object" && !Array.isArray(h) &&
+    typeof h.at === "string" && typeof h.mode === "string" &&
+    typeof h.year === "string" && TEAMS.indexOf(h.team) >= 0 &&
+    (h.avg === null || (typeof h.avg === "number" && isFinite(h.avg))) &&
+    (h.rank === null || (typeof h.rank === "number" && isFinite(h.rank))) &&
+    Array.isArray(h.picks) &&
+    h.picks.every(function(n){ return typeof n === "string"; });
+}).slice(-20);
+if (!save.bests || typeof save.bests !== "object" || Array.isArray(save.bests))
+  save.bests = {};
+Object.keys(save.bests).forEach(function(k){
+  var b = save.bests[k];
+  if (!b || typeof b !== "object" || Array.isArray(b) ||
+      typeof b.avg !== "number" || !isFinite(b.avg) ||
+      typeof b.year !== "string" || TEAMS.indexOf(b.team) < 0)
+    delete save.bests[k];
+});
+function validSingleResume(r){
+  if (!r || typeof r !== "object" || Array.isArray(r)) return false;
+  if (!DATA[r.year] || TEAMS.indexOf(r.team) < 0) return false;
+  var split = !!(BIDS[r.year] && BIDS[r.year].high);
+  var types = split ? ["bid","main","bid","main","main"] : ["bid","main","main"];
+  if (typeof r.phaseIdx !== "number" || r.phaseIdx % 1 !== 0 ||
+      r.phaseIdx < 0 || r.phaseIdx >= types.length) return false;
+  if (r.phase !== (types[r.phaseIdx] === "bid" ? "first" : "main")) return false;
+  if (typeof r.bidRound !== "number" || r.bidRound < 0 ||
+      typeof r.mainRound !== "number" || r.mainRound < 1 ||
+      typeof r.revealIdx !== "number" || r.revealIdx < 0 || r.revealIdx > 11)
+    return false;
+  if (["shihai","high","uni","ikusei"].indexOf(r.mainKind) < 0) return false;
+  if (typeof r.bidLabelBase !== "string" ||
+      !(r.bidKey === null || r.bidKey === "high" || r.bidKey === "uni"))
+    return false;
+  var names = {};
+  DATA[r.year].forEach(function(p){ names[p.name] = true; });
+  function nameList(a){
+    return Array.isArray(a) && a.every(function(n){
+      return typeof n === "string" && names[n]; });
+  }
+  if (!nameList(r.picks) || !nameList(r.taken)) return false;
+  if (!Array.isArray(r.sequence) || r.sequence.length !== r.picks.length ||
+      !r.sequence.every(function(x){ return typeof x === "string"; }))
+    return false;
+  var takenSet = {};
+  r.taken.forEach(function(n){ takenSet[n] = true; });
+  if (!r.picks.every(function(n){ return takenSet[n]; })) return false;
+  if (!r.teamDone || typeof r.teamDone !== "object" || Array.isArray(r.teamDone) ||
+      !r.teamFirst || typeof r.teamFirst !== "object" || Array.isArray(r.teamFirst) ||
+      !r.boardState || typeof r.boardState !== "object" || Array.isArray(r.boardState) ||
+      !r.teamPicks || typeof r.teamPicks !== "object" || Array.isArray(r.teamPicks))
+    return false;
+  if (!Array.isArray(r.boardOrder) || r.boardOrder.length !== 12 ||
+      !r.boardOrder.every(function(t){ return TEAMS.indexOf(t) >= 0; }) ||
+      new Set(r.boardOrder).size !== 12) return false;
+  if (!Array.isArray(r.logLines) ||
+      !r.logLines.every(function(x){ return typeof x === "string"; }))
+    return false;
+  return Object.keys(r.teamPicks).every(function(t){
+    return TEAMS.indexOf(t) >= 0 && Array.isArray(r.teamPicks[t]) &&
+      r.teamPicks[t].every(function(p){
+        return p && typeof p.label === "string" && names[p.name] &&
+          typeof p.pos === "string" && typeof p.school === "string"; });
+  });
+}
+if (save.singleResume && !validSingleResume(save.singleResume))
+  delete save.singleResume;  // 壊れた途中保存だけ外す（記録は残す）
 function showSaveWarn(msg){
   var el = $("bdm-save-warn");
   if (!el) return;
@@ -297,6 +377,9 @@ if (saveLoadFailed) showSaveWarn("⚠ 以前の記録を読み込めませんで
 var year = null, team = null;
 var mode10 = false, decadeYears = [], decadeIdx = 0, decadePicks = [];
 var decadeDecided = false;
+var lastResult = null;       // 直近の年結果 {avg, rank}（共有文用）
+var decadeFinalAvg = null;   // 5年版ベストメンバーの平均点（共有文用）
+var decadeResultLine = "";   // 5年版の自己ベスト表示（押し直しで変えない）
 var picks = [], taken = {}, posFilter = "すべて", sequence = [];
 var phase = "first";        // first=1位入札 / main=2位以降
 var phaseSeq = [], phaseIdx = 0;  // 進行フェーズ列（分離ドラフト年は高校→大学→育成）
@@ -389,14 +472,100 @@ function avgScoreOf(list){
   return Math.round(total / list.length * 10) / 10;
 }
 function fmtAvg(avg){ return avg === null ? "―" : avg.toFixed(1) + "点"; }
+function esc(x){
+  return String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function fmtDate(at){
+  var d = new Date(at);
+  if (isNaN(d.getTime())) return "";
+  return (d.getMonth() + 1) + "/" + d.getDate() + " " +
+    ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2);
+}
+function yearLabelOf(entry){
+  // 5年版ベストメンバーは year が "2020-2024" 形式
+  return entry.mode === "5year_final"
+    ? entry.year.replace("-", "〜") + "年" : entry.year + "年";
+}
+function modeLabelOf(mode){
+  return mode === "5year_final" ? "5年版ベストメンバー" :
+         mode === "5year" ? "5年版" : "1年版";
+}
+// 結果を履歴（直近20件）と自己ベストへ記録し、結果画面の1行を返す。
+// persist は呼び出し側（finish／5年版決定）が行う。
+function recordResult(entry){
+  var isFinal = entry.mode === "5year_final";
+  var key = entry.year + "-" + entry.team;
+  var prev = null;
+  for (var i = save.history.length - 1; i >= 0; i--) {
+    var h = save.history[i];
+    if (h.year === entry.year && h.team === entry.team &&
+        (h.mode === "5year_final") === isFinal) { prev = h; break; }
+  }
+  var prevBest = save.bests[key];
+  if (prevBest && (prevBest.mode === "5year_final") !== isFinal) prevBest = null;
+  var scope = isFinal ? "この5年×球団" : "この年度×球団";
+  var line;
+  if (entry.avg === null) {
+    line = "指名がなかったため、平均点の自己ベストは記録されません。";
+  } else if (!prev && !prevBest) {
+    line = scope + "の初記録です。自己ベストは平均" + fmtAvg(entry.avg) + "です。";
+  } else if (prevBest && entry.avg > prevBest.avg) {
+    line = "自己ベスト更新！ 平均" + fmtAvg(entry.avg) + "（" +
+      (prev ? "前回" + fmtAvg(prev.avg) :
+              "これまでの自己ベスト" + fmtAvg(prevBest.avg)) + "）";
+  } else if (prevBest && entry.avg === prevBest.avg) {
+    line = "自己ベストと同点です（平均" + fmtAvg(entry.avg) +
+      (prev ? "／前回" + fmtAvg(prev.avg) : "") + "）。";
+  } else {
+    line = "自己ベストは平均" + fmtAvg(prevBest ? prevBest.avg : entry.avg) +
+      "です" + (prev ? "（前回" + fmtAvg(prev.avg) + "）" : "") + "。";
+  }
+  save.history.push(entry);
+  save.history = save.history.slice(-20);
+  if (entry.avg !== null && (!prevBest || entry.avg > prevBest.avg)) {
+    save.bests[key] = {avg: entry.avg, rank: entry.rank, at: entry.at,
+      mode: entry.mode, year: entry.year, team: entry.team};
+  }
+  return line;
+}
 function renderRecords(){
   var box = $("bdm-records");
   if (!box) return;
   var cleared = Object.keys(save.clears).sort();
   var coll = save.collection.slice().sort();
-  if (!cleared.length && !coll.length && !save.decadeClears) {
-    box.innerHTML = '<p class="bdm-note">あなたの記録：まだありません。プレイすると、クリアした年度×球団と指名した選手がここに残ります。</p>';
+  var hist = save.history.slice().reverse();  // 新しい順
+  var bests = Object.keys(save.bests).map(function(k){ return save.bests[k]; })
+    .sort(function(a, b){ return b.avg - a.avg; });
+  if (!cleared.length && !coll.length && !save.decadeClears &&
+      !hist.length && !bests.length) {
+    box.innerHTML = '<p class="bdm-note">あなたの記録：まだありません。プレイすると、直近の結果・自己ベスト・クリアした年度×球団と指名した選手がここに残ります。</p>';
     return;
+  }
+  function histItem(h){
+    return "<li><b>" + esc(fmtDate(h.at)) + " " + esc(yearLabelOf(h)) + " " +
+      esc(h.team) + "</b>（" + esc(modeLabelOf(h.mode)) + "）平均" +
+      fmtAvg(h.avg) +
+      (h.rank ? "・12球団中" + h.rank + "位" : "") +
+      "<br><span class='bdm-note'>指名：" +
+      (h.picks.length ? esc(h.picks.join("、")) : "なし") + "</span></li>";
+  }
+  function bestItem(b){
+    return "<li><b>" + esc(yearLabelOf(b)) + " " + esc(b.team) + "</b>" +
+      (b.mode === "5year_final" ? "（5年版）" : "") + " 平均" + fmtAvg(b.avg) +
+      (b.rank ? "・12球団中" + b.rank + "位" : "") +
+      " <span class='bdm-note'>（" + esc(fmtDate(b.at)) + "）</span></li>";
+  }
+  function foldedList(items, render){
+    if (!items.length) return '<p class="bdm-note">まだありません</p>';
+    var html = "<ul class='bdm-records-list'>" +
+      items.slice(0, 3).map(render).join("") + "</ul>";
+    if (items.length > 3) {
+      html += "<details><summary>もっと見る（あと" + (items.length - 3) +
+        "件）</summary><ul class='bdm-records-list'>" +
+        items.slice(3).map(render).join("") + "</ul></details>";
+    }
+    return html;
   }
   var byYear = {};
   coll.forEach(function(id){
@@ -405,13 +574,17 @@ function renderRecords(){
     (byYear[y] = byYear[y] || []).push(n);
   });
   var collHtml = Object.keys(byYear).sort().reverse().map(function(y){
-    return "<li><b>" + y + "年</b>：" + byYear[y].join("、") + "</li>";
+    return "<li><b>" + esc(y) + "年</b>：" + esc(byYear[y].join("、")) + "</li>";
   }).join("");
   box.innerHTML = "<details class='bdm-others'><summary>あなたの記録（クリア " +
     cleared.length + "通り／指名した選手 " + coll.length + "名／5年版クリア " +
-    (save.decadeClears || 0) + "回）</summary>" +
+    (save.decadeClears || 0) + "回／直近結果 " + hist.length + "件）</summary>" +
+    "<p class='bdm-note'><b>直近の結果</b>（新しい順、最大20件まで保存）</p>" +
+    foldedList(hist, histItem) +
+    "<p class='bdm-note'><b>自己ベスト</b>（年度×球団ごとの平均点）</p>" +
+    foldedList(bests, bestItem) +
     "<p class='bdm-note'>クリアした年度×球団：" +
-    (cleared.length ? cleared.join("、") : "まだありません") + "</p>" +
+    (cleared.length ? esc(cleared.join("、")) : "まだありません") + "</p>" +
     "<p class='bdm-note'>指名した選手コレクション</p><ul>" + collHtml +
     "</ul></details>";
 }
@@ -436,6 +609,17 @@ return '<option value="' + y + '"' + (year===y? ' selected': '') + '>' + label +
         (done ? ' ★クリア済み' : '') + '</option>';
     }).join("");
   $("bdm-start").disabled = !(year && team);
+  var sr = save.singleResume;
+  $("bdm-resume-single").hidden = !sr;
+  if (sr) {
+    var turnLabel = sr.phase === "first"
+      ? (sr.bidRound === 0 ? "" : sr.bidRound === 1 ? "外れ" : "外れ外れ") +
+        sr.bidLabelBase + "入札の番"
+      : kindLabel(sr.mainKind) + sr.mainRound + "位指名の番";
+    $("bdm-resume-single-text").textContent = "1年版の途中保存があります：" +
+      sr.year + "年 " + sr.team + "（現在" + sr.picks.length +
+      "名指名済み・" + turnLabel + "から再開）";
+  }
   var r = save.decadeResume;
   $("bdm-resume").hidden = !r;
   if (r) {
@@ -545,6 +729,25 @@ $("bdm-pos").addEventListener("click", function(e){
 });
 $("bdm-search").addEventListener("input", function(){ renderPlay(); });
 
+function snapshotSingle(){
+  // 1年版の途中保存：自分の番（安定した状態）ごとに進行状態を保存する。
+  // 捲り演出の途中で閉じた場合は、直前の自分の番から再開する。
+  if (mode10) return;
+  function copy(o){ return JSON.parse(JSON.stringify(o)); }
+  save.singleResume = {
+    year: year, team: team, phase: phase, phaseIdx: phaseIdx,
+    bidKey: bidKey, bidLabelBase: bidLabelBase, bidRound: bidRound,
+    teamDone: copy(teamDone), teamFirst: copy(teamFirst),
+    picks: picks.map(function(p){ return p.name; }),
+    sequence: sequence.map(function(x){ return x.label; }),
+    taken: Object.keys(taken), teamPicks: copy(teamPicks),
+    logLines: logLines.slice(-30),
+    boardOrder: boardOrder.slice(), boardState: copy(boardState),
+    mainKind: mainKind, mainRound: mainRound, revealIdx: revealIdx,
+    at: new Date().toISOString()
+  };
+  persist();
+}
 function recordPick(t, label, player, hidden){
   (teamPicks[t] = teamPicks[t] || []).push(
     {label: label, name: player.name, pos: player.pos, school: player.school,
@@ -777,6 +980,7 @@ function resolveBidRound(playerBidName){
     }
     posFilter = "すべて"; $("bdm-search").value = "";
     listEnabled = true; fast = false;
+    snapshotSingle();
     renderPlay();
     scrollPlay();
   }
@@ -852,6 +1056,7 @@ function startBidPhase(ph){
   }
   listEnabled = true;
   posFilter = "すべて"; $("bdm-search").value = "";
+  snapshotSingle();
   renderPlay(); scrollPlay();
 }
 function startPhase(kind, firstNum){
@@ -935,6 +1140,7 @@ function revealStep(){
     // 自分の番（現実に指名がなかった巡でも、終了ボタンを押すまで選べる）
     listEnabled = true; fast = false; showSkip(false);
     posFilter = "すべて"; $("bdm-search").value = "";
+    snapshotSingle();
     renderPlay();
     scrollPlay();
     return;
@@ -996,6 +1202,7 @@ $("bdm-end").addEventListener("click", function(){
 });
 $("bdm-start").addEventListener("click", function(){
 gaEv('game_start',{mode:mode10?'5year':'1year',year:year,team:team});
+if (!mode10) { delete save.singleResume; persist(); }
 if (mode10) {
 decadeYears = [];
 for (var i = 0; i < 5; i++) decadeYears.push(String(+year + i));
@@ -1056,8 +1263,13 @@ $("bdm-list").addEventListener("click", function(e){
     later(revealStep, 700);
   }
 });
+function resultScoreText(){
+  var avg = lastResult ? lastResult.avg : avgScoreOf(picks);
+  return "平均" + fmtAvg(avg) +
+    (lastResult && lastResult.rank ? "・12球団中" + lastResult.rank + "位" : "");
+}
 function resultText(limit){
-  var lines = ["【ベストドラフトメーカー】" + year + "年 " + team + "のドラフトをやり直しました（" + picks.length + "名指名）"];
+  var lines = ["【ベストドラフトメーカー】" + year + "年 " + team + "のドラフトをやり直しました（" + picks.length + "名指名・" + resultScoreText() + "）"];
   var shown = limit ? picks.slice(0, limit) : picks;
   shown.forEach(function(p, i){ lines.push(sequence[i].label + " " + p.name + "（" + p.pos + "・" + p.school + "）"); });
   if (limit && picks.length > limit) lines.push("ほか" + (picks.length - limit) + "名");
@@ -1067,7 +1279,8 @@ function resultText(limit){
 function shareText(){
   // X投稿文は短く（全指名は結果カード画像に載せる。文字数制限対策）
   return "【ベストドラフトメーカー】" + year + "年 " + team +
-    "のドラフトをやり直しました（" + picks.length + "名指名）。指名選手は画像で！" +
+    "のドラフトをやり直しました（" + picks.length + "名指名・" +
+    resultScoreText() + "）。指名選手は画像で！" +
     String.fromCharCode(10) + "https://baseball.pug-o.jp/draft/maker.html";
 }
 function finish(){
@@ -1092,6 +1305,18 @@ gaEv('game_complete',{mode:mode10?'5year':'1year',year:year,team:team,picks:(typ
       "</td><td class='bdm-score'>" + sc.score + "点</td><td>実際は" + p.team + p.label + "</td></tr>";
   }).join("");
   var avgScore = avgScoreOf(picks);
+  var myRank = avgScore === null ? null : 1 + TEAMS.filter(function(t){
+    if (t === team) return false;
+    var a = avgScoreOf(teamPicks[t] || []);
+    return a !== null && a > avgScore;
+  }).length;
+  lastResult = {avg: avgScore, rank: myRank};
+  var bestLine = recordResult({
+    at: new Date().toISOString(), mode: mode10 ? "5year" : "1year",
+    year: year, team: team, avg: avgScore, rank: myRank,
+    picks: picks.map(function(p){ return p.name; })
+  });
+  if (!mode10) delete save.singleResume;  // 完了で途中保存を消す
   // 12球団の平均点（自チーム含む）。平均の高い順、同点は同順位。
   var teamScores = TEAMS.map(function(t, i){
     var list = t === team ? picks : (teamPicks[t] || []);
@@ -1133,7 +1358,9 @@ gaEv('game_complete',{mode:mode10?'5year':'1year',year:year,team:team,picks:(typ
   Object.keys(teamPicks).forEach(function(t){
     teamPicks[t].forEach(function(p){ if (p.hidden) gemCount++; });
   });
-  $("bdm-result-body").innerHTML = "<p class='bdm-note'><b>自チーム（" + team + "）の点数：平均" + fmtAvg(avgScore) + "</b>（" + picks.length + "名）</p>" +
+  $("bdm-result-body").innerHTML = "<p class='bdm-note'><b>自チーム（" + team + "）の点数：平均" + fmtAvg(avgScore) + "</b>（" + picks.length + "名）" +
+    (myRank ? "・12球団中" + myRank + "位" : "") + "</p>" +
+    "<p class='bdm-note'><b>" + esc(bestLine) + "</b></p>" +
     "<div class='bdm-scroll'><table><tr><th>指名</th><th>選手（ベスト年の成績）</th><th>守備</th><th>点数</th><th>実際の指名</th></tr>" +
     rows + "</table></div><p class='bdm-note'>ポジション内訳：" + posText +
     "／他球団の隠し球指名：" + gemCount + "件／本家" + team + "が実際に指名した選手との一致：" + sameTeam + "名（うち順位まで一致 " + exact + "名）</p>" +
@@ -1341,6 +1568,8 @@ var SLOTS = [
 ];
 function showLineup(){
 decadeDecided = false;
+decadeFinalAvg = null;
+decadeResultLine = "";
 $("bdm-result").hidden = true;
 $("bdm-lineup").hidden = false;
 $("bdm-decade-result").hidden = true;
@@ -1432,7 +1661,24 @@ var sc = scoreOf(m.player.name, i < 9 ? "b" : "p");
 m.score = sc; total += sc.score;
 });
 var avg = Math.round(total / members.length * 10) / 10;
-html += "<p><b>チーム点数：平均" + avg.toFixed(1) + "点</b>（18人）</p>";
+if (!decadeDecided) {
+  // 決定の押し直しで履歴・自己ベスト・クリア回数・完了計測が
+  // 二重にならないようにする
+  decadeDecided = true;
+  decadeFinalAvg = avg;
+  decadeResultLine = recordResult({
+    at: new Date().toISOString(), mode: "5year_final",
+    year: decadeYears[0] + "-" + decadeYears[4], team: team,
+    avg: avg, rank: null,
+    picks: members.map(function(m){ return m.player.name; })
+  });
+  save.decadeClears = (save.decadeClears || 0) + 1;
+  delete save.decadeResume;
+  persist();
+  gaEv('game_complete',{mode:'5year_final',team:team,avg_bucket:Math.floor(avg/10)*10});
+}
+html += "<p><b>チーム点数：平均" + avg.toFixed(1) + "点</b>（18人）</p>" +
+"<p class='bdm-note'><b>" + esc(decadeResultLine) + "</b></p>";
 members.forEach(function(m){
 if (m.slot.group!== group) { group = m.slot.group; html += "<h3>" + group + "</h3>";}
 html += "<p><b>" + m.slot.label + "</b>　" + m.player.name +
@@ -1443,14 +1689,6 @@ m.player.label + "・" + m.player.pos + "・" + m.player.school + "）</span></p
 html += "<p class='bdm-note'>" + SCORE_NOTE + "</p>";
 $("bdm-decade-body").innerHTML = html;
 $("bdm-decade-result").hidden = false;
-if (!decadeDecided) {
-  // 決定の押し直しでクリア回数・完了計測が二重にならないようにする
-  decadeDecided = true;
-  save.decadeClears = (save.decadeClears || 0) + 1;
-  delete save.decadeResume;
-  persist();
-  gaEv('game_complete',{mode:'5year_final',team:team,avg_bucket:Math.floor(avg/10)*10});
-}
 var adBox = $("bdm-result-ad");
 $("bdm-decade-result").appendChild(adBox);
 if (adBox.hidden) {
@@ -1503,10 +1741,32 @@ saveCanvas(decadeCanvas(), "best-draft-decade.png", "bdm-decade-preview", "bdm-d
     gaEv('game_share',{method:'image_save_5year',mode:'5year',result:path});
   }});
 });
+function decadeRanksText(){
+  // 各年の12球団順位（履歴から。そろわない場合は出さない）
+  var ranks = decadeYears.map(function(y){
+    for (var i = save.history.length - 1; i >= 0; i--) {
+      var h = save.history[i];
+      if (h.mode === "5year" && h.year === y && h.team === team)
+        return h.rank;
+    }
+    return null;
+  });
+  return ranks.every(function(r){ return r; })
+    ? "・各年の12球団順位は" + ranks.map(function(r){ return r + "位"; }).join("・")
+    : "";
+}
 $("bdm-decade-x").addEventListener("click", function(){
+var members = decadeMembers();
+var shareTotal = 0;
+members.forEach(function(m, i){
+  shareTotal += scoreOf(m.player.name, i < 9 ? "b" : "p").score;
+});
+var shareAvg = decadeFinalAvg !== null ? decadeFinalAvg
+  : Math.round(shareTotal / members.length * 10) / 10;
 var text = "【ベストドラフトメーカー5年版】" + decadeYears[0] + "〜" +
 decadeYears[4] + "年 " + team +
-"で5年分ドラフトして、ベストナインと投手陣を選びました。メンバーは画像で！" +
+"で5年分ドラフトして、ベストナインと投手陣を選びました（平均" +
+fmtAvg(shareAvg) + decadeRanksText() + "）。メンバーは画像で！" +
 String.fromCharCode(10) + "https://baseball.pug-o.jp/draft/maker.html";
 var canvas = decadeCanvas();
 var xCounted = false;
@@ -1550,6 +1810,45 @@ startYear();
 });
 $("bdm-resume-discard").addEventListener("click", function(){
 delete save.decadeResume; persist(); renderSetup();
+});
+$("bdm-resume-single-btn").addEventListener("click", function(){
+var r = save.singleResume;
+if (!r || !validSingleResume(r)) { renderSetup(); return; }
+runId++;
+mode10 = false;
+$("bdm-mode").value = "1";
+year = r.year; team = r.team;
+phase = r.phase; phaseIdx = r.phaseIdx;
+bidKey = r.bidKey; bidLabelBase = r.bidLabelBase; bidRound = r.bidRound;
+teamDone = r.teamDone; teamFirst = r.teamFirst;
+picks = r.picks.map(function(n){ return byName(n); });
+sequence = r.sequence.map(function(label){ return {label: label}; });
+taken = {};
+r.taken.forEach(function(n){ taken[n] = true; });
+teamPicks = r.teamPicks;
+logLines = r.logLines.slice();
+boardOrder = r.boardOrder.slice();
+boardState = r.boardState;
+mainKind = r.mainKind; mainRound = r.mainRound; revealIdx = r.revealIdx;
+phaseSeq = buildPhaseSeq();
+currentRound = phase === "main" ? makeRound(mainKind, mainRound) : null;
+playerPickedThisRound = false; endRequested = false;
+busy = false; fast = false; justRevealed = null;
+gemStats.attempts = 0; gemStats.hits = 0;
+teamQueue = {};
+TEAMS.forEach(function(t){
+  teamQueue[t] = DATA[year].filter(function(p){ return p.team === t; })
+    .sort(function(a,b){ return a.global - b.global; });
+});
+$("bdm-setup").hidden = true; $("bdm-result").hidden = true;
+$("bdm-lineup").hidden = true; $("bdm-play").hidden = false;
+$("bdm-lottery").hidden = true; showSkip(false);
+listEnabled = true;
+posFilter = "すべて"; $("bdm-search").value = "";
+renderPlay(); scrollPlay();
+});
+$("bdm-resume-single-discard").addEventListener("click", function(){
+delete save.singleResume; persist(); renderSetup();
 });
 $("bdm-decade-again").addEventListener("click", function(){
 gaEv('game_replay',{mode:'5year'});
