@@ -117,8 +117,20 @@
     return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) +
       '-' + ('0' + d.getDate()).slice(-2);
   }
+  // ショップ特典（Ikeda 2026-12-21〜22：消費型。2011年以前のドラフトは
+  // 1年分30Pで個別交換（2012年以降は無料）。称号は累計獲得 earned で
+  // 判定し、消費しても下がらない。残高 total は消費で減る）
+  // 救済C（Ikeda 2026-12-22）：移行期間中は2005〜2011年も無料（2000〜2004年は期間中も購入制）。
+  // 期間終了後は日付で自動的に1年30Pの購入制へ切り替わる。
+  // Ikeda 2026-12-22確定：2026年12月31日まで全解放、2027年1月1日から購入制
+  var FREE_UNTIL = '2026-12-31';
+  function isFreePeriod() { return todayKey() <= FREE_UNTIL; }
+  var SHOP_ITEMS = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008,
+                    2009, 2010, 2011].map(function (y) {
+    return { id: 'draft-' + y, label: y + '年ドラフト解放', cost: 30 };
+  });
   function load() {
-    var s = { total: 0, days: {}, login: {}, missions: {} };
+    var s = { total: 0, earned: 0, unlocks: {}, days: {}, login: {}, missions: {} };
     try {
       var raw = localStorage.getItem(PKEY);
       if (raw) {
@@ -126,7 +138,11 @@
         if (o && typeof o === 'object') {
           if (typeof o.total === 'number' && isFinite(o.total) && o.total >= 0)
             s.total = Math.floor(o.total);
-          ['days', 'login', 'missions'].forEach(function (k) {
+          // 既存データ移行：earned が無ければ累計＝残高として引き継ぐ
+          s.earned = (typeof o.earned === 'number' && isFinite(o.earned) &&
+                      o.earned >= 0) ? Math.floor(o.earned) : s.total;
+          if (s.earned < s.total) s.earned = s.total;
+          ['days', 'login', 'missions', 'unlocks'].forEach(function (k) {
             if (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k]))
               s[k] = o[k];
           });
@@ -135,19 +151,40 @@
     } catch (e) {}
     return s;
   }
+  function isUnlocked(id, s) {
+    s = s || load();
+    return !!(s.unlocks && s.unlocks[id]);
+  }
+  // ショップ交換：残高から cost を引いて特典を解放する。
+  // 称号判定の累計 earned は減らさない。
+  function spend(id) {
+    var item = null;
+    SHOP_ITEMS.forEach(function (x) { if (x.id === id) item = x; });
+    var s = refresh();
+    if (!item) return { ok: false, reason: 'unknown', total: s.total, earned: s.earned };
+    if (isUnlocked(id, s))
+      return { ok: false, reason: 'already', total: s.total, earned: s.earned };
+    if (s.total < item.cost)
+      return { ok: false, reason: 'short', total: s.total, earned: s.earned,
+               cost: item.cost };
+    s.total -= item.cost;
+    s.unlocks[id] = todayKey();
+    save(s);
+    return { ok: true, total: s.total, earned: s.earned, cost: item.cost };
+  }
   function save(s) {
     try { localStorage.setItem(PKEY, JSON.stringify(s)); } catch (e) {}
   }
-  function titleOf(total) {
+  function titleOf(earned) { // 称号は累計獲得で判定
     var cur = TITLES[0], next = null;
     for (var i = 0; i < TITLES.length; i++) {
-      if (total >= TITLES[i][0]) cur = TITLES[i];
+      if (earned >= TITLES[i][0]) cur = TITLES[i];
       else { next = TITLES[i]; break; }
     }
     return { name: cur[1], at: cur[0],
              nextName: next ? next[1] : null,
              nextAt: next ? next[0] : null,
-             toNext: next ? next[0] - total : 0 };
+             toNext: next ? next[0] - earned : 0 };
   }
   function missionLogToday() {
     try {
@@ -191,6 +228,7 @@
       if (m.done && !s.missions[today][m.id]) {
         s.missions[today][m.id] = m.pts;
         s.total += m.pts;
+        s.earned += m.pts;
         changed = true;
       }
     });
@@ -206,7 +244,7 @@
     if (document.getElementById('pagusta-p-strip')) return;
     var header = document.querySelector('header.hb');
     if (!header || !header.parentNode) return;
-    var t = titleOf(s.total);
+    var t = titleOf(s.earned);
     var defs = missionDefs(s);
     var doneCount = defs.filter(function (m) { return m.done; }).length;
     var bar = document.createElement('div');
@@ -243,6 +281,8 @@
   window.PagustaP = {
     load: load, save: save, refresh: refresh, titleOf: titleOf,
     missionDefs: missionDefs, todayKey: todayKey, TITLES: TITLES,
+    SHOP_ITEMS: SHOP_ITEMS, spend: spend, isUnlocked: isUnlocked,
+    FREE_UNTIL: FREE_UNTIL, isFreePeriod: isFreePeriod,
     enabled: POINTS_ENABLED
   };
 })();
