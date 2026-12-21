@@ -213,7 +213,7 @@
     a.id = 'pagusta-p-strip';
     a.href = '/points/';
     a.setAttribute('aria-label',
-      'ぱぐスタP ' + s.total + 'ポイント、称号' + t.name + '。個人ポイントハブへ');
+      'ぱぐスタP ' + s.total + 'ポイント、称号' + t.name + '。使い道は順次展開。個人ポイントハブへ');
     a.style.cssText =
       'display:flex;justify-content:center;align-items:center;gap:.6em;' +
       'flex-wrap:wrap;background:#fdf3d7;color:#5a4300;' +
