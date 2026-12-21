@@ -103,6 +103,16 @@
 .bdm-points-cta a{display:inline-flex;align-items:center;min-height:44px;border-radius:999px;padding:10px 18px;font-weight:800;text-decoration:none;font-size:.95rem}
 .bdm-points-cta a.bdm-pc-shop{background:#c9a227;color:#12283f}
 .bdm-points-cta a.bdm-pc-hub{background:#fff;color:#12283f}
+.bdm-pc-gain{display:block;text-align:center;text-decoration:none;color:#ffe9a8;font-weight:800;font-size:1.55rem;line-height:1.3;margin:2px 0 8px}
+.bdm-pc-gain small{display:block;font-size:.85rem;color:#fff;font-weight:700;margin-top:2px}
+.bdm-setup-points{border:2px solid #c9a227;border-radius:12px;padding:10px 12px;margin:14px 0;background:#fdf6dd;color:#12283f}
+.bdm-setup-points p{margin:0 0 8px;font-size:.92rem;line-height:1.6}
+.bdm-setup-points .bdm-pc-btns{display:flex;flex-wrap:wrap;gap:8px}
+.bdm-setup-points a{display:inline-flex;align-items:center;min-height:44px;border-radius:999px;padding:9px 16px;font-weight:800;text-decoration:none;font-size:.92rem}
+.bdm-setup-points a.bdm-pc-shop{background:#c9a227;color:#12283f}
+.bdm-setup-points a.bdm-pc-hub{background:#12283f;color:#fff}
+@media (prefers-color-scheme: dark){.bdm-setup-points{background:#2a230d;color:#ffe9a8}}
+a.bdm-btn{text-decoration:none;display:inline-flex;align-items:center}
 .bdm-share{background:#12283f;color:#fff}
 .bdm-board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
 .bdm-cell{border:2px solid #12283f;border-radius:10px;padding:8px 6px;text-align:center;background:#12283f;color:#fff;min-height:64px}
@@ -171,6 +181,7 @@
 <h2>2. 球団を選ぶ</h2>
 <select class="bdm-select" id="bdm-teams" aria-label="球団を選ぶ"></select>
 <button class="bdm-btn bdm-start" id="bdm-start" disabled>ドラフト開始</button>
+<div class="bdm-setup-points" id="bdm-setup-points"></div>
 <div id="bdm-resume" hidden>
 <p class="bdm-note" id="bdm-resume-text"></p>
 <div class="bdm-actions">
@@ -214,6 +225,8 @@
 <button class="bdm-btn" id="bdm-x">Xに画像でシェア</button>
 <button class="bdm-btn bdm-start" id="bdm-next-year" hidden>次の年へ</button>
 <button class="bdm-btn" id="bdm-again">もう一度やる</button>
+<a class="bdm-btn" href="../points/shop/">🛍️ ショップ</a>
+<a class="bdm-btn" href="../points/">🐾 ぱぐスタP</a>
 </div>
 <p class="bdm-note" id="bdm-copy-msg" aria-live="polite"></p>
 <div id="bdm-card-preview"></div>
@@ -238,6 +251,8 @@
 <button class="bdm-btn bdm-share" id="bdm-decade-download">結果カード画像を保存</button>
 <button class="bdm-btn" id="bdm-decade-x">Xに画像でシェア</button>
 <button class="bdm-btn" id="bdm-decade-again">もう一度やる</button>
+<a class="bdm-btn" href="../points/shop/">🛍️ ショップ</a>
+<a class="bdm-btn" href="../points/">🐾 ぱぐスタP</a>
 </div>
 <p class="bdm-note" id="bdm-decade-msg" aria-live="polite"></p>
 <div id="bdm-decade-preview"></div>
@@ -538,6 +553,7 @@ function todayKey(){
 }
 // 加算できたら {added:10,total}、今日のその年度分が済んでいたら
 // {added:0,total} を返す。
+var lastAward = null;
 function awardPoints(yearKey, avg){
   var p = loadPoints();
   if (!POINTS_ENABLED) return {added: 0, total: p.total, paused: true};
@@ -587,6 +603,7 @@ function recordResult(entry){
   }
   if (entry.avg !== null) {
     var pt = awardPoints(String(entry.year), entry.avg);
+    lastAward = pt;
     line += pt.paused
       ? " ぱぐスタPの付与は現在停止中です（合計" + pt.total + "P）。"
       : pt.added
@@ -610,13 +627,35 @@ function pointsCtaHtml(){
   var note = free
     ? "2005〜2011年は<b>12/31まで無料解放中</b>です。2027年からは2011年以前が1年分30Pになります（2000〜2004年は今も1年分30Pで解放できます）。"
     : "2011年以前のドラフトは、ぱぐスタPショップで1年分30Pで解放できます。";
-  return "<div class='bdm-points-cta'>" +
-    "<p class='bdm-pc-title'>🐾 あなたのぱぐスタP：" + total + "P</p>" +
+  var gain;
+  if (lastAward && lastAward.added > 0) {
+    gain = "<a class='bdm-pc-gain' href='../points/'>🐾 ぱぐスタP +" + lastAward.added +
+      "P 獲得！<small>合計 " + total + "P（タップでぱぐスタPハブへ）</small></a>";
+  } else if (lastAward && lastAward.paused) {
+    gain = "<a class='bdm-pc-gain' href='../points/'>🐾 あなたのぱぐスタP：" + total +
+      "P<small>付与は現在停止中です（タップでぱぐスタPハブへ）</small></a>";
+  } else {
+    gain = "<a class='bdm-pc-gain' href='../points/'>🐾 今日のぱぐスタPは獲得済みです" +
+      "<small>合計 " + total + "P・加算は1日1回まで（タップでぱぐスタPハブへ）</small></a>";
+  }
+  return "<div class='bdm-points-cta'>" + gain +
     "<p>貯めたぱぐスタPは、ショップでドラフトの年度解放などの特典と交換できます。" + note + "</p>" +
     "<div class='bdm-pc-btns'>" +
     "<a class='bdm-pc-shop' href='../points/shop/'>🛍️ ぱぐスタPショップへ</a>" +
     "<a class='bdm-pc-hub' href='../points/'>ぱぐスタPハブへ</a>" +
     "</div></div>";
+}
+function renderSetupPoints(){
+  var box = $("bdm-setup-points");
+  if (!box) return;
+  var total = loadPoints().total;
+  var free = todayKey() <= FREE_UNTIL;
+  box.innerHTML = "<p>🐾 <b>あなたのぱぐスタP：" + total + "P</b>。ドラフトを終えると平均点数の1/10が入ります（1日1回）。" +
+    (free ? "2005〜2011年は<b>12/31まで無料解放中</b>、2027年からは1年分30Pです（2000〜2004年は今も30Pで解放できます）。"
+          : "2011年以前は1年分30Pで年度解放できます。") + "</p>" +
+    "<div class='bdm-pc-btns'>" +
+    "<a class='bdm-pc-shop' href='../points/shop/'>🛍️ ぱぐスタPショップ</a>" +
+    "<a class='bdm-pc-hub' href='../points/'>ぱぐスタPハブ</a></div>";
 }
 function renderRecords(){
   var box = $("bdm-records");
@@ -711,6 +750,7 @@ function rangeUnlocked(y){ // 5年版は範囲内の全年度が解放済みの�
 }
 function renderSetup(){
 renderRecords();
+renderSetupPoints();
 var fn = $("bdm-free-note");
 if (fn) fn.textContent = todayKey() <= FREE_UNTIL
   ? "2026年12月31日までは2005〜2026年を期間限定で無料解放中です。2027年1月1日からは2012〜2026年の15年分だけ無料で、2011年以前は1年分30Pで購入すると年度選択に追加されます（2000〜2004年は期間中も購入制です。期間中に遊んだ記録はそのまま残ります）。"
@@ -1403,6 +1443,8 @@ function resultText(limit){
   var shown = limit ? picks.slice(0, limit) : picks;
   shown.forEach(function(p, i){ lines.push(sequence[i].label + " " + p.name + "（" + p.pos + "・" + p.school + "）"); });
   if (limit && picks.length > limit) lines.push("ほか" + (picks.length - limit) + "名");
+  if (lastAward && lastAward.added > 0)
+    lines.push("ぱぐスタP +" + lastAward.added + "P 獲得（合計" + lastAward.total + "P）");
   lines.push("https://baseball.pug-o.jp/draft/maker.html");
   return lines.join(String.fromCharCode(10));
 }
