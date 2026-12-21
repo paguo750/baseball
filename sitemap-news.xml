@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-yakult-swallows-wings-square-opening-game-moriya.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、新2軍施設「Swallows Wings Square」のオープニングゲームは2027年3月7日　守谷移転で50年の戸田から新時代へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-imanaga-shota-allnight-nippon-gold-rangers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:00:00+09:00</news:publication_date>
+      <news:title>今永昇太、28日に「オールナイトニッポンGOLD」2時間生放送　レンジャーズ移籍の理由と〝今永保安官〟コーナー、2年連続パーソナリティ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-sugiyama-kazuki-contract-9000man-number16.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・杉山一樹、1000万円増の9000万円で契約更改　ベンチ殴打骨折を「馬鹿なことをした」と反省、背番号16で2年連続セーブ王の先へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-mlb-international-amateur-signing-freeze-lockout-oda.html</loc>
     <news:news>
       <news:publication>
