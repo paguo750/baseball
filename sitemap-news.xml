@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-tanaka-masahiro-matsui-yuki-reunion-rakuten.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・田中将大、パドレス松井裕樹と久々の再会で「野球について色々と質問、勉強になりました」　楽天時代の絆にファン歓喜</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-npb-uniforms-2027-five-teams-hanshin-softbank.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:00:00+09:00</news:publication_date>
+      <news:title>2027年プロ野球ユニホーム、阪神・ソフトバンク・広島・日本ハム・DeNAの5球団が刷新へ　阪神ビジターはブラウン、日本ハムは黒ベースに</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-takahashi-haruto-hanshin-two-seam-evolution.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、沢村賞の宝刀ツーシームへの依存を脱する誓い　16勝左腕が直球・スライダー・カットボールを「全部自分の武器に」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-kudo-kimiyasu-chunichi-neo-akira-reproducibility.html</loc>
     <news:news>
       <news:publication>
