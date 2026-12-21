@@ -58,7 +58,10 @@
 .bdm-select{display:block;width:100%;min-height:52px;margin:8px 0 16px;padding:12px 44px 12px 16px;font-size:16px;font-weight:700;border:2px solid #7fa6c9;border-radius:12px;background:#fff;color:#12283f;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%2312283f' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;cursor:pointer}
 .bdm-select:focus{outline:3px solid #c9a227;outline-offset:1px}
 .bdm-btn[hidden]{display:none}
-.bdm-btn{appearance:none;border:2px solid #12283f;background:#fff;color:#12283f;border-radius:999px;padding:8px 16px;font-size:.95rem;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.bdm-btn{appearance:none;border:2px solid #12283f;background:#fff;color:#12283f;border-radius:999px;padding:8px 16px;min-height:44px;box-sizing:border-box;font-size:.95rem;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.hb-burger{min-width:44px;min-height:44px}
+.bdm-save-warn{color:#c23a32;font-weight:700}
+@media (prefers-color-scheme: dark){.bdm-save-warn{color:#ff9d94}}
 .bdm-btn[aria-pressed="true"]{background:#12283f;color:#fff}
 .bdm-btn .bdm-clear{color:#c9a227;font-size:.8rem}
 .bdm-start{background:#c23a32;border-color:#c23a32;color:#fff;font-size:1.05rem;padding:12px 28px}
@@ -75,17 +78,17 @@
 .bdm-player:hover{border-color:#c9a227}
 .bdm-player .bdm-meta{color:#66707b;font-size:.82rem}
 .bdm-player .bdm-real{flex:none;font-size:.8rem;font-weight:700;color:#12283f;background:#eef2f7;border-radius:999px;padding:4px 10px}
-.bdm-search{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line,#dde3e9);border-radius:10px;font-size:1rem;background:#fff;color:#1c232b}
+.bdm-search{width:100%;box-sizing:border-box;min-height:44px;padding:12px;border:1px solid var(--line,#dde3e9);border-radius:10px;font-size:1rem;background:#fff;color:#1c232b}
 .bdm-result{border:3px solid #c9a227}
 .bdm-result table{width:100%;border-collapse:collapse;font-size:.82rem;table-layout:fixed}
 .bdm-result td,.bdm-result th{word-break:break-word}
-.bdm-result td:nth-child(-n+3),.bdm-result th:nth-child(-n+3){white-space:nowrap}
+.bdm-result td:nth-child(-n+1),.bdm-result th:nth-child(-n+1){white-space:nowrap}
 .bdm-result td,.bdm-result th{border-bottom:1px solid var(--line,#dde3e9);padding:7px 6px;text-align:left}
 .bdm-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .bdm-end{border-color:#c23a32;color:#c23a32;background:#fff}
 .bdm-scroll{max-height:62vh;overflow:auto}
 .bdm-others details{border:1px solid var(--line,#dde3e9);border-radius:10px;padding:8px 12px;margin:8px 0}
-.bdm-others summary{cursor:pointer;font-weight:700}
+.bdm-others summary{cursor:pointer;font-weight:700;display:flex;align-items:center;min-height:44px}
 .bdm-others ul{margin:8px 0;padding-left:1.2em;font-size:.9rem;line-height:1.7}
 .bdm-team-scores{margin:10px 0}
 .bdm-team-scores .bdm-me-row{background:#fdf3d7;color:#12283f;font-weight:700}
@@ -143,6 +146,7 @@
 <h1>ベストドラフトメーカー</h1>
 <p class="bdm-note">年度と球団を選んで、その年のドラフトを自分でやり直すゲームです。実際に指名された選手の中から、あなたの指名を選んでいきます。1位は同時入札で、指名ボードが現実の指名順に1球団ずつ捲れ、競合したらくじ引きの抽選です（外れたら外れ1位を選び直します）。2位以降も巡ごとにパネルが現実の指名順で捲れていきます（捲れるのは指名する球団のパネルだけです）。支配下・育成それぞれ「指名終了」ボタンを押すまで、選手が残っている限り指名を続けられます。他球団は現実通りの指名をし、現実の指名選手が先に取られていたら、残っている選手のうち実際に最も早い順位で指名された選手を選びます。ただし2位以降、他球団は5%の確率で「隠し球指名！」を使ってくることがあります。下位指名だったのに後に活躍した選手を現実より先に指名してくるので、現実とのズレが生じます（1位指名では発生しません）。「あの選手を先に取っておけば…」をやり直してみてください。</p>
 <p class="bdm-note" id="bdm-meta"></p>
+<p class="bdm-note bdm-save-warn" id="bdm-save-warn" role="alert" hidden></p>
 </section>
 
 <section class="bdm-card" id="bdm-setup">
@@ -196,7 +200,7 @@
 </div>
 <p class="bdm-note" id="bdm-copy-msg" aria-live="polite"></p>
 <div id="bdm-card-preview"></div>
-<p class="bdm-note">実際の指名は<a href="index.html">ドラフト指名選手データベース</a>で見返せます。</p>
+<p class="bdm-note">結果を<a href="../board.html">みんなの野球掲示板</a>で見せ合いましょう。実際の指名は<a href="index.html">ドラフト指名選手データベース</a>で見返せます。</p>
 <div id="bdm-result-ad" hidden style="margin:28px auto 4px;max-width:100%;text-align:center;clear:both">
 <div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
 <ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
@@ -220,7 +224,7 @@
 </div>
 <p class="bdm-note" id="bdm-decade-msg" aria-live="polite"></p>
 <div id="bdm-decade-preview"></div>
-<p class="bdm-note">実際の指名は<a href="index.html">ドラフト指名選手データベース</a>で見返せます。</p>
+<p class="bdm-note">結果を<a href="../board.html">みんなの野球掲示板</a>で見せ合いましょう。実際の指名は<a href="index.html">ドラフト指名選手データベース</a>で見返せます。</p>
 </div>
 </section>
 <p class="bdm-note"><a href="index.html">ドラフト指名選手データベース</a>／<a href="2026.html">2026年一覧</a>／<a href="2025.html">2025年一覧</a>／<a href="2024.html">2024年一覧</a></p>
@@ -239,11 +243,60 @@ var STATS = {"竹丸和幸": {"p": [54, "2026年 防御率3.27・11勝9敗・0�
 var TEAMS = ["巨人","阪神","DeNA","広島","ヤクルト","中日","ソフトバンク","日本ハム","オリックス","楽天","西武","ロッテ"];
 var KEY = "paguo-best-draft-maker-v1";
 var $ = function(id){ return document.getElementById(id); };
-var save = {clears:{}, collection:[], plays:0};
-try { var raw = localStorage.getItem(KEY); if (raw) save = JSON.parse(raw); } catch(e){}
-function persist(){ try { localStorage.setItem(KEY, JSON.stringify(save)); } catch(e){} }
+var save = {clears:{}, collection:[], plays:0, decadeClears:0};
+var saveLoadFailed = false;
+try {
+  var raw = localStorage.getItem(KEY);
+  if (raw) {
+    var parsed = JSON.parse(raw);
+    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) save = parsed;
+    else saveLoadFailed = true;
+  }
+} catch(e){ saveLoadFailed = true; }
+// 部分欠落・型崩れの補修：既存の値は消さず、欠けたフィールドだけ初期値で補う
+// （{} のような保存でも例外にならない。未知のフィールドはそのまま残す）。
+if (!save.clears || typeof save.clears !== "object" || Array.isArray(save.clears)) save.clears = {};
+Object.keys(save.clears).forEach(function(k){
+  if (typeof save.clears[k] !== "number" || !isFinite(save.clears[k]) || save.clears[k] < 1)
+    save.clears[k] = 1;  // クリア済みの事実は残す
+});
+if (!Array.isArray(save.collection)) save.collection = [];
+save.collection = save.collection.filter(function(x){
+  return typeof x === "string" && x.indexOf(":") > 0;
+});
+save.plays = (typeof save.plays === "number" && isFinite(save.plays) && save.plays > 0)
+  ? Math.floor(save.plays) : 0;
+save.decadeClears = (typeof save.decadeClears === "number" &&
+  isFinite(save.decadeClears) && save.decadeClears > 0)
+  ? Math.floor(save.decadeClears) : 0;
+if (save.decadeResume) {
+  var r0 = save.decadeResume;
+  var okResume = r0 && Array.isArray(r0.years) && r0.years.length === 5 &&
+    r0.years.every(function(y){ return !!DATA[y]; }) &&
+    TEAMS.indexOf(r0.team) >= 0 && typeof r0.idx === "number" &&
+    r0.idx >= 0 && r0.idx <= 4 && Array.isArray(r0.picks);
+  if (!okResume) delete save.decadeResume;  // 壊れた途中保存だけ外す（記録は残す）
+  else r0.idx = Math.floor(r0.idx);
+}
+function showSaveWarn(msg){
+  var el = $("bdm-save-warn");
+  if (!el) return;
+  if (msg) { el.textContent = msg; el.hidden = false; } else el.hidden = true;
+}
+function persist(){
+  try {
+    localStorage.setItem(KEY, JSON.stringify(save));
+    showSaveWarn("");
+  } catch(e){
+    showSaveWarn("⚠ 記録を保存できませんでした（端末の容量不足の可能性）。" +
+      "プレイは続けられますが、記録が残らないことがあります。");
+  }
+}
+if (saveLoadFailed) showSaveWarn("⚠ 以前の記録を読み込めませんでした。" +
+  "新しい記録として開始します。");
 var year = null, team = null;
 var mode10 = false, decadeYears = [], decadeIdx = 0, decadePicks = [];
+var decadeDecided = false;
 var picks = [], taken = {}, posFilter = "すべて", sequence = [];
 var phase = "first";        // first=1位入札 / main=2位以降
 var phaseSeq = [], phaseIdx = 0;  // 進行フェーズ列（分離ドラフト年は高校→大学→育成）
@@ -301,7 +354,8 @@ $("bdm-skip").addEventListener("click", function(){ fast = true; showSkip(false)
 function metaText(){
   var cleared = Object.keys(save.clears).length;
   $("bdm-meta").textContent = "これまでの記録：プレイ" + save.plays + "回／クリアした年度×球団 " +
-    cleared + "／" + (Object.keys(DATA).length * 12) + "通り／指名した選手 " + save.collection.length + "名";
+    cleared + "／" + (Object.keys(DATA).length * 12) + "通り／指名した選手 " + save.collection.length +
+    "名／5年版クリア " + (save.decadeClears || 0) + "回";
 }
 // 点数つけ（Ikeda 2026-12-15）：選手の「一番いい年」の成績から付けた点数。
 // 野手はOPSと打席数、投手は防御率・投球回・セーブ/ホールド・奪三振率で算出
@@ -340,7 +394,7 @@ function renderRecords(){
   if (!box) return;
   var cleared = Object.keys(save.clears).sort();
   var coll = save.collection.slice().sort();
-  if (!cleared.length && !coll.length) {
+  if (!cleared.length && !coll.length && !save.decadeClears) {
     box.innerHTML = '<p class="bdm-note">あなたの記録：まだありません。プレイすると、クリアした年度×球団と指名した選手がここに残ります。</p>';
     return;
   }
@@ -354,7 +408,8 @@ function renderRecords(){
     return "<li><b>" + y + "年</b>：" + byYear[y].join("、") + "</li>";
   }).join("");
   box.innerHTML = "<details class='bdm-others'><summary>あなたの記録（クリア " +
-    cleared.length + "通り／指名した選手 " + coll.length + "名）</summary>" +
+    cleared.length + "通り／指名した選手 " + coll.length + "名／5年版クリア " +
+    (save.decadeClears || 0) + "回）</summary>" +
     "<p class='bdm-note'>クリアした年度×球団：" +
     (cleared.length ? cleared.join("、") : "まだありません") + "</p>" +
     "<p class='bdm-note'>指名した選手コレクション</p><ul>" + collHtml +
@@ -1125,11 +1180,17 @@ if (mode10 && decadeIdx === 4) { showLineup(); return;}
 }
 $("bdm-copy").addEventListener("click", function(){
   var text = resultText();
-  function done(){ $("bdm-copy-msg").textContent = "コピーしました。"; }
+  function done(){
+    gaEv('game_share',{method:'copy',mode:mode10?'5year':'1year'});
+    $("bdm-copy-msg").textContent = "コピーしました。";
+  }
   function fallback(){
     var ta = document.createElement("textarea");
-    ta.value = text; document.body.appendChild(ta); ta.select();
-    try { document.execCommand("copy"); done(); } catch(e) {
+    ta.value = text; ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+    document.body.appendChild(ta); ta.focus(); ta.select();
+    ta.setSelectionRange(0, text.length);
+    try { if (document.execCommand("copy")) done(); else throw new Error("copy failed"); } catch(e) {
       $("bdm-copy-msg").textContent = text;
     }
     document.body.removeChild(ta);
@@ -1169,7 +1230,10 @@ function resultCanvas(){
   x.fillText("baseball.pug-o.jp/draft/maker.html", 60, height - 35);
   return c;
 }
-function saveCanvas(c, filename, previewId, msgId){
+function saveCanvas(c, filename, previewId, msgId, opts){
+  opts = opts || {};
+  var reported = false;
+  function report(path){ if (!reported) { reported = true; if (opts.onPath) opts.onPath(path); } }
   // iOS Safari/アプリ内ブラウザでは a[download] が効かないことがあるため、
   // (1) 画像を画面に表示して長押し保存できる形にし、
   // (2) 共有シート（「画像を保存」）が使えればそちらも開く。
@@ -1192,36 +1256,44 @@ function saveCanvas(c, filename, previewId, msgId){
     a.download = filename; a.href = url;
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
   }
-  if (c.toBlob && navigator.canShare && navigator.share) {
+  if (!opts.noShareSheet && c.toBlob && navigator.canShare && navigator.share) {
     c.toBlob(function(blob){
-      if (!blob) { dl(); return; }
+      if (!blob) { dl(); report("fallback"); return; }
       var file = new File([blob], filename, {type: "image/png"});
       if (navigator.canShare({files: [file]})) {
         navigator.share({files: [file]}).then(function(){
           if (msgId) $(msgId).textContent = "共有シートから保存できます。";
+          report("share_sheet");
         }).catch(function(e){
-          if (e && e.name === "AbortError") return;
-          dl();
+          if (e && e.name === "AbortError") { report("cancelled"); return; }
+          dl(); report("fallback");
         });
-      } else dl();
+      } else { dl(); report("fallback"); }
     }, "image/png");
-  } else dl();
+  } else { dl(); report("fallback"); }
 }
-function downloadCanvas(c){
-  saveCanvas(c, "best-draft-" + year + ".png", "bdm-card-preview", "bdm-copy-msg");
+function downloadCanvas(c, opts){
+  saveCanvas(c, "best-draft-" + year + ".png", "bdm-card-preview", "bdm-copy-msg", opts);
 }
 $("bdm-download").addEventListener("click", function(){
-gaEv('game_share',{method:'image_save'});
-  downloadCanvas(resultCanvas());
+  downloadCanvas(resultCanvas(), {onPath: function(path){
+    gaEv('game_share',{method:'image_save',mode:mode10?'5year':'1year',result:path});
+  }});
 });
 $("bdm-x").addEventListener("click", function(){
-gaEv('game_share',{method:'x'});
   // Xへは指名選手を画像で投稿する（文字で全指名を書くと文字数制限に引っかかるため）。
   // Web Share APIで画像付き共有できる環境ではそのまま共有し、
   // できない環境では画像を保存して短い投稿文でXを開く（画像は手動添付）。
   var text = shareText();
+  var xCounted = false;
+  function countX(path){
+    if (xCounted) return; xCounted = true;
+    gaEv('game_share',{method:'x',mode:mode10?'5year':'1year',result:path});
+  }
   function fallback(){
-    downloadCanvas(resultCanvas());
+    countX("fallback");
+    // X投稿画面を開く経路では共有シートを再度開かない（二重オープン回避）
+    downloadCanvas(canvas, {noShareSheet: true});
     $("bdm-copy-msg").textContent =
       "結果カード画像を保存しました。Xの投稿画面で画像を添付してください。";
     window.open("https://twitter.com/intent/tweet?text=" +
@@ -1233,8 +1305,10 @@ gaEv('game_share',{method:'x'});
       if (!blob) { fallback(); return; }
       var file = new File([blob], "best-draft-" + year + ".png", {type: "image/png"});
       if (navigator.canShare({files: [file]})) {
-        navigator.share({files: [file], text: text}).catch(function(e){
-          if (e && e.name === "AbortError") return;
+        navigator.share({files: [file], text: text}).then(function(){
+          countX("share_sheet");
+        }).catch(function(e){
+          if (e && e.name === "AbortError") { countX("cancelled"); return; }
           fallback();
         });
       } else fallback();
@@ -1242,6 +1316,7 @@ gaEv('game_share',{method:'x'});
   } else fallback();
 });
 $("bdm-again").addEventListener("click", function(){
+gaEv('game_replay',{mode:mode10?'5year':'1year'});
 $("bdm-result").hidden = true; $("bdm-setup").hidden = false; renderSetup();
 });
 var SLOTS = [
@@ -1265,6 +1340,7 @@ var SLOTS = [
 {group: "ブルペン", label: "守護神", pos: ["投手"]}
 ];
 function showLineup(){
+decadeDecided = false;
 $("bdm-result").hidden = true;
 $("bdm-lineup").hidden = false;
 $("bdm-decade-result").hidden = true;
@@ -1367,9 +1443,14 @@ m.player.label + "・" + m.player.pos + "・" + m.player.school + "）</span></p
 html += "<p class='bdm-note'>" + SCORE_NOTE + "</p>";
 $("bdm-decade-body").innerHTML = html;
 $("bdm-decade-result").hidden = false;
-save.decadeClears = (save.decadeClears || 0) + 1;
-delete save.decadeResume;
-persist();
+if (!decadeDecided) {
+  // 決定の押し直しでクリア回数・完了計測が二重にならないようにする
+  decadeDecided = true;
+  save.decadeClears = (save.decadeClears || 0) + 1;
+  delete save.decadeResume;
+  persist();
+  gaEv('game_complete',{mode:'5year_final',team:team,avg_bucket:Math.floor(avg/10)*10});
+}
 var adBox = $("bdm-result-ad");
 $("bdm-decade-result").appendChild(adBox);
 if (adBox.hidden) {
@@ -1417,7 +1498,10 @@ x.fillText("baseball.pug-o.jp/draft/maker.html", 60, 1575);
 return c;
 }
 $("bdm-decade-download").addEventListener("click", function(){
-saveCanvas(decadeCanvas(), "best-draft-decade.png", "bdm-decade-preview", "bdm-decade-msg");
+saveCanvas(decadeCanvas(), "best-draft-decade.png", "bdm-decade-preview", "bdm-decade-msg",
+  {onPath: function(path){
+    gaEv('game_share',{method:'image_save_5year',mode:'5year',result:path});
+  }});
 });
 $("bdm-decade-x").addEventListener("click", function(){
 var text = "【ベストドラフトメーカー5年版】" + decadeYears[0] + "〜" +
@@ -1425,8 +1509,16 @@ decadeYears[4] + "年 " + team +
 "で5年分ドラフトして、ベストナインと投手陣を選びました。メンバーは画像で！" +
 String.fromCharCode(10) + "https://baseball.pug-o.jp/draft/maker.html";
 var canvas = decadeCanvas();
+var xCounted = false;
+function countX(path){
+  if (xCounted) return; xCounted = true;
+  gaEv('game_share',{method:'x_5year',mode:'5year',result:path});
+}
 function fallback(){
-saveCanvas(canvas, "best-draft-decade.png", "bdm-decade-preview", "bdm-decade-msg");
+countX("fallback");
+// X投稿画面を開く経路では共有シートを再度開かない（二重オープン回避）
+saveCanvas(canvas, "best-draft-decade.png", "bdm-decade-preview", "bdm-decade-msg",
+  {noShareSheet: true});
 $("bdm-decade-msg").textContent =
 "結果カード画像を表示しました。保存して、Xの投稿画面で画像を添付してください。";
 window.open("https://twitter.com/intent/tweet?text=" +
@@ -1437,8 +1529,10 @@ canvas.toBlob(function(blob){
 if (!blob) { fallback(); return;}
 var file = new File([blob], "best-draft-decade.png", {type: "image/png"});
 if (navigator.canShare({files: [file]})) {
-navigator.share({files: [file], text: text}).catch(function(e){
-if (e && e.name === "AbortError") return;
+navigator.share({files: [file], text: text}).then(function(){
+countX("share_sheet");
+}).catch(function(e){
+if (e && e.name === "AbortError") { countX("cancelled"); return; }
 fallback();
 });
 } else fallback();
@@ -1458,8 +1552,13 @@ $("bdm-resume-discard").addEventListener("click", function(){
 delete save.decadeResume; persist(); renderSetup();
 });
 $("bdm-decade-again").addEventListener("click", function(){
+gaEv('game_replay',{mode:'5year'});
 $("bdm-lineup").hidden = true; $("bdm-setup").hidden = false; renderSetup();
 });
+try {
+  var qYear = new URLSearchParams(location.search).get("year");
+  if (qYear && DATA[qYear]) year = qYear;
+} catch(e){}
 renderSetup();
 })();
 </script>
