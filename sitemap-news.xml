@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-new-era-cap-9twenty-yg-tg-chenille.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T01:00:00+09:00</news:publication_date>
+      <news:title>巨人、ニューエラ新作キャップ3種を発売　YG・TGロゴをサガラ刺繍で立体表現、9TWENTYモデルは各5600円</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-kuriyama-takumi-nakamura-akira-opposite-field-hitting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T01:00:00+09:00</news:publication_date>
+      <news:title>栗山巧氏、流し打ちの極意は「胸をショートへ向ける」　87.6センチ長尺バットに中村晃氏が驚き、引退組2人が実演解説</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-adolis-garcia-former-giants-comeback-physique.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T01:00:00+09:00</news:publication_date>
+      <news:title>元巨人・アドリス・ガルシア、亡命から10年で“怪物化”した近影　右広背筋手術から復帰へ、レンジャーズファンは「戻ってきて」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-takagi-yutaka-nipponham-softbank-18-losses-awareness.html</loc>
     <news:news>
       <news:publication>
