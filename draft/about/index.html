@@ -84,13 +84,21 @@
   </section>
   <section class="card">
     <h2>📜 更新履歴</h2>
+    <p class="upd-date">2026年12月21日</p>
+    <ul class="upd-list">
+      <li>結果画面から「みんなの野球掲示板」へ行けるようにしました（結果を見せ合えます）</li>
+      <li>ドラフト年別一覧の「◯◯年をやり直す」から来たときに、その年度が選ばれた状態でゲームが開くようになりました</li>
+      <li>記録に5年版のクリア回数を表示しました。ボタンを押しやすくし、記録を保存できなかったときは画面に表示するようにしました</li>
+    </ul>
+    <button type="button" class="hist-toggle" id="histBtn" aria-expanded="false">過去の更新履歴を見る ▼</button>
+    <div id="histPast" hidden>
+      <div class="upd-group">
     <p class="upd-date">2026年12月19日</p>
     <ul class="upd-list">
       <li>結果画面に12球団の平均点を出すようにしました（自チームも他球団も、指名した選手の点数の平均で比べられます。他11球団の指名結果にも各球団の平均点と選手ごとの点数が付きます）</li>
       <li>チーム点数は合計ではなく平均点で出す形にそろえました（結果カード画像と5年版のベストメンバーも平均点です）</li>
     </ul>
-    <button type="button" class="hist-toggle" id="histBtn" aria-expanded="false">過去の更新履歴を見る ▼</button>
-    <div id="histPast" hidden>
+      </div>
       <div class="upd-group">
     <p class="upd-date">2026年12月15日</p>
     <ul class="upd-list">
@@ -151,6 +159,9 @@
       <a href="../maker.html" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:800;font-size:16px;border-radius:999px;padding:12px 34px;text-decoration:none">ゲームを始める</a>
     </div>
   </section>
+  <script>
+  (function(){try{var y=new URLSearchParams(location.search).get('year');if(!/^20(0[5-9]|1[0-9]|2[0-6])$/.test(y||''))return;document.querySelectorAll('a[href="../maker.html"]').forEach(function(a){a.href='../maker.html?year='+y;});var n=document.querySelector('.start-note');if(n)n.textContent='※'+y+'年を選んだ状態でゲームが開きます。年度はゲーム画面で変更できます。';}catch(e){}})();
+  </script>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
 <div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
