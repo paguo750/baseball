@@ -620,7 +620,7 @@ function recordResult(entry){
   return line;
 }
 
-// 結果画面のぱぐスタP導線（Ikeda 2026-12-22：ショップ・ハブへの導線強化）
+// 結果画面のぱぐスタP導線（Ikeda 2026-12-22：ショップ・ぱぐスタPページへの導線強化）
 function pointsCtaHtml(){
   var total = loadPoints().total;
   var free = todayKey() <= FREE_UNTIL;
@@ -630,19 +630,19 @@ function pointsCtaHtml(){
   var gain;
   if (lastAward && lastAward.added > 0) {
     gain = "<a class='bdm-pc-gain' href='../points/'>🐾 ぱぐスタP +" + lastAward.added +
-      "P 獲得！<small>合計 " + total + "P（タップでぱぐスタPハブへ）</small></a>";
+      "P 獲得！<small>合計 " + total + "P（タップでぱぐスタPページへ）</small></a>";
   } else if (lastAward && lastAward.paused) {
     gain = "<a class='bdm-pc-gain' href='../points/'>🐾 あなたのぱぐスタP：" + total +
-      "P<small>付与は現在停止中です（タップでぱぐスタPハブへ）</small></a>";
+      "P<small>付与は現在停止中です（タップでぱぐスタPページへ）</small></a>";
   } else {
     gain = "<a class='bdm-pc-gain' href='../points/'>🐾 今日のぱぐスタPは獲得済みです" +
-      "<small>合計 " + total + "P・加算は1日1回まで（タップでぱぐスタPハブへ）</small></a>";
+      "<small>合計 " + total + "P・加算は1日1回まで（タップでぱぐスタPページへ）</small></a>";
   }
   return "<div class='bdm-points-cta'>" + gain +
     "<p>貯めたぱぐスタPは、ショップでドラフトの年度解放などの特典と交換できます。" + note + "</p>" +
     "<div class='bdm-pc-btns'>" +
     "<a class='bdm-pc-shop' href='../points/shop/'>🛍️ ぱぐスタPショップへ</a>" +
-    "<a class='bdm-pc-hub' href='../points/'>ぱぐスタPハブへ</a>" +
+    "<a class='bdm-pc-hub' href='../points/'>ぱぐスタPページへ</a>" +
     "</div></div>";
 }
 function renderSetupPoints(){
@@ -655,7 +655,7 @@ function renderSetupPoints(){
           : "2011年以前は1年分30Pで年度解放できます。") + "</p>" +
     "<div class='bdm-pc-btns'>" +
     "<a class='bdm-pc-shop' href='../points/shop/'>🛍️ ぱぐスタPショップ</a>" +
-    "<a class='bdm-pc-hub' href='../points/'>ぱぐスタPハブ</a></div>";
+    "<a class='bdm-pc-hub' href='../points/'>ぱぐスタPページ</a></div>";
 }
 function renderRecords(){
   var box = $("bdm-records");
