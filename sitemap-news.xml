@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-ohtani-shohei-50-50-ball-lawsuit-settlement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T07:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平「50-50」50号ボールの所有権訴訟が和解　史上最高439万2000ドル落札から2年、売却益の分配は非公表</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-orix-naito-ho-weight-loss-third-base.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T07:00:00+09:00</news:publication_date>
+      <news:title>オリックス・内藤鵬、「揚げ物断ち」で103キロから95キロへ　宗佑磨のDeNA移籍で空く三塁定着と1軍4番へ名乗り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-softbank-maeda-yugo-rookie-data-12wins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T07:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、新人王の12勝1敗をデータで振り返る特集　勝率.923と7月防御率0.33、来季は規定投球回と最多勝へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-fighters-shibata-leo-two-way-interview.html</loc>
     <news:news>
       <news:publication>
