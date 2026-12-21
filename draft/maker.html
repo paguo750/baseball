@@ -96,6 +96,13 @@
 .bdm-team-scores{margin:10px 0}
 .bdm-team-scores .bdm-me-row{background:#fdf3d7;color:#12283f;font-weight:700}
 @media (prefers-color-scheme: dark){.bdm-team-scores .bdm-me-row{background:#3a2f10;color:#ffe9a8}}
+.bdm-points-cta{background:linear-gradient(135deg,#12283f,#1a3a5c);color:#fff;border:2px solid #c9a227;border-radius:14px;padding:14px 16px;margin:12px 0}
+.bdm-points-cta .bdm-pc-title{font-weight:800;font-size:1.02rem;margin:0 0 6px;color:#ffe9a8}
+.bdm-points-cta p{margin:0 0 10px;font-size:.92rem;line-height:1.6}
+.bdm-points-cta .bdm-pc-btns{display:flex;flex-wrap:wrap;gap:8px}
+.bdm-points-cta a{display:inline-flex;align-items:center;min-height:44px;border-radius:999px;padding:10px 18px;font-weight:800;text-decoration:none;font-size:.95rem}
+.bdm-points-cta a.bdm-pc-shop{background:#c9a227;color:#12283f}
+.bdm-points-cta a.bdm-pc-hub{background:#fff;color:#12283f}
 .bdm-share{background:#12283f;color:#fff}
 .bdm-board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
 .bdm-cell{border:2px solid #12283f;border-radius:10px;padding:8px 6px;text-align:center;background:#12283f;color:#fff;min-height:64px}
@@ -594,6 +601,22 @@ function recordResult(entry){
       mode: entry.mode, year: entry.year, team: entry.team};
   }
   return line;
+}
+
+// 結果画面のぱぐスタP導線（Ikeda 2026-12-22：ショップ・ハブへの導線強化）
+function pointsCtaHtml(){
+  var total = loadPoints().total;
+  var free = todayKey() <= FREE_UNTIL;
+  var note = free
+    ? "2005〜2011年は<b>12/31まで無料解放中</b>です。2027年からは2011年以前が1年分30Pになります（2000〜2004年は今も1年分30Pで解放できます）。"
+    : "2011年以前のドラフトは、ぱぐスタPショップで1年分30Pで解放できます。";
+  return "<div class='bdm-points-cta'>" +
+    "<p class='bdm-pc-title'>🐾 あなたのぱぐスタP：" + total + "P</p>" +
+    "<p>貯めたぱぐスタPは、ショップでドラフトの年度解放などの特典と交換できます。" + note + "</p>" +
+    "<div class='bdm-pc-btns'>" +
+    "<a class='bdm-pc-shop' href='../points/shop/'>🛍️ ぱぐスタPショップへ</a>" +
+    "<a class='bdm-pc-hub' href='../points/'>ぱぐスタPハブへ</a>" +
+    "</div></div>";
 }
 function renderRecords(){
   var box = $("bdm-records");
@@ -1468,6 +1491,7 @@ gaEv('game_complete',{mode:mode10?'5year':'1year',year:year,team:team,picks:(typ
   $("bdm-result-body").innerHTML = "<p class='bdm-note'><b>自チーム（" + team + "）の点数：平均" + fmtAvg(avgScore) + "</b>（" + picks.length + "名）" +
     (myRank ? "・12球団中" + myRank + "位" : "") + "</p>" +
     "<p class='bdm-note'><b>" + esc(bestLine) + "</b></p>" +
+    pointsCtaHtml() +
     "<div class='bdm-scroll'><table><tr><th>指名</th><th>選手（ベスト年の成績）</th><th>守備</th><th>点数</th><th>実際の指名</th></tr>" +
     rows + "</table></div><p class='bdm-note'>ポジション内訳：" + posText +
     "／他球団の隠し球指名：" + gemCount + "件／本家" + team + "が実際に指名した選手との一致：" + sameTeam + "名（うち順位まで一致 " + exact + "名）</p>" +
@@ -1785,7 +1809,7 @@ if (!decadeDecided) {
   gaEv('game_complete',{mode:'5year_final',team:team,avg_bucket:Math.floor(avg/10)*10});
 }
 html += "<p><b>チーム点数：平均" + avg.toFixed(1) + "点</b>（18人）</p>" +
-"<p class='bdm-note'><b>" + esc(decadeResultLine) + "</b></p>";
+"<p class='bdm-note'><b>" + esc(decadeResultLine) + "</b></p>" + pointsCtaHtml();
 members.forEach(function(m){
 if (m.slot.group!== group) { group = m.slot.group; html += "<h3>" + group + "</h3>";}
 html += "<p><b>" + m.slot.label + "</b>　" + m.player.name +
