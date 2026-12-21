@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-rakuten-nakashima-daisuke-knee-surgery-evolution-watabe-kai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:00:00+09:00</news:publication_date>
+      <news:title>楽天・中島大輔、両ひざ手術を越えて来季目標は「進化」　125試合で打率2割7分4厘、ドラ1渡部海には「僕がお世話になりたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-softbank-takahashi-takayoshi-morishita-shota-training-second-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・高橋隆慶、目標の森下翔太と自主トレで「全部聞きたい」　2軍98試合完走も8月以降は打率1割8分6厘、2年目へ長打磨く</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-sasaki-roki-salary-minimum-lockout-2027.html</loc>
     <news:news>
       <news:publication>
