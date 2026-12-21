@@ -47,6 +47,7 @@
   <div class="hero">
     <span class="badge">PAGUSTA P</span>
     <h1>ぱぐスタP</h1>
+    <p><b>ぱぐスタPは現在準備中です。</b>付与の開始時期は決まり次第このページでお知らせします。既に貯まった記録は消えずに残ります。</p>
     <p>ぱぐスタで遊んで、読んで、毎日来て貯めるポイントです。貯まる場面はこれから順次増えていく予定で、称号は5年、10年と目指せる階段になっています。</p>
   </div>
 <!-- pug-adsense-slot-top -->
@@ -197,6 +198,17 @@
     var P = window.PagustaP;
     var s = P.refresh();
     var t = P.titleOf(s.total);
+    if (!P.enabled) {
+      document.getElementById('pp-total').textContent = '準備中';
+      document.getElementById('pp-title').textContent =
+        'ポイントの付与はまだ始まっていません。';
+      document.getElementById('pp-bar').style.width = '0%';
+      document.getElementById('pp-next').textContent =
+        '既に貯まった記録がある場合、その記録は消えずに残ります。';
+      document.getElementById('pp-streak').textContent = '';
+      document.getElementById('pp-missions').innerHTML =
+        '<li>デイリーミッションは準備中です。</li>';
+    } else {
     document.getElementById('pp-total').textContent =
       s.total.toLocaleString('ja-JP') + ' P';
     document.getElementById('pp-title').textContent = '称号：' + t.name;
@@ -219,6 +231,7 @@
           '<a href="' + esc(m.href) + '">' + esc(m.label) + '</a>（+' +
           m.pts + 'P' + (got ? '・加算済み' : '') + '）</li>';
       }).join('');
+    }
     var rows = P.TITLES.map(function (x) {
       var cur = x[1] === t.name;
       return '<li>' + (cur ? '<b>' : '') + esc(x[1]) + '（' +
