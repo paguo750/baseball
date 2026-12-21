@@ -223,8 +223,8 @@
     a.style.top = (header.offsetHeight || 0) + 'px';
     a.innerHTML =
       '<span>🐾 ぱぐスタP <b>' + s.total.toLocaleString('ja-JP') +
-      'P</b></span><span>称号：' + t.name + '</span>' +
-      '<span>今日のミッション ' + doneCount + '/' + defs.length + '</span>' +
+      'P</b></span><span>' + t.name + '</span>' +
+      '<span>ミッション ' + doneCount + '/' + defs.length + '</span>' +
       '<span aria-hidden="true">›</span>';
     header.parentNode.insertBefore(a, header.nextSibling);
   }
