@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-wakui-hideaki-chunichi-kudo-manager-training-change.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:00:00+09:00</news:publication_date>
+      <news:title>中日・涌井秀章、工藤公康監督就任で選手が自主練習に集まる変化を語る　「みんな不安で仕方ない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-suzuki-seiya-padres-contract-perks-tickets-suite.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也のパドレス契約、航空券6枚やスイート購入権まで　米誌が「一線を画す条項」と特典に注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-senga-kodai-red-sox-trade-candidate-starter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:00:00+09:00</news:publication_date>
+      <news:title>千賀滉大、レッドソックスのトレード獲得候補に浮上　米メディアはリリーフでなく先発起用で再起を推奨</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-hirooka-tatsuro-oda-shoki-giants-npb-warning.html</loc>
     <news:news>
       <news:publication>
