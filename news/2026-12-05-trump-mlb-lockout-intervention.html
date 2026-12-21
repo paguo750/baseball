@@ -89,7 +89,7 @@
       <li><a href="../games/">ゲーム一覧（球団運営ゲーム・ベストドラフトメーカー）へ →</a></li>
     </ul>
     </nav>
-    <p class="comment-jump"><a href="#comments">💬 コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-05-trump-mlb-lockout-intervention.html">0</span>件）</span>を見る・書く ↓</a> <span class="pv-note count-guard" data-kind="pv">（👁 <span class="waline-pageview-count" data-path="/news/2026-12-05-trump-mlb-lockout-intervention.html">0</span>回読まれています）</span></p>
+    <p class="comment-jump"><a href="#comments">💬 コメントを見る・書く ↓</a> </p>
     <p class="share-row"><a class="share-x" href="https://x.com/intent/post?text=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E5%A4%A7%E7%B5%B1%E9%A0%98%E3%80%81MLB%E3%83%AD%E3%83%83%E3%82%AF%E3%82%A2%E3%82%A6%E3%83%88%E4%BB%8B%E5%85%A5%E3%82%92%E7%A4%BA%E5%94%86%E3%80%80%E3%80%8C%E3%81%97%E3%81%B0%E3%82%89%E3%81%8F%E3%81%AF%E6%88%A6%E3%82%8F%E3%81%9B%E3%82%8B%E3%80%8D%E3%82%82%E9%81%A9%E5%88%87%E3%81%AA%E6%99%82%E6%9C%9F%E3%81%AB%E5%8D%94%E5%8A%9B%E3%81%B8&url=https%3A//baseball.pug-o.jp/news/2026-12-05-trump-mlb-lockout-intervention.html" target="_blank" rel="noopener">Xでシェアする</a></p>
   </section>
 
@@ -128,27 +128,49 @@
 
 
   <section class="card comments-card" id="comments">
-    <h2>コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-12-05-trump-mlb-lockout-intervention.html">0</span>件）</span></h2>
+    <h2>コメント</h2>
     <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
-    <div id="waline"></div>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
-    <script type="module">
-      import { init, commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
-      init({
-        el: '#waline',
-        serverURL: 'https://paguo-waline.vercel.app',
-        path: '/news/2026-12-05-trump-mlb-lockout-intervention.html',
-        lang: 'ja',
-        meta: [],
-        requiredMeta: [],
-        login: 'disable',
-        imageUploader: false,
-        search: false,
-        pageSize: 100,
-        commentSorting: 'oldest',
-        pageview: true,
-      });
-      commentCount({ serverURL: 'https://paguo-waline.vercel.app' });
+    <div id="waline"><p><button type="button" id="waline-load-btn">コメントを見る・書く</button></p></div>
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return; loaded = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css';
+          document.head.appendChild(css);
+          import('https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js').then(function (m) {
+            document.getElementById('waline').innerHTML = '';
+            m.init({
+              el: '#waline',
+              serverURL: 'https://paguo-waline.vercel.app',
+              path: '/news/2026-12-05-trump-mlb-lockout-intervention.html',
+              lang: 'ja',
+              meta: [],
+              requiredMeta: [],
+              login: 'disable',
+              imageUploader: false,
+              search: false,
+              pageSize: 100,
+              commentSorting: 'oldest',
+              pageview: false,
+            });
+          });
+        }
+        var btn = document.getElementById('waline-load-btn');
+        if (btn) btn.addEventListener('click', load);
+        var sec = document.getElementById('comments') ||
+                  document.getElementById('manga-comments');
+        if (sec && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es.some(function (e) { return e.isIntersecting; })) {
+              io.disconnect(); load();
+            }
+          }, { rootMargin: '600px' });
+          io.observe(sec);
+        }
+      })();
     </script>
     <script>
       (function () {

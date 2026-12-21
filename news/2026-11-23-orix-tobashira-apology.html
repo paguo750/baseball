@@ -80,7 +80,7 @@
       <p class="hitokoto">ひとこと：本人のSNSが先に出てしまうのは、今の時代らしいハプニング。でも、球団が「実績と経験」をはっきり評価したという言葉が、36歳のベテランには何よりの追い風だと思う。</p>
       <p class="src">出典：<a href="https://www.nikkansports.com/baseball/news/202611230001687.html" target="_blank" rel="noopener">日刊スポーツ</a>（要約は自分の言葉で書いています。詳しくは出典元をご覧ください）</p>
     </div>
-    <p class="tag-list"><a class="tag-chip" href="../tags/オリックス.html">#オリックス（56件）</a> <a class="tag-chip" href="../tags/戸柱恭孝.html">#戸柱恭孝（8件）</a> <a class="tag-chip" href="../tags/FA.html">#FA（189件）</a> <a class="tag-chip" href="../tags/移籍.html">#移籍（92件）</a></p>
+    <p class="tag-list"><a class="tag-chip" href="../tags/オリックス.html">#オリックス（56件）</a> <a class="tag-chip" href="../tags/戸柱恭孝.html">#戸柱恭孝（8件）</a> <a class="tag-chip" href="../tags/FA.html">#FA（193件）</a> <a class="tag-chip" href="../tags/移籍.html">#移籍（93件）</a></p>
     <p class="player-dir-link"><a href="../players/tobashira-yasutaka.html">戸柱恭孝のプロフィール・成績・年俸（選手名鑑）→</a></p>
     <nav class="article-guide" aria-label="関連コーナー" style="border-top:1px solid var(--line);margin-top:14px;padding-top:10px">
       <p style="margin:0 0 6px"><strong>あわせてどうぞ</strong></p>
@@ -90,7 +90,7 @@
       <li><a href="../games/">ゲーム一覧（球団運営ゲーム・ベストドラフトメーカー）へ →</a></li>
     </ul>
     </nav>
-    <p class="comment-jump"><a href="#comments">💬 コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-11-23-orix-tobashira-apology.html">0</span>件）</span>を見る・書く ↓</a> <span class="pv-note count-guard" data-kind="pv">（👁 <span class="waline-pageview-count" data-path="/news/2026-11-23-orix-tobashira-apology.html">0</span>回読まれています）</span></p>
+    <p class="comment-jump"><a href="#comments">💬 コメントを見る・書く ↓</a> </p>
     <p class="share-row"><a class="share-x" href="https://x.com/intent/post?text=%E6%88%B8%E6%9F%B1%E3%81%AE%E7%A7%BB%E7%B1%8D%E7%99%BA%E8%A1%A8%E3%80%81%E7%90%83%E5%9B%A3%E6%9C%AC%E9%83%A8%E9%95%B7%E3%81%8C%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%92%E8%AC%9D%E7%BD%AA%E3%80%80%E3%80%8C%E5%AE%9F%E7%B8%BE%E3%81%A8%E7%B5%8C%E9%A8%93%E3%80%8D%E3%82%92%E8%A9%95%E4%BE%A1&url=https%3A//baseball.pug-o.jp/news/2026-11-23-orix-tobashira-apology.html" target="_blank" rel="noopener">Xでシェアする</a></p>
   </section>
 
@@ -129,27 +129,49 @@
 
 
   <section class="card comments-card" id="comments">
-    <h2>コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-11-23-orix-tobashira-apology.html">0</span>件）</span></h2>
+    <h2>コメント</h2>
     <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
-    <div id="waline"></div>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
-    <script type="module">
-      import { init, commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
-      init({
-        el: '#waline',
-        serverURL: 'https://paguo-waline.vercel.app',
-        path: '/news/2026-11-23-orix-tobashira-apology.html',
-        lang: 'ja',
-        meta: [],
-        requiredMeta: [],
-        login: 'disable',
-        imageUploader: false,
-        search: false,
-        pageSize: 100,
-        commentSorting: 'oldest',
-        pageview: true,
-      });
-      commentCount({ serverURL: 'https://paguo-waline.vercel.app' });
+    <div id="waline"><p><button type="button" id="waline-load-btn">コメントを見る・書く</button></p></div>
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return; loaded = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css';
+          document.head.appendChild(css);
+          import('https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js').then(function (m) {
+            document.getElementById('waline').innerHTML = '';
+            m.init({
+              el: '#waline',
+              serverURL: 'https://paguo-waline.vercel.app',
+              path: '/news/2026-11-23-orix-tobashira-apology.html',
+              lang: 'ja',
+              meta: [],
+              requiredMeta: [],
+              login: 'disable',
+              imageUploader: false,
+              search: false,
+              pageSize: 100,
+              commentSorting: 'oldest',
+              pageview: false,
+            });
+          });
+        }
+        var btn = document.getElementById('waline-load-btn');
+        if (btn) btn.addEventListener('click', load);
+        var sec = document.getElementById('comments') ||
+                  document.getElementById('manga-comments');
+        if (sec && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es.some(function (e) { return e.isIntersecting; })) {
+              io.disconnect(); load();
+            }
+          }, { rootMargin: '600px' });
+          io.observe(sec);
+        }
+      })();
     </script>
     <script>
       (function () {
@@ -169,15 +191,15 @@
   <section class="card" data-recirc="latest">
     <h2>最新のニュース</h2>
 <ul class="archive-list">
-      <li><a href="2026-12-18-ikeyama-nishiguchi-yoshii-managers-2027.html">ヤクルト池山隆寛監督は61歳で「もっと笑っていられるように」、西武・西口文也監督は津田淳哉に中継ぎ期待、楽天・吉井理人監督は先発150回熱望</a>（2026年12月18日（金） 5時）</li>
-      <li><a href="2026-12-18-hanshin-chikamoto-ohtake-pitch-clock.html">阪神・近本光司×大竹耕太郎、ピッチクロック攻略は残り1秒のクイック　「嫌がらせをいっぱいして」考える2人の対談</a>（2026年12月18日（金） 5時）</li>
-      <li><a href="2026-12-18-hanshin-hawaii-umeno-sato-fushimi-kudo.html">阪神ハワイ優勝旅行、梅野隆太郎は佐藤輝明と最後のゴルフ同組で89、伏見寅威は101打、工藤泰成は元世界王者と2時間筋トレ</a>（2026年12月18日（金） 5時）</li>
+      <li><a href="2026-12-18-rakuten-spring-camp-2027-schedule-kin-hyuga.html">楽天、2027年春季キャンプ日程を発表　1軍は沖縄・金武で2月1日から28日、2軍は日向に一本化し3月4日まで</a>（2026年12月18日（金） 20時）</li>
+      <li><a href="2026-12-18-dena-kimura-yota-work-end-2026-kakoichi.html">DeNAが仕事納め、木村洋太社長「カコイチ輝く年に」　最大借金15から日本シリーズ進出、29年ぶりリーグ優勝へ決意</a>（2026年12月18日（金） 20時）</li>
+      <li><a href="2026-12-18-seibu-contract-renewals-finished-no-holdouts-2026.html">西武、保留ゼロで全選手の契約更改が終了　2位躍進の年俸闘争、広池浩司本部長「主張し合えるやりがいのある更改だった」</a>（2026年12月18日（金） 20時）</li>
     </ul>
     <details class="list-more">
       <summary>もっと見る</summary>
       <ul class="archive-list">
-      <li><a href="2026-12-18-alex-vesia-mets-green-manager-cafe-dodgers.html">ドジャース退団ベシア、メッツ移籍の決め手はグリーン監督のカフェ90分面談　3年3900万ドル、元日本ハム選手の指揮官が熱意</a>（2026年12月18日（金） 4時）</li>
-      <li><a href="2026-12-18-ohtani-shohei-samurai-japan-taiwan-cpbl-lockout.html">大谷翔平、侍ジャパン台湾戦参加へ台湾側が期待　CPBL会長「ロックアウト長引けば両国メジャーリーガー招集で合意」</a>（2026年12月18日（金） 4時）</li>
+      <li><a href="2026-12-18-kozawa-reiji-hayate-shizuoka-join-2027.html">前ヤクルト・小澤怜史、ハヤテベンチャーズ静岡入団で地元再出発　背番号45、通算117登板の変則右腕は12球団復帰も視野</a>（2026年12月18日（金） 20時）</li>
+      <li><a href="2026-12-18-sugano-tomoyuki-rockies-recontract-unlikely-giants.html">菅野智之、ロッキーズ再契約は「デンバーに戻る可能性は低い」と米報道　先発2人補強で巨人復帰説の行方にも注目</a>（2026年12月18日（金） 19時）</li>
       </ul>
     </details>
     <p><a href="./">野球ニュースまとめの一覧へ →</a></p>

@@ -89,7 +89,7 @@
       <li><a href="../games/">ゲーム一覧（球団運営ゲーム・ベストドラフトメーカー）へ →</a></li>
     </ul>
     </nav>
-    <p class="comment-jump"><a href="#comments">💬 コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-11-26-dena-honishi-masanori-kari-keiyaku.html">0</span>件）</span>を見る・書く ↓</a> <span class="pv-note count-guard" data-kind="pv">（👁 <span class="waline-pageview-count" data-path="/news/2026-11-26-dena-honishi-masanori-kari-keiyaku.html">0</span>回読まれています）</span></p>
+    <p class="comment-jump"><a href="#comments">💬 コメントを見る・書く ↓</a> </p>
     <p class="share-row"><a class="share-x" href="https://x.com/intent/post?text=DeNA%E3%83%89%E3%83%A92%E3%83%BB%E4%BF%9D%E8%A5%BF%E9%9B%85%E5%89%87%E3%81%A8%E4%BB%AE%E5%A5%91%E7%B4%84%E3%80%80%E5%A5%91%E7%B4%84%E9%87%916000%E4%B8%87%E5%86%86%E3%80%81%E7%9B%AE%E6%A8%99%E3%81%AF%E3%80%8C%E7%89%A7%E7%A7%80%E6%82%9F%E9%81%B8%E6%89%8B%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E7%90%83%E7%95%8C%E3%82%92%E4%BB%A3%E8%A1%A8%E3%81%99%E3%82%8B%E9%81%B8%E6%89%8B%E3%80%8D&url=https%3A//baseball.pug-o.jp/news/2026-11-26-dena-honishi-masanori-kari-keiyaku.html" target="_blank" rel="noopener">Xでシェアする</a></p>
   </section>
 
@@ -128,27 +128,49 @@
 
 
   <section class="card comments-card" id="comments">
-    <h2>コメント<span class="count-guard" data-kind="comment">（<span class="waline-comment-count" data-path="/news/2026-11-26-dena-honishi-masanori-kari-keiyaku.html">0</span>件）</span></h2>
+    <h2>コメント</h2>
     <p class="comment-note">本文だけ書けば、そのまま表示されます。みんなでワイワイ語りましょう。個人情報は書かないでください。</p>
-    <div id="waline"></div>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css">
-    <script type="module">
-      import { init, commentCount } from 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js';
-      init({
-        el: '#waline',
-        serverURL: 'https://paguo-waline.vercel.app',
-        path: '/news/2026-11-26-dena-honishi-masanori-kari-keiyaku.html',
-        lang: 'ja',
-        meta: [],
-        requiredMeta: [],
-        login: 'disable',
-        imageUploader: false,
-        search: false,
-        pageSize: 100,
-        commentSorting: 'oldest',
-        pageview: true,
-      });
-      commentCount({ serverURL: 'https://paguo-waline.vercel.app' });
+    <div id="waline"><p><button type="button" id="waline-load-btn">コメントを見る・書く</button></p></div>
+    <script>
+      (function () {
+        var loaded = false;
+        function load() {
+          if (loaded) return; loaded = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css';
+          document.head.appendChild(css);
+          import('https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.js').then(function (m) {
+            document.getElementById('waline').innerHTML = '';
+            m.init({
+              el: '#waline',
+              serverURL: 'https://paguo-waline.vercel.app',
+              path: '/news/2026-11-26-dena-honishi-masanori-kari-keiyaku.html',
+              lang: 'ja',
+              meta: [],
+              requiredMeta: [],
+              login: 'disable',
+              imageUploader: false,
+              search: false,
+              pageSize: 100,
+              commentSorting: 'oldest',
+              pageview: false,
+            });
+          });
+        }
+        var btn = document.getElementById('waline-load-btn');
+        if (btn) btn.addEventListener('click', load);
+        var sec = document.getElementById('comments') ||
+                  document.getElementById('manga-comments');
+        if (sec && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es.some(function (e) { return e.isIntersecting; })) {
+              io.disconnect(); load();
+            }
+          }, { rootMargin: '600px' });
+          io.observe(sec);
+        }
+      })();
     </script>
     <script>
       (function () {
@@ -168,15 +190,15 @@
   <section class="card" data-recirc="latest">
     <h2>最新のニュース</h2>
 <ul class="archive-list">
-      <li><a href="2026-12-18-alex-vesia-mets-green-manager-cafe-dodgers.html">ドジャース退団ベシア、メッツ移籍の決め手はグリーン監督のカフェ90分面談　3年3900万ドル、元日本ハム選手の指揮官が熱意</a>（2026年12月18日（金） 4時）</li>
-      <li><a href="2026-12-18-ohtani-shohei-samurai-japan-taiwan-cpbl-lockout.html">大谷翔平、侍ジャパン台湾戦参加へ台湾側が期待　CPBL会長「ロックアウト長引けば両国メジャーリーガー招集で合意」</a>（2026年12月18日（金） 4時）</li>
-      <li><a href="2026-12-18-yakult-toda-stadium-stand-removed-moriya-swallows-wings-square.html">ヤクルト2軍・戸田球場、右翼側スタンド2カ所を撤去　50年の本拠地から2027年3月に守谷の新施設へ移転</a>（2026年12月18日（金） 3時）</li>
+      <li><a href="2026-12-18-rakuten-spring-camp-2027-schedule-kin-hyuga.html">楽天、2027年春季キャンプ日程を発表　1軍は沖縄・金武で2月1日から28日、2軍は日向に一本化し3月4日まで</a>（2026年12月18日（金） 20時）</li>
+      <li><a href="2026-12-18-dena-kimura-yota-work-end-2026-kakoichi.html">DeNAが仕事納め、木村洋太社長「カコイチ輝く年に」　最大借金15から日本シリーズ進出、29年ぶりリーグ優勝へ決意</a>（2026年12月18日（金） 20時）</li>
+      <li><a href="2026-12-18-seibu-contract-renewals-finished-no-holdouts-2026.html">西武、保留ゼロで全選手の契約更改が終了　2位躍進の年俸闘争、広池浩司本部長「主張し合えるやりがいのある更改だった」</a>（2026年12月18日（金） 20時）</li>
     </ul>
     <details class="list-more">
       <summary>もっと見る</summary>
       <ul class="archive-list">
-      <li><a href="2026-12-18-orix-nakagawa-keita-fa-compensation-list-hanshin.html">オリックス、中川圭太のFA人的補償リストが阪神から到着　人的か金銭かは岸田護監督らと検討、返答期限は1月中旬</a>（2026年12月18日（金） 3時）</li>
-      <li><a href="2026-12-18-mlb-lockout-final-2026-bargaining-no-salary-cap-sugano-yoshida.html">MLBロックアウト、年内最後の労使交渉は約1時間で終了　サラリーキャップ議論なく年越し、菅野智之・吉田正尚の去就凍結も続く</a>（2026年12月18日（金） 3時）</li>
+      <li><a href="2026-12-18-kozawa-reiji-hayate-shizuoka-join-2027.html">前ヤクルト・小澤怜史、ハヤテベンチャーズ静岡入団で地元再出発　背番号45、通算117登板の変則右腕は12球団復帰も視野</a>（2026年12月18日（金） 20時）</li>
+      <li><a href="2026-12-18-sugano-tomoyuki-rockies-recontract-unlikely-giants.html">菅野智之、ロッキーズ再契約は「デンバーに戻る可能性は低い」と米報道　先発2人補強で巨人復帰説の行方にも注目</a>（2026年12月18日（金） 19時）</li>
       </ul>
     </details>
     <p><a href="./">野球ニュースまとめの一覧へ →</a></p>
