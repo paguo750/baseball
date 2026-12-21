@@ -82,19 +82,70 @@
       <p class="start-note">※このゲームは試作版です。仕組みは更新で変わることがあります（セーブの引き継ぎは維持します）。</p>
     </div>
   </section>
-  <section class="card">
+  <section class="card" id="shop">
     <h2>🛍️ ぱぐスタPショップ</h2>
-    <p>貯めたぱぐスタPで、ゲームの追加コンテンツと交換できるショップです。現在のぱぐスタP：<strong id="shop-points">― P</strong></p>
-    <ul class="link-list">
-      <li><span>2004年以前のドラフト（年代解放）</span><span class="d">準備中です。解放の形と必要ポイントは決まり次第お知らせします。</span></li>
-    </ul>
+    <p>貯めたぱぐスタPを使って、ゲームの追加コンテンツと交換できるショップです。交換すると残高は減りますが、<b>称号は累計で判定されるため、使っても下がりません</b>。現在のぱぐスタP：<strong id="shop-points">― P</strong></p>
+    <p id="shop-free-note"></p>
+    <ul class="link-list" id="shop-list"></ul>
+    <p id="shop-msg" aria-live="polite"></p>
     <p><a href="../../points/earn/">ポイントを貯める →</a>　<a href="../../points/">ぱぐスタPハブ →</a></p>
-    <script>(function(){function f(){if(!window.PagustaP){f.t=(f.t||0)+1;if(f.t<50)setTimeout(f,100);return;}var s=window.PagustaP.refresh();document.getElementById('shop-points').textContent=s.total.toLocaleString('ja-JP')+' P';}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();})();</script>
+    <script>
+    (function(){
+      function render(){
+        if(!window.PagustaP){render.t=(render.t||0)+1;if(render.t<50)setTimeout(render,100);return;}
+        var P=window.PagustaP, s=P.refresh();
+        var free=P.isFreePeriod&&P.isFreePeriod();
+        var freeYear=function(it){return free&&+it.id.slice(6)>=2005;};
+        document.getElementById('shop-free-note').innerHTML=free
+          ? '<b>2026年12月31日までは2005〜2026年を期間限定で無料解放中です。2027年1月1日からは2012〜2026年の15年分だけ無料で、2011年以前は1年分30Pで購入すると年度選択に追加されます（2000〜2004年は期間中も購入制です）。</b>期間中に遊んだ記録はそのまま残ります。'
+          : '';
+        // 救済の暫定形：既に遊んだ記録がある年度は解放済みとして扱う
+        var rec={};
+        try{
+          var g=JSON.parse(localStorage.getItem('paguo-best-draft-maker-v1')||'{}');
+          Object.keys(g.clears||{}).forEach(function(k){rec[k.slice(0,4)]=1;});
+          Object.keys(g.bests||{}).forEach(function(k){var b=g.bests[k];if(b&&b.year)rec[String(b.year).slice(0,4)]=1;});
+          (g.collection||[]).forEach(function(id){rec[String(id).slice(0,4)]=1;});
+        }catch(e){}
+        document.getElementById('shop-points').textContent=s.total.toLocaleString('ja-JP')+' P';
+        document.getElementById('shop-list').innerHTML=P.SHOP_ITEMS.map(function(it){
+          var owned=P.isUnlocked(it.id,s);
+          var relief=!owned&&rec[it.id.slice(6)];
+          var afford=s.total>=it.cost;
+          var btn=freeYear(it)&&!owned
+            ? '<button type="button" disabled>全解放期間中（無料）</button>'
+            : owned
+            ? '<button type="button" disabled>解放済み</button>'
+            : relief
+            ? '<button type="button" disabled>解放済み（記録あり）</button>'
+            : '<button type="button" data-shop="'+it.id+'"'+(afford?'':' disabled')+'>'+it.cost+'Pで交換する</button>';
+          return '<li><span>'+it.label+'（'+it.cost+'P）</span> '+btn+
+            (freeYear(it)||owned||relief?'':(afford?'':'<span class="d">あと'+(it.cost-s.total)+'P必要です</span>'))+'</li>';
+        }).join('');
+        document.querySelectorAll('[data-shop]').forEach(function(b){
+          b.addEventListener('click',function(){
+            var it=null;
+            P.SHOP_ITEMS.forEach(function(x){if(x.id===b.getAttribute('data-shop'))it=x;});
+            if(!it)return;
+            if(!confirm(it.label+'を'+it.cost+'Pで交換します。残高は減りますが、称号は累計判定のため下がりません。よろしいですか？'))return;
+            var r=P.spend(it.id);
+            var msg=document.getElementById('shop-msg');
+            if(r.ok){msg.textContent=it.label+'を解放しました。ゲームの年度選択に追加されました。残高は'+r.total.toLocaleString('ja-JP')+'Pです。';}
+            else if(r.reason==='short'){msg.textContent='ポイントが足りません（必要'+r.cost+'P、残高'+r.total.toLocaleString('ja-JP')+'P）。';}
+            else if(r.reason==='already'){msg.textContent='すでに解放済みです。';}
+            render();
+          });
+        });
+      }
+      if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render);else render();
+    })();
+    </script>
   </section>
   <section class="card">
     <h2>📜 更新履歴</h2>
     <p class="upd-date">2026年12月21日</p>
     <ul class="upd-list">
+      <li>ぱぐスタPショップで交換できるようになりました（2011年以前のドラフトを1年分30Pで個別に解放できます。2026年12月31日までは2005〜2026年を期間限定で無料解放中です。2027年1月1日からは2012〜2026年の15年分だけ無料で、2011年以前は1年分30Pで購入すると年度選択に追加されます（2000〜2004年は期間中も購入制です）。既に遊んだ記録がある年度は解放済みとして扱います。交換すると残高は減りますが、称号は累計判定のため下がりません）</li>
       <li>ぱぐスタポイントが入るようになりました（ドラフトを終えるごとに、その回の平均点数の1/10（四捨五入）が入ります。ただし同じ年度のドラフトは1日に1回しか加算されません。球団を変えても同じで、合計は「あなたの記録」で見られます）</li>
       <li>結果の履歴を残すようにしました（直近20件の日時・平均点・12球団順位・指名選手と、年度×球団ごとの自己ベスト平均を「あなたの記録」で見返せます。結果画面には自己ベスト更新かどうかも出ます）</li>
       <li>共有文（X投稿文・コピーテキスト）に平均点と12球団順位を入れるようにしました（5年版は平均点と各年の順位です）</li>
@@ -137,7 +188,7 @@
     <h2>🎮 遊び方</h2>
     <ol>
       <li><strong>モードを選ぶ</strong>：1年分の「1年版」と、連続5年間ドラフトして計18人のチームを作る本編「5年版」があります。</li>
-      <li><strong>年度と球団を選ぶ</strong>：2005〜2026年から選べます。5年版は開始年を選ぶと、その年から連続5年間が対象になります。</li>
+      <li><strong>年度と球団を選ぶ</strong>：2012〜2026年の15年分は無料で選べます（2026年12月31日までは2005〜2026年を期間限定で無料解放中です。2027年1月1日から2011年以前は1年分30Pで購入すると年度選択に追加されます。2000〜2004年は期間中も購入制です。既に遊んだ記録がある年度は購入済みとして表示されます）。5年版は開始年を選ぶと、その年から連続5年間が対象になります。</li>
       <li><strong>1位は同時入札</strong>：指名ボードが現実の指名順に1球団ずつ捲れ、競合したらくじ引きの抽選です。外れたら外れ1位を選び直します。</li>
       <li><strong>2位以降も巡ごとに指名</strong>：支配下・育成それぞれ「指名終了」ボタンを押すまで、選手が残っている限り指名を続けられます。</li>
       <li><strong>5年版はチーム編成へ</strong>：5年分終わったら、指名した選手の中からベストナイン（指名打者含む9人）・ローテーション6人・中継ぎ2人・守護神1人の計18人を選びます。</li>
@@ -173,7 +224,7 @@
     </div>
   </section>
   <script>
-  (function(){try{var y=new URLSearchParams(location.search).get('year');if(!/^20(0[5-9]|1[0-9]|2[0-6])$/.test(y||''))return;document.querySelectorAll('a[href="../maker.html"]').forEach(function(a){a.href='../maker.html?year='+y;});var n=document.querySelector('.start-note');if(n)n.textContent='※'+y+'年を選んだ状態でゲームが開きます。年度はゲーム画面で変更できます。';}catch(e){}})();
+  (function(){try{var y=new URLSearchParams(location.search).get('year');if(!/^20(0[0-9]|1[0-9]|2[0-6])$/.test(y||''))return;document.querySelectorAll('a[href="../maker.html"]').forEach(function(a){a.href='../maker.html?year='+y;});var n=document.querySelector('.start-note');if(n)n.textContent='※'+y+'年を選んだ状態でゲームが開きます。年度はゲーム画面で変更できます。';}catch(e){}})();
   </script>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
