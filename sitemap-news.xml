@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-yanagi-yuya-nakachi-reia-orix-geneki-draft-sendoff.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:00:00+09:00</news:publication_date>
+      <news:title>中日・柳裕也、現役ドラフトでオリックス移籍の仲地礼亜へ「れいあ、オリックスでも頑張れ」　井上剣也の20歳誕生日も祝う門出の夜</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-uehara-koji-meikyukai-dinner-fukudome-toritani-masuda-oshima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:00:00+09:00</news:publication_date>
+      <news:title>上原浩治氏、名球会総会後に福留孝介氏・鳥谷敬氏・益田直也・大島洋平と食事会　「このメンバーで食事って、これからもあるかどうか」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-kondo-daisuke-hirano-yoshihisa-orix-talk-show.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:00:00+09:00</news:publication_date>
+      <news:title>近藤大亮、平野佳寿二軍監督とのトークショーで「レジェンドのお二人とご一緒できる」　日米通算258セーブの先輩とMC大前氏に感謝</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-chunichi-fujishima-umeno-ishibashi-doctor-heli.html</loc>
     <news:news>
       <news:publication>
