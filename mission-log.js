@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   var KEY = 'pugstaMissionLog';
-  var CATS = ['news', 'players', 'compare', 'draft', 'board', 'comment', 'game'];
+  var CATS = ['news', 'players', 'compare', 'draft', 'board', 'comment', 'game', 'scores', 'yosou'];
 
   function todayKey() {
     var d = new Date();
@@ -52,6 +52,8 @@
     if (path === '/players/compare.html') return 'compare';
     if (path === '/players.html' || path.indexOf('/players/') === 0) return 'players';
     if (path.indexOf('/draft/') === 0) return 'draft';
+    if (path === '/scores.html') return 'scores';
+    if (path.indexOf('/yosou/') === 0) return 'yosou';
     return null;
   }
 
@@ -75,7 +77,7 @@
           try {
             if (res && res.ok && res.clone) {
               res.clone().json().then(function (j) {
-                if (j && j.errno === 0) increment('comment');
+                if (j && j.errno === 0 && (location.pathname === '/board.html' || location.pathname === '/game/board.html')) increment('comment');
               }).catch(function () { /* noop */ });
             }
           } catch (e) { /* noop */ }
@@ -156,21 +158,17 @@
   // デイリーミッション定義（1日1回ずつ。合計の目安は1日10〜20P）
   function missionDefs(s) {
     var log = missionLogToday();
-    var draftDone = !!(s.days[todayKey()] &&
-      Object.keys(s.days[todayKey()]).length);
     return [
-      { id: 'login', label: '今日ぱぐスタに来る（連続ログイン）',
-        pts: 2 + (s.login.streak >= 30 ? 2 : s.login.streak >= 7 ? 1 : 0),
-        done: true, href: '/' },
-      { id: 'news', label: '野球ニュースを1本読む', pts: 2,
+      { id: 'comment', label: '掲示板にコメントをする', pts: 3,
+        done: (log.comment || 0) >= 1, href: '/board.html' },
+      { id: 'news', label: 'ニュースを一つ見る', pts: 2,
         done: (log.news || 0) >= 1, href: '/news/' },
-      { id: 'players', label: '選手名鑑を1人見る', pts: 2,
-        done: (log.players || 0) >= 1, href: '/players/' },
-      { id: 'draft', label: 'ベストドラフトメーカーを1回終える', pts: 3,
-        done: draftDone, href: '/draft/maker.html' },
-      { id: 'board', label: '掲示板か投票をのぞく', pts: 1,
-        done: (log.board || 0) >= 1 ||
-          location.pathname.indexOf('/vote/') === 0, href: '/board.html' }
+      { id: 'scores', label: '試合結果を確認する', pts: 1,
+        done: (log.scores || 0) >= 1, href: '/scores.html' },
+      { id: 'yosou', label: '勝敗予想をする', pts: 2,
+        done: (log.yosou || 0) >= 1, href: '/yosou/' },
+      { id: 'players', label: '選手名鑑を見る', pts: 2,
+        done: (log.players || 0) >= 1, href: '/players/' }
     ];
   }
   function refresh() {
@@ -210,30 +208,30 @@
     if (!header || !header.parentNode) return;
     var t = titleOf(s.total);
     var defs = missionDefs(s);
-    var doneCount = defs.filter(function (m) {
-      return s.missions[todayKey()] && s.missions[todayKey()][m.id];
-    }).length;
-    var a = document.createElement('a');
-    a.id = 'pagusta-p-strip';
-    a.href = '/points/';
-    a.setAttribute('aria-label', POINTS_ENABLED
-      ? 'ぱぐスタP ' + s.total + 'ポイント、称号' + t.name + '。使い道は順次展開。個人ポイントハブへ'
-      : 'ぱぐスタPは準備中です。個人ポイントハブへ');
-    a.style.cssText =
-      'display:flex;justify-content:center;align-items:center;gap:.6em;' +
-      'flex-wrap:wrap;background:#fdf3d7;color:#5a4300;' +
-      'border-bottom:1px solid #e3cf8f;padding:.32em .8em;' +
-      'font-size:.82rem;font-weight:700;text-decoration:none;' +
+    var doneCount = defs.filter(function (m) { return m.done; }).length;
+    var bar = document.createElement('div');
+    bar.id = 'pagusta-p-strip';
+    bar.style.cssText =
+      'display:flex;justify-content:space-between;align-items:center;gap:.6em;' +
+      'background:linear-gradient(90deg,#0d1f33,#16324f 55%,#1d4066);' +
+      'color:#fdf3d7;border-bottom:2px solid #c9a227;' +
+      'padding:.34em .8em;font-size:.86rem;font-weight:700;' +
       'position:sticky;z-index:99;line-height:1.5';
-    a.style.top = (header.offsetHeight || 0) + 'px';
-    a.innerHTML = POINTS_ENABLED
-      ? '<span>🐾 ぱぐスタP <b>' + s.total.toLocaleString('ja-JP') +
-        'P</b></span><span>' + t.name + '</span>' +
-        '<span>ミッション ' + doneCount + '/' + defs.length + '</span>' +
-        '<span aria-hidden="true">›</span>'
-      : '<span>🐾 ぱぐスタP</span><span><b>準備中</b></span>' +
-        '<span aria-hidden="true">›</span>';
-    header.parentNode.insertBefore(a, header.nextSibling);
+    bar.style.top = (header.offsetHeight || 0) + 'px';
+    var left = POINTS_ENABLED
+      ? '🐾 ぱぐスタP <b style="color:#ffd968">' +
+        s.total.toLocaleString('ja-JP') + 'P</b> ' + t.name
+      : '🐾 ぱぐスタP <b style="color:#ffd968">準備中</b>';
+    bar.innerHTML =
+      '<a href="/points/" style="color:#fdf3d7;text-decoration:none;' +
+      'white-space:nowrap;overflow:hidden;text-overflow:ellipsis" ' +
+      'aria-label="ぱぐスタPのハブへ">' + left + '</a>' +
+      '<a href="/points/earn/" style="background:#c9a227;color:#12283f;' +
+      'text-decoration:none;border-radius:999px;padding:.18em .9em;' +
+      'white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35)" ' +
+      'aria-label="ポイントを貯めるコーナーへ">ポイントを貯める ' +
+      doneCount + '/' + defs.length + '</a>';
+    header.parentNode.insertBefore(bar, header.nextSibling);
   }
   var state = refresh();
   if (document.readyState === 'loading') {
