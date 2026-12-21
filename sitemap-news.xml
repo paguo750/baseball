@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-kudo-kimiyasu-chunichi-neo-akira-reproducibility.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T22:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督、根尾昂に注ぐ視線の理由は「再現性」　「監督って、偉いわけじゃない」横のつながりで竜を変える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-orix-espinoza-machado-foreign-duo-titles.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T22:00:00+09:00</news:publication_date>
+      <news:title>オリックス、エスピノーザ最多勝＆マチャドセーブ王はパ・リーグ史上初の助っ人コンビ快挙　それでもBクラスに終わった投手陣の現実</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-okamoto-kazuma-blue-jays-30-homers-second-season.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T22:00:00+09:00</news:publication_date>
+      <news:title>岡本和真、来季30本塁打ならブルージェイズ史上7人目の2年連続30発　米誌が「球団史に残る選手」への道を特集</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-wakui-hideaki-chunichi-kudo-manager-training-change.html</loc>
     <news:news>
       <news:publication>
