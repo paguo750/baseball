@@ -216,8 +216,9 @@
     var a = document.createElement('a');
     a.id = 'pagusta-p-strip';
     a.href = '/points/';
-    a.setAttribute('aria-label',
-      'ぱぐスタP ' + s.total + 'ポイント、称号' + t.name + '。使い道は順次展開。個人ポイントハブへ');
+    a.setAttribute('aria-label', POINTS_ENABLED
+      ? 'ぱぐスタP ' + s.total + 'ポイント、称号' + t.name + '。使い道は順次展開。個人ポイントハブへ'
+      : 'ぱぐスタPは準備中です。個人ポイントハブへ');
     a.style.cssText =
       'display:flex;justify-content:center;align-items:center;gap:.6em;' +
       'flex-wrap:wrap;background:#fdf3d7;color:#5a4300;' +
@@ -225,11 +226,13 @@
       'font-size:.82rem;font-weight:700;text-decoration:none;' +
       'position:sticky;z-index:99;line-height:1.5';
     a.style.top = (header.offsetHeight || 0) + 'px';
-    a.innerHTML =
-      '<span>🐾 ぱぐスタP <b>' + s.total.toLocaleString('ja-JP') +
-      'P</b></span><span>' + t.name + '</span>' +
-      '<span>ミッション ' + doneCount + '/' + defs.length + '</span>' +
-      '<span aria-hidden="true">›</span>';
+    a.innerHTML = POINTS_ENABLED
+      ? '<span>🐾 ぱぐスタP <b>' + s.total.toLocaleString('ja-JP') +
+        'P</b></span><span>' + t.name + '</span>' +
+        '<span>ミッション ' + doneCount + '/' + defs.length + '</span>' +
+        '<span aria-hidden="true">›</span>'
+      : '<span>🐾 ぱぐスタP</span><span><b>準備中</b></span>' +
+        '<span aria-hidden="true">›</span>';
     header.parentNode.insertBefore(a, header.nextSibling);
   }
   var state = refresh();
@@ -241,6 +244,7 @@
   // 個人ハブ（/points/）用API
   window.PagustaP = {
     load: load, save: save, refresh: refresh, titleOf: titleOf,
-    missionDefs: missionDefs, todayKey: todayKey, TITLES: TITLES
+    missionDefs: missionDefs, todayKey: todayKey, TITLES: TITLES,
+    enabled: POINTS_ENABLED
   };
 })();
