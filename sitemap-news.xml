@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-nipponham-rookie-kamasta-ohirome-2027-komoda.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T13:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、2027年1月17日に「ルーキー鎌スタ☆お披露目会」開催　ドラ1菰田陽生ら新人10選手が鎌ケ谷でファンと交流、前売りは23日から</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-nishikawa-ryosuke-bc-chiba-sky-sailors-france-rouen.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T13:00:00+09:00</news:publication_date>
+      <news:title>元ロッテ・西川僚祐、フランスからBC千葉スカイセイラーズへ　ルーアンで打率.328・7本塁打、東海大相模55発の大砲が地元千葉へ帰還</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-rakuten-murabayashi-itsuki-contract-14500man-second-base.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T13:00:00+09:00</news:publication_date>
+      <news:title>楽天・村林一輝、2000万円増の1億4500万円で契約更改　137試合・得点圏打率.354、来季は二塁固定でゴールデングラブ賞と優勝へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-yakult-swallows-wings-square-opening-game-moriya.html</loc>
     <news:news>
       <news:publication>
