@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-hirooka-tatsuro-oda-shoki-giants-npb-warning.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T20:00:00+09:00</news:publication_date>
+      <news:title>広岡達朗氏、織田翔希の巨人入りに安堵も「NPBはメジャーの草刈り場になる」と警鐘　94歳の名将が求める交通整理と厳格なルール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-chunichi-fujishima-umeno-ishibashi-hospital-christmas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T20:00:00+09:00</news:publication_date>
+      <news:title>中日・藤嶋健人＆梅野雄吾＆石橋康太、小児科病棟で一足早いクリスマス　ベッドの子どもたちも訪ね「逆に僕らが元気を」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-21-sugano-tomoyuki-rockies-re-sign-sports-illustrated-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T20:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、ロッキーズ再契約に米誌が「迎えるべきではない」と厳しい見解　後半戦の失速と防御率5.37が巨人復帰も含む去就の焦点に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-21-imanaga-shota-samurai-japan-taiwan-premier12.html</loc>
     <news:news>
       <news:publication>
