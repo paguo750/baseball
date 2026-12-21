@@ -491,6 +491,51 @@ function modeLabelOf(mode){
   return mode === "5year_final" ? "5年版ベストメンバー" :
          mode === "5year" ? "5年版" : "1年版";
 }
+// ぱぐスタポイント（Ikeda 2026-12-21）：ドラフト完了で10ポイント。
+// 同じ年度のドラフトは1日に1回しか加算されない（球団を変えても同じ）。
+// 5年版は各年がそれぞれの年度として数え、ベストメンバー決定は
+// その5年の範囲を1つの年度枠として数える。保存は専用キーで、
+// 既存の記録（paguo-best-draft-maker-v1）には触れない。
+var POINTS_KEY = "pagusta-points-v1";
+var POINTS_PER_DRAFT = 10;
+function loadPoints(){
+  var p = {total: 0, days: {}};
+  try {
+    var raw = localStorage.getItem(POINTS_KEY);
+    if (raw) {
+      var o = JSON.parse(raw);
+      if (o && typeof o === "object") {
+        if (typeof o.total === "number" && isFinite(o.total) && o.total >= 0)
+          p.total = Math.floor(o.total);
+        if (o.days && typeof o.days === "object" && !Array.isArray(o.days))
+          p.days = o.days;
+      }
+    }
+  } catch (e) {}
+  return p;
+}
+function todayKey(){
+  var d = new Date();
+  return d.getFullYear() + "-" +
+    ("0" + (d.getMonth() + 1)).slice(-2) + "-" +
+    ("0" + d.getDate()).slice(-2);
+}
+// 加算できたら {added:10,total}、今日のその年度分が済んでいたら
+// {added:0,total} を返す。
+function awardPoints(yearKey){
+  var p = loadPoints();
+  var today = todayKey();
+  if (!p.days[today] || typeof p.days[today] !== "object")
+    p.days[today] = {};
+  if (p.days[today][yearKey]) return {added: 0, total: p.total};
+  p.days[today][yearKey] = POINTS_PER_DRAFT;
+  p.total += POINTS_PER_DRAFT;
+  // 古い日の記録は90日分だけ残す（合計はそのまま）
+  var keys = Object.keys(p.days).sort();
+  while (keys.length > 90) { delete p.days[keys.shift()]; }
+  try { localStorage.setItem(POINTS_KEY, JSON.stringify(p)); } catch (e) {}
+  return {added: POINTS_PER_DRAFT, total: p.total};
+}
 // 結果を履歴（直近20件）と自己ベストへ記録し、結果画面の1行を返す。
 // persist は呼び出し側（finish／5年版決定）が行う。
 function recordResult(entry){
@@ -520,6 +565,14 @@ function recordResult(entry){
   } else {
     line = "自己ベストは平均" + fmtAvg(prevBest ? prevBest.avg : entry.avg) +
       "です" + (prev ? "（前回" + fmtAvg(prev.avg) + "）" : "") + "。";
+  }
+  if (entry.avg !== null) {
+    var pt = awardPoints(String(entry.year));
+    line += pt.added
+      ? " ぱぐスタポイント+" + pt.added + "（合計" + pt.total + "）。"
+      : " 今日の" + yearLabelOf(entry) +
+        "分は加算済みのため、ぱぐスタポイントは増えません（合計" +
+        pt.total + "）。同じ年度は1日1回までです。";
   }
   save.history.push(entry);
   save.history = save.history.slice(-20);
@@ -576,9 +629,12 @@ function renderRecords(){
   var collHtml = Object.keys(byYear).sort().reverse().map(function(y){
     return "<li><b>" + esc(y) + "年</b>：" + esc(byYear[y].join("、")) + "</li>";
   }).join("");
-  box.innerHTML = "<details class='bdm-others'><summary>あなたの記録（クリア " +
+  box.innerHTML = "<details class='bdm-others'><summary>あなたの記録（ぱぐスタポイント " +
+    loadPoints().total + "／クリア " +
     cleared.length + "通り／指名した選手 " + coll.length + "名／5年版クリア " +
     (save.decadeClears || 0) + "回／直近結果 " + hist.length + "件）</summary>" +
+    "<p class='bdm-note'><b>ぱぐスタポイント</b>：合計" + loadPoints().total +
+    "ポイント。ドラフトを終えるごとに10ポイント入りますが、同じ年度のドラフトは1日に1回しか加算されません（球団を変えても同じです）。</p>" +
     "<p class='bdm-note'><b>直近の結果</b>（新しい順、最大20件まで保存）</p>" +
     foldedList(hist, histItem) +
     "<p class='bdm-note'><b>自己ベスト</b>（年度×球団ごとの平均点）</p>" +
