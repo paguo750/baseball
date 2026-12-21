@@ -55,7 +55,7 @@
 .link-list li:first-child{border-top:none}
 .link-list a{font-weight:700;text-decoration:none}
 .link-list .d{display:block;font-size:13.5px;margin-top:2px}
-.start-btn{white-space:nowrap}@media (max-width:480px){.start-btn{font-size:19px;padding:16px 36px}}</style>
+.start-btn{white-space:nowrap}.shop-btn{display:inline-block;background:#ffffff;color:#16283f;border:2px solid #c9a227;font-weight:800;font-size:16px;border-radius:999px;padding:12px 30px;text-decoration:none}@media (max-width:480px){.start-btn{font-size:19px;padding:16px 36px}}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "ベストドラフトメーカーの入口", "item": "https://baseball.pug-o.jp/draft/about/"}]}</script>
 </head>
 <body>
@@ -79,70 +79,19 @@
     <p>年度と球団を選んで、その年のドラフトを自分でやり直すゲームです。実際に指名された選手の中から自分の指名を選んでいき、1位は同時入札と指名ボード、競合したらくじ引きの抽選、2位以降も巡ごとにパネルが捲れていきます。他球団は現実通りの指名をしますが、2位以降は5%の確率で「隠し球指名！」を使ってくることがあります。本編の「5年版」では連続5年間ドラフトして、集めた選手から計18人のチームを作ります。インストール不要・無料で、スマホでもPCでも遊べます。</p>
     <div class="start-wrap">
       <a class="start-btn" href="../maker.html">🎲 ゲームを始める</a>
+      <p style="margin:14px 0 0"><a class="shop-btn" href="../shop/">🛍️ ぱぐスタPショップはこちら</a></p>
       <p class="start-note">※このゲームは試作版です。仕組みは更新で変わることがあります（セーブの引き継ぎは維持します）。</p>
     </div>
   </section>
-  <section class="card" id="shop">
-    <h2>🛍️ ぱぐスタPショップ</h2>
-    <p>貯めたぱぐスタPを使って、ゲームの追加コンテンツと交換できるショップです。交換すると残高は減りますが、<b>称号は累計で判定されるため、使っても下がりません</b>。現在のぱぐスタP：<strong id="shop-points">― P</strong></p>
-    <p id="shop-free-note"></p>
-    <ul class="link-list" id="shop-list"></ul>
-    <p id="shop-msg" aria-live="polite"></p>
-    <p><a href="../../points/earn/">ポイントを貯める →</a>　<a href="../../points/">ぱぐスタPハブ →</a></p>
-    <script>
-    (function(){
-      function render(){
-        if(!window.PagustaP){render.t=(render.t||0)+1;if(render.t<50)setTimeout(render,100);return;}
-        var P=window.PagustaP, s=P.refresh();
-        var free=P.isFreePeriod&&P.isFreePeriod();
-        var freeYear=function(it){return free&&+it.id.slice(6)>=2005;};
-        document.getElementById('shop-free-note').innerHTML=free
-          ? '<b>2026年12月31日までは2005〜2026年を期間限定で無料解放中です。2027年1月1日からは2012〜2026年の15年分だけ無料で、2011年以前は1年分30Pで購入すると年度選択に追加されます（2000〜2004年は期間中も購入制です）。</b>期間中に遊んだ記録はそのまま残ります。'
-          : '';
-        // 救済の暫定形：既に遊んだ記録がある年度は解放済みとして扱う
-        var rec={};
-        try{
-          var g=JSON.parse(localStorage.getItem('paguo-best-draft-maker-v1')||'{}');
-          Object.keys(g.clears||{}).forEach(function(k){rec[k.slice(0,4)]=1;});
-          Object.keys(g.bests||{}).forEach(function(k){var b=g.bests[k];if(b&&b.year)rec[String(b.year).slice(0,4)]=1;});
-          (g.collection||[]).forEach(function(id){rec[String(id).slice(0,4)]=1;});
-        }catch(e){}
-        document.getElementById('shop-points').textContent=s.total.toLocaleString('ja-JP')+' P';
-        document.getElementById('shop-list').innerHTML=P.SHOP_ITEMS.map(function(it){
-          var owned=P.isUnlocked(it.id,s);
-          var relief=!owned&&rec[it.id.slice(6)];
-          var afford=s.total>=it.cost;
-          var btn=freeYear(it)&&!owned
-            ? '<button type="button" disabled>全解放期間中（無料）</button>'
-            : owned
-            ? '<button type="button" disabled>解放済み</button>'
-            : relief
-            ? '<button type="button" disabled>解放済み（記録あり）</button>'
-            : '<button type="button" data-shop="'+it.id+'"'+(afford?'':' disabled')+'>'+it.cost+'Pで交換する</button>';
-          return '<li><span>'+it.label+'（'+it.cost+'P）</span> '+btn+
-            (freeYear(it)||owned||relief?'':(afford?'':'<span class="d">あと'+(it.cost-s.total)+'P必要です</span>'))+'</li>';
-        }).join('');
-        document.querySelectorAll('[data-shop]').forEach(function(b){
-          b.addEventListener('click',function(){
-            var it=null;
-            P.SHOP_ITEMS.forEach(function(x){if(x.id===b.getAttribute('data-shop'))it=x;});
-            if(!it)return;
-            if(!confirm(it.label+'を'+it.cost+'Pで交換します。残高は減りますが、称号は累計判定のため下がりません。よろしいですか？'))return;
-            var r=P.spend(it.id);
-            var msg=document.getElementById('shop-msg');
-            if(r.ok){msg.textContent=it.label+'を解放しました。ゲームの年度選択に追加されました。残高は'+r.total.toLocaleString('ja-JP')+'Pです。';}
-            else if(r.reason==='short'){msg.textContent='ポイントが足りません（必要'+r.cost+'P、残高'+r.total.toLocaleString('ja-JP')+'P）。';}
-            else if(r.reason==='already'){msg.textContent='すでに解放済みです。';}
-            render();
-          });
-        });
-      }
-      if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render);else render();
-    })();
-    </script>
-  </section>
   <section class="card">
     <h2>📜 更新履歴</h2>
+    <p class="upd-date">2026年12月22日</p>
+    <ul class="upd-list">
+      <li>ぱぐスタPショップを専用ページ（ショップハブ）に移しました（入口ページの「ゲームを始める」の下のボタンから行けます。交換の仕組みはこれまでと同じです）</li>
+    </ul>
+    <button type="button" class="hist-toggle" id="histBtn" aria-expanded="false">過去の更新履歴を見る ▼</button>
+    <div id="histPast" hidden>
+      <div class="upd-group">
     <p class="upd-date">2026年12月21日</p>
     <ul class="upd-list">
       <li>ぱぐスタPショップで交換できるようになりました（2011年以前のドラフトを1年分30Pで個別に解放できます。2026年12月31日までは2005〜2026年を期間限定で無料解放中です。2027年1月1日からは2012〜2026年の15年分だけ無料で、2011年以前は1年分30Pで購入すると年度選択に追加されます（2000〜2004年は期間中も購入制です）。既に遊んだ記録がある年度は解放済みとして扱います。交換すると残高は減りますが、称号は累計判定のため下がりません）</li>
@@ -154,8 +103,7 @@
       <li>ドラフト年別一覧の「◯◯年をやり直す」から来たときに、その年度が選ばれた状態でゲームが開くようになりました</li>
       <li>記録に5年版のクリア回数を表示しました。ボタンを押しやすくし、記録を保存できなかったときは画面に表示するようにしました</li>
     </ul>
-    <button type="button" class="hist-toggle" id="histBtn" aria-expanded="false">過去の更新履歴を見る ▼</button>
-    <div id="histPast" hidden>
+      </div>
       <div class="upd-group">
     <p class="upd-date">2026年12月19日</p>
     <ul class="upd-list">
@@ -212,6 +160,7 @@
     <h2>🔗 関連リンク</h2>
     <ul class="link-list">
       <li><a href="../maker.html">ゲーム本体（ベストドラフトメーカーで遊ぶ）</a><span class="d">すぐに遊びたい方はこちらから。</span></li>
+      <li><a href="../shop/">ぱぐスタPショップ</a><span class="d">貯めたポイントで2011年以前のドラフトを解放できます。</span></li>
       <li><a href="../../games/">ゲーム一覧</a><span class="d">ぱぐスタのゲームはここから。</span></li>
       <li><a href="../">ドラフト指名選手データベース</a><span class="d">過去のドラフト指名選手を見返せます。</span></li>
       <li><a href="../2026.html">2026年ドラフト指名一覧</a><span class="d">2026年の指名選手一覧です。</span></li>
@@ -224,7 +173,7 @@
     </div>
   </section>
   <script>
-  (function(){try{var y=new URLSearchParams(location.search).get('year');if(!/^20(0[0-9]|1[0-9]|2[0-6])$/.test(y||''))return;document.querySelectorAll('a[href="../maker.html"]').forEach(function(a){a.href='../maker.html?year='+y;});var n=document.querySelector('.start-note');if(n)n.textContent='※'+y+'年を選んだ状態でゲームが開きます。年度はゲーム画面で変更できます。';}catch(e){}})();
+  (function(){if(location.hash==='#shop'){location.replace('../shop/');return;}try{var y=new URLSearchParams(location.search).get('year');if(!/^20(0[0-9]|1[0-9]|2[0-6])$/.test(y||''))return;document.querySelectorAll('a[href="../maker.html"]').forEach(function(a){a.href='../maker.html?year='+y;});var n=document.querySelector('.start-note');if(n)n.textContent='※'+y+'年を選んだ状態でゲームが開きます。年度はゲーム画面で変更できます。';}catch(e){}})();
   </script>
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
