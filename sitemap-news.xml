@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-ohtani-50-50-ball-lawsuit-settlement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平「50-50」記念球の所有権訴訟が和解　史上最高額439万2000ドルで落札、売却益396万ドルを巡る2年超の争いに決着</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-murakami-griffin-martinez-bargain-contracts.html</loc>
     <news:news>
       <news:publication>
