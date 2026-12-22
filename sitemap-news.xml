@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-urada-shunsuke-batting-90percent-recovery.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・浦田俊輔、右肘靱帯損傷から打撃は9割で振れる段階へ　118試合・36盗塁のリードオフマン、残る確認はスローイング</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-ishizuka-yusei-takagi-breakout-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・石塚裕惺に高木豊氏が「坂本勇人を追え！」　49試合・打率.216から来季ブレーク予想、20〜30発の中距離打者像を提示</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-yakult-igarashi-ryota-crew-navigator-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T19:00:00+09:00</news:publication_date>
+      <news:title>ヤクルトCREWナビゲーター五十嵐亮太氏が契約更改　出来高はYakult1000、青木GMから新規ファン獲得の指令で3年目へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-hiroshima-osera-daichi-tanita-health-award.html</loc>
     <news:news>
       <news:publication>
