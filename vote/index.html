@@ -4,25 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
-<title>投票ページ｜受付中・過去の投票一覧 | ぱぐスタ</title>
-<meta name="description" content="ぱぐスタの野球投票ページです。現在受付中の投票を締切順に、過去の投票と結果をアーカイブでまとめています。受付中のお題はタップで投票ページへ進めます。">
+<title>投票一覧｜受付中・過去の投票一覧 | ぱぐスタ</title>
+<meta name="description" content="ぱぐスタの野球投票一覧です。現在受付中の投票を締切順に、過去の投票と結果をアーカイブでまとめています。受付中のお題はタップで投票ページへ進めます。">
 <link rel="canonical" href="https://baseball.pug-o.jp/vote/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
-<meta property="og:title" content="投票ページ｜受付中・過去の投票一覧 | ぱぐスタ">
+<meta property="og:title" content="投票一覧｜受付中・過去の投票一覧 | ぱぐスタ">
 <meta property="og:description" content="現在受付中の野球投票と、過去の投票結果の一覧です。">
 <meta property="og:url" content="https://baseball.pug-o.jp/vote/">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-vote.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="投票ページ｜受付中・過去の投票一覧 | ぱぐスタ">
+<meta property="og:image:alt" content="投票一覧｜受付中・過去の投票一覧 | ぱぐスタ">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="投票ページ｜受付中・過去の投票一覧 | ぱぐスタ">
+<meta name="twitter:title" content="投票一覧｜受付中・過去の投票一覧 | ぱぐスタ">
 <meta name="twitter:description" content="現在受付中の野球投票と、過去の投票結果の一覧です。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-vote.png">
-<meta name="twitter:image:alt" content="投票ページ｜受付中・過去の投票一覧 | ぱぐスタ">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "投票・アンケート", "item": "https://baseball.pug-o.jp/vote.html"}, {"@type": "ListItem", "position": 3, "name": "投票ページ", "item": "https://baseball.pug-o.jp/vote/"}]}</script>
+<meta name="twitter:image:alt" content="投票一覧｜受付中・過去の投票一覧 | ぱぐスタ">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "投票・アンケート", "item": "https://baseball.pug-o.jp/vote.html"}, {"@type": "ListItem", "position": 3, "name": "投票一覧", "item": "https://baseball.pug-o.jp/vote/"}]}</script>
 <link rel="stylesheet" href="../style.css?v=20261216b">
 <link rel="icon" type="image/png" href="../images/favicon.png">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
@@ -68,43 +68,30 @@
 <main>
   <div class="hero">
     <span class="badge">投票・アンケート</span>
-    <h1>投票ページ</h1>
+    <h1>投票一覧</h1>
     <p>現在受付中の投票と、過去の投票結果をまとめた入口です。受付中のお題はカードをタップすると、その投票専用ページへ直接進めます。</p>
   </div>
 
-  <nav aria-label="パンくず" style="background:#ffffff;color:#14232f;border:1px solid #e2e8f0;border-radius:999px;padding:8px 16px;margin:0 0 14px;font-size:13.5px;line-height:1.7;"><a href="../" style="color:#0f4f86;text-decoration:none;font-weight:700;">トップ</a> <span aria-hidden="true" style="color:#94a3b8;">›</span> <span aria-current="page" style="color:#14232f;font-weight:800;">投票ページ</span></nav>
+  <nav aria-label="パンくず" style="background:#ffffff;color:#14232f;border:1px solid #e2e8f0;border-radius:999px;padding:8px 16px;margin:0 0 14px;font-size:13.5px;line-height:1.7;"><a href="../" style="color:#0f4f86;text-decoration:none;font-weight:700;">トップ</a> <span aria-hidden="true" style="color:#94a3b8;">›</span> <span aria-current="page" style="color:#14232f;font-weight:800;">投票一覧</span></nav>
   <section class="card vote-hub-sec">
     <h2>要点</h2>
     <div class="vote-summary">
-      <div><strong id="vote-open-count">15件</strong><span>現在受付中</span></div>
-      <div><strong>23件</strong><span>過去の投票（結果掲載済み）</span></div>
+      <div><strong id="vote-open-count">14件</strong><span>現在受付中</span></div>
+      <div><strong>25件</strong><span>過去の投票（結果掲載済み）</span></div>
     </div>
     <p>受付中は締切が近い順に並べています。お一人さま1票で、あとから変更・取り消しもできます。投票すると途中結果（割合のみ）が見られ、票数の入った最終結果は締切後に過去アーカイブへ掲載します。</p>
     <p><a href="../vote/">投票コーナーでまとめて投票する →</a>／<a href="archive.html">過去の投票と結果の詳細へ →</a></p>
   </section>
 
   <section class="card vote-hub-sec" id="open">
-    <h2>現在受付中（15件）</h2>
+    <h2>現在受付中（14件）</h2>
     <p>金色の枠と「受付中」バッジが目印です。締切と残り日数を確認して、気になるお題からどうぞ。</p>
-    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-21T23:59:00+09:00">
-      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月21日（月）23:59</span><span class="vote-remain"></span></p>
-      <h3><a href="maeda-yugo-2027-wins-20261214.html">前田悠伍、来季は何勝すると思う？</a></h3>
-      <p class="vote-opts">選択肢4つ：15勝以上／12〜14勝／8〜11勝／7勝以下</p>
-      <p class="vote-cta"><a href="maeda-yugo-2027-wins-20261214.html">この投票のページへ →</a></p>
-    </article>
-    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-21T23:59:00+09:00">
-      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月21日（月）23:59</span><span class="vote-remain"></span></p>
-      <h3><a href="mlb-salary-cap-20261214.html">MLBのぜいたく税が史上最高額、サラリーキャップは必要だと思う？</a></h3>
-      <p class="vote-opts">選択肢4つ：サラリーキャップを導入すべき／ぜいたく税の強化で十分／現行のままでいい／どちらでもない・分からない</p>
-      <p class="vote-cta"><a href="mlb-salary-cap-20261214.html">この投票のページへ →</a></p>
-    </article>
     <article class="vote-card vote-card-open" data-deadline-iso="2026-12-22T23:59:00+09:00">
       <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月22日（火）23:59</span><span class="vote-remain"></span></p>
       <h3><a href="pickoff-limit-20261215.html">牽制球の制限（同一打者にプレート離脱3回まで）、あなたはどう思う？</a></h3>
       <p class="vote-opts">選択肢4つ：賛成、テンポが良くなると思う／もっと厳しくすべき（2回まで）／反対、駆け引きが減ると思う／まずは様子を見て判断したい</p>
       <p class="vote-cta"><a href="pickoff-limit-20261215.html">この投票のページへ →</a></p>
     </article>
-    <details class="list-more vote-more"><summary>もっと見る（受付中・残り12件）</summary>
     <article class="vote-card vote-card-open" data-deadline-iso="2026-12-22T23:59:00+09:00">
       <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月22日（火）23:59</span><span class="vote-remain"></span></p>
       <h3><a href="yanagita-2027-plate-appearances-20261215.html">柳田悠岐、39歳シーズンに規定打席へ到達できると思う？</a></h3>
@@ -117,6 +104,7 @@
       <p class="vote-opts">選択肢4つ：今のまま続けるべき／プロテクト人数を増やすべき／プロテクトを減らして移籍を活性化すべき／人的補償は廃止し金銭のみにすべき</p>
       <p class="vote-cta"><a href="fa-compensation-20261216.html">この投票のページへ →</a></p>
     </article>
+    <details class="list-more vote-more"><summary>もっと見る（受付中・残り11件）</summary>
     <article class="vote-card vote-card-open" data-deadline-iso="2026-12-23T23:59:00+09:00">
       <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月23日（水）23:59</span><span class="vote-remain"></span></p>
       <h3><a href="mune-yuma-2027-target-20261216.html">DeNA・宗佑磨、来季は打率3割と30本塁打の目標を達成すると思う？</a></h3>
@@ -177,18 +165,37 @@
       <p class="vote-opts">選択肢4つ：MLBに残留する／巨人に復帰する／巨人以外のNPB球団へ移る／開幕までに決まらない</p>
       <p class="vote-cta"><a href="sugano-tomoyuki-2027-dest-20261221.html">この投票のページへ →</a></p>
     </article>
+    <article class="vote-card vote-card-open" data-deadline-iso="2026-12-29T23:59:00+09:00">
+      <p class="vote-card-meta"><span class="vote-badge-open">受付中</span><span class="vote-deadline">締切：2026年12月29日（火）23:59</span><span class="vote-remain"></span></p>
+      <h3><a href="maki-shugo-2027-title-20261222.html">DeNA・牧秀悟、来季は打撃タイトルを獲ると思う？</a></h3>
+      <p class="vote-opts">選択肢4つ：本塁打王を獲る／打点王を獲る／本塁打王と打点王の両方を獲る／どちらも届かない</p>
+      <p class="vote-cta"><a href="maki-shugo-2027-title-20261222.html">この投票のページへ →</a></p>
+    </article>
     </details>
   </section>
 
   <section class="card vote-hub-sec" id="past">
-    <h2>過去の投票アーカイブ（23件）</h2>
+    <h2>過去の投票アーカイブ（25件）</h2>
     <p>終了した投票です。各カードに締切日・総票数・最多の選択肢を載せています。選択肢ごとの票数と割合は結果ページで確認できます。</p>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月21日（月）23:59</span><span>総票数：1票</span></p>
+      <h3><a href="past-a8f16ee1e3.html">MLBのぜいたく税が史上最高額、サラリーキャップは必要だと思う？</a></h3>
+      <p class="vote-opts">最多：現行のままでいい 1票（100.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-a8f16ee1e3.html">この投票の結果ページへ →</a></p>
+    </article>
+    <article class="vote-card vote-card-past">
+      <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月21日（月）23:59</span><span>総票数：1票</span></p>
+      <h3><a href="past-c6bde6752a.html">前田悠伍、来季は何勝すると思う？</a></h3>
+      <p class="vote-opts">最多：12〜14勝 1票（100.0%）</p>
+      <p class="vote-cta vote-cta-past"><a href="past-c6bde6752a.html">この投票の結果ページへ →</a></p>
+    </article>
     <article class="vote-card vote-card-past">
       <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月20日（日）23:59</span><span>総票数：1票</span></p>
       <h3><a href="past-d57f636372.html">日本ハム・達孝太、来季は180イニングに届くと思う？</a></h3>
       <p class="vote-opts">最多：120〜149イニング 1票（100.0%）</p>
       <p class="vote-cta vote-cta-past"><a href="past-d57f636372.html">この投票の結果ページへ →</a></p>
     </article>
+    <details class="list-more vote-more"><summary>もっと見る（過去の投票・残り22件）</summary>
     <article class="vote-card vote-card-past">
       <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月20日（日）23:59</span><span>総票数：1票</span></p>
       <h3><a href="past-b76ce5719e.html">阪神の“テルマネー”約32億円、いちばん使ってほしいのは？</a></h3>
@@ -201,7 +208,6 @@
       <p class="vote-opts">最多：先発1勝だけ達成する 1票（100.0%）</p>
       <p class="vote-cta vote-cta-past"><a href="past-0d7a2121da.html">この投票の結果ページへ →</a></p>
     </article>
-    <details class="list-more vote-more"><summary>もっと見る（過去の投票・残り20件）</summary>
     <article class="vote-card vote-card-past">
       <p class="vote-card-meta"><span class="vote-badge-past">終了</span><span class="vote-deadline">締切：2026年12月19日（土）23:59</span><span>総票数：1票</span></p>
       <h3><a href="past-e8ca9f3754.html">来季の新ユニホーム、4球団の中でいちばん好きなのは？</a></h3>
@@ -332,7 +338,9 @@
       <li><a href="geneki-draft-breakout-20261210.html">現役ドラフト2026、来季いちばんブレイクするのは誰だと思う？（締切済み）</a></li>
       <li><a href="hanshin-teru-money-20261213.html">阪神の“テルマネー”約32億円、いちばん使ってほしいのは？（締切済み）</a></li>
       <li><a href="kikuchi-until-50-20261211.html">菊池雄星、何歳まで現役を続けられると思う？（締切済み）</a></li>
-    <details class="list-more vote-more"><summary>もっと見る（締切済み・残り6件）</summary>
+    <details class="list-more vote-more"><summary>もっと見る（締切済み・残り8件）</summary>
+      <li><a href="maeda-yugo-2027-wins-20261214.html">前田悠伍、来季は何勝すると思う？（締切済み）</a></li>
+      <li><a href="mlb-salary-cap-20261214.html">MLBのぜいたく税が史上最高額、サラリーキャップは必要だと思う？（締切済み）</a></li>
       <li><a href="new-uniform-2027-favorite-20261212.html">来季の新ユニホーム、4球団の中でいちばん好きなのは？（締切済み）</a></li>
       <li><a href="pitch-clock-20261209.html">来季から試行されるピッチクロック、あなたはどう思う？（締切済み）</a></li>
       <li><a href="shibata-shishi-2027-first-win-20261212.html">柴田獅子、来季は投打どちらの目標を達成すると思う？（締切済み）</a></li>
