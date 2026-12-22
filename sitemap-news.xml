@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-hiroshima-osera-daichi-tanita-health-award.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:00:00+09:00</news:publication_date>
+      <news:title>広島・大瀬良大地、日本プロ野球選手会のタニタ健康大賞受賞で贈賞式に出席　体組成計3台で1日5回計量、賞金100万円は子どもたちのために</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-yakult-koga-yudai-new-bat-gray-color.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・古賀優大、50グラム軽い新バットで長打力アップへ　カラーバット解禁でグレー採用予定、正捕手91試合出場から上位打線も狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-yakult-matsushita-moiseev-australia-winter-league-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト松下歩叶＆モイセエフ、豪州ウインターリーグから帰国報告　松下は打率.244で規定打席目標、モイセエフは打率.281でプロ初安打と1軍定着へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-yakult-takahashi-keiji-contract-45m-attack.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・高橋奎二、100万円減の年俸4500万円で契約更改　5勝7敗・防御率4.33から「攻める」で30歳シーズンの2桁勝利と規定投球回へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-yamamoto-yoshinobu-dodgers-325m-bargain-three-years.html</loc>
     <news:news>
       <news:publication>
