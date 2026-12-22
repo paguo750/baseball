@@ -44,14 +44,36 @@
 <div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/games/"><span class="hb-p-full">ゲーム一覧</span><span class="hb-p-short">ゲーム</span></a><a href="/board.html"><span class="hb-p-full">掲示板</span><span class="hb-p-short">掲示板</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/standings/">順位表</a><a href="/scores.html">試合結果</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/amateur/koukou/koshien/">甲子園の記憶</a><a href="/players/salary.html">年俸</a><a href="/draft/">ドラフト</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/metrics/">野球指標</a><a href="/cards/">カード図鑑</a><a href="/column/">コラム</a><a href="/youtubers.html">プロ野球YouTuber</a><a href="/season2027/">2027年シーズン</a><a href="/games/">ゲーム一覧</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/vote/">投票</a><a href="/board.html">掲示板</a><a href="/mystadium/">マイスタジアム</a><a href="/points/">ぱぐスタP</a><a href="/points/shop/">ぱぐスタPショップ</a><a href="/training/">しっぽ育成ルーレット（試作）</a><a href="/wakate.html">期待の若手</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
 
-<main>
-  <div class="hero">
+<main class="tr-main">
+<style>
+.tr-main section.card p,.tr-main section.card li{font-size:15.5px;line-height:1.9}
+.tr-main section.card li{margin:10px 0}
+.tr-main section.card ol,.tr-main section.card ul{padding-left:1.45em;margin:8px 0}
+.tr-hero h1{margin-bottom:14px}
+.tr-lead{font-size:16px;line-height:1.85;color:#eef2f7!important}
+.tr-lead b{color:#ffd968}
+.tr-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.tr-chips span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700;line-height:1.4}
+.tr-note{font-size:13px;line-height:1.75;color:#b9c9da!important;margin-top:12px!important}
+.tr-cta{display:block;text-align:center;background:#c9a227;color:#12283f;font-weight:800;font-size:17px;padding:16px 20px;border-radius:999px;text-decoration:none;margin:18px 0 12px}
+.tr-links{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.tr-links a{display:block;text-align:center;color:#ffd968;border:1px solid rgba(255,217,104,.55);border-radius:999px;padding:10px 4px;font-size:13.5px;font-weight:700;text-decoration:none;line-height:1.4}
+.tr-fold summary{cursor:pointer;font-size:19px;font-weight:700;color:var(--navy);line-height:1.45;padding:4px 0;list-style-position:outside}
+.tr-fold summary::marker{color:#c9a227}
+@media (max-width:640px){
+  .tr-main section.card{padding:20px 17px}
+  .tr-links{grid-template-columns:1fr 1fr 1fr}
+  .tr-links a{font-size:12px;padding:11px 1px;white-space:nowrap}
+}
+</style>
+  <div class="hero tr-hero">
     <span class="badge">新作・試作</span>
-    <h1>しっぽ育成ルーレット（新作・試作）</h1>
-    <p><b>要点：最初の1人は無料、2人目からぱぐスタPを1回2P使ってルーレットを回し、選手を育てる「しっぽ育成ルーレット」の試作です。</b>1人20回で完成し、先発6・中継ぎ2・抑え1・野手9の18人チーム、打順、先発ローテまで作れます。</p>
-    <p>試作のため、仕様は予告なく変更される場合があり、データの引き継ぎができない場合もあります。</p>
-    <p><a class="btn" href="play.html" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;padding:14px 28px;border-radius:999px;text-decoration:none">ゲームを始める（試作）</a></p>
-    <p><a href="/points/earn/" style="color:#ffd968">ポイントを貯める</a>／<a href="/points/" style="color:#ffd968">ぱぐスタPページ</a>／<a href="/games/" style="color:#ffd968">ゲーム一覧</a></p>
+    <h1>しっぽ育成ルーレット</h1>
+    <p class="tr-lead"><b>最初の1人は無料。</b>ルーレットを回して選手を育て、18人チームを作るゲームです。打順と先発ローテまで決められます。</p>
+    <div class="tr-chips"><span>最初の1人 無料</span><span>2人目から 1回2P</span><span>1人20回で完成</span><span>18人チーム</span></div>
+    <a class="tr-cta" href="play.html">ゲームを始める（試作）</a>
+    <div class="tr-links"><a href="/points/earn/">ポイントを貯める</a><a href="/points/">ぱぐスタPページ</a><a href="/games/">ゲーム一覧</a></div>
+    <p class="tr-note">試作のため、仕様は予告なく変更される場合があり、データの引き継ぎができない場合もあります。</p>
   </div>
 <!-- pug-adsense-slot-top -->
 <div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
@@ -85,30 +107,37 @@
     </ul>
   </section>
 
-  <section class="card">
-    <h2>育ち方について</h2>
+  <section class="card tr-fold">
+    <details>
+    <summary>育ち方について</summary>
     <p>ルーレットでは、大きな数字ほど出にくくなります。育成タイプの中心能力は上がりやすく、中心でない能力は少し上がりにくくなります。能力が高くなるほど、伸びはゆるやかになります。</p>
     <p>イベントは、能力が上がるものが多い一方で、たまに下がるものもあります。気合いが入ると次のルーレットはいい数字が出やすくなり、「…！？」の溜め演出や、リールが赤く光る演出が出ることもあります。演出は毎回出るわけではありません。</p>
     <p>アイテムは次の1回だけ有効です。集中キャップは能力がさらに上がりやすく、きらめきドリンクはイベントが起きやすく、ぱぐおクッキーは溜め演出が出やすくなります。</p>
+    </details>
   </section>
 
-  <section class="card">
-    <h2>注意事項</h2>
+  <section class="card tr-fold">
+    <details>
+    <summary>注意事項</summary>
     <ul>
       <li>試作です。仕様は予告なく変更される場合があり、データの引き継ぎができない場合もあります。</li>
       <li>選手データはこのブラウザ内に保存されます。ブラウザのデータを消すと選手も消え、復元できません。ポイント自体は<a href="/points/">ぱぐスタPページ</a>の引継ぎコードで守れます。</li>
       <li>作り直しはできません。消費したポイントは戻りません。</li>
       <li>アイコンは準備中です（入手方法は未定）。</li>
     </ul>
+    </details>
   </section>
 
-  <section class="card">
-    <h2>更新履歴</h2>
+  <section class="card tr-fold">
+    <details>
+    <summary>更新履歴</summary>
     <ul>
       <li><b>2026年12月22日</b>：試作として公開。本番のぱぐスタPと接続し、ルーレット1回2P（1人20回で合計40P）・アイテム購入も残高から消費する形にしました。</li>
       <li><b>2026年12月22日</b>：名前を「しっぽ育成ルーレット」に決定しました。</li>
       <li><b>2026年12月22日</b>：最初の1人だけルーレット無料、2人目から1回2Pにしました。</li>
+      <li><b>2026年12月22日</b>：モバイルで読みやすくしました（文字・余白・ボタン・説明の畳み）。</li>
     </ul>
+    </details>
   </section>
 <!-- pug-adsense-slot-bottom -->
 <div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
