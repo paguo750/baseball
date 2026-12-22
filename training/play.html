@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
-<title>ぱぐスタP育成ゲーム（試作）｜ルーレットで選手を育てて18人チームを作る | ぱぐスタ</title>
-<meta name="description" content="ぱぐスタPを1回2P使ってルーレットを回し、選手を育てる育成ゲーム（試作）。1人20回で完成、18人チーム・打順・先発ローテまで作れます。能力平均は約65、イベント発生率40%・30種類。">
+<title>しっぽ育成ルーレット（試作）｜ルーレットで選手を育てて18人チームを作る | ぱぐスタ</title>
+<meta name="description" content="ぱぐスタPを1回2P使ってルーレットを回し、選手を育てる「しっぽ育成ルーレット」（試作）。1人20回で完成、18人チーム・打順・先発ローテまで作れます。">
 <link rel="canonical" href="https://baseball.pug-o.jp/training/play.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
-<meta property="og:title" content="ぱぐスタP育成ゲーム（試作）｜ルーレットで選手を育てて18人チームを作る | ぱぐスタ">
-<meta property="og:description" content="ぱぐスタPを1回2P使ってルーレットを回し、選手を育てる育成ゲーム（試作）。1人20回で完成、18人チームを作れます。">
+<meta property="og:title" content="しっぽ育成ルーレット（試作）｜ルーレットで選手を育てて18人チームを作る | ぱぐスタ">
+<meta property="og:description" content="ぱぐスタPを1回2P使ってルーレットを回し、選手を育てる「しっぽ育成ルーレット」（試作）。1人20回で完成、18人チームを作れます。">
 <meta property="og:url" content="https://baseball.pug-o.jp/training/play.html">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
 <meta property="og:locale" content="ja_JP">
@@ -65,7 +65,16 @@ label.lab{font-size:12px;color:var(--mut);display:block;margin:10px 0 4px}
 .bar{height:10px;background:#e8edf5;border-radius:6px;overflow:hidden}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#5ea0e8);border-radius:6px;transition:width .5s}
 .bar i.max{background:linear-gradient(90deg,var(--gold2),var(--gold))}
-.reels{display:flex;gap:6px;margin:12px 0}
+.reels{display:flex;gap:6px;margin:12px 0;position:relative}
+.reelwrap{position:relative}
+.tailmark{position:absolute;right:-4px;top:-18px;width:30px;height:30px;pointer-events:none;z-index:2}
+.tailmark svg{width:100%;height:100%;overflow:visible}
+.tailmark .curl{fill:none;stroke:#4d4f4e;stroke-width:4.2;stroke-linecap:round}
+.tailmark .tailbase{fill:#f8f4eb;stroke:#d8d2c4;stroke-width:1.6}
+body.spinning .tailmark svg{animation:tailSpin .55s linear infinite;transform-origin:50% 55%}
+.tailmark.pop svg{animation:tailPop .5s ease-out}
+@keyframes tailSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes tailPop{0%{transform:translateY(0) scale(1)}40%{transform:translateY(-5px) scale(1.18) rotate(-10deg)}100%{transform:translateY(0) scale(1)}}
 .reel{flex:1;background:var(--navy);border-radius:12px;padding:8px 2px 9px;text-align:center;color:#fff;border:2px solid transparent}
 .reel .rlab{font-size:10px;opacity:.85}
 .reel .rnum{font-size:34px;font-weight:800;line-height:1.25;font-variant-numeric:tabular-nums}
@@ -278,8 +287,8 @@ body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,bo
 <body>
 <div class="wrap">
 <header class="top">
-  <h1>🐾 ぱぐスタP育成ゲーム（試作）</h1>
-  <div class="sub">試作版です。ルーレット1回2P、アイテム購入も本番のぱぐスタP残高から消費します（称号は累計判定で下がりません）。仕様は予告なく変わる場合があります。<a href="./" style="color:#ffd968">入口・遊び方へ</a>／<a href="/points/earn/" style="color:#ffd968">ポイントを貯める</a></div>
+  <h1>🐾 しっぽ育成ルーレット（新作・試作）</h1>
+  <div class="sub">新作・試作版です。最初の1人はルーレット無料、2人目から1回2Pです。アイテム購入は本番のぱぐスタP残高から消費します（称号は累計判定で下がりません）。仕様は予告なく変わる場合があります。<a href="./" style="color:#ffd968">入口・遊び方へ</a>／<a href="/points/earn/" style="color:#ffd968">ポイントを貯める</a></div>
   <div class="status">
     <div class="iconframe">アイコン<br>準備中</div>
     <div class="nums">
@@ -304,26 +313,26 @@ body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,bo
   </div>
 </header>
 
-<section class="card hidden" id="sec-training">
+<section class="card hidden" id="sec-training" style="position:relative">
   <h2 id="tr-title">育成中</h2>
   <div class="note" id="tr-meta"></div>
   <div class="progress"><i id="tr-prog" style="width:0%"></i></div>
   <div class="note" id="tr-count"></div>
   <div id="tr-abilities"></div>
-  <div class="reels" id="tr-reels"></div>
+  <div class="reelwrap"><div class="reels" id="tr-reels"></div><div class="tailmark" id="tail-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><ellipse class="tailbase" cx="13" cy="29" rx="10" ry="7"/><path class="curl" d="M18 27c10 1 15-6 11-12-3-5-11-4-12 1-1 4 4 7 8 5"/></svg></div></div>
   <div class="banner" id="tr-banner"></div>
   <div class="paguo-line"><svg viewBox="0 0 64 64" role="img" aria-label="ぱぐお"><ellipse cx="13" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(14 13 26)"/><ellipse cx="51" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(-14 51 26)"/><ellipse cx="32" cy="34" rx="21" ry="20" fill="#f8f4eb" stroke="#d8d2c4"/><path d="M50 50c8 0 11-7 7-11-3-3-8-1-8 3 0 3 4 4 6 2" fill="none" stroke="#4d4f4e" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="32" cy="22" rx="13" ry="9" fill="#fff"/><path d="M18 34q5-3 10 0M36 34q5-3 10 0" fill="none" stroke="#4d4f4e" stroke-width="2.6" stroke-linecap="round"/><circle cx="23" cy="37" r="1.8" fill="#4d4f4e"/><circle cx="41" cy="37" r="1.8" fill="#4d4f4e"/><ellipse cx="17" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><ellipse cx="47" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><path d="M29 43q3-2 6 0q-1 3-3 3q-2 0-3-3Z" fill="#4d4f4e"/><path d="M32 46v3M32 49q-3 3-6 1M32 49q3 3 6 1" fill="none" stroke="#4d4f4e" stroke-width="2" stroke-linecap="round"/></svg><div class="say"><b>ぱぐお</b>「<span id="paguo-say">強がるけど、しっぽは正直だし。今日も回すし？</span>」</div></div>
   <div class="chance" id="tr-chance"></div>
   <div class="chance sure hidden" id="tr-kiai">🔥 気合い中：次のルーレットはいい数字が出やすい</div>
-  <div class="grp">育成アイテム（次の1回）キャップ:全能力50%で+1／ドリンク:イベント70%／クッキー:溜め60%</div>
+  <div class="grp">育成アイテム（次の1回）キャップ:さらに上がりやすい／ドリンク:イベントが起きやすい／クッキー:溜めが出やすい</div>
   <div class="items" id="tr-items"></div>
   <button class="btn gold big" id="btn-spin">ルーレットを回す（2P）</button>
   <div class="tr-subrow">
     <button class="btn ghost hidden" id="btn-early">ここで止めて完成させる</button>
     <a class="btn gold hidden" id="btn-grant2" href="/points/earn/" style="text-decoration:none;text-align:center">ポイントを貯める（不足しています）</a>
   </div>
-  <div class="tr-compact-note hidden" id="tr-compact-note">イベント40%（30種類・マイナス系16%）・4回連続なしで5回目確定／溜め20%・赤約3%／ポジション変更1%・サブポジ3%。</div>
-  <div class="note tr-longnote" style="margin-top:8px">1回で全能力がそれぞれ0〜10上がります（大きな数字ほど出にくい確率。平均は約+2.78。選んだ育成タイプの中心能力は大きな数字が出やすく、中心でない能力は出にくくなります。バランス型は全能力が通常配分です）。能力ランクは S=90以上／A=80〜89／B=70〜79／C=60〜69／D=50〜59／E=40〜49／F=30〜39／G=29以下です。投手の球速は能力値と合わせて換算km/hも表示します（能力0=130km/h、30=140km/h、60=150km/h、70=155km/h、90=165km/h、100=170km/h。間は補間して整数で表示）。イベント発生率40%（30種類で、マイナス系は発生時の16%。種類は下の確率説明。発生時は「イベント発生！」の後に縦ルーレットが回って種類が決まります）。4回連続でイベントが起きなければ、5回目はイベント確定です（20回で平均約8.6回・最低4回起きます）。ポジション変更1%、サブポジ習得3%。能力は100でカンストし、100に近いほど伸びにくくなります（現在85〜89は伸び70%、90〜94は50%、95〜99は30%に逓減し、四捨五入。イベントの伸びにもかかります）。20回を待たずに途中で止めて完成させることもできます（止めたら作り直しはできません）。アイテムは次の1回だけ効きます：集中キャップ（12P）＝全能力が50%でさらに+1、きらめきドリンク（8P）＝イベント発生率40%→70%、ぱぐおクッキー（6P）＝溜め演出の発生率20%→60%。アイテムはぱぐスタPで買えて、最初に各1個配布されます。演出は全部が毎回出るわけではなく、たまに出ます：「…！？」溜め演出は1回に20%だけランダムな1リールで起き、そのリールは大きな数字が出やすく結果は4〜10（5以上90%、平均約6.1）。その回の合計が24以上（約3%）の時はリールが赤く光る確定演出になり、その回だけルーレットが長くなります（通常約3.4秒→約4.3秒）。リール回転中はボタンをタップすると早送りできます。</div>
+  <div class="tr-compact-note hidden" id="tr-compact-note">たまにイベントが起きます。しばらく出なければ次は必ず起きます。</div>
+  <div class="note tr-longnote" style="margin-top:8px">ルーレットを回すと5つの能力が上がります。大きな数字ほど出にくく、育成タイプの中心能力は上がりやすく、中心でない能力は少し上がりにくくなります。能力にはSからGまでのランクが付き、投手の球速はkm/hでも表示します。たまにイベントが起き、しばらく出なければ次は必ず起きます。適性が変わったり、サブポジションを習得したりすることもあります。能力が高くなるほど伸びはゆるやかになります。途中で止めて完成させることもできます（止めたら作り直しはできません）。アイテムは次の1回だけ効きます。演出は毎回出るわけではなく、たまに出ます。リール回転中はボタンをタップすると早送りできます。</div>
   <div class="evlog hidden" id="tr-evlog"><h3>イベント履歴</h3><ul id="tr-evlog-list"></ul></div>
   <div id="tr-finish" class="hidden" style="margin-top:12px">
     <div class="banner info show" id="tr-finish-msg"></div>
@@ -350,7 +359,7 @@ body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,bo
   <label class="lab">どういう選手にしたい？（育成タイプ・最初に選択）</label>
   <select id="in-type"></select>
   <div class="type-desc" id="type-desc"></div>
-  <div class="note" style="margin:10px 0">育成は1回2P・1人20回まで（合計40P）。20回回したら終わりで、作り直しはできません。育成タイプの中心能力は上がりやすくなりますが、中心でない能力は少し上がりにくくなり、合計の平均はほぼ変わりません。適性でないポジションに入れると能力が15%下がります（サブポジ習得済みなら低下なし）。選手は過去選手一覧に50人まで残せます。50人に達したら、一覧から選手を選んで削除してから新しい選手を作ってください。</div>
+  <div class="note" style="margin:10px 0">育成は最初の1人だけ無料で、2人目から1回2P・1人20回まで（合計40P）です。アイテム購入は無料枠中もポイント消費です。20回回したら終わりで、作り直しはできません。育成タイプの中心能力は上がりやすくなりますが、中心でない能力は少し上がりにくくなり、適性でないポジションに入れると能力が下がります（サブポジ習得済みなら低下なし）。選手は過去選手一覧に50人まで残せます。50人に達したら、一覧から選手を選んで削除してから新しい選手を作ってください。</div>
   <button class="btn gold big" id="btn-create">この選手の育成を始める</button>
   <div class="warn hidden" id="create-err"></div>
 </section>
@@ -367,7 +376,7 @@ body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,bo
   <div class="orderlist" id="rotation"></div>
   <div class="row"><button class="btn ghost" id="btn-auto-rotation">おすすめローテに自動編成</button></div>
   <div class="note" style="margin-top:6px">↑↓でローテの順番を入れ替えられます。自動編成は合計の高い順（エースが先頭）です。</div>
-  <div class="note" style="margin-top:8px">枠をタップすると、その枠に入れられる過去選手から選べます。チーム力は18人の合計（適性外は15%低下後の値）です。適性でなくてもサブポジ習得済みなら低下なしで補完できます（枠に「サブポジ補完」と表示）。空き・適性外の枠には、下に補完候補が出ます。チーム力の節目でチーム称号が付きます（ぱぐスタPの称号とは別枠です）。</div>
+  <div class="note" style="margin-top:8px">枠をタップすると、その枠に入れられる過去選手から選べます。チーム力は18人の合計です（適性外では下がります）。適性でなくてもサブポジ習得済みなら低下なしで補完できます（枠に「サブポジ補完」と表示）。空き・適性外の枠には、下に補完候補が出ます。チーム力の節目でチーム称号が付きます（ぱぐスタPの称号とは別枠です）。</div>
 </section>
 
 <section class="card">
@@ -378,20 +387,17 @@ body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,bo
 
 <section class="card">
   <details>
-    <summary>ルーレットの確率（0〜10）</summary>
-    <table class="prob" id="prob-table"></table>
-    <div class="note" style="margin-top:10px"><b>育成タイプによる配分の変化</b>（1能力・1回あたり）</div>
-    <table class="prob" id="type-prob-table"></table>
-    <div class="note" style="margin-top:8px">中心能力が1つのタイプ（ホームランバッター等）は中心能力が平均約+4.03、中心でない4能力（メンタル含む）が平均約+2.49です。中心能力が2つの俊足巧打は中心2能力が平均約+3.64、中心でない3能力（メンタル含む）が平均約+2.24です。バランス型は全能力が通常配分（平均約+2.78）です。中心の伸びと他能力の伸びにくさが釣り合うため、選手合計の平均はタイプによらず約325（1能力平均約65、ランクCが中心）です。「…！？」溜め演出が出たリールと、気合い中の次のルーレットは、タイプ配分ではなくそれぞれの専用配分で決まります。能力ランクは S=90以上／A=80〜89／B=70〜79／C=60〜69／D=50〜59／E=40〜49／F=30〜39／G=29以下です。</div>
-    <div class="note" style="margin-top:8px">1能力・1回あたりの確率です。通常配分の平均は約+2.78で、裾を太くして選手ごとのばらつきを大きくしています。20回でイベント・溜め演出込み1能力平均約65（ランクC=60〜69が中心）、選手合計は平均約325（最大500。500は到達困難な上限です）になります。イベント発生率40%で、発生した時の種類は30種類です（下の一覧。％はイベント発生時の内訳で、マイナス系＝ダウン・疲労・小さな故障・スランプ・寝不足・道具トラブルは合計16%です）。4回連続で起きなければ5回目は確定で、1人20回で平均約8.6回・最低4回起きます。ポジション変更1%（適性が別のポジションに変わる）、サブポジ習得3%（低下なしで守れるポジションが増える。適性外の枠でもサブポジなら低下なしで補完できます）。能力100近くでは伸びが逓減します（現在85〜89は伸び70%、90〜94は50%、95〜99は30%、四捨五入。イベントの伸びにもかかります）。育成アイテム（ぱぐスタPで購入、次の1回だけ有効、最初に各1個配布）：集中キャップ12P＝全能力が50%でさらに+1、きらめきドリンク8P＝イベント発生率40%→70%、ぱぐおクッキー6P＝溜め演出発生率20%→60%。アイテムを使わない場合の平均は約325で、アイテム使用回はその分だけ伸びやすくなります。途中で止めて完成させることもできます（残りの回は回せず、作り直しはできません）。いずれも各回ごとに抽選します。演出はたまに出る形です：リール停止直前の「…！？」溜め演出は1回のルーレットで20%だけ発生し、起きるリールは5つのうちランダムな1つで、そのリールの結果は上の配分ではなく4が10%・5が25%・6が30%・7が20%・8が10%・9が4%・10が1%（5以上90%、平均約6.1）で決まります。その回の5リール合計が24以上（約3%、20回で平均約0.7回）の時はリールが赤く光る確定演出になり、その回だけルーレット時間が長くなります（通常約3.4秒→確定演出回は約4.3秒、溜め演出と重なると最大約4.7秒。タップ早送り可。演出だけで結果は変えません）。</div>
-    <div class="note" style="margin-top:10px"><b>イベント30種類（発生時の内訳）</b></div>
+    <summary>育ち方について</summary>
+    <div class="note" style="margin-top:8px">大きな数字ほど出にくくなります。育成タイプの中心能力は上がりやすく、中心でない能力は少し上がりにくくなります。能力が高くなるほど、伸びはゆるやかになります。</div>
+    <div class="note" style="margin-top:8px">イベントは、能力が上がるものが多い一方で、たまに下がるものもあります。気合いが入ると次のルーレットはいい数字が出やすくなります。「…！？」の溜め演出や、リールが赤く光る演出が出ることもありますが、毎回出るわけではありません。</div>
+    <div class="note" style="margin-top:10px"><b>イベントの種類</b></div>
     <div class="note" id="ev-prob-list" style="margin-top:4px"></div>
   </details>
   <details>
     <summary>遊び方・注意事項</summary>
     <div class="note">
-      ・18人チーム（先発6・中継ぎ2・抑え1・野手9）を作る育成ゲームの<b>試作</b>です。仕様は予告なく変更される場合があり、データの引き継ぎができない場合もあります。<br>
-      ・ルーレットは<b>1回2P</b>（1人20回で合計40P）で、本番のぱぐスタP残高から消費します。アイテム購入も同じ残高から消費します。消費しても称号は下がりません（称号は累計獲得で判定）。<br>
+      ・18人チーム（先発6・中継ぎ2・抑え1・野手9）を作る「しっぽ育成ルーレット」の<b>試作</b>です。仕様は予告なく変更される場合があり、データの引き継ぎができない場合もあります。<br>
+      ・ルーレットは<b>最初の1人だけ無料</b>で、<b>2人目から1回2P</b>（1人20回で合計40P）を本番のぱぐスタP残高から消費します。アイテム購入は無料枠中も同じ残高から消費します。消費しても称号は下がりません（称号は累計獲得で判定）。<br>
       ・ぱぐスタPは無償で付与されるポイントで、購入・課金で得るものではありません。現金・景品との交換はできません。<br>
       ・選手データはこのブラウザ内に保存されます。ブラウザのデータを消すと選手も消え、復元できません。ポイント自体はぱぐスタPページの引継ぎコードで守れます。<br>
       ・作り直しはできません（途中で止めて完成させることはできます）。消費したポイントは戻りません。<br>
@@ -415,7 +421,7 @@ body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,bo
   </div>
 </div>
 
-<footer>ぱぐスタP育成ゲーム（試作）<br><a href="./">入口・遊び方</a>／<a href="/games/">ゲーム一覧</a>／<a href="/points/">ぱぐスタPページ</a>／<a href="/points/earn/">ポイントを貯める</a><br>ぱぐお「強く育ててくれし。しっぽは正直だし」</footer>
+<footer>しっぽ育成ルーレット（試作）<br><a href="./">入口・遊び方</a>／<a href="/games/">ゲーム一覧</a>／<a href="/points/">ぱぐスタPページ</a>／<a href="/points/earn/">ポイントを貯める</a><br>ぱぐお「強く育ててくれし。しっぽは正直だし」</footer>
 </div>
 
 <script>
@@ -474,9 +480,9 @@ var TEASE_WEIGHTS=[10,25,30,20,10,4,1]; /* 溜め発生リールの結果（4〜
 var EVENT_RATE=0.40, EVENT_PITY=4, EVENT_EFFECT=4, POS_RATE=0.01, SUB_RATE=0.03;
 /* 育成アイテム（ぱぐスタPで購入・次の1回だけ有効・最初に各1個配布） */
 var ITEMS=[
- {id:"cap",name:"🧢 集中キャップ",price:12,desc:"次のルーレットで全能力が50%の確率でさらに+1（期待値+0.5/能力）"},
- {id:"drink",name:"✨ きらめきドリンク",price:8,desc:"次のルーレットのイベント発生率が40%→70%になる"},
- {id:"cookie",name:"🍪 ぱぐおクッキー",price:6,desc:"次のルーレットの溜め演出（…！？）発生率が20%→60%になる（溜めリールは大きな数字が出やすい）"}
+ {id:"cap",name:"🧢 集中キャップ",price:12,desc:"次のルーレットで全能力がさらに上がりやすくなる"},
+ {id:"drink",name:"✨ きらめきドリンク",price:8,desc:"次のルーレットでイベントが起きやすくなる"},
+ {id:"cookie",name:"🍪 ぱぐおクッキー",price:6,desc:"次のルーレットで溜め演出（…！？）が出やすくなる"}
 ];
 function itemOf(id){for(var i=0;i<ITEMS.length;i++)if(ITEMS[i].id===id)return ITEMS[i];return null;}
 /* 能力100近くで伸びにくくする逓減：現在85〜89は伸び70%、90〜94は50%、95〜99は30%（四捨五入、100は0）。ルーレットとイベントの伸びの両方にかかる */
@@ -539,11 +545,15 @@ function effTotal(p,slot){
   var ok=(p.apt===slot.apt)||(p.subs.indexOf(slot.apt)>=0);
   return ok?total(p):Math.floor(total(p)*PENALTY);
 }
-function defaultState(){return {players:[],team:{},trainingId:null,seq:0,items:{cap:1,drink:1,cookie:1},battingOrder:FIELDER_SLOTS.slice(),rotation:SP_SLOTS.slice()};}
+function defaultState(){return {players:[],team:{},trainingId:null,seq:0,items:{cap:1,drink:1,cookie:1},battingOrder:FIELDER_SLOTS.slice(),rotation:SP_SLOTS.slice(),freeUsed:false};}
 var S;
 try{S=JSON.parse(localStorage.getItem(KEY))||defaultState();}catch(e){S=defaultState();}
 if(!S||typeof S!=="object"||!Array.isArray(S.players))S=defaultState();
 (S.players||[]).forEach(function(p){if(!Array.isArray(p.events))p.events=[];if(typeof p.sinceEvent!=="number")p.sinceEvent=0;if(!Array.isArray(p.subs))p.subs=[];if(typeof p.kiai!=="boolean")p.kiai=false;if(typeof p.type!=="string")p.type="balance";if(!p.armed||typeof p.armed!=="object")p.armed={};if(typeof p.earlyFinish!=="boolean")p.earlyFinish=false;});
+if(typeof S.freeUsed!=="boolean"){ /* 最初の1人無料（Ikeda 2026-12-22）：育成済みがいる既存セーブは無料枠使用済み */
+  S.freeUsed=S.players.some(function(p){return p.spins>0||p.done;});
+  if(!S.freeUsed&&S.players.length===1){S.players[0].free=true;S.freeUsed=true;}
+} 
 if(!S.items||typeof S.items!=="object")S.items={cap:1,drink:1,cookie:1}; /* 既存セーブへ最初に各1個配布 */
 ITEMS.forEach(function(it){if(typeof S.items[it.id]!=="number")S.items[it.id]=0;});
 S.battingOrder=validOrder(S.battingOrder,FIELDER_SLOTS);
@@ -562,7 +572,7 @@ function renderStatus(){
   var pw=teamPower();
   $("st-power").textContent=pw.toLocaleString();
   var tt=teamTitleOf(pw);
-  $("st-teamtitle").textContent="チーム称号「"+tt.name+"」"+(tt.next?"（次の「"+tt.next[1]+"」まであと"+(tt.next[0]-pw).toLocaleString()+"）":"");
+  $("st-teamtitle").textContent="チーム称号「"+tt.name+"」"+(tt.next?"（次は「"+tt.next[1]+"」）":"");
 }
 function renderTeam(){
   var html="",lastGrp="";
@@ -576,7 +586,7 @@ function renderTeam(){
       var ordBadge="";
       var bo=S.battingOrder.indexOf(sl.id);if(bo>=0)ordBadge="・"+(bo+1)+"番";
       var ro=S.rotation.indexOf(sl.id);if(ro>=0)ordBadge="・ローテ"+(ro+1)+"番目";
-      html+='<button class="slot" data-slot="'+sl.id+'"><div class="pos">'+sl.label+ordBadge+"・"+esc(typeOf(p).name)+"・適性"+esc(p.apt)+(p.subs.length?"／サブ"+p.subs.map(esc).join("・"):"")+'</div><div class="nm">'+esc(p.name)+'</div><div class="tot">合計 <b>'+effTotal(p,sl)+"</b> / 500"+(pen?' <span class="pen">適性外-15%</span>':(subCover?' <span class="subok">サブポジ補完（低下なし）</span>':""))+"</div><div class=\"rankline\">"+rankLine(p)+"</div></button>";
+      html+='<button class="slot" data-slot="'+sl.id+'"><div class="pos">'+sl.label+ordBadge+"・"+esc(typeOf(p).name)+"・適性"+esc(p.apt)+(p.subs.length?"／サブ"+p.subs.map(esc).join("・"):"")+'</div><div class="nm">'+esc(p.name)+'</div><div class="tot">合計 <b>'+effTotal(p,sl)+"</b>"+(pen?' <span class="pen">適性外で低下</span>':(subCover?' <span class="subok">サブポジ補完（低下なし）</span>':""))+"</div><div class=\"rankline\">"+rankLine(p)+"</div></button>";
     }else{
       html+='<button class="slot empty" data-slot="'+sl.id+'"><div class="pos">'+sl.label+'</div><div class="nm">空き</div><div class="tot">タップで選手を選ぶ</div></button>';
     }
@@ -632,7 +642,7 @@ function renderSuggest(){
   var box=$("team-suggest");
   if(!rows.length){box.innerHTML="";return;}
   box.innerHTML='<div class="suggest"><b>サブポジ補完の提案</b>（適性・サブポジで低下なしに入れる選手）<br>'+rows.map(function(r){
-    return r.slot.label+(r.cur?"（現在は適性外-15%）":"（空き）")+" ← "+esc(r.best.name)+"（合計"+total(r.best)+"、"+(r.best.apt===r.slot.apt?"適性":"サブポジ補完")+(r.inTeam?"、現在は別の枠":"")+"）"+'<button class="btn gold" data-suggest="'+r.slot.id+"|"+r.best.id+'">この選手で補完</button>';
+    return r.slot.label+(r.cur?"（現在は適性外で低下）":"（空き）")+" ← "+esc(r.best.name)+"（合計"+total(r.best)+"、"+(r.best.apt===r.slot.apt?"適性":"サブポジ補完")+(r.inTeam?"、現在は別の枠":"")+"）"+'<button class="btn gold" data-suggest="'+r.slot.id+"|"+r.best.id+'">この選手で補完</button>';
   }).join("<br>")+"</div>";
   Array.prototype.forEach.call(box.querySelectorAll("[data-suggest]"),function(el){
     el.addEventListener("click",function(){
@@ -699,7 +709,7 @@ function slotOptions(p,selectedId){
     var cur=playerById(S.team[sl.id]);
     var pen=(p.apt!==sl.apt&&p.subs.indexOf(sl.apt)<0);
     var subCover=(p.apt!==sl.apt&&p.subs.indexOf(sl.apt)>=0);
-    return '<option value="'+sl.id+'"'+(sl.id===selectedId?" selected":"")+">"+sl.label+(cur?"（現在："+esc(cur.name)+" "+total(cur)+"）":"（空き）")+(pen?" ※適性外-15%":(subCover?" ※サブポジ補完（低下なし）":""))+"</option>";
+    return '<option value="'+sl.id+'"'+(sl.id===selectedId?" selected":"")+">"+sl.label+(cur?"（現在："+esc(cur.name)+" "+total(cur)+"）":"（空き）")+(pen?" ※適性外で低下":(subCover?" ※サブポジ補完（低下なし）":""))+"</option>";
   }).join("");
 }
 function defaultSlotFor(p){
@@ -742,9 +752,9 @@ function renderTraining(){
   if(!p)document.body.classList.remove("done-mode");
   if(!p)return;
   $("tr-title").textContent="育成中："+p.name;
-  $("tr-meta").textContent=(p.kind==="pitcher"?"投手":"野手")+"・"+typeOf(p).name+"・適性"+p.apt+(p.subs.length?"／サブ"+p.subs.join("・"):"")+"・合計"+total(p)+" / 500";
+  $("tr-meta").textContent=(p.kind==="pitcher"?"投手":"野手")+"・"+typeOf(p).name+"・適性"+p.apt+(p.subs.length?"／サブ"+p.subs.join("・"):"")+"・合計"+total(p)+"";
   $("tr-prog").style.width=(p.spins/MAX_SPINS*100)+"%";
-  $("tr-count").textContent="ルーレット "+p.spins+" / "+MAX_SPINS+"回（残り"+(MAX_SPINS-p.spins)+"回）・ぱぐスタP残高 "+balance()+"P";
+  $("tr-count").textContent="ルーレット "+p.spins+" / "+MAX_SPINS+"回（残り"+(MAX_SPINS-p.spins)+"回）"+(p.free?"・最初の1人は無料です":"・ぱぐスタP残高 "+balance()+"P");
   $("tr-abilities").innerHTML=ABIL[p.kind].map(function(a,i){
     var v=p.abilities[i];
     return '<div class="ability"><div class="ahead"><span>'+(typeOf(p).focus.indexOf(i)>=0?"★":"")+a+(v>=CAP?"（カンスト）":"")+'</span><b>'+rankBadge(v)+" "+v+(p.kind==="pitcher"&&i===0?' <small>'+kmh(v)+'</small>':"")+'</b></div><div class="bar"><i class="'+(v>=CAP?"max":"")+'" style="width:'+v+'%"></i></div></div>';
@@ -763,7 +773,7 @@ function renderTraining(){
   else{
     ch.classList.remove("hidden");
     if(p.sinceEvent>=EVENT_PITY){ch.className="chance sure";ch.textContent="★ 次回イベント確定！ ★（イベント発生済み "+evCount+"回）";}
-    else{ch.className="chance";ch.textContent="イベント40%（あと"+(EVENT_PITY-p.sinceEvent)+"回連続なしで次回確定）・発生済み"+evCount+"回";}
+    else{ch.className="chance";ch.textContent="たまにイベントが起きます（あと"+(EVENT_PITY-p.sinceEvent)+"回出なければ次回確定）・発生済み"+evCount+"回";}
   }
   var sayEl=$("paguo-say");
   if(sayEl){
@@ -800,16 +810,16 @@ function renderTraining(){
       save();renderAll();
     });
   });
-  $("btn-grant2").classList.toggle("hidden",done||balance()>=COST);
+  $("btn-grant2").classList.toggle("hidden",done||p.free||balance()>=COST);
   $("tr-compact-note").classList.toggle("hidden",done);
   $("btn-early").classList.toggle("hidden",done||p.spins<=0);
   $("btn-early").disabled=spinning||modalOpen;
   $("btn-spin").classList.toggle("hidden",done);
-  $("btn-spin").disabled=modalOpen||(!spinning&&balance()<COST);
-  $("btn-spin").textContent=spinning?"回転中…（タップで早送り）":(balance()<COST?"ぱぐスタPが足りません（下の「ポイントを貯める」へ）":"ルーレットを回す（2P）");
+  $("btn-spin").disabled=modalOpen||(!spinning&&!p.free&&balance()<COST);
+  $("btn-spin").textContent=spinning?"回転中…（タップで早送り）":(p.free?"ルーレットを回す（無料・最初の1人）":(balance()<COST?"ぱぐスタPが足りません（下の「ポイントを貯める」へ）":"ルーレットを回す（2P）"));
   $("tr-finish").classList.toggle("hidden",!done);
   if(done){
-    $("tr-finish-msg").innerHTML=esc(p.name)+"（"+esc(typeOf(p).name)+"）の育成が終わりました"+(p.earlyFinish?"（"+p.spins+"回で途中で止めて完成）":"")+"。合計"+total(p)+" / 500。作り直しはできません。<br><span class=\"rankline\">"+rankLine(p)+"</span><br>ランク：S=90以上／A=80〜89／B=70〜79／C=60〜69／D=50〜59／E=40〜49／F=30〜39／G=29以下";
+    $("tr-finish-msg").innerHTML=esc(p.name)+"（"+esc(typeOf(p).name)+"）の育成が終わりました"+(p.earlyFinish?"（"+p.spins+"回で途中で止めて完成）":"")+"。合計"+total(p)+"。作り直しはできません。<br><span class=\"rankline\">"+rankLine(p)+"</span>";
     $("tr-slot").innerHTML=slotOptions(p,defaultSlotFor(p));
   }
 }
@@ -823,7 +833,7 @@ var EV_ROULETTE_TIME=1900; /* 縦ルーレットが回って止まるまでの�
 /* イベント30種類（発生時の内訳、合計100%）。マイナス系（ダウン・疲労・小さな故障・スランプ・寝不足・道具トラブル）は発生時の21%→16%へ少し減らし、減らした5%はプラス系へ寄せた（Ikeda 2026-12-22）。増えた期待値は基礎配分を平均約-0.04/能力/回下げて相殺し、平均約325を維持する */
 var EVENTS=[
 {id:"up",label:"能力アップ",pct:8,cat:"up",desc:"ランダムな1能力+4"},
-{id:"kiai",label:"🔥 気合い",pct:10,cat:"kiai",desc:"次のルーレットはいい数字が出やすい（平均約+4.2、5以上42%。最終回は全能力+1に振り替え）"},
+{id:"kiai",label:"🔥 気合い",pct:10,cat:"kiai",desc:"次のルーレットはいい数字が出やすい"},
 {id:"all",label:"全能力+1",pct:6,cat:"all",desc:"全能力+1"},
 {id:"kaigan",label:"大開眼",pct:3,cat:"kaigan",desc:"ランダムな1能力+8"},
 {id:"weak",label:"弱点克服",pct:7,cat:"weak",desc:"いちばん低い能力+5"},
@@ -960,7 +970,7 @@ function applyEvent(kind,p,gains,preAbilities){
   switch(kind){
     case "up": gains[ai]+=4; return ev("up",FLAVOR_PICK(EV_UP_FLAVOR),names[ai]+"がイベントで+4",ai,4);
     case "kiai":
-      if(p.spins<MAX_SPINS){p.kiai=true;return ev("up","気合いが入った！","気合い中：次のルーレットはいい数字が出やすい（平均約+4.2）");}
+      if(p.spins<MAX_SPINS){p.kiai=true;return ev("up","気合いが入った！","気合い中：次のルーレットはいい数字が出やすい");}
       for(var gi=0;gi<5;gi++)gains[gi]+=1;
       return ev("up","最後まで気合い十分！","気合い（最終回のため全能力+1に振り替え）");
     case "all": for(var gi=0;gi<5;gi++)gains[gi]+=1; return ev("up","全体的に調子が上がってきた！","全能力がイベントで+1");
@@ -1015,10 +1025,13 @@ function spin(){
   var p=playerById(S.trainingId);
   if(spinning){skipSpin=true;return;}
   if(!p||modalOpen||p.spins>=MAX_SPINS)return;
-  if(balance()<COST){banner("down","ぱぐスタPが足りません（必要"+COST+"P、残高"+balance()+"P）。「ポイントを貯める」で貯めてから回してください。");renderTraining();return;}
-  spinning=true;skipSpin=false;spinTimers=[];
-  var spendRes=spendProd(COST);
-  if(!spendRes.ok){spinning=false;banner("down","ぱぐスタPが足りません（必要"+COST+"P、残高"+spendRes.total+"P）。");renderAll();return;}
+  var cost=p.free?0:COST; /* 最初の1人は無料、2人目から1回2P */
+  if(cost>0&&balance()<cost){banner("down","ぱぐスタPが足りません（必要"+cost+"P、残高"+balance()+"P）。「ポイントを貯める」で貯めてから回してください。");renderTraining();return;}
+  spinning=true;skipSpin=false;spinTimers=[];document.body.classList.add("spinning");var _tm=$("tail-mark");if(_tm)_tm.classList.remove("pop");
+  if(cost>0){
+    var spendRes=spendProd(cost);
+    if(!spendRes.ok){spinning=false;document.body.classList.remove("spinning");banner("down","ぱぐスタPが足りません（必要"+cost+"P、残高"+spendRes.total+"P）。");renderAll();return;}
+  }
   p.spins+=1;
   var preAbilities=p.abilities.slice();
   var kiaiActive=!!p.kiai;p.kiai=false;
@@ -1087,7 +1100,7 @@ function spin(){
     renderTrainingBarsOnly(p);
     if(stopped===gains.length){
       spinTimers.forEach(clearTimeout);spinTimers=[];
-      spinning=false;reelsEl.classList.remove("glow");
+      spinning=false;document.body.classList.remove("spinning");reelsEl.classList.remove("glow");var _tm2=$("tail-mark");if(_tm2){_tm2.classList.remove("pop");void _tm2.offsetWidth;_tm2.classList.add("pop");}
       if(p.spins>=MAX_SPINS)p.done=true;
       save();renderAll();
       evts.forEach(function(e){
@@ -1133,7 +1146,7 @@ function spin(){
   });
 }
 function renderTrainingBarsOnly(p){
-  $("tr-meta").textContent=(p.kind==="pitcher"?"投手":"野手")+"・"+typeOf(p).name+"・適性"+p.apt+(p.subs.length?"／サブ"+p.subs.join("・"):"")+"・合計"+total(p)+" / 500";
+  $("tr-meta").textContent=(p.kind==="pitcher"?"投手":"野手")+"・"+typeOf(p).name+"・適性"+p.apt+(p.subs.length?"／サブ"+p.subs.join("・"):"")+"・合計"+total(p)+"";
   var heads=document.querySelectorAll("#tr-abilities .ability");
   heads.forEach(function(el,i){
     el.querySelector("b").innerHTML=rankBadge(p.abilities[i])+" "+p.abilities[i]+(p.kind==="pitcher"&&i===0?" <small>"+kmh(p.abilities[i])+"</small>":"");
@@ -1155,9 +1168,9 @@ function updateTypeDesc(){
   var list=TYPES[createKind],t=list[list.length-1];
   for(var i=0;i<list.length;i++)if(list[i].id===$("in-type").value)t=list[i];
   if(t.focus.length){
-    $("type-desc").textContent=t.desc+"★中心能力："+t.focus.map(function(i){return ABIL[createKind][i];}).join("・")+"。中心でない能力（メンタル含む）は上がりにくくなり、合計の平均は約325でほぼ変わりません。";
+    $("type-desc").textContent=t.desc+"★中心能力："+t.focus.map(function(i){return ABIL[createKind][i];}).join("・")+"。中心でない能力（メンタル含む）は少し上がりにくくなります。";
   }else{
-    $("type-desc").textContent=t.desc+"合計の平均は他のタイプとほぼ同じです。";
+    $("type-desc").textContent=t.desc+"偏りなく育ちます。";
   }
 }
 $("in-type").addEventListener("change",updateTypeDesc);
@@ -1177,7 +1190,7 @@ $("btn-create").addEventListener("click",function(){
   if(S.players.length>=MAX_PLAYERS){err.textContent="過去選手が50人の上限に達しています。下の過去選手一覧から選手を選んで削除してから、新しい選手を作ってください。";err.classList.remove("hidden");return;}
   err.classList.add("hidden");
   S.seq+=1;
-  var p={id:"p"+S.seq+"_"+Date.now(),name:name,kind:createKind,type:$("in-type").value,apt:$("in-apt").value,subs:[],abilities:[0,0,0,0,0],spins:0,done:false,events:[],sinceEvent:0,kiai:false,armed:{},earlyFinish:false,createdAt:new Date().toISOString()};
+  var p={id:"p"+S.seq+"_"+Date.now(),name:name,kind:createKind,type:$("in-type").value,apt:$("in-apt").value,subs:[],abilities:[0,0,0,0,0],spins:0,done:false,events:[],sinceEvent:0,kiai:false,armed:{},earlyFinish:false,free:!S.freeUsed,createdAt:new Date().toISOString()};if(p.free)S.freeUsed=true; /* 無料枠は最初の1人の作成で使用済みに（削除しての作り直し防止） */
   S.players.push(p);S.trainingId=p.id;save();
   $("in-name").value="";$("tr-reels").innerHTML="";$("tr-banner").className="banner";
   renderAll();
@@ -1205,23 +1218,17 @@ $("btn-bench").addEventListener("click",function(){
 });
 $("btn-reset").addEventListener("click",function(){
   if(!confirm("育成データを全部消して最初からにしますか？（ぱぐスタPの残高・称号は減りません）"))return;
-  S=defaultState();save();$("tr-reels").innerHTML="";renderAll();
+  var _freeUsed=S.freeUsed;S=defaultState();S.freeUsed=_freeUsed;save();$("tr-reels").innerHTML="";renderAll();
 });
 
-$("prob-table").innerHTML="<tr><th>上がる数字</th><th>確率</th></tr>"+WEIGHTS.map(function(w,i){
-  return "<tr><td>+"+i+"</td><td>"+w+"%</td></tr>";
-}).join("");
-$("ev-prob-list").innerHTML=EVENTS.map(function(e){return "<b>"+e.label+"</b> "+e.pct+"%（"+e.desc+"）";}).join("／");
-$("type-prob-table").innerHTML="<tr><th>数字</th><th>通常</th><th>中心1つ</th><th>他</th><th>中心2つ</th><th>他</th></tr>"+WEIGHTS.map(function(w,i){
-  return "<tr><td>+"+i+"</td><td>"+w+"%</td><td>"+FOCUS1_WEIGHTS[i]+"%</td><td>"+LOW1_WEIGHTS[i]+"%</td><td>"+FOCUS2_WEIGHTS[i]+"%</td><td>"+LOW2_WEIGHTS[i]+"%</td></tr>";
-}).join("");
+$("ev-prob-list").innerHTML=EVENTS.map(function(e){return "<b>"+e.label+"</b>";}).join("／");
 
 function drawCard(){
   var cv=$("cardimg"),ctx=cv.getContext("2d");
   var g=ctx.createLinearGradient(0,0,1200,675);g.addColorStop(0,"#12294d");g.addColorStop(1,"#1b3a6b");
   ctx.fillStyle=g;ctx.fillRect(0,0,1200,675);
   ctx.fillStyle="#e8b93e";ctx.fillRect(0,0,1200,10);
-  ctx.fillStyle="#fff";ctx.font="bold 44px sans-serif";ctx.fillText("🐾 ぱぐスタP育成ゲーム",56,84);
+  ctx.fillStyle="#fff";ctx.font="bold 44px sans-serif";ctx.fillText("🐾 しっぽ育成ルーレット",56,84);
   ctx.font="26px sans-serif";ctx.fillStyle="rgba(255,255,255,.85)";
   ctx.fillText("マイチーム（試作）",56,126);
   ctx.beginPath();ctx.arc(140,250,74,0,Math.PI*2);
@@ -1262,7 +1269,7 @@ $("btn-save-img").addEventListener("click",function(){
   a.click();
 });
 $("btn-copy-post").addEventListener("click",function(){
-  var txt="ぱぐスタP育成ゲーム（試作）でチーム力"+teamPower().toLocaleString()+"、チーム称号は「"+teamTitleOf(teamPower()).name+"」、称号は「"+titleOf(earnedTotal())+"」でした🐾";
+  var txt="しっぽ育成ルーレット（試作）でチーム力"+teamPower().toLocaleString()+"、チーム称号は「"+teamTitleOf(teamPower()).name+"」、称号は「"+titleOf(earnedTotal())+"」でした🐾";
   if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){alert("投稿文をコピーしました");});
   else prompt("投稿文",txt);
 });
