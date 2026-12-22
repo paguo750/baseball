@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-wallner-offseason-moves-best-fan-reactions-sato-teruaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T01:00:00+09:00</news:publication_date>
+      <news:title>阪神のオフ補強は「12球団で一番良い」と他球団ファンも羨望　ウォルナー獲得でFA3人＋新外国人2人、佐藤輝明カブス移籍後の日本一奪還へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-fighters-rookie-joint-training-2027-kamagaya-free-stand-komoda.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T01:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、新人合同自主トレは2027年1月6日から鎌ケ谷で開催　土日祝は内野スタンド無料開放、ドラ1二刀流・菰田陽生の第一歩を近くで見られる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-fighters-isobata-ryota-akiyama-school-graduation-ito-hiromi-sync.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T01:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・五十幡亮汰、広島・秋山翔吾との「秋山塾」を卒業しエスコン単独自主トレへ　20年ドラフト同期5人でカブス移籍の伊藤大海にもエール</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-giants-oda-shoki-u18-sakakibara-watanabe-4hits-frustration.html</loc>
     <news:news>
       <news:publication>
