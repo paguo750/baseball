@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-dena-ishida-yutaro-police-chief-number18-160innings.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T02:00:00+09:00</news:publication_date>
+      <news:title>DeNA・石田裕太郎、一日警察署長で「犯罪に完封勝利、詐欺も防御率も0」　背番号18の来季は開幕投手と160イニング、東克樹を追い越す決意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hiroshima-fa-compensation-softbank-lotte-list-morishita-sakakura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T02:00:00+09:00</news:publication_date>
+      <news:title>広島、森下暢仁・坂倉将吾のFA人的補償決定は越年へ　ソフトバンクから対象者リスト到着、ロッテ分と見比べて熟考</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-wallner-offseason-moves-best-fan-reactions-sato-teruaki.html</loc>
     <news:news>
       <news:publication>
