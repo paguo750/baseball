@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-dena-sano-keita-junk-sports-29years-league-title.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T21:00:00+09:00</news:publication_date>
+      <news:title>DeNA・佐野恵太、『ジャンクSPORTS』収録に参加し「緊張したが楽しかった」　三森大貴・岩田将貴・深沢鳳介らと出演、来季は1998年以来29年ぶりのリーグ優勝へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-hanshin-hawaii-v-trip-murakami-fushimi-kudo-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T21:00:00+09:00</news:publication_date>
+      <news:title>阪神、ハワイ優勝旅行から帰国し村上頌樹はクジラ4、5回・伏見寅威は初V旅行満喫・工藤泰成は毎日ジム通い　過去最大約400人参加の2年連続V旅行を終え3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-yakult-swallows-wings-square-swallow-nest-moriya.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T21:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト新2軍施設「スワローズ ウィングス スクエア」に本物のツバメの巣　ひなが巣立つまで工事工程を変更、来年3月7日にオープニングゲーム</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-sugano-tomoyuki-rockies-fan-vote-vs-si-giants-return.html</loc>
     <news:news>
       <news:publication>
