@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-lotte-tomosugi-atsuki-contract-australia-winter-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・友杉篤輝、現状維持の年俸3800万円で契約更改　豪州ウインターリーグ帰国翌日にサインし、来季は「一年間出続けて規定打席」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-hanshin-ishii-koki-training-ishii-daichi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ7・石井康輝、SGLで自主トレ公開　同姓・石井大智直伝のキャッチボールを取り入れ、最速154キロから「まずは155キロ、のちのち160キロ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-okamoto-kazuma-npb-lockout-inquiry-rumor.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ・岡本和真、ロックアウト中に「NPBでプレー可能か問い合わせた」との未確認情報がトレンド入り　巨人ファンは歓喜も保険問題で実現は容易でない見方</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-oda-shoki-joining-press-conference-number-55.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:00:00+09:00</news:publication_date>
+      <news:title>巨人D1位・織田翔希、入団会見で背番号55を初披露　松坂大輔先輩の言葉に感謝し、田中瑛斗＆杉内・内海両コーチのサプライズ登壇に「びっくり」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-lotte-suzuki-shota-takabe-ueda-contract-renewal.html</loc>
     <news:news>
       <news:publication>
