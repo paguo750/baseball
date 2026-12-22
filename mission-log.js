@@ -173,6 +173,22 @@
     save(s);
     return { ok: true, total: s.total, earned: s.earned, cost: item.cost };
   }
+  // 汎用消費（Ikeda 2026-12-22：育成ゲームのルーレット1回2P・
+  // アイテム購入など）。残高 total だけを減らし、称号判定の累計
+  // earned は減らさない。残高不足なら何も引かずに short を返す。
+  function spendPoints(cost) {
+    cost = Math.floor(cost);
+    var s = refresh();
+    if (!(cost > 0))
+      return { ok: false, reason: 'invalid', total: s.total, earned: s.earned };
+    if (s.total < cost)
+      return { ok: false, reason: 'short', total: s.total, earned: s.earned,
+               cost: cost };
+    s.total -= cost;
+    save(s);
+    updateStrip(s);
+    return { ok: true, total: s.total, earned: s.earned, cost: cost };
+  }
   function save(s) {
     try { localStorage.setItem(PKEY, JSON.stringify(s)); } catch (e) {}
   }
@@ -310,7 +326,8 @@
     load: load, save: save, refresh: refresh, titleOf: titleOf,
     missionDefs: missionDefs, todayKey: todayKey, TITLES: TITLES,
     awardOnce: awardOnce,
-    SHOP_ITEMS: SHOP_ITEMS, spend: spend, isUnlocked: isUnlocked,
+    SHOP_ITEMS: SHOP_ITEMS, spend: spend, spendPoints: spendPoints,
+    isUnlocked: isUnlocked,
     FREE_UNTIL: FREE_UNTIL, isFreePeriod: isFreePeriod,
     enabled: POINTS_ENABLED
   };
