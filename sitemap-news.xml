@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-softbank-morishita-fa-acquisition-questions.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・森下暢仁のFA獲得に球団内部から疑問の声　Aランクで人的補償の可能性、厚い先発陣の中で問われる補強の真価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-cubs-sato-teruaki-right-field-longevity.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明、右翼起用が選手寿命を延ばす鍵に　鈴木誠也の穴を埋め、攻守交代の往復でランニング量を稼ぐ米関係者の見立て</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-lotte-sakakura-compensation-fujioka-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・坂倉将吾のFA人的補償候補、藤岡裕大がプロテクト外れる可能性　今季9試合出場と小園海斗加入で二遊間の立場に変化</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-oda-shoki-visits-giants-ballpark.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:00:00+09:00</news:publication_date>
+      <news:title>織田翔希、巨人入団表明から4日でジャイアンツ球場を訪問　気温1度の寒空に学ラン姿、背番号55の18歳が新天地の施設を見学</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-makihara-kota-softbank-giants-development-catcher.html</loc>
     <news:news>
       <news:publication>
