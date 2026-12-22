@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-yoshida-masataka-giants-takahashi-hisanori-top-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚の巨人入りを高橋尚成氏が「補強の筆頭候補」と希望　松井秀喜監督の巨人に大物メジャーリーガー獲得の可能性</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-fighters-shibata-leo-ohtani-successor-rival-praise-breakout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柴田獅子、他球団が「大谷翔平の真の後継者」と絶賛　投手防御率2.03・打者打率.355で来季ブレークとセンター起用法に注目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-kyomoto-shin-utsunomiya-aoisei-contract-20261222.html</loc>
     <news:news>
       <news:publication>
