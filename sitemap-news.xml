@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-ishikawa-shingo-sakakura-fa-compensation-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・石川慎吾、坂倉将吾FA人的補償の候補に浮上　2軍で打率.371・OPS1.040の元巨人強打者、33歳と1軍打率.121がプロテクト判断の鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-okamoto-murakami-a-imai-f-mlb-fa-report-card-martinez-s.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:00:00+09:00</news:publication_date>
+      <news:title>岡本和真＆村上宗隆はA評価、今井達也はF　米メディアのFA通信簿で元日本ハム・ソフトバンクのマルティネスは最高S、グリフィンA・スアレスC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-kozono-kaito-number3-saburo-kakunaka.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・小園海斗の背番号は3に決定へ　サブロー監督が13年背負い角中勝也も長年着けた番号、坂倉将吾9・山口航輝8で一桁は埋まる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-dena-ishida-yutaro-police-chief-number18-160innings.html</loc>
     <news:news>
       <news:publication>
