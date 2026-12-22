@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-makihara-kota-softbank-giants-development-catcher.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:00:00+09:00</news:publication_date>
+      <news:title>牧原巧汰、ソフトバンクで2年連続戦力外から巨人育成へ　「6年間、結果を出さないといけないと追い詰め過ぎていた」とノートに整理した再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-mexican-league-mlb-lockout-120-players-ohtani.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平も対象に、メキシカンリーグがMLBロックアウト長期化時の受け入れを正式発表　20球団で最大120人、各球団1人は年俸自由交渉のフランチャイズ選手に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-inoue-haruto-uniform-number-97-to-26.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:00:00+09:00</news:publication_date>
+      <news:title>巨人・井上温大、背番号「97」から「26」へ変更　内海哲也コーチの伝統番号、今季初の規定投球回＆10勝で2年前の阿部前監督の却下を乗り越えた</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-fighters-shibata-leo-interview-afterword-wakkanai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柴田獅子、合理的で大人びた20歳の素顔　稚内を「ちない」と読み違え、小学校訪問では児童のサインに「僕もそっちタイプでした」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-ohtani-shohei-50-50-ball-lawsuit-settlement.html</loc>
     <news:news>
       <news:publication>
