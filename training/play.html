@@ -130,7 +130,7 @@ footer{font-size:12px;color:var(--mut);text-align:center;line-height:1.8;margin-
 .evcard.down .evtitle{color:#ffb3b3;text-shadow:0 3px 0 #6e2430,0 6px 18px rgba(0,0,0,.45)}
 .evcard.info .evtitle{color:#bcd6ff;text-shadow:0 3px 0 #274b8f,0 6px 18px rgba(0,0,0,.45)}
 .evflavor{position:relative;font-size:16px;font-weight:700;line-height:1.6;margin-bottom:12px}
-.evdetail{position:relative;background:rgba(255,255,255,.94);color:var(--ink);border-radius:13px;padding:12px;font-size:15px;font-weight:700;line-height:1.75;margin-bottom:14px}
+.evdetail{position:relative;background:rgba(255,255,255,.94);color:#1c2430;border-radius:13px;padding:12px;font-size:15px;font-weight:700;line-height:1.75;margin-bottom:14px}
 .evdetail .up{color:#0d6b3e}.evdetail .down{color:#a12c2c}.evdetail .info{color:#1d4f96}
 .evdetail .big{font-size:22px}
 .evcard .btn{position:relative;min-width:160px}
@@ -145,7 +145,7 @@ footer{font-size:12px;color:var(--mut);text-align:center;line-height:1.8;margin-
 .evcard.rolling .evroulette{display:block}
 .evcard.rolling .evflavor,.evcard.rolling .evdetail,.evcard.rolling .btn{display:none}
 .evstrip{will-change:transform}
-.evitem{height:48px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:19px;font-weight:900;color:var(--ink);border-bottom:1px dashed #dde4ee}
+.evitem{height:48px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:19px;font-weight:900;color:#1c2430;border-bottom:1px dashed #dde4ee}
 .evitem small{font-size:12px;font-weight:700;opacity:.75}
 .evitem.k-up{background:#fff3c4}.evitem.k-kiai{background:#ffe3c2}.evitem.k-all{background:#dbeafe}
 .evitem.k-kaigan{background:linear-gradient(90deg,#f5d0fe,#fde68a)}.evitem.k-weak{background:#ccfbf1}.evitem.k-down{background:#fee2e2}
@@ -351,6 +351,7 @@ body.training-mode .item button{min-width:0;padding:5px 1px;font-size:10px;white
   .paguo-line .say{color:#f0dfae}
   .paguo-line .say b{color:#ffd968}
   .chance,.suggest{background:#2b2517;color:#ffd968;border-color:#6b5716}
+  .item.armed{background:#3a2f10;color:#f0dfae}
   .bar,.progress{background:#2a3850}
   body.training-mode #tr-banner:not(.show){background:#141e2d;color:#c2cddd}
   .banner.up{background:#e6f6ee;color:#0d6b3e}
@@ -985,7 +986,7 @@ function startEventRoulette(){
   var target=-1;
   for(var i=items.length-1;i>=items.length-EV_PATTERN.length;i--){if(items[i]===main.kind){target=i;break;}}
   $("ev-strip").innerHTML=items.map(function(k){
-    return '<div class="evitem k-'+EV_KINDS[k].cat+'">'+EV_KINDS[k].label+'<small>'+EV_KINDS[k].pct+'</small></div>';
+    return '<div class="evitem k-'+EV_KINDS[k].cat+'">'+EV_KINDS[k].label+'</div>';
   }).join("");
   var strip=$("ev-strip");
   strip.style.transition="none";
