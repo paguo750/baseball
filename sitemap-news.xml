@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-softbank-inagawa-ryuta-morishita-fa-compensation-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・稲川竜汰、森下暢仁FA人的補償の候補に浮上　最速152キロ・大学MVPのドラ2右腕、左膝手術と1試合登板がプロテクト判断の鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-dena-maki-shugo-bat-change-okamoto-model-30-homeruns.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T23:00:00+09:00</news:publication_date>
+      <news:title>DeNA・牧秀悟、岡本和真モデルへのバット変更で初の30本塁打　WBCの危機感から復帰後28発、来季はグリップを太くしてキャリアハイ更新へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-softbank-yanagita-yuki-neck-surgery-chikugo-training-100percent.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐、首手術から筑後で始動し状態「100％」　打率.302・19本塁打の16年目から、17年目は規定打席とリーグ4連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-hanshin-sekimoto-kentaro-apology-investment-trouble-activity-resume.html</loc>
     <news:news>
       <news:publication>
