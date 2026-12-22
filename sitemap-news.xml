@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-yamamoto-yoshinobu-dodgers-325m-bargain-three-years.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:00:00+09:00</news:publication_date>
+      <news:title>山本由伸、ドジャース12年3億2500万ドル契約から3年で「歴史に残る格安契約」と米記者　通算33勝・防御率2.61、WS MVPのエースへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-soyogi-eishin-kia-tigers-field-coordinator-hanshin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T17:00:00+09:00</news:publication_date>
+      <news:title>阪神退団の梵英心氏、韓国KIAタイガースのフィールドコーディネーターに就任　日韓タイガースで指導、1軍と2軍を巡回へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-hanada-chiba-murayama-contract-winter-league.html</loc>
     <news:news>
       <news:publication>
