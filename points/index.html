@@ -102,10 +102,11 @@
     <h2>ポイントの貯め方</h2>
     <ul>
       <li><b>ベストドラフトメーカー</b>：ドラフトを終えると、その回の平均点数の1/10（四捨五入）が入ります。ただし<b>加算は1日に1回だけ</b>です（年度・球団を変えても同じです）。</li>
+      <li><b>球団運営ゲーム</b>：自分のチームが<b>リーグ優勝または日本一</b>になると<b>5P</b>が入ります。こちらも<b>加算は1日に1回だけ</b>です。</li>
       <li><b>デイリーミッション</b>：掲示板にコメント、ニュースを見る、試合結果を確認、勝敗予想、選手名鑑を見る、の5つです。</li>
     </ul>
     <p>貯まる場面はこれから<b>順次増えていきます</b>（他のゲームや予想企画など）。今のうちに貯めておくと、使い道が展開されたときに先に進めます。</p>
-    <p><a href="/draft/maker.html">ベストドラフトメーカーで遊ぶ</a>／<a href="/news/">今日のニュースを見る</a>／<a href="/players/">選手名鑑を見る</a></p>
+    <p><a href="/draft/maker.html">ベストドラフトメーカーで遊ぶ</a>／<a href="/game/play.html">球団運営ゲームで遊ぶ</a>／<a href="/news/">今日のニュースを見る</a>／<a href="/players/">選手名鑑を見る</a></p>
   </section>
 
   <section class="card">
@@ -163,7 +164,7 @@
       <li>将来、景品を出す場合は、景品表示法等の法令確認を事前に行ったうえで判断します。</li>
       <li>付与ルール・称号・使い道は、予告なく変更したり終了したりする場合があります。その場合もポイントの補償はできません。</li>
       <li>不正な方法で取得したポイントは、無効になる場合があります。</li>
-      <li>付与には上限があります（デイリーミッションは各1日1回まで、ベストドラフトメーカーは1日1回まで）。上限を超えた分は加算されません。</li>
+      <li>付与には上限があります（デイリーミッションは各1日1回まで、ベストドラフトメーカーは1日1回まで、球団運営ゲームの優勝ボーナスは1日1回まで）。上限を超えた分は加算されません。</li>
       <li>氏名・メールアドレスなどの個人情報は集めていません。ポイントの記録は端末内だけに保存され、サーバーへ送信されることはありません。</li>
     </ul>
   </section>
@@ -195,7 +196,7 @@
     return ('0000000' + h.toString(16)).slice(-8);
   }
   function encodeCode(s) {
-    var payload = JSON.stringify({ v: 1, t: s.total, e: s.earned, u: s.unlocks, d: s.days, l: s.login, m: s.missions });
+    var payload = JSON.stringify({ v: 1, t: s.total, e: s.earned, u: s.unlocks, d: s.days, l: s.login, m: s.missions, a: s.awards });
     var b64 = btoa(unescape(encodeURIComponent(payload)))
       .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     return 'PAGUSTAP1.' + b64 + '.' + checksum(b64);
@@ -214,7 +215,8 @@
                earned: (typeof o.e === 'number' && o.e >= total)
                  ? Math.floor(o.e) : total,
                unlocks: (o.u && typeof o.u === 'object') ? o.u : {},
-               days: o.d || {}, login: o.l || {}, missions: o.m || {} };
+               days: o.d || {}, login: o.l || {}, missions: o.m || {},
+               awards: (o.a && typeof o.a === 'object') ? o.a : {} };
     } catch (e) { return null; }
   }
   // アイコン（Ikeda 2026-12-22）：枠だけ先に作り、未設定時は「準備中」。
