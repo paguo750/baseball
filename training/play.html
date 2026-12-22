@@ -282,12 +282,87 @@ body.training-mode .item button{white-space:nowrap}
 }
 
 body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,body.training-mode.done-mode .grp,body.training-mode.done-mode .items,body.training-mode.done-mode .tr-subrow{display:none!important}
+
+/* モバイル見やすさ改善（Ikeda 2026-12-22）：ステータス欄の縦潰れ修理・文字と余白・タップ領域 */
+.status{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center}
+.iconframe{width:52px;height:52px;flex:none}
+.status .nums{min-width:0;font-size:13.5px;line-height:1.8}
+.teampower{min-width:0;max-width:118px}
+.teamtitle{overflow-wrap:anywhere}
+.top h1{font-size:20px;line-height:1.45}
+.top .sub{font-size:13px;line-height:1.8;opacity:1;color:#dbe6f2}
+.top .sub a{display:inline-block;padding:2px 4px;font-weight:700}
+.card{padding:16px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:13.5px;line-height:1.85;color:#526174}
+label.lab{font-size:13.5px;font-weight:700;color:var(--ink);margin:14px 0 5px}
+input[type=text],select{font-size:16px;padding:13px;min-height:50px}
+.seg button{min-height:50px;font-size:16px}
+.btn{min-height:46px}
+.row .btn{flex:1;text-align:center}
+.grp{font-size:14px;margin:16px 0 8px}
+.slot{padding:11px}
+.slot .nm{font-size:15px}
+.slot .tot{font-size:13px}
+.rankline{font-size:11.5px;line-height:2}
+.slot .rankline{font-size:11px}
+.orderrow{font-size:14px;padding:9px 10px}
+.orderrow button{min-width:44px;min-height:40px}
+.past .meta{font-size:12.5px;line-height:1.7}
+.past button{min-height:42px}
+details summary{font-size:15px;padding:12px 0}
+details+details{border-top:1px solid var(--line);margin-top:6px}
+.item .iname{font-size:15px}
+.item .idesc{font-size:13.5px;line-height:1.75}
+.item button{min-height:42px;font-size:13px}
+.type-desc{font-size:13.5px;line-height:1.8;padding:10px 12px}
+body.training-mode #sec-training h2{font-size:17px}
+body.training-mode #tr-meta,body.training-mode #tr-count{font-size:12.5px;line-height:1.55}
+body.training-mode .ability .ahead{font-size:13.5px}
+body.training-mode .bar{height:7px}
+body.training-mode .reel .rlab{font-size:11px}
+body.training-mode #tr-banner{font-size:12.5px}
+body.training-mode .paguo-line .say{font-size:12.5px;line-height:1.55}
+body.training-mode .chance{font-size:12.5px;white-space:normal;overflow:visible;text-overflow:clip}
+body.training-mode .grp{font-size:12.5px}
+body.training-mode .item .iname{font-size:12px}
+body.training-mode .item button{min-height:36px;font-size:11px}
+body.training-mode #btn-spin{min-height:56px;font-size:17px}
+body.training-mode .tr-subrow .btn{min-height:44px;font-size:12.5px}
+body.training-mode .tr-compact-note{font-size:11.5px}
+.tailmark{left:2px;right:auto;top:-15px;width:26px;height:26px}
+body.training-mode .item .irow{display:grid;grid-template-columns:1.4fr .8fr;gap:4px}
+body.training-mode .item .cnt{grid-column:1/-1;width:auto}
+body.training-mode .item button{min-width:0;padding:5px 1px;font-size:10px;white-space:nowrap}
+@media (max-height:720px){
+  body.training-mode .ability .ahead{font-size:12.5px}
+  body.training-mode .chance{font-size:11.5px;white-space:normal;overflow:visible;text-overflow:clip}
+  body.training-mode .item button{min-height:32px}
+  body.training-mode #btn-spin{min-height:50px}
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#101722;--card:#1a2434;--ink:#eef2f7;--mut:#b7c2d1;--line:#34445c}
+  .note{color:#c2cddd}
+  .slot,.item,.orderrow,.type-desc{background:#141e2d}
+  input[type=text],select,.seg button{background:#141e2d;color:var(--ink)}
+  .btn.ghost{background:#243248;color:#e8eef7}
+  .slot .tot b,.past .tot,.grp,.item .iname,.orderrow .ono,details summary,.evlog h3{color:#ffd968}
+  .paguo-line{background:#2b2517;border-color:#6b5716}
+  .paguo-line .say{color:#f0dfae}
+  .paguo-line .say b{color:#ffd968}
+  .chance,.suggest{background:#2b2517;color:#ffd968;border-color:#6b5716}
+  .bar,.progress{background:#2a3850}
+  body.training-mode #tr-banner:not(.show){background:#141e2d;color:#c2cddd}
+  .banner.up{background:#e6f6ee;color:#0d6b3e}
+  .banner.down{background:#fdeaea;color:#a12c2c}
+  .banner.info{background:#eaf1fd;color:#1d4f96}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header class="top">
-  <h1>🐾 しっぽ育成ルーレット（新作・試作）</h1>
+  <h1>🐾 しっぽ育成ルーレット（試作）</h1>
   <div class="sub">新作・試作版です。最初の1人はルーレット無料、2人目から1回2Pです。アイテム購入は本番のぱぐスタP残高から消費します（称号は累計判定で下がりません）。仕様は予告なく変わる場合があります。<a href="./" style="color:#ffd968">入口・遊び方へ</a>／<a href="/points/earn/" style="color:#ffd968">ポイントを貯める</a></div>
   <div class="status">
     <div class="iconframe">アイコン<br>準備中</div>
@@ -324,14 +399,14 @@ body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,bo
   <div class="paguo-line"><svg viewBox="0 0 64 64" role="img" aria-label="ぱぐお"><ellipse cx="13" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(14 13 26)"/><ellipse cx="51" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(-14 51 26)"/><ellipse cx="32" cy="34" rx="21" ry="20" fill="#f8f4eb" stroke="#d8d2c4"/><path d="M50 50c8 0 11-7 7-11-3-3-8-1-8 3 0 3 4 4 6 2" fill="none" stroke="#4d4f4e" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="32" cy="22" rx="13" ry="9" fill="#fff"/><path d="M18 34q5-3 10 0M36 34q5-3 10 0" fill="none" stroke="#4d4f4e" stroke-width="2.6" stroke-linecap="round"/><circle cx="23" cy="37" r="1.8" fill="#4d4f4e"/><circle cx="41" cy="37" r="1.8" fill="#4d4f4e"/><ellipse cx="17" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><ellipse cx="47" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><path d="M29 43q3-2 6 0q-1 3-3 3q-2 0-3-3Z" fill="#4d4f4e"/><path d="M32 46v3M32 49q-3 3-6 1M32 49q3 3 6 1" fill="none" stroke="#4d4f4e" stroke-width="2" stroke-linecap="round"/></svg><div class="say"><b>ぱぐお</b>「<span id="paguo-say">強がるけど、しっぽは正直だし。今日も回すし？</span>」</div></div>
   <div class="chance" id="tr-chance"></div>
   <div class="chance sure hidden" id="tr-kiai">🔥 気合い中：次のルーレットはいい数字が出やすい</div>
-  <div class="grp">育成アイテム（次の1回）キャップ:さらに上がりやすい／ドリンク:イベントが起きやすい／クッキー:溜めが出やすい</div>
+  <div class="grp">育成アイテム（次の1回だけ有効）</div>
   <div class="items" id="tr-items"></div>
   <button class="btn gold big" id="btn-spin">ルーレットを回す（2P）</button>
   <div class="tr-subrow">
     <button class="btn ghost hidden" id="btn-early">ここで止めて完成させる</button>
     <a class="btn gold hidden" id="btn-grant2" href="/points/earn/" style="text-decoration:none;text-align:center">ポイントを貯める（不足しています）</a>
   </div>
-  <div class="tr-compact-note hidden" id="tr-compact-note">たまにイベントが起きます。しばらく出なければ次は必ず起きます。</div>
+  <div class="tr-compact-note hidden" id="tr-compact-note">回転中はタップで早送りできます。</div>
   <div class="note tr-longnote" style="margin-top:8px">ルーレットを回すと5つの能力が上がります。大きな数字ほど出にくく、育成タイプの中心能力は上がりやすく、中心でない能力は少し上がりにくくなります。能力にはSからGまでのランクが付き、投手の球速はkm/hでも表示します。たまにイベントが起き、しばらく出なければ次は必ず起きます。適性が変わったり、サブポジションを習得したりすることもあります。能力が高くなるほど伸びはゆるやかになります。途中で止めて完成させることもできます（止めたら作り直しはできません）。アイテムは次の1回だけ効きます。演出は毎回出るわけではなく、たまに出ます。リール回転中はボタンをタップすると早送りできます。</div>
   <div class="evlog hidden" id="tr-evlog"><h3>イベント履歴</h3><ul id="tr-evlog-list"></ul></div>
   <div id="tr-finish" class="hidden" style="margin-top:12px">
@@ -772,8 +847,8 @@ function renderTraining(){
   if(done){ch.classList.add("hidden");}
   else{
     ch.classList.remove("hidden");
-    if(p.sinceEvent>=EVENT_PITY){ch.className="chance sure";ch.textContent="★ 次回イベント確定！ ★（イベント発生済み "+evCount+"回）";}
-    else{ch.className="chance";ch.textContent="たまにイベントが起きます（あと"+(EVENT_PITY-p.sinceEvent)+"回出なければ次回確定）・発生済み"+evCount+"回";}
+    if(p.sinceEvent>=EVENT_PITY){ch.className="chance sure";ch.textContent="★ 次回イベント確定！ ★";}
+    else{ch.className="chance";ch.textContent="たまにイベント発生（あと"+(EVENT_PITY-p.sinceEvent)+"回で確定）";}
   }
   var sayEl=$("paguo-say");
   if(sayEl){
