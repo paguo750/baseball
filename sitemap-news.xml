@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-lotte-suzuki-shota-takabe-ueda-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:00:00+09:00</news:publication_date>
+      <news:title>ロッテ契約更改、鈴木昭汰は5400万円増の1億500万円で大台突破＆高部瑛斗は1000万円減の4000万円、上田希由翔は500万円増の2500万円</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-hanshin-sakamoto-seishiro-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:00:00+09:00</news:publication_date>
+      <news:title>阪神・坂本誠志郎、現状維持の年俸1億円で契約更改　キャプテンとして連覇に貢献しベストナイン＆ゴールデングラブ賞をダブル受賞</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-orix-mori-tomoya-ota-ryo-contract-renewal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:00:00+09:00</news:publication_date>
+      <news:title>オリックス契約更改、森友哉は1億2000万円減の2億8000万円で新たに2年契約＆太田椋は5000万円増の1億2000万円で大台突破</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-yoshida-masataka-giants-takahashi-hisanori-top-candidate.html</loc>
     <news:news>
       <news:publication>
