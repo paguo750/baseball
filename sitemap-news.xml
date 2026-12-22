@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-rakuten-muneyama-rui-8homers-rookie-support-okada.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:00:00+09:00</news:publication_date>
+      <news:title>楽天・宗山塁、左手TFCC損傷から復帰し8本塁打・OPS.795で長打開花　新人サポートを約束し明大後輩・岡田啓吾との二遊間へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-chunichi-fukumoto-yuma-bat-heavier-kondo-makino.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:00:00+09:00</news:publication_date>
+      <news:title>中日・福元悠真、長打力アップへバットを860〜890グラムに重量化　21試合打率.306から牧秀悟・古賀優大にも打撃を学ぶ決意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-sakamoto-seishiro-staff-environment-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・坂本誠志郎、契約更改で1時間超交渉の訴えは裏方スタッフの環境改善　現状維持1億円、トレーナー・スコアラーへの配慮求め3連覇＆日本一へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-ohtani-50-50-ball-lawsuit-settlement.html</loc>
     <news:news>
       <news:publication>
