@@ -130,7 +130,8 @@
     return { id: 'draft-' + y, label: y + '年ドラフト解放', cost: 30 };
   });
   function load() {
-    var s = { total: 0, earned: 0, unlocks: {}, days: {}, login: {}, missions: {} };
+    var s = { total: 0, earned: 0, unlocks: {}, days: {}, login: {},
+              missions: {}, awards: {} };
     try {
       var raw = localStorage.getItem(PKEY);
       if (raw) {
@@ -142,7 +143,7 @@
           s.earned = (typeof o.earned === 'number' && isFinite(o.earned) &&
                       o.earned >= 0) ? Math.floor(o.earned) : s.total;
           if (s.earned < s.total) s.earned = s.total;
-          ['days', 'login', 'missions', 'unlocks'].forEach(function (k) {
+          ['days', 'login', 'missions', 'unlocks', 'awards'].forEach(function (k) {
             if (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k]))
               s[k] = o[k];
           });
@@ -233,12 +234,39 @@
       }
     });
     // 古い記録は90日分だけ残す（合計・連続記録はそのまま）
-    ['days', 'missions'].forEach(function (k) {
+    ['days', 'missions', 'awards'].forEach(function (k) {
       var keys = Object.keys(s[k]).sort();
       while (keys.length > 90) { delete s[k][keys.shift()]; changed = true; }
     });
     if (changed) save(s);
     return s;
+  }
+  // 1日1回だけの付与（Ikeda 2026-12-22：球団運営ゲームで優勝したら5P）。
+  // 記録は awards[日付][id] に置く。ドラフトメーカーの加算記録 days とは
+  // 別枠なので、互いの1日1回判定を潰し合わない。
+  // 付与できたら {added:pts,total,earned}、今日分が済んでいたら
+  // {added:0,already:true,total,earned} を返す。
+  function awardOnce(id, pts) {
+    var s = refresh();
+    if (!POINTS_ENABLED)
+      return { added: 0, paused: true, total: s.total, earned: s.earned };
+    var today = todayKey();
+    if (!s.awards[today] || typeof s.awards[today] !== 'object')
+      s.awards[today] = {};
+    if (s.awards[today][id])
+      return { added: 0, already: true, total: s.total, earned: s.earned };
+    s.awards[today][id] = pts;
+    s.total += pts;
+    s.earned += pts;
+    save(s);
+    updateStrip(s);
+    return { added: pts, total: s.total, earned: s.earned };
+  }
+  function updateStrip(s) {
+    var link = document.getElementById('pagusta-p-strip-total');
+    if (!link || !POINTS_ENABLED) return;
+    link.innerHTML = '🐾 ぱぐスタP <b style="color:#ffd968">' +
+      s.total.toLocaleString('ja-JP') + 'P</b> ' + titleOf(s.earned).name;
   }
   function strip(s) {
     if (document.getElementById('pagusta-p-strip')) return;
@@ -261,7 +289,7 @@
         s.total.toLocaleString('ja-JP') + 'P</b> ' + t.name
       : '🐾 ぱぐスタP <b style="color:#ffd968">準備中</b>';
     bar.innerHTML =
-      '<a href="/points/" style="color:#fdf3d7;text-decoration:none;' +
+      '<a id="pagusta-p-strip-total" href="/points/" style="color:#fdf3d7;text-decoration:none;' +
       'white-space:nowrap;overflow:hidden;text-overflow:ellipsis" ' +
       'aria-label="ぱぐスタPページへ">' + left + '</a>' +
       '<a href="/points/earn/" style="background:#c9a227;color:#12283f;' +
@@ -281,6 +309,7 @@
   window.PagustaP = {
     load: load, save: save, refresh: refresh, titleOf: titleOf,
     missionDefs: missionDefs, todayKey: todayKey, TITLES: TITLES,
+    awardOnce: awardOnce,
     SHOP_ITEMS: SHOP_ITEMS, spend: spend, isUnlocked: isUnlocked,
     FREE_UNTIL: FREE_UNTIL, isFreePeriod: isFreePeriod,
     enabled: POINTS_ENABLED
