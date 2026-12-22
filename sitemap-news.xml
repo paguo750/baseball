@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-sugano-tomoyuki-rockies-fan-vote-vs-si-giants-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T20:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、ロッキーズ陰の功労者のファン投票と米誌の再契約否定で評価真っ二つ　12勝・154回1/3最多も8月以降1勝8敗、巨人復帰含む去就へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-cubs-sato-teruaki-immediate-core-heavy.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T20:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明、加入直後から主力必須と米メディア　三冠王39本塁打・6年191億円契約への重圧、鈴木誠也との違いも指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-oda-shoki-max-contract-100million.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・織田翔希、契約金1億円＋出来高5000万円・年俸1600万円の最高条件で仮契約　球団高卒ドラ1初のダブルMAX、背番号55で入団会見</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-22-giants-urada-shunsuke-batting-90percent-recovery.html</loc>
     <news:news>
       <news:publication>
