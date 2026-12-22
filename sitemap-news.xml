@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-ichiro-takahashi-satoshi-roommate-shippu-boxes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:00:00+09:00</news:publication_date>
+      <news:title>イチローと同部屋だった高橋智氏が明かす段ボールの山　父が送った湿布を寝る前に足へ全部貼り「お前、臭えなぁ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-kimura-taisei-ikusei-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・木村大成、戦力外から育成再契約で「燃え尽きるまでここでやる」　1軍登板なしの5年間、支配下返り咲きへ筑後で再始動</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-chunichi-neo-akira-kudo-kimiyasu-guidance-hint.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:00:00+09:00</news:publication_date>
+      <news:title>中日・根尾昂、工藤公康監督の指導で「これいい」が何個も　ランニングからトレーニングまで見てもらう濃密な秋季キャンプ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-rakuten-muneyama-rui-8homers-rookie-support-okada.html</loc>
     <news:news>
       <news:publication>
