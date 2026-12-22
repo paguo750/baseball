@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-murakami-griffin-martinez-bargain-contracts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T05:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆はお買い得契約7位、元巨人グリフィン2位・元日本ハム＆ソフトバンクのマルティネス3位　米識者が選ぶ昨オフFA掘り出し物10傑</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-takahashi-haruto-sgl-restart.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、ハワイV旅行帰国翌朝にSGLで再始動　16勝・勝率.842で沢村賞の左腕が午前10時前にキャッチボール、3連覇へ超速始動</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-carp-kuribayashi-slider-left-batters.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T05:00:00+09:00</news:publication_date>
+      <news:title>広島・栗林良吏、先発2年目へスライダー改良でくせ者対策　左打者被打率.187でも浦田・岩田・度会への粘りを課題に、1イニング14.32球の効率をさらに磨く</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-ishikawa-shingo-sakakura-fa-compensation-candidate.html</loc>
     <news:news>
       <news:publication>
