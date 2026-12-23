@@ -197,6 +197,62 @@
     }
     document.getElementById('lb-calendar').innerHTML = cells.join('');
   }
+  function moreEarnHtml() {
+    // 受け取り画面の下の「もっとポイントを貯める」回遊導線（Ikeda 2026-12-23）。
+    // 今日の残り・累計の次の節目・ゲームを、その人の状態に合わせて出す。
+    var P = window.PagustaP;
+    if (!P) return '';
+    var s = P.refresh();
+    var items = [];
+    function card(href, icon, title, note) {
+      items.push('<a href="' + href + '" style="display:block;background:#ffffff;color:#12283f;border:2px solid #e3d3a1;border-radius:12px;padding:12px 14px;text-decoration:none">' +
+        '<span style="display:block;font-weight:800;font-size:1rem">' + icon + ' ' + title + '</span>' +
+        '<span style="display:block;font-size:.88rem;color:#5a6b7d;margin-top:2px">' + note + '</span></a>');
+    }
+    var lb = P.loginBonusInfo ? P.loginBonusInfo(s) : null;
+    if (lb && !lb.claimed) {
+      card('/points/login-bonus/', '🎁', 'ログインボーナス +' + lb.availablePts + 'P',
+           '今日の分がまだ受け取れます');
+    }
+    var defs = P.missionDefs(s);
+    var claimable = defs.filter(function (m) { return m.claimable; });
+    var todo = defs.filter(function (m) { return !m.done && !m.claimed; });
+    claimable.slice(0, 2).forEach(function (m) {
+      card('/points/earn/#missions', '🎁', esc(m.label) + ' +' + m.pts + 'P',
+           '達成済みです。受け取るボタンを押してください');
+    });
+    todo.slice(0, Math.max(0, 3 - claimable.length)).forEach(function (m) {
+      card(m.href, '⬜', esc(m.label) + ' +' + m.pts + 'P',
+           '今日のデイリーミッションです');
+    });
+    if (!claimable.length && !todo.length) {
+      card('/news/', '📰', '今日のニュースを見る',
+           '今日のデイリーミッションは全部受け取り済みです');
+    }
+    if (P.cumulativeMissions) {
+      var best = null;
+      P.cumulativeMissions(s).forEach(function (m) {
+        if (m.next && m.claimablePts === 0) {
+          var left = m.next.target - m.count;
+          if (!best || left < best.left) best = { m: m, left: left };
+        }
+      });
+      if (best) {
+        card(best.m.href, '🏅', '累計ミッションの次の節目まで',
+             esc(best.m.label) + ' あと' + best.left + best.m.unit + 'で +' + best.m.next.pts + 'P');
+      }
+    }
+    card('/draft/maker.html', '⚾', 'ベストドラフトメーカー',
+         'ドラフトを終えるとポイントが入ります（1日1回）');
+    card('/game/play.html', '🏟️', '球団運営ゲーム',
+         'リーグ優勝または日本一で5P（1日1回）');
+    return '<div style="margin-top:18px;padding-top:16px;border-top:2px dashed #c9a227;text-align:left">' +
+      '<p style="margin:0 0 4px;font-weight:800;font-size:1.1rem;text-align:center">🌱 もっとポイントを貯める</p>' +
+      '<p style="margin:0 0 12px;text-align:center;color:#5a4300;font-size:.92rem">次にできることを、あなたの状態に合わせて並べました。</p>' +
+      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px">' +
+      items.join('') + '</div>' +
+      '<p style="margin:12px 0 0;text-align:center"><a href="/points/earn/" style="font-weight:800;color:#12283f">ポイントを貯めるコーナーを全部見る →</a></p></div>';
+  }
   function showClaim(added, total) {
     var el = document.getElementById('pp-claim-result');
     if (!el) return;
@@ -214,7 +270,7 @@
       '<a href="/training/" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;border-radius:999px;padding:8px 18px;margin:2px;text-decoration:none">🎰 しっぽ育成ルーレット</a>' +
       '<a href="/draft/maker.html" style="display:inline-block;background:#ffffff;color:#12283f;font-weight:800;border:2px solid #c9a227;border-radius:999px;padding:6px 16px;margin:2px;text-decoration:none">⚾ ベストドラフトメーカー</a>' +
       '<a href="/geneki-draft/" style="display:inline-block;background:#ffffff;color:#12283f;font-weight:800;border:2px solid #c9a227;border-radius:999px;padding:6px 16px;margin:2px;text-decoration:none">🔄 現役ドラフトメーカー</a>' +
-      '</p></div>';
+      '</p>' + moreEarnHtml() + '</div>';
     el.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
   document.addEventListener('click', function (e) {
