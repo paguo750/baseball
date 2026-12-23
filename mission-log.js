@@ -129,6 +129,22 @@
                     2009, 2010, 2011].map(function (y) {
     return { id: 'draft-' + y, label: y + '年ドラフト解放', cost: 30 };
   });
+  // ポイント配布・消費の集計（Ikeda 2026-12-23）：受け取った／使った瞬間に
+  // ポイント数入りのGA4イベントを送る（例 pagusta_claim_2p）。
+  // イベント数×ポイント数で配布・消費の合計が計算できる。
+  // 個人を特定する情報は送らない（ポイント数・種別・残高のみ）。
+  function trackPoints(kind, pts, source, total) {
+    pts = Math.floor(pts);
+    if (!(pts > 0)) return;
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'pagusta_' + kind + '_' + pts + 'p', {
+          points: pts, value: pts, source: source || '',
+          total_after: total, transport_type: 'beacon'
+        });
+      }
+    } catch (e) {}
+  }
   function load() {
     var s = { total: 0, earned: 0, unlocks: {}, days: {}, login: {},
               missions: {}, awards: {}, cumulative: {} };
@@ -171,12 +187,13 @@
     s.total -= item.cost;
     s.unlocks[id] = todayKey();
     save(s);
+    trackPoints('spend', item.cost, 'shop-' + id, s.total);
     return { ok: true, total: s.total, earned: s.earned, cost: item.cost };
   }
   // 汎用消費（Ikeda 2026-12-22：育成ゲームのルーレット1回2P・
   // アイテム購入など）。残高 total だけを減らし、称号判定の累計
   // earned は減らさない。残高不足なら何も引かずに short を返す。
-  function spendPoints(cost) {
+  function spendPoints(cost, source) {
     cost = Math.floor(cost);
     var s = refresh();
     if (!(cost > 0))
@@ -186,6 +203,7 @@
                cost: cost };
     s.total -= cost;
     save(s);
+    trackPoints('spend', cost, source || 'spend-points', s.total);
     updateStrip(s);
     return { ok: true, total: s.total, earned: s.earned, cost: cost };
   }
@@ -410,6 +428,7 @@
     s.login.bonusTotal = (s.login.bonusTotal || 0) + pts;
     lastLoginGrant = pts;
     save(s);
+    trackPoints('claim', pts, 'login-bonus', s.total);
     updateStrip(s);
     return { added: pts, total: s.total, earned: s.earned };
   }
@@ -429,6 +448,7 @@
     s.total += m.pts;
     s.earned += m.pts;
     save(s);
+    trackPoints('claim', m.pts, 'mission-' + id, s.total);
     updateStrip(s);
     return { added: m.pts, total: s.total, earned: s.earned };
   }
@@ -453,6 +473,7 @@
     s.total += added;
     s.earned += added;
     save(s);
+    trackPoints('claim', added, 'cumulative-' + (id || 'all'), s.total);
     updateStrip(s);
     return { added: added, total: s.total, earned: s.earned };
   }
@@ -483,6 +504,7 @@
     s.total += pts;
     s.earned += pts;
     save(s);
+    trackPoints('claim', pts, id, s.total);
     updateStrip(s);
     return { added: pts, total: s.total, earned: s.earned };
   }
@@ -633,7 +655,7 @@
     cumulativeMissions: cumulativeMissions,
     claimLoginBonus: claimLoginBonus, claimMission: claimMission,
     claimCumulative: claimCumulative, claimableTotal: claimableTotal,
-    awardOnce: awardOnce,
+    awardOnce: awardOnce, trackPoints: trackPoints,
     SHOP_ITEMS: SHOP_ITEMS, spend: spend, spendPoints: spendPoints,
     isUnlocked: isUnlocked,
     FREE_UNTIL: FREE_UNTIL, isFreePeriod: isFreePeriod,
