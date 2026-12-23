@@ -477,6 +477,66 @@
     updateStrip(s);
     return { added: added, total: s.total, earned: s.earned };
   }
+  // ドラフトメーカー1000人達成記念プレゼント（Ikeda 2026-12-23）：
+  // 2026年12月23日・24日の2日間だけ、ぱぐスタPページの
+  // 「ドラフトメーカー、1000人達成記念プレゼント」リンクを押すと
+  // 100Pを1人1回だけ付与する。期間外は付与しない。
+  // 受け取り記録は cumulative.awarded（引継ぎコードにも含まれる
+  // 一度きりの記録）に置き、日をまたいでも二重付与しない。
+  // 集計：受け取り瞬間に pagusta_claim_100p（source=
+  // draft-maker-1000-present）と専用イベント
+  // pagusta_draft1000_present を送る。GA4で専用イベントの
+  // イベント数を数えると、受け取った人数（端末数）が分かる。
+  var PRESENT = { id: 'draft-maker-1000-present', pts: 100,
+                  from: '2026-12-23', until: '2026-12-24',
+                  hideAfter: '2026-12-31' };
+  function presentInfo(s) {
+    s = s || load();
+    var today = todayKey();
+    var c = cumulativeState(s);
+    var claimed = !!c.awarded[PRESENT.id] ||
+      Object.keys(s.awards).some(function (d) {
+        return s.awards[d] && s.awards[d][PRESENT.id];
+      });
+    return { id: PRESENT.id, pts: PRESENT.pts,
+             from: PRESENT.from, until: PRESENT.until,
+             claimed: claimed,
+             inPeriod: today >= PRESENT.from && today <= PRESENT.until,
+             ended: today > PRESENT.until,
+             visible: today <= PRESENT.hideAfter,
+             claimable: POINTS_ENABLED && !claimed &&
+               today >= PRESENT.from && today <= PRESENT.until };
+  }
+  function claimPresent() {
+    var s = refresh();
+    if (!POINTS_ENABLED)
+      return { added: 0, paused: true, total: s.total, earned: s.earned };
+    var info = presentInfo(s);
+    if (info.claimed)
+      return { added: 0, already: true, total: s.total, earned: s.earned };
+    if (!info.inPeriod)
+      return { added: 0, ended: info.ended, notReady: !info.ended,
+               total: s.total, earned: s.earned };
+    var today = todayKey();
+    if (!s.awards[today] || typeof s.awards[today] !== 'object')
+      s.awards[today] = {};
+    s.awards[today][PRESENT.id] = PRESENT.pts;
+    cumulativeState(s).awarded[PRESENT.id] = PRESENT.pts;
+    s.total += PRESENT.pts;
+    s.earned += PRESENT.pts;
+    save(s);
+    trackPoints('claim', PRESENT.pts, PRESENT.id, s.total);
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'pagusta_draft1000_present', {
+          points: PRESENT.pts, value: PRESENT.pts, source: PRESENT.id,
+          total_after: s.total, transport_type: 'beacon'
+        });
+      }
+    } catch (e) {}
+    updateStrip(s);
+    return { added: PRESENT.pts, total: s.total, earned: s.earned };
+  }
   function claimableTotal(s) {
     s = s || load();
     var n = 0;
@@ -655,6 +715,7 @@
     cumulativeMissions: cumulativeMissions,
     claimLoginBonus: claimLoginBonus, claimMission: claimMission,
     claimCumulative: claimCumulative, claimableTotal: claimableTotal,
+    presentInfo: presentInfo, claimPresent: claimPresent,
     awardOnce: awardOnce, trackPoints: trackPoints,
     SHOP_ITEMS: SHOP_ITEMS, spend: spend, spendPoints: spendPoints,
     isUnlocked: isUnlocked,
