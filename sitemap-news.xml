@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-betts-witt-shortstop-academy-adames-joins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:00:00+09:00</news:publication_date>
+      <news:title>ベッツ＆ウィットの遊撃手アカデミーにアダメス合流　来年1月15〜18日ロサンゼルス開催、ロックアウト中の選手同士の学び場に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-kozono-kaito-number-3-paddack-20-newcomers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:00:00+09:00</news:publication_date>
+      <news:title>ロッテ新加入の背番号発表、小園海斗はサブロー監督提案の「3」　パダック20・橋本星哉43・小園健太125、「生まれ変われ」の重圧背負う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-yoshida-masataka-giants-return-lockout-overseas-play.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚の日本復帰・巨人移籍にロックアウトの「抜け道」　海外プレー容認で契約残したまま一時帰国も、年俸1800万ドルと故障リスクが壁</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-murakami-okamoto-ohtani-30-homers-japanese-first-sato-contract.html</loc>
     <news:news>
       <news:publication>
