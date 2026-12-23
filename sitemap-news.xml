@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-central-league-farm-stadiums-yakult-giants-hanshin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:00:00+09:00</news:publication_date>
+      <news:title>セ・リーグ2軍球場、約2年で半数が一新　ヤクルト守谷は300席から3000席へ10倍、巨人約2900席・阪神最大4400人</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-mlb-lockout-three-weeks-yamamoto-murakami-kikuchi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト3週間、静かすぎた12月22日　山本由伸12年契約から3年・村上宗隆から1年、菊池雄星は花巻で「明日集合」に備える</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-nc-kim-juwon-10year-31billion-won-posting.html</loc>
     <news:news>
       <news:publication>
