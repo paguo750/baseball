@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-dragons-tanaka-mikiya-police-chief-fraud.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T22:00:00+09:00</news:publication_date>
+      <news:title>中日・田中幹也、一日警察署長で特殊詐欺対策「鉄壁の守備でゼロに」　愛知県の被害約314億円、名古屋で啓発イベント</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-swallows-shoji-kota-bullpen-toda-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T22:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・荘司宏太、戸田でブルペン10球「神宮でずっと投げられるように」　体重3キロ減と脱力フォームで新人王翌年の悔しさ晴らす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-carp-ishihara-takanori-kai-takuya-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T22:00:00+09:00</news:publication_date>
+      <news:title>広島・石原貴規、甲斐拓也と6年連続合同トレで盗塁阻止率.227からの「復肩」へ　太田光らとの正捕手争い、打撃も課題</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-maeda-yugo-yamamoto-yudai-dinner-talk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T22:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍は「ご飯来てくれない」　山本祐大が今年の漢字「感」と来季の後輩食事会を語る、若鷹座談会が公開</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-giants-venus-fan-event-2026-final.html</loc>
     <news:news>
       <news:publication>
