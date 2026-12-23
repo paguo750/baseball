@@ -716,3 +716,58 @@ details:not([class])[open]>summary::after{content:"閉じる";font-size:.9rem}
   .ky-chip{padding:12px;min-height:72px}
   .ky-year{font-size:28px}
 }
+
+/* ===== 2026-12-23 Ikeda指示：野球サイト モバイル見やすさ全体改善 =====
+   トップ（body.top-page）は不変。過去ニュース記事は書き換えないが、
+   共通CSSのため表示は同じ改善を受ける。PC（641px以上）不変。
+   白色基調維持：固定の明背景には濃文字、ネイビー面には明文字を明示。 */
+@media (max-width:640px){
+  body:not(.top-page){line-height:1.75;-webkit-text-size-adjust:100%}
+  body:not(.top-page) main{padding:16px 12px 44px}
+  /* 入口ヒーローを圧縮して本文を早く見せる */
+  body:not(.top-page) .hero{padding:20px 16px;margin-bottom:16px;border-radius:14px}
+  body:not(.top-page) .hero h1{font-size:22px;line-height:1.45;margin-bottom:8px}
+  body:not(.top-page) .hero p{font-size:15px;line-height:1.75;color:#e3edf7}
+  body:not(.top-page) .badge{margin-bottom:10px}
+  /* カードと見出し */
+  body:not(.top-page) section.card{padding:18px 14px;margin-bottom:14px;border-radius:12px}
+  body:not(.top-page) section.card h2{font-size:18px;line-height:1.5;margin-bottom:10px}
+  body:not(.top-page) section.card h3{font-size:16.5px;line-height:1.55}
+  body:not(.top-page) p{line-height:1.8}
+  /* 一覧リンクのタップしやすさ（行間と上下余白） */
+  body:not(.top-page) li{line-height:1.7;margin-top:7px;margin-bottom:7px}
+  body:not(.top-page) li>a{padding-top:3px;padding-bottom:3px}
+  body:not(.top-page) summary{min-height:44px;display:flex;align-items:center}
+  body:not(.top-page) button{min-height:44px}
+  body:not(.top-page) input,body:not(.top-page) select,body:not(.top-page) textarea{min-height:44px;font-size:16px}
+  /* パンくず */
+  body:not(.top-page) nav[aria-label="パンくず"]{font-size:13.5px;line-height:1.6;margin-bottom:10px}
+  body:not(.top-page) nav[aria-label="パンくず"] a{display:inline-block;padding:6px 2px}
+  /* 表：文字を少し大きく、セル余白を広げ、横スクロールを滑らかに */
+  body:not(.top-page) table{font-size:14px}
+  body:not(.top-page) th,body:not(.top-page) td{padding:8px 6px;line-height:1.55}
+  /* 順位表：球団名列を固定して横スクロールでも分かる形に */
+  body:not(.top-page) .st-tbl{font-size:14px}
+  body:not(.top-page) .st-tbl th,body:not(.top-page) .st-tbl td{padding:8px 6px}
+  body:not(.top-page) .st-tbl td:nth-child(2){position:sticky;left:0;background:#ffffff;color:#1c232b;z-index:1}
+  body:not(.top-page) .st-tbl th:nth-child(2){position:sticky;left:0;background:#12283f;color:#ffffff;z-index:2}
+  body:not(.top-page) .st-tbl tr.champ td:nth-child(2){background:#fdf3d7;color:#1a1a1a}
+  /* 選手一覧・球団カード */
+  body:not(.top-page) .player-item{line-height:1.7;padding-top:4px;padding-bottom:4px}
+  body:not(.top-page) .team-cards{grid-template-columns:1fr 1fr;gap:8px}
+  body:not(.top-page) .team-card{min-height:56px}
+  /* 試合結果タブ・カード */
+  body:not(.top-page) .fv4-sc-tab{min-height:44px;padding:10px 16px;font-size:15px}
+  body:not(.top-page) .score-card{padding:12px}
+  body:not(.top-page) .score-team{font-size:15px;line-height:1.55}
+  /* フッター */
+  body:not(.top-page) footer.site .inner{padding:20px 14px 28px;line-height:1.7}
+  body:not(.top-page) footer.site .inner a{padding:8px 2px}
+}
+@media (max-width:640px){
+  /* 選手名・一覧の主リンクを太く・押しやすく、行の区切りを見やすく */
+  body:not(.top-page) .player-item{margin-top:10px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid #e6ebf0}
+  body:not(.top-page) .player-item>a{font-weight:700;font-size:16.5px;padding:6px 2px}
+  body:not(.top-page) .news-item h3{font-size:16.5px;line-height:1.6}
+  body:not(.top-page) .news-item{padding:14px 0 8px}
+}
