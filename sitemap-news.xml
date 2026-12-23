@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hiroshima-lotte-spring-camp-2027-schedule.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:00:00+09:00</news:publication_date>
+      <news:title>広島・ロッテ、2027年春季キャンプ日程を発表　広島は二軍休養日を2月13日に変更、ロッテは都城から糸満へ2月22日に楽天モンキーズと練習試合</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-giants-taisei-oda-shoki-good-young-man-slim.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:00:00+09:00</news:publication_date>
+      <news:title>巨人・大勢、ドラ1織田翔希と初対面で「好青年」「すごくいい子」　肉体面は「けっこう細い」と伸びしろ、甲子園の投球には「魅了する素質」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-100m-players-13-kurihara-450m-total-3641m.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、1億円プレーヤーは13人で総額36億4100万円　栗原陵矢4億5000万円・近藤健介5億5000万円、日本シリーズのスタメン1〜8番が全員大台</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-saburo-owner-report-2026.html</loc>
     <news:news>
       <news:publication>
