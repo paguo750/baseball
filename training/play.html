@@ -411,14 +411,14 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
   .past .tot::before{color:#b7c2d1}
 }
 
-/* 相棒キャラ（Ikeda 2026-12-23）：2枠装備・ガチャ・タッグ */
-.partner-slots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
-.pslot{border:2px solid var(--line);border-radius:13px;padding:10px;background:#fbfcfe;text-align:center;min-width:0}
+/* 相棒キャラ（Ikeda 2026-12-23）：2枠装備・ガチャ・タッグ。枠の大きさはみんな同じ（64px四方・カード高さ統一） */
+.partner-slots{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:8px;margin:10px 0}
+.pslot{border:2px solid var(--line);border-radius:13px;padding:10px;background:#fbfcfe;text-align:center;min-width:0;height:100%;box-sizing:border-box}
 .pslot.filled{border-color:var(--gold);background:#fff8e1}
 .pslot.locked{opacity:.75;background:#f1f4f9}
 .pslot .pno{font-size:11px;font-weight:800;color:var(--mut)}
-.pslot .pava{width:68px;height:68px;margin:4px auto}
-.pslot .pava svg{width:100%;height:100%}
+.pslot .pava{width:64px;height:64px;margin:4px auto}
+.pslot .pava svg,.pslot .pava img{width:100%;height:100%;display:block}
 .pslot .pname{font-weight:800;font-size:14.5px;line-height:1.4;overflow-wrap:anywhere}
 .pstars{color:#c9971f;font-size:14px;letter-spacing:1px;line-height:1.4}
 .pstars .off{color:#cfd8e4}
@@ -426,17 +426,17 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 .pslot select{margin-top:6px;padding:9px;font-size:14px;min-height:44px}
 .tagbanner{border:2px solid var(--gold);background:linear-gradient(180deg,#fff3c4,#ffe9a8);color:#5c4300;border-radius:12px;padding:10px 12px;font-weight:800;font-size:14px;line-height:1.65;margin:10px 0;text-align:center}
 .gacha-result{border:2px solid var(--gold);border-radius:14px;padding:14px;text-align:center;margin:10px 0;background:#fff8e1;color:#1c2430}
-.gacha-result .pava{width:84px;height:84px;margin:0 auto}
-.gacha-result .pava svg{width:100%;height:100%}
+.gacha-result .pava{width:64px;height:64px;margin:0 auto}
+.gacha-result .pava svg,.gacha-result .pava img{width:100%;height:100%;display:block}
 .gacha-result .gname{font-size:19px;font-weight:900;line-height:1.4}
 .gacha-result.star5{background:linear-gradient(160deg,#ffe9a8,#fff8e1 55%,#f5d0fe);box-shadow:0 0 22px rgba(232,185,62,.85)}
 .gacha-result.star4{background:linear-gradient(160deg,#dbeafe,#fff8e1)}
 @keyframes gachaPop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.06)}100%{transform:scale(1);opacity:1}}
 .gacha-result.pop{animation:gachaPop .5s cubic-bezier(.2,1.5,.35,1) both}
-.partner-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
-.pcard{border:1px solid var(--line);border-radius:12px;padding:9px 7px;background:#fbfcfe;text-align:center;min-width:0}
+.partner-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:8px;margin:10px 0}
+.pcard{border:1px solid var(--line);border-radius:12px;padding:9px 7px;background:#fbfcfe;text-align:center;min-width:0;height:100%;box-sizing:border-box}
 .pcard .pava{width:64px;height:64px;margin:0 auto}
-.pcard .pava svg{width:100%;height:100%}
+.pcard .pava svg,.pcard .pava img{width:100%;height:100%;display:block}
 .pcard .pname{font-weight:800;font-size:12.5px;line-height:1.4;overflow-wrap:anywhere}
 .pcard.unowned{opacity:.55}
 .pcard.unowned .pava{filter:grayscale(1)}
