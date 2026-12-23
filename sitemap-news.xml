@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-new-staff-terahara-mise-scouts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク新入団スタッフ発表、寺原隼人氏と三瀬幸司氏がアマスカウトに　阪神から馬場皇一郎氏らS＆Cも加わり育成・編成を強化</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-ishikawa-shuta-sakakura-fa-compensation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T20:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・石川柊太、坂倉将吾FA人的補償の候補に浮上　移籍2年で4勝・今季0勝と苦戦も通算60勝と最多勝の実績が広島の判断材料に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-yamamoto-yoshinobu-cy-young-offseason-charity.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T20:00:00+09:00</news:publication_date>
+      <news:title>山本由伸、サイ・ヤング賞へ「他人より必死にやらないと」　ドジャース14勝のオフは12月中旬から本格始動、児童養護施設支援にも意欲</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-central-league-farm-stadiums-yakult-giants-hanshin.html</loc>
     <news:news>
       <news:publication>
