@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-rakuten-kishi-takayuki-wins-era-200wins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:00:00+09:00</news:publication_date>
+      <news:title>楽天・岸孝之、来季は勝利数と防御率を重要視　42歳で球界最年長投手へ、通算175勝から200勝まで残り25勝と中6日へのこだわり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-yakult-moiseev-takahashi-shuhei-offseason-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・モイセエフ、1月は中日・高橋周平のもとで自主トレ　豪州で打率.281の20歳がパワーと長打でプロ初安打と1軍定着へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-dena-aikawa-ryoji-kanji-tai-first-season.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:00:00+09:00</news:publication_date>
+      <news:title>DeNA・相川亮二監督、就任1年目の漢字は「耐」　最大借金15から後半戦32勝19敗で日本シリーズ進出、2年目は反撃の土台を生かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-sakamoto-hayato-documentary-20th-season.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:00:00+09:00</news:publication_date>
+      <news:title>巨人・坂本勇人、プロ20年目の苦悩に迫るドキュメンタリーが12月30日深夜放送　通算300号と2472安打の歓喜、代打の日々と21年目への決意</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-orix-tajima-daiki-offseason-training-78innings.html</loc>
     <news:news>
       <news:publication>
