@@ -131,7 +131,7 @@
   });
   function load() {
     var s = { total: 0, earned: 0, unlocks: {}, days: {}, login: {},
-              missions: {}, awards: {} };
+              missions: {}, awards: {}, cumulative: {} };
     try {
       var raw = localStorage.getItem(PKEY);
       if (raw) {
@@ -143,7 +143,7 @@
           s.earned = (typeof o.earned === 'number' && isFinite(o.earned) &&
                       o.earned >= 0) ? Math.floor(o.earned) : s.total;
           if (s.earned < s.total) s.earned = s.total;
-          ['days', 'login', 'missions', 'unlocks', 'awards'].forEach(function (k) {
+          ['days', 'login', 'missions', 'unlocks', 'awards', 'cumulative'].forEach(function (k) {
             if (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k]))
               s[k] = o[k];
           });
@@ -225,6 +225,127 @@
         done: (log.players || 0) >= 1, href: '/players/' }
     ];
   }
+  // ログインボーナス（Ikeda 2026-12-23）：毎日来るだけで1日1回付与。
+  // 通常2P、7日連続ごとの日は合計5P、30日連続は合計10P、
+  // 100日連続は合計20P。記録は awards[日付]['login-bonus'] に置き、
+  // 引継ぎコード（awards含む）でも二重付与しない。称号判定 earned にも加算。
+  var lastLoginGrant = 0;
+  function loginBonusPts(streak) {
+    if (streak > 0 && streak % 100 === 0) return 20;
+    if (streak > 0 && streak % 30 === 0) return 10;
+    if (streak > 0 && streak % 7 === 0) return 5;
+    return 2;
+  }
+  function loginBonusInfo(s) {
+    s = s || load();
+    var today = todayKey();
+    var streak = s.login.streak || 0;
+    var todayPts = (s.awards[today] && s.awards[today]['login-bonus']) || 0;
+    var targets = [];
+    [7, 30, 100].forEach(function (n) {
+      var t = streak < n ? n : (Math.floor(streak / n) + 1) * n;
+      targets.push(t);
+    });
+    var nextAt = Math.min.apply(null, targets);
+    return { streak: streak, best: s.login.best || 0,
+             todayPts: todayPts, claimed: !!todayPts,
+             justGranted: lastLoginGrant,
+             bonusTotal: s.login.bonusTotal || 0,
+             nextAt: nextAt, nextPts: loginBonusPts(nextAt),
+             daysToNext: Math.max(0, nextAt - streak) };
+  }
+  // 累計ミッション（Ikeda 2026-12-23）：デイリーミッション・
+  // ログインボーナスとは別枠。通算の行動回数が節目に届くたび一度だけ付与。
+  // 回数は pugstaMissionLog（直近35日）と awards のログイン記録から
+  // 差分だけを cumulative.counts へ積み上げる（seen で二重計上を防ぐ。
+  // 開始時点では直近35日分がそのまま通算に引き継がれる）。
+  // 付与済み節目は cumulative.awarded に記録し、引継ぎコードにも含める。
+  var CUMULATIVE_DEFS = [
+    { id: 'news', label: 'ニュースを読む', unit: '件', href: '/news/',
+      tiers: [[10, 5], [50, 10], [100, 20], [300, 50]] },
+    { id: 'players', label: '選手名鑑を見る', unit: '件', href: '/players/',
+      tiers: [[10, 5], [50, 10], [100, 20], [300, 50]] },
+    { id: 'scores', label: '試合結果を確認する', unit: '回', href: '/scores.html',
+      tiers: [[10, 5], [50, 10], [100, 20]] },
+    { id: 'comment', label: '掲示板にコメントする', unit: '件', href: '/board.html',
+      tiers: [[1, 5], [5, 10], [20, 20], [50, 50]] },
+    { id: 'yosou', label: '勝敗予想・順位予想を見る', unit: '回', href: '/yosou/',
+      tiers: [[5, 5], [20, 10], [50, 20]] },
+    { id: 'login', label: 'ログインする', unit: '日', href: '/points/login-bonus/',
+      tiers: [[7, 10], [30, 30], [100, 100]] }
+  ];
+  function cumulativeState(s) {
+    if (!s.cumulative || typeof s.cumulative !== 'object') s.cumulative = {};
+    ['counts', 'seen', 'awarded'].forEach(function (k) {
+      if (!s.cumulative[k] || typeof s.cumulative[k] !== 'object' ||
+          Array.isArray(s.cumulative[k])) s.cumulative[k] = {};
+    });
+    return s.cumulative;
+  }
+  function cumulativeMissions(s) {
+    s = s || load();
+    var c = cumulativeState(s);
+    return CUMULATIVE_DEFS.map(function (d) {
+      var count = c.counts[d.id] || 0;
+      var tiers = d.tiers.map(function (t) {
+        return { target: t[0], pts: t[1], done: count >= t[0],
+                 awarded: !!c.awarded[d.id + '-' + t[0]] };
+      });
+      var next = null;
+      tiers.forEach(function (t) { if (!next && !t.done) next = t; });
+      return { id: d.id, label: d.label, unit: d.unit, href: d.href,
+               count: count, tiers: tiers, next: next,
+               prevTarget: next ? (tiers[tiers.indexOf(next) - 1] || {target:0}).target
+                                 : tiers[tiers.length - 1].target };
+    });
+  }
+  function refreshCumulative(s) {
+    var c = cumulativeState(s);
+    var changed = false;
+    var log = {};
+    try { log = JSON.parse(localStorage.getItem('pugstaMissionLog') || '{}') || {}; }
+    catch (e) { log = {}; }
+    CUMULATIVE_DEFS.forEach(function (d) {
+      if (d.id === 'login') return;
+      Object.keys(log).forEach(function (date) {
+        var n = (log[date] && log[date][d.id]) || 0;
+        if (!c.seen[date] || typeof c.seen[date] !== 'object') c.seen[date] = {};
+        var seen = c.seen[date][d.id] || 0;
+        if (n > seen) {
+          c.counts[d.id] = (c.counts[d.id] || 0) + (n - seen);
+          c.seen[date][d.id] = n;
+          changed = true;
+        }
+      });
+    });
+    // ログイン累計日数：awards のログインボーナス記録日を数える
+    Object.keys(s.awards).forEach(function (date) {
+      if (s.awards[date] && s.awards[date]['login-bonus']) {
+        if (!c.seen[date] || typeof c.seen[date] !== 'object') c.seen[date] = {};
+        if (!c.seen[date].login) {
+          c.seen[date].login = 1;
+          c.counts.login = (c.counts.login || 0) + 1;
+          changed = true;
+        }
+      }
+    });
+    // seen は直近90日分だけ残す（counts 本体は消さない）
+    var seenKeys = Object.keys(c.seen).sort();
+    while (seenKeys.length > 90) { delete c.seen[seenKeys.shift()]; changed = true; }
+    // 節目到達で一度だけ付与
+    cumulativeMissions(s).forEach(function (m) {
+      m.tiers.forEach(function (t) {
+        var key = m.id + '-' + t.target;
+        if (t.done && !c.awarded[key]) {
+          c.awarded[key] = t.pts;
+          s.total += t.pts;
+          s.earned += t.pts;
+          changed = true;
+        }
+      });
+    });
+    return changed;
+  }
   function refresh() {
     var s = load();
     if (!POINTS_ENABLED) return s;
@@ -239,6 +360,21 @@
         s.login.best = s.login.streak;
       changed = true;
     }
+    // ログインボーナス加算（1日1回だけ。今日すでに来ていた既存利用者も、
+    // 開始日に awards 記録が無ければその日に受け取れる）
+    if (!s.awards[today] || typeof s.awards[today] !== 'object')
+      s.awards[today] = {};
+    if (!s.awards[today]['login-bonus']) {
+      var bonusPts = loginBonusPts(s.login.streak || 1);
+      s.awards[today]['login-bonus'] = bonusPts;
+      s.total += bonusPts;
+      s.earned += bonusPts;
+      s.login.lastBonusDate = today;
+      s.login.lastBonusPts = bonusPts;
+      s.login.bonusTotal = (s.login.bonusTotal || 0) + bonusPts;
+      lastLoginGrant = bonusPts;
+      changed = true;
+    }
     // デイリーミッション加算（達成済みで未加算のものだけ）
     if (!s.missions[today]) s.missions[today] = {};
     missionDefs(s).forEach(function (m) {
@@ -249,6 +385,7 @@
         changed = true;
       }
     });
+    if (refreshCumulative(s)) changed = true;
     // 古い記録は90日分だけ残す（合計・連続記録はそのまま）
     ['days', 'missions', 'awards'].forEach(function (k) {
       var keys = Object.keys(s[k]).sort();
@@ -325,6 +462,8 @@
   window.PagustaP = {
     load: load, save: save, refresh: refresh, titleOf: titleOf,
     missionDefs: missionDefs, todayKey: todayKey, TITLES: TITLES,
+    loginBonusInfo: loginBonusInfo, loginBonusPts: loginBonusPts,
+    cumulativeMissions: cumulativeMissions,
     awardOnce: awardOnce,
     SHOP_ITEMS: SHOP_ITEMS, spend: spend, spendPoints: spendPoints,
     isUnlocked: isUnlocked,
