@@ -609,6 +609,15 @@
     if (b.hasAttribute('data-claim-login')) res = window.PagustaP.claimLoginBonus();
     else if (b.hasAttribute('data-claim-mission')) res = window.PagustaP.claimMission(b.getAttribute('data-claim-mission'));
     else res = window.PagustaP.claimCumulative(b.getAttribute('data-claim-cumulative'));
+    if (res.added > 0) {
+      var from = b.hasAttribute('data-claim-login') ? 'login-bonus'
+        : b.hasAttribute('data-claim-mission')
+          ? 'mission-' + b.getAttribute('data-claim-mission')
+          : 'cumulative-' + b.getAttribute('data-claim-cumulative');
+      location.href = '/points/claimed/?added=' + res.added +
+        '&total=' + res.total + '&from=' + encodeURIComponent(from);
+      return;
+    }
     render();
     showClaim(res.added, res.total);
   });
