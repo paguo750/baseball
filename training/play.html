@@ -495,10 +495,9 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
     <div class="f18-state">✅ 申請済みです</div>
     <div class="note">あなたの申請コードです（この端末に保存されています）。申請ボタンはもう押す必要はありません。</div>
     <div class="f18-code" id="f18-code"></div>
-    <div class="note">運営が申請の順番を確認し、一番最初の人用の<b>受け取りコード</b>をこのページで公開します。公開されたら、下に入力してください（当選した申請コードの端末でだけ使えます）。</div>
-    <div id="f18-redeem-pub" class="hidden"><div class="note" style="margin-top:10px">受け取りコードを公開しました。</div><div class="f18-code" id="f18-redeem-code"></div></div>
-    <label class="lab" for="f18-redeem">受け取りコード</label>
-    <input type="text" id="f18-redeem" placeholder="P5000-…" autocomplete="off">
+    <div class="note">上の<b>申請コード</b>を、下の受け取りコード欄にそのまま入力してください。入力すると5000ポイントを受け取れます（1回だけ）。</div>
+    <label class="lab" for="f18-redeem">受け取りコード（申請コードを入力してください）</label>
+    <input type="text" id="f18-redeem" placeholder="T18-XXXX-XXXX" autocomplete="off">
     <button class="btn gold big" id="f18-claim-btn" type="button">5000ポイントを受け取る</button>
     <div class="f18-msg" id="f18-msg"></div>
   </div>
@@ -509,7 +508,7 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
   <div id="f18-closed" class="hidden">
     <div class="f18-state">この企画は終了しました</div>
     <div class="f18-msg" id="f18-closed-msg"></div>
-    <div id="f18-closed-redeem" class="hidden"><div class="note">当選者用の受け取りコードです（当選した申請コードの端末でだけ使えます）。</div><div class="f18-code" id="f18-closed-code"></div></div>
+    <div id="f18-closed-redeem" class="hidden"><div class="note">当選した人は、自分の申請コードを受け取りコード欄に入力して受け取れます。</div></div>
   </div>
 </section>
 <header class="top">
@@ -1873,11 +1872,10 @@ $("btn-gacha").addEventListener("click",pullGacha);
 
 /* 18人先着5000P企画（2026-12-23作り直し）：表示は静的HTMLの状態ブロックを
    JSで切り替えるだけ。18枠すべて埋まっていて未申請なら申請ボタンを必ず出す。
-   申請コードはセーブ first18 に保存（既存データ互換）。受け取りコードは
-   申請コードへの電子署名で、当選者の端末でだけ検証が通る。
-   当選確定後は FIRST18_CLOSED=true、FIRST18_WINNER、FIRST18_REDEEM を入れて再公開。 */
-var FIRST18_PTS=5000, FIRST18_CLOSED=false, FIRST18_WINNER="", FIRST18_REDEEM="";
-var FIRST18_PUBKEY={kty:"EC",crv:"P-256",x:"3ZSBvCCsU8Q775i-gKrPJA4QksCJwqwjIBB3Z03k5dA",y:"DkHkDgzLdj9MZG_ytZMT39Ewxixy3is57Mg0LUchXwA"};
+   申請コードはセーブ first18 に保存（既存データ互換）。受け取りは
+   自分の申請コードを受け取りコード欄に入力する形（Ikeda 2026-12-24）。
+   当選確定後は FIRST18_CLOSED=true、FIRST18_WINNER を入れて再公開。 */
+var FIRST18_PTS=5000, FIRST18_CLOSED=false, FIRST18_WINNER="";
 function first18Filled(){
   var seen={},n=0;
   SLOTS.forEach(function(sl){var p=playerById(S.team[sl.id]);if(p&&!seen[p.id]){seen[p.id]=1;n++;}});
@@ -1904,13 +1902,10 @@ function renderFirst18(){
   });
   if(state==="applied"){
     $("f18-code").textContent=S.first18.code;
-    $("f18-redeem-pub").classList.toggle("hidden",!FIRST18_REDEEM);
-    if(FIRST18_REDEEM)$("f18-redeem-code").textContent=FIRST18_REDEEM;
   }
   if(state==="closed"){
     $("f18-closed-msg").textContent=(FIRST18_WINNER?"当選した申請コードは "+FIRST18_WINNER+" でした。":"")+"ご参加ありがとうございました。";
-    $("f18-closed-redeem").classList.toggle("hidden",!FIRST18_REDEEM);
-    if(FIRST18_REDEEM)$("f18-closed-code").textContent=FIRST18_REDEEM;
+    $("f18-closed-redeem").classList.toggle("hidden",!FIRST18_WINNER);
   }
 }
 function first18Apply(){
@@ -1925,37 +1920,29 @@ function first18Apply(){
   renderFirst18();
 }
 function first18Claim(){
-  var msg=$("f18-msg"),redeem=($("f18-redeem").value||"").replace(/\s+/g,"");
+  var msg=$("f18-msg"),redeem=($("f18-redeem").value||"").replace(/\s+/g,"").toUpperCase();
   if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
   if(first18Filled()<18||!S.first18){msg.textContent="18人チームを完成させて申請してから入力してください。";return;}
-  if(redeem.indexOf("P5000-")!==0){msg.textContent="受け取りコードの形式が違います。このページで公開されたコードをそのまま貼り付けてください。";return;}
-  if(!window.crypto||!crypto.subtle){msg.textContent="このブラウザでは受け取りコードを確認できません。別のブラウザでお試しください。";return;}
-  var sig;
-  try{var t=redeem.slice(6).replace(/-/g,"+").replace(/_/g,"/");while(t.length%4)t+="=";var bin=atob(t);sig=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)sig[i]=bin.charCodeAt(i);}
-  catch(e){msg.textContent="受け取りコードの形式が違います。";return;}
-  msg.textContent="確認しています…";
-  crypto.subtle.importKey("jwk",FIRST18_PUBKEY,{name:"ECDSA",namedCurve:"P-256"},false,["verify"])
-  .then(function(key){return crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,sig,new TextEncoder().encode("pagusta-training-first18:"+S.first18.code));})
-  .then(function(ok){
-    if(!ok){msg.textContent="この受け取りコードは、あなたの申請コード用ではありません。";return;}
-    if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
-    if(!window.PagustaP||!window.PagustaP.refresh){msg.textContent="ポイントの仕組みを読み込めませんでした。再読み込みしてください。";return;}
-    var ps=window.PagustaP.refresh();
-    if(!ps.cumulative||typeof ps.cumulative!=="object")ps.cumulative={};
-    if(!ps.cumulative.awarded||typeof ps.cumulative.awarded!=="object")ps.cumulative.awarded={};
-    if(ps.cumulative.awarded["training-first18-5000"]){msg.textContent="すでに受け取り済みです。";return;}
-    var today=window.PagustaP.todayKey?window.PagustaP.todayKey():new Date().toISOString().slice(0,10);
-    if(!ps.awards[today]||typeof ps.awards[today]!=="object")ps.awards[today]={};
-    ps.awards[today]["training-first18-5000"]=FIRST18_PTS;
-    ps.cumulative.awarded["training-first18-5000"]=FIRST18_PTS;
-    ps.total+=FIRST18_PTS;ps.earned+=FIRST18_PTS;
-    window.PagustaP.save(ps);
-    if(window.PagustaP.trackPoints)window.PagustaP.trackPoints("claim",FIRST18_PTS,"training-first18",ps.total);
-    try{if(typeof window.gtag==="function")window.gtag("event","pagusta_training18_claim",{points:FIRST18_PTS,value:FIRST18_PTS,application_code:S.first18.code,total_after:ps.total,transport_type:"beacon"});}catch(e){}
-    S.first18.claimed=true;S.first18.claimedAt=new Date().toISOString();save();
-    renderAll();
-    alert("🎉 おめでとうございます！5000ポイントを受け取りました。現在の残高は"+ps.total.toLocaleString()+"Pです。");
-  }).catch(function(){msg.textContent="受け取りコードを確認できませんでした。もう一度お試しください。";});
+  if(!redeem){msg.textContent="申請コードを入力してください。";return;}
+  if(redeem!==String(S.first18.code).toUpperCase()){msg.textContent="申請コードが違います。上の申請コードをそのまま入力してください。";return;}
+  if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
+  if(!window.PagustaP||!window.PagustaP.refresh){msg.textContent="ポイントの仕組みを読み込めませんでした。再読み込みしてください。";return;}
+  var ps=window.PagustaP.refresh();
+  if(!ps.cumulative||typeof ps.cumulative!=="object")ps.cumulative={};
+  if(!ps.cumulative.awarded||typeof ps.cumulative.awarded!=="object")ps.cumulative.awarded={};
+  if(ps.cumulative.awarded["training-first18-5000"]){msg.textContent="すでに受け取り済みです。";return;}
+  var today=window.PagustaP.todayKey?window.PagustaP.todayKey():new Date().toISOString().slice(0,10);
+  if(!ps.awards||typeof ps.awards!=="object")ps.awards={};
+  if(!ps.awards[today]||typeof ps.awards[today]!=="object")ps.awards[today]={};
+  ps.awards[today]["training-first18-5000"]=FIRST18_PTS;
+  ps.cumulative.awarded["training-first18-5000"]=FIRST18_PTS;
+  ps.total+=FIRST18_PTS;ps.earned+=FIRST18_PTS;
+  window.PagustaP.save(ps);
+  if(window.PagustaP.trackPoints)window.PagustaP.trackPoints("claim",FIRST18_PTS,"training-first18",ps.total);
+  try{if(typeof window.gtag==="function")window.gtag("event","pagusta_training18_claim",{points:FIRST18_PTS,value:FIRST18_PTS,application_code:S.first18.code,total_after:ps.total,transport_type:"beacon"});}catch(e){}
+  S.first18.claimed=true;S.first18.claimedAt=new Date().toISOString();save();
+  renderAll();
+  alert("🎉 おめでとうございます！5000ポイントを受け取りました。現在の残高は"+ps.total.toLocaleString()+"Pです。");
 }
 $("f18-apply-btn").addEventListener("click",first18Apply);
 $("f18-claim-btn").addEventListener("click",first18Claim);
