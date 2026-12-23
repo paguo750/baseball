@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-chikamoto-koji-link-up-osaka-agreement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司が理事を務める「LINK UP」、大阪府と連携協定を締結　兵庫エリア以外へ初の拡大で「活動を日本に広げていく」、中学生の淡路島自主トレ見学も計画</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-giants-oda-shoki-tanaka-eito-fujii-kensho-behind-scenes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・織田翔希の入団会見と寮見学の舞台裏　田中瑛斗は隣での投球を「萎えるから」と回避希望、藤井健翔は1年で11キロ増107キロで「逆に敬語使う」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-nomura-isami-49m-opening-shortstop.html</loc>
     <news:news>
       <news:publication>
