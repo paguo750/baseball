@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-offseason-training-asano-izumi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T01:00:00+09:00</news:publication_date>
+      <news:title>巨人ナイン、ジャイアンツ球場で自主トレ　浅野翔吾は右膝手術から力強い打撃で051再出発、広島移籍の泉圭輔は大城卓三とキャッチボール</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-lotte-contract-renewals-complete-fujiwara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T01:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、全選手の契約更改が終了　藤原恭大「圧倒的な強さで優勝」西川史礁は首位打者＆2桁本塁打、横山陸人と益田直也の守護神争いも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-wisdom-89hr-acquisition.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T01:00:00+09:00</news:publication_date>
+      <news:title>阪神、メジャー通算89発ウィズダム獲得へ　来季36歳で新外国人最年長、ウォルナー55発と左右両輪で佐藤輝明の穴埋めと3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-fujikawa-next-break-camp.html</loc>
     <news:news>
       <news:publication>
