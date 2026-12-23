@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-saburo-owner-report-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・サブロー監督、重光オーナーへシーズン報告　63勝77敗3分の5位も「新しいチームの形が見えた1年」、坂倉将吾加入の来季へ飛躍誓う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-giants-taisei-contract-170m-all-players-done.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・大勢、1000万円減の1億7000万円で大トリ契約更改　右肘痛で32登板の悔しさ、保留・越年なしで全選手の更改が終了</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-kurihara-ryoya-450m-5year-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・栗原陵矢、3億1000万円増の4億5000万円で5年契約　40本塁打・118打点の2冠＆MVP、国内FA取得見込みの来季も福岡で「恩返しをする番」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-chikamoto-koji-link-up-osaka-agreement.html</loc>
     <news:news>
       <news:publication>
