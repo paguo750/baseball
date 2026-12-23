@@ -60,6 +60,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-top -->
+  <div id="pp-claim-result" aria-live="polite"></div>
   <section class="card" id="pp-summary" aria-live="polite">
     <h2>あなたのぱぐスタP</h2>
     <div style="display:flex;gap:14px;align-items:flex-start">
@@ -87,23 +88,34 @@
   <section class="card" id="pp-login-bonus">
     <h2>🎁 ログインボーナス</h2>
     <p id="pp-login-status" aria-live="polite">読み込み中…</p>
-    <p>毎日ぱぐスタに来るだけで、<b>1日1回2P</b>が入ります。連続で来ると、節目の日はもっと入ります。</p>
+    <p id="pp-login-claim" style="text-align:center;margin:14px 0"></p>
+    <p>毎日、<b>受け取るボタン</b>を押すと<b>1日1回2P</b>が入ります。連続で来ると、節目の日はもっと入ります。今日の分は今日中に受け取ってください。</p>
     <p style="text-align:center;margin:14px 0 4px"><a href="/points/login-bonus/" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:800;font-size:16px;border:2px solid #c9a227;border-radius:999px;padding:12px 30px;text-decoration:none">🎁 ログインボーナスページはこちら</a></p>
   </section>
 
   <section class="card" id="pp-cumulative">
     <h2>🏅 累計ミッション</h2>
-    <p>デイリーミッションとは別枠で、通算の行動回数が節目に届くたびにポイントが入ります。</p>
+    <p>デイリーミッションとは別枠で、通算の行動回数が節目に届いたら、受け取るボタンを押すとポイントが入ります。</p>
     <div id="pp-cumulative-list">読み込み中…</div>
     <p><a href="/points/earn/#cumulative">累計ミッションを詳しく見る</a></p>
   </section>
+<!-- pug-adsense-slot-baseball-news-mid -->
+<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2884391934" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="5073239879" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-baseball-news-mid -->
 
   <section class="card">
     <h2>今日のデイリーミッション</h2>
     <p style="font-size:1.5rem;font-weight:800;margin:.3em 0">
       <a id="pp-mission-count" href="/points/earn/#missions">―/5個達成！！</a>
     </p>
-    <p>毎日0時に切り替わります。各ミッションは1日1回までです。タップするとミッション一覧へ進みます。</p>
+    <p>毎日0時に切り替わります。各ミッションは1日1回までで、達成したら受け取るボタンを押すとポイントが入ります。タップするとミッション一覧へ進みます。</p>
     <ul id="pp-missions"></ul>
     <p><a href="/points/earn/">ポイントを貯めるコーナーへ（ミッション・ゲーム一覧）</a></p>
   </section>
@@ -111,7 +123,7 @@
   <section class="card">
     <h2>ポイントの貯め方</h2>
     <ul>
-      <li><b>ログインボーナス</b>：毎日来るだけで<b>1日1回2P</b>。7日連続ごとの日は合計5P、30日連続は合計10P、100日連続は合計20Pが入ります。<a href="/points/login-bonus/">ログインボーナスページへ</a></li>
+      <li><b>ログインボーナス</b>：毎日、受け取るボタンを押すと<b>1日1回2P</b>。7日連続ごとの日は合計5P、30日連続は合計10P、100日連続は合計20Pが入ります。<a href="/points/login-bonus/">ログインボーナスページへ</a></li>
       <li><b>累計ミッション</b>：ニュースを読む・選手名鑑を見るなどの通算回数が節目に届くたびにポイントが入ります。</li>
       <li><b>ベストドラフトメーカー</b>：ドラフトを終えると、その回の平均点数に応じてポイントが入ります。ただし<b>加算は1日に1回だけ</b>です（年度・球団を変えても同じです）。</li>
       <li><b>球団運営ゲーム</b>：自分のチームが<b>リーグ優勝または日本一</b>になると<b>5P</b>が入ります。こちらも<b>加算は1日に1回だけ</b>です。</li>
@@ -120,6 +132,16 @@
     <p>貯まる場面はこれから<b>順次増えていきます</b>（他のゲームや予想企画など）。今のうちに貯めておくと、使い道が展開されたときに先に進めます。</p>
     <p><a href="/draft/maker.html">ベストドラフトメーカーで遊ぶ</a>／<a href="/game/play.html">球団運営ゲームで遊ぶ</a>／<a href="/news/">今日のニュースを見る</a>／<a href="/players/">選手名鑑を見る</a></p>
   </section>
+<!-- pug-adsense-slot-baseball-news-mid -->
+<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2884391934" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="5073239879" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-baseball-news-mid -->
 
   <section class="card">
     <h2>称号の階段</h2>
@@ -139,6 +161,16 @@
     <p style="text-align:center;margin:16px 0 4px"><a href="/points/shop/" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:800;font-size:16px;border:2px solid #c9a227;border-radius:999px;padding:12px 30px;text-decoration:none">🛍️ ぱぐスタPショップはこちら</a></p>
     <p>使い道はこれから順次増やしていきます。時期や必要ポイント数は決まり次第お知らせしますが、内容によっては実施しない場合もあります。</p>
   </section>
+<!-- pug-adsense-slot-baseball-news-mid -->
+<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2884391934" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="5073239879" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-baseball-news-mid -->
 
   <section class="card">
     <h2>結果カードを共有する</h2>
@@ -323,11 +355,14 @@
           ? '<b>今日のログインボーナス +' + lb.justGranted + 'P を受け取りました！</b><br>'
           : lb.claimed
             ? '<b>今日のログインボーナス +' + lb.todayPts + 'P は受け取り済みです。</b><br>'
-            : '') +
+            : '<b>今日のログインボーナス +' + lb.availablePts + 'P が受け取れます。</b><br>') +
         '連続ログイン <b>' + lb.streak + '日</b>（最高 ' + lb.best + '日）' +
         (lb.daysToNext > 0
           ? '。あと' + lb.daysToNext + '日連続で、節目の' + lb.nextPts + 'Pが入ります。'
           : '。');
+      document.getElementById('pp-login-claim').innerHTML = lb.claimed
+        ? '<button type="button" disabled style="display:inline-block;background:#e8edf2;color:#5a6b7d;font-weight:800;font-size:16px;border:2px solid #c4cdd6;border-radius:999px;padding:12px 26px;min-height:48px;width:100%;max-width:440px">✅ 今日の分は受け取り済み</button>'
+        : '<button type="button" data-claim-login="1" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;font-size:16px;border:2px solid #8a6d14;border-radius:999px;padding:12px 26px;min-height:48px;cursor:pointer;width:100%;max-width:440px">🎁 ログインボーナス +' + lb.availablePts + 'Pを受け取る</button>';
     }
     if (P.cumulativeMissions) {
       document.getElementById('pp-cumulative-list').innerHTML =
@@ -346,8 +381,12 @@
             '<div style="background:#c9a227;height:100%;width:' + pct + '%"></div></div>' +
             '<p class="bdm-note" style="margin:4px 0 0">' +
             m.tiers.map(function (t) {
-              return (t.done ? '✅' : '⬜') + t.target + m.unit + ' +' + t.pts + 'P';
-            }).join('　') + '</p></div>';
+              return (t.awarded ? '✅' : t.claimable ? '🎁' : '⬜') + t.target + m.unit + ' +' + t.pts + 'P' +
+                (t.claimable ? '（受け取れます）' : '');
+            }).join('　') + '</p>' +
+            (m.claimablePts > 0
+              ? '<p style="text-align:center;margin:10px 0 0"><button type="button" data-claim-cumulative="' + esc(m.id) + '" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;font-size:16px;border:2px solid #8a6d14;border-radius:999px;padding:12px 26px;min-height:48px;cursor:pointer;width:100%;max-width:440px">🏅 節目ボーナス +' + m.claimablePts + 'Pを受け取る</button></p>'
+              : '') + '</div>';
         }).join('');
     }
     var defs = P.missionDefs(s);
@@ -356,9 +395,13 @@
       doneCount + '/' + defs.length + '個達成！！';
     document.getElementById('pp-missions').innerHTML =
       defs.map(function (m) {
-        return '<li>' + (m.done ? '✅ ' : '⬜ ') +
+        return '<li style="margin:10px 0">' + (m.claimed ? '✅ ' : m.claimable ? '🎁 ' : '⬜ ') +
           '<a href="' + esc(m.href) + '">' + esc(m.label) + '</a>' +
-          (P.enabled ? '（+' + m.pts + 'P）' : '') + '</li>';
+          (P.enabled ? '（+' + m.pts + 'P）' : '') +
+          (m.claimed ? ' <b>受け取り済み</b>'
+            : m.claimable
+              ? ' <button type="button" data-claim-mission="' + esc(m.id) + '" style="background:#c9a227;color:#12283f;font-weight:800;border:2px solid #8a6d14;border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer">+' + m.pts + 'Pを受け取る</button>'
+              : '') + '</li>';
       }).join('');
     var rows = P.TITLES.map(function (x) {
       var cur = x[1] === t.name;
@@ -482,6 +525,37 @@
       '&url=' + encodeURIComponent('https://baseball.pug-o.jp/points/') +
       '">Xに投稿する（画像は保存して添付）</a></p>';
   }
+  function showClaim(added, total) {
+    var el = document.getElementById('pp-claim-result');
+    if (!el) return;
+    el.innerHTML =
+      '<div style="background:#fdf3d7;color:#12283f;border:2px solid #c9a227;' +
+      'border-radius:14px;padding:16px;margin:14px 0;text-align:center">' +
+      '<p style="font-size:1.25rem;font-weight:800;margin:0 0 6px">' +
+      (added > 0 ? '🎉 +' + added + 'P ポイントを受け取りました！'
+                 : '✅ 受け取り済みです') + '</p>' +
+      '<p style="margin:0 0 12px">現在のぱぐスタP：<b>' +
+      total.toLocaleString('ja-JP') + 'P</b></p>' +
+      '<p style="margin:0 0 10px;font-weight:700">貯めたポイント、使ってみますか？</p>' +
+      '<p style="margin:0;line-height:2.4">' +
+      '<a href="/points/shop/" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:800;border-radius:999px;padding:8px 18px;margin:2px;text-decoration:none">🛍️ ショップで交換する</a>' +
+      '<a href="/training/" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;border-radius:999px;padding:8px 18px;margin:2px;text-decoration:none">🎰 しっぽ育成ルーレット</a>' +
+      '<a href="/draft/maker.html" style="display:inline-block;background:#ffffff;color:#12283f;font-weight:800;border:2px solid #c9a227;border-radius:999px;padding:6px 16px;margin:2px;text-decoration:none">⚾ ベストドラフトメーカー</a>' +
+      '<a href="/geneki-draft/" style="display:inline-block;background:#ffffff;color:#12283f;font-weight:800;border:2px solid #c9a227;border-radius:999px;padding:6px 16px;margin:2px;text-decoration:none">🔄 現役ドラフトメーカー</a>' +
+      '</p></div>';
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-claim-login],[data-claim-mission],[data-claim-cumulative]') : null;
+    if (!b || b.disabled || !window.PagustaP) return;
+    b.disabled = true;
+    var res;
+    if (b.hasAttribute('data-claim-login')) res = window.PagustaP.claimLoginBonus();
+    else if (b.hasAttribute('data-claim-mission')) res = window.PagustaP.claimMission(b.getAttribute('data-claim-mission'));
+    else res = window.PagustaP.claimCumulative(b.getAttribute('data-claim-cumulative'));
+    render();
+    showClaim(res.added, res.total);
+  });
   initIcon();
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', render);
