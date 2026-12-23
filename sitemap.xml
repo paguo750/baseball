@@ -5128,10 +5128,10 @@
     <loc>https://baseball.pug-o.jp/points/earn/</loc>
   </url>
   <url>
-    <loc>https://baseball.pug-o.jp/vote/</loc>
+    <loc>https://baseball.pug-o.jp/points/login-bonus/</loc>
   </url>
   <url>
-    <loc>https://baseball.pug-o.jp/points/login-bonus/</loc>
+    <loc>https://baseball.pug-o.jp/vote/</loc>
   </url>
   <url>
     <loc>https://baseball.pug-o.jp/vote/archive.html</loc>
@@ -14026,6 +14026,9 @@
   </url>
   <url>
     <loc>https://baseball.pug-o.jp/tags/%E6%A5%BD%E5%A4%A9.html</loc>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/tags/%E7%94%B0%E4%B8%AD%E5%92%8C%E5%9F%BA.html</loc>
   </url>
   <url>
     <loc>https://baseball.pug-o.jp/tags/%E5%BC%95%E9%80%80.html</loc>

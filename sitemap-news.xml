@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-ohtani-shohei-cbs-best-free-agent-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平10年7億ドルは「史上最高のFA契約になる可能性」　米CBSが特集、50-50と2度の世界一に山本由伸・佐々木朗希獲得への貢献も評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-morishita-shota-posting-queue-saiki-ishii.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太もポスティング容認を要求か　佐藤輝明6年191億円の余波、才木浩人・石井大智と続く「順番待ち」で契約更改は越年の可能性</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-rakuten-tanaka-kazuki-sales-konno-ryuta-batting-pitcher.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:00:00+09:00</news:publication_date>
+      <news:title>楽天・田中和基は営業マンへ転身、今野龍太は打撃投手に就任　2018年新人王が1月から営業本部、引退後営業職は球団4人目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-betts-witt-shortstop-academy-adames-joins.html</loc>
     <news:news>
       <news:publication>
