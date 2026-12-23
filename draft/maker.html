@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="年度と球団を選んで、その年のプロ野球ドラフトを自分でやり直すゲーム。2012年から2026年まで無料（2011年以前はぱぐスタPショップで1年分30Pで解放）の実際に指名された選手の中から、自分の指名を選んでいきます。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-draft.png">
 <meta name="twitter:image:alt" content="ドラフト指名選手データベース | ぱぐスタ">
-<link rel="stylesheet" href="../style.css?v=20261213a">
+<link rel="stylesheet" href="../style.css?v=20261223a">
 <link rel="icon" type="image/png" href="../images/favicon.png">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="ぱぐスタ 新着ニュース" href="https://baseball.pug-o.jp/feed.xml">
@@ -564,6 +564,15 @@ function awardPoints(yearKey, avg){
   var keys = Object.keys(p.days).sort();
   while (keys.length > 90) { delete p.days[keys.shift()]; }
   try { localStorage.setItem(POINTS_KEY, JSON.stringify(p)); } catch (e) {}
+  // 配布集計（Ikeda 2026-12-23）：ポイント数入りのGA4イベント。
+  try {
+    if (window.PagustaP && window.PagustaP.trackPoints)
+      window.PagustaP.trackPoints('claim', pts, 'draft-maker', p.total);
+    else if (typeof window.gtag === 'function')
+      window.gtag('event', 'pagusta_claim_' + pts + 'p',
+        {points: pts, value: pts, source: 'draft-maker',
+         total_after: p.total, transport_type: 'beacon'});
+  } catch (e) {}
   return {added: pts, total: p.total};
 }
 // 結果を履歴（直近20件）と自己ベストへ記録し、結果画面の1行を返す。
