@@ -478,7 +478,7 @@
     return { added: added, total: s.total, earned: s.earned };
   }
   // ドラフトメーカー1000人達成記念プレゼント（Ikeda 2026-12-23）：
-  // 2026年12月23日・24日の2日間だけ、ぱぐスタPページの
+  // クリスマスプレゼントも兼ねて、2026年12月23日〜25日だけ、ぱぐスタPページの
   // 「ドラフトメーカー、1000人達成記念プレゼント」リンクを押すと
   // 100Pを1人1回だけ付与する。期間外は付与しない。
   // 受け取り記録は cumulative.awarded（引継ぎコードにも含まれる
@@ -488,7 +488,7 @@
   // pagusta_draft1000_present を送る。GA4で専用イベントの
   // イベント数を数えると、受け取った人数（端末数）が分かる。
   var PRESENT = { id: 'draft-maker-1000-present', pts: 100,
-                  from: '2026-12-23', until: '2026-12-24',
+                  from: '2026-12-23', until: '2026-12-25',
                   hideAfter: '2026-12-31' };
   function presentInfo(s) {
     s = s || load();
