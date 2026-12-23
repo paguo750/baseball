@@ -546,7 +546,7 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 </section>
 
 
-<section class="card" id="sec-partners">
+<section class="card hidden" id="sec-partners">
   <h2>🐾 相棒キャラ</h2>
   <div class="note">ガチャで引いた相棒キャラ（<b>ぱぐおの派生キャラ</b>が中心で、人間の相棒もいます）を<b>2枠</b>まで装備できます。相棒は<b>チーム力を上げ</b>、育成中のお助け能力も持っています。星が多い相棒ほどお助けは強くなります。特定の相棒同士を2枠にそろえると<b>スペシャルタッグ効果</b>が発動します。</div>
   <div class="partner-slots" id="partner-slots"></div>
@@ -602,7 +602,6 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
       ・ぱぐスタPは無償で付与されるポイントで、購入・課金で得るものではありません。現金・景品との交換はできません。<br>
       ・選手データはこのブラウザ内に保存されます。ブラウザのデータを消すと選手も消え、復元できません。ポイント自体はぱぐスタPページの引継ぎコードで守れます。<br>
       ・作り直しはできません（途中で止めて完成させることはできます）。消費したポイントは戻りません。<br>
-      ・相棒キャラはガチャで引き、2枠まで装備できます（1枠目は最初から解放、2枠目は18人を育成するとショップに解放が並び、ポイントで買えます）。相棒ガチャは最初の1回が無料、2回目から1回10Pです。<br>
       ・アイコンは準備中です（入手方法は未定）。<br>
       ・育成アイテムはぱぐスタPで買えて、次の1回だけ効きます（集中キャップ12P／きらめきドリンク8P／ぱぐおクッキー6P、最初に各1個配布）。
     </div>
@@ -688,11 +687,16 @@ var ITEMS=[
 ];
 function itemOf(id){for(var i=0;i<ITEMS.length;i++)if(ITEMS[i].id===id)return ITEMS[i];return null;}
 
-/* 相棒キャラ（Ikeda 2026-12-23）：2枠装備・ガチャ（星5はかなり低確率）・
-   スペシャルタッグ。チーム力ボーナスは星1つにつき+5（星5を2枚で+50）。
+/* 相棒キャラ（Ikeda 2026-12-23）：公開はまだしない（同日指示で取り下げ）。
+   PARTNERS_ENABLED=false の間は表示・ガチャ・装備・ボーナス・お助けを全て止める。
+   既存セーブの相棒データは消さない。再公開時は画像を公式ぱぐお素材ベース
+   （partners/<id>.png、make_partner_images.py で生成）に差し替えてから true にする。
+   2枠装備・ガチャ（星5はかなり低確率）・
+   スペシャルタッグ。チーム力ボーナスの数値は非公開設定。
    お助け能力は育成中の確率系の後押しで、星が多いほど強い。
    公開面に確率は出さない。ガチャ1回10P（最初だけ無料）、
    2枠目解放は18人育成後にショップで100P。 */
+var PARTNERS_ENABLED=false;
 var GACHA_COST=10, SLOT2_COST=100, SLOT2_NEED=18;
 var PARTNERS=[
  {id:"osanpo",name:"おさんぽぱぐお",star:1,kind:"event",acc:"scarf",col:"#7fb069",desc:"散歩のあとは調子がいい。育成中、イベントが起きやすくなる。"},
@@ -731,6 +735,7 @@ var PARTNER_TAGS=[
  {a:"asagohan",b:"osanpo",name:"あさのタッグ",bonus:5,kind:"all",desc:"どれかの能力が上がりやすくなる"}
 ];
 function activeTag(){
+  if(!PARTNERS_ENABLED)return null;
   var e=S.partners.equip;
   if(!e[0]||!e[1])return null;
   for(var i=0;i<PARTNER_TAGS.length;i++){
@@ -745,6 +750,7 @@ function partnerBonusOf(pt){
   return pt.star*5+dup;
 }
 function partnerBonus(){
+  if(!PARTNERS_ENABLED)return 0;
   var sum=0;
   S.partners.equip.forEach(function(id){sum+=partnerBonusOf(partnerOf(id));});
   var t=activeTag();if(t)sum+=t.bonus;
@@ -755,6 +761,7 @@ function slot2Eligible(){return trainedCount()>=SLOT2_NEED;}
 /* 育成中のお助け（装備中の相棒＋タッグの合算。確率は公開面に出さない） */
 function partnerMods(){
   var m={event:0,tease:0,cap:0,focus:0,weak:0,mental:0,all:0};
+  if(!PARTNERS_ENABLED)return m;
   function add(kind,star){
     if(kind==="event")m.event+=0.015*star;
     else if(kind==="tease")m.tease+=0.03*star;
@@ -775,48 +782,8 @@ function starText(star){
 }
 function partnerSvg(pt){
   if(!pt)return '<svg viewBox="0 0 64 64" role="img" aria-label="相棒なし"><circle cx="32" cy="32" r="29" fill="#eef2f8" stroke="#cfd8e4"/><text x="32" y="38" text-anchor="middle" font-size="15" fill="#8a97a8" font-weight="700">？</text></svg>';
-  if(pt.human){
-    /* 人間相棒：丸くてデフォルメされた野球少年風の独自デザイン（実在作品のキャラは使わない） */
-    var hprop={batboy:"🏏",book:"📖",clipboard:"📋",manager:"🧢"}[pt.acc]||"";
-    return '<svg viewBox="0 0 64 64" role="img" aria-label="'+pt.name+'">'
-      +'<circle cx="32" cy="32" r="29" fill="'+pt.col+'" opacity="0.16"/><circle cx="32" cy="32" r="29" fill="none" stroke="'+pt.col+'" stroke-width="2.4"/>'
-      +'<ellipse cx="15" cy="52" rx="5" ry="7" fill="#f6cfae" transform="rotate(24 15 52)"/><ellipse cx="49" cy="52" rx="5" ry="7" fill="#f6cfae" transform="rotate(-24 49 52)"/>'
-      +'<path d="M19 62q1-12 13-12t13 12Z" fill="#fff" stroke="#d8d2c4"/>'
-      +'<path d="M32 50v12M24 51q2 5 0 11M40 51q-2 5 0 11" stroke="'+pt.col+'" stroke-width="2.2" fill="none"/>'
-      +'<circle cx="32" cy="31" r="21" fill="#f6cfae"/>'
-      +'<path d="M13.5 28a19 19 0 0 1 37 0q-9-7-18.5-7T13.5 28Z" fill="#3a2e28"/>'
-      +'<path d="M14 23a18 12 0 0 1 36 0Z" fill="'+pt.col+'"/><ellipse cx="32" cy="23.5" rx="21" ry="4.6" fill="'+pt.col+'"/>'
-      +'<circle cx="32" cy="12" r="3" fill="#fff" stroke="'+pt.col+'"/>'
-      +'<circle cx="24.5" cy="34" r="2.8" fill="#2b2b2b"/><circle cx="39.5" cy="34" r="2.8" fill="#2b2b2b"/>'
-      +'<ellipse cx="19.5" cy="40" rx="4.2" ry="2.8" fill="#f2a9a0"/><ellipse cx="44.5" cy="40" rx="4.2" ry="2.8" fill="#f2a9a0"/>'
-      +'<path d="M27 42q5 5 10 0" fill="none" stroke="#8a5a3b" stroke-width="2.4" stroke-linecap="round"/>'
-      +(hprop?'<circle cx="51" cy="51" r="11.5" fill="#fff" stroke="'+pt.col+'" stroke-width="2.4"/><text x="51" y="56.5" text-anchor="middle" font-size="14">'+hprop+'</text>':"")
-      +'</svg>';
-  }
-  var acc="";
-  if(pt.acc==="cap"||pt.acc==="helmet")acc='<path d="M14 24a18 13 0 0 1 36 0Z" fill="'+pt.col+'"/><rect x="10" y="23" width="44" height="5" rx="2.5" fill="'+pt.col+'"/>';
-  else if(pt.acc==="nightcap")acc='<path d="M16 22q16-14 30-4q-12 2-16 8Z" fill="'+pt.col+'"/><circle cx="47" cy="17" r="4" fill="#fff"/>';
-  else if(pt.acc==="scarf")acc='<path d="M16 50q16 7 32 0l-3 8q-13 5-26 0Z" fill="'+pt.col+'"/>';
-  else if(pt.acc==="crown")acc='<path d="M18 16l5-8 6 6 3-9 3 9 6-6 5 8Z" fill="#ffd94d" stroke="#c9971f"/>';
-  else if(pt.acc==="halo")acc='<ellipse cx="32" cy="9" rx="13" ry="4" fill="none" stroke="#ffd94d" stroke-width="3.4"/>';
-  else if(pt.acc==="sunglasses")acc='<rect x="14" y="31" width="15" height="8" rx="3" fill="#222"/><rect x="35" y="31" width="15" height="8" rx="3" fill="#222"/><rect x="28" y="33" width="8" height="3" fill="#222"/>';
-  else if(pt.acc==="cape")acc='<path d="M13 34q-6 14 2 24l9-6q-6-9-5-18Z" fill="#d64545"/><path d="M51 34q6 14-2 24l-9-6q6-9 5-18Z" fill="#d64545"/><circle cx="32" cy="54" r="6" fill="#ffd94d" stroke="#c9971f"/><text x="32" y="58" text-anchor="middle" font-size="9" fill="#8a5d00" font-weight="900">★</text>';
-  else if(pt.acc==="uniform")acc='<path d="M18 52h28l-4 9H22Z" fill="'+pt.col+'"/><path d="M32 52v9" stroke="#fff" stroke-width="2.4"/>';
-  var prop={cookie:"🍪",bat:"🏏",glove:"🧤",book:"📖",megaphone:"📣",ball:"⚾",star:"⭐",toast:"🍞",sunset:"🌇",book2:"📚",mitt:"🥎",shoe:"👟",clipboard:"📋"}[pt.acc]||"";
-  return '<svg viewBox="0 0 64 64" role="img" aria-label="'+pt.name+'">'
-    +'<circle cx="32" cy="32" r="29" fill="'+pt.col+'" opacity="0.16"/><circle cx="32" cy="32" r="29" fill="none" stroke="'+pt.col+'" stroke-width="2.4"/>'
-    +'<ellipse cx="12" cy="27" rx="7.5" ry="14" fill="#4d4f4e" transform="rotate(14 12 27)"/><ellipse cx="52" cy="27" rx="7.5" ry="14" fill="#4d4f4e" transform="rotate(-14 52 27)"/>'
-    +'<ellipse cx="32" cy="35" rx="23" ry="22" fill="#f8f4eb" stroke="#d8d2c4" stroke-width="1.6"/>'
-    +'<path d="M49 51c8 0 11-7 7-11-3-3-8-1-8 3 0 3 4 4 6 2" fill="none" stroke="#4d4f4e" stroke-width="3.2" stroke-linecap="round"/>'
-    +'<ellipse cx="32" cy="22" rx="14" ry="9.5" fill="#fff"/>'
-    +'<path d="M19 35q4.5-3 9 0M36 35q4.5-3 9 0" fill="none" stroke="#4d4f4e" stroke-width="2.5" stroke-linecap="round"/>'
-    +'<circle cx="23" cy="38" r="2.6" fill="#4d4f4e"/><circle cx="41" cy="38" r="2.6" fill="#4d4f4e"/>'
-    +'<ellipse cx="16.5" cy="44" rx="5.6" ry="3.8" fill="#f2d3ce"/><ellipse cx="47.5" cy="44" rx="5.6" ry="3.8" fill="#f2d3ce"/>'
-    +'<path d="M29.5 44q2.5-2 5 0q-1 3-2.5 3q-1.5 0-2.5-3Z" fill="#4d4f4e"/>'
-    +'<path d="M32 47v2.6M32 49.6q-2.8 2.8-5.6 1M32 49.6q2.8 2.8 5.6 1" fill="none" stroke="#4d4f4e" stroke-width="1.9" stroke-linecap="round"/>'
-    +acc
-    +(prop?'<circle cx="51" cy="51" r="11.5" fill="#fff" stroke="'+pt.col+'" stroke-width="2.4"/><text x="51" y="56.5" text-anchor="middle" font-size="14">'+prop+'</text>':"")
-    +'</svg>';
+  /* 公式ぱぐお素材ベースの画像（make_partner_images.py 生成。公開取り下げ中は未配置） */
+  return '<img src="partners/'+pt.id+'.png" alt="'+pt.name+'" width="64" height="64" loading="lazy" style="width:100%;height:100%;object-fit:contain">';
 }
 
 /* 能力100近くで伸びにくくする逓減：現在85〜89は伸び70%、90〜94は50%、95〜99は30%（四捨五入、100は0）。ルーレットとイベントの伸びの両方にかかる */
@@ -918,8 +885,7 @@ function renderStatus(){
   $("st-power").textContent=pw.toLocaleString();
   var tt=teamTitleOf(pw);
   $("st-teamtitle").textContent="チーム称号「"+tt.name+"」"+(tt.next?"（次は「"+tt.next[1]+"」）":"");
-  var pb=partnerBonus();
-  $("st-partner").textContent=pb>0?"（相棒ボーナス +"+pb+"込み）":"";
+  $("st-partner").textContent=""; /* 相棒のチーム力数値は非公開設定（Ikeda 2026-12-23）。表示せず内部計算のみ */
 }
 function renderTeam(){
   var html="",lastGrp="";
@@ -1031,6 +997,7 @@ function autoRotation(){
 
 var lastGacha=null;
 function renderPartners(){
+  if(!PARTNERS_ENABLED){var _sp=$("sec-partners");if(_sp)_sp.classList.add("hidden");return;}
   var ownedIds=PARTNERS.filter(function(pt){return S.partners.owned[pt.id];});
   $("partner-owned-count").textContent=ownedIds.length;
   var slotsHtml="";
@@ -1041,7 +1008,7 @@ function renderPartners(){
     if(locked){
       slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">未解放</div><div class="pdesc">'+(slot2Eligible()?"ショップで解放を買えます":"18人を育成すると、ショップに解放が並びます")+'</div>';
     }else if(pt){
-      slotsHtml+='<div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">チーム力 +'+partnerBonusOf(pt)+'<br>'+esc(pt.desc)+'</div>';
+      slotsHtml+='<div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div>';
     }else{
       slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">空き</div><div class="pdesc">下の選択から相棒を装備できます</div>';
     }
@@ -1061,7 +1028,7 @@ function renderPartners(){
     });
   });
   var t=activeTag();
-  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！ チーム力 +'+t.bonus+'<br><span style="font-weight:700;font-size:12.5px">'+esc(t.desc)+'</span></div>':"";
+  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！<br><span style="font-weight:700;font-size:12.5px">'+esc(t.desc)+'</span></div>':"";
   /* ショップ：2枠目解放は18人育成後にだけ並ぶ */
   var shop=$("partner-shop");
   if(S.partners.slot2Unlocked){
@@ -1085,19 +1052,20 @@ function renderPartners(){
     var g=lastGacha;
     $("gacha-result").innerHTML='<div class="gacha-result pop star'+g.pt.star+'"><div class="pava">'+partnerSvg(g.pt)+'</div>'
       +'<div class="pstars">'+starText(g.pt.star)+'</div><div class="gname">'+esc(g.pt.name)+"</div>"
-      +'<div class="pdesc">チーム力 +'+partnerBonusOf(g.pt)+"<br>"+esc(g.pt.desc)+"</div>"
+      +'<div class="pdesc">'+esc(g.pt.desc)+"</div>"
       +'<div style="font-weight:800">'+(g.isNew?"🎉 新しい相棒が来た！":"重なったので「なかよし」が上がった！（所持"+S.partners.owned[g.pt.id]+"）")+"</div></div>";
   }
   $("partner-grid").innerHTML=PARTNERS.map(function(pt){
     var cnt=S.partners.owned[pt.id]||0;
     var equipped=S.partners.equip.indexOf(pt.id)>=0;
-    return '<div class="pcard star'+pt.star+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">チーム力 +'+(cnt?partnerBonusOf(pt):pt.star*5)+"<br>"+esc(pt.desc)+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
+    return '<div class="pcard star'+pt.star+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
   }).join("");
   $("partner-tag-list").innerHTML=PARTNER_TAGS.map(function(tg){
-    return "<b>"+esc(tg.name)+"</b>："+esc(partnerOf(tg.a).name)+"＋"+esc(partnerOf(tg.b).name)+"（チーム力 +"+tg.bonus+"、"+esc(tg.desc)+"）";
+    return "<b>"+esc(tg.name)+"</b>："+esc(partnerOf(tg.a).name)+"＋"+esc(partnerOf(tg.b).name)+"（"+esc(tg.desc)+"）";
   }).join("<br>");
 }
 function buySlot2(){
+  if(!PARTNERS_ENABLED)return;
   if(S.partners.slot2Unlocked||!slot2Eligible())return;
   if(!confirm("相棒2枠目の解放を"+SLOT2_COST+"Pで買います。残高は減りますが、称号は累計判定のため下がりません。よろしいですか？"))return;
   var r=spendProd(SLOT2_COST);
@@ -1112,6 +1080,7 @@ function rollPartner(){
   return pool[Math.floor(Math.random()*pool.length)];
 }
 function pullGacha(){
+  if(!PARTNERS_ENABLED)return;
   var free=!S.partners.gachaFreeUsed;
   if(!free){
     if(balance()<GACHA_COST){alert("ぱぐスタPが足りません（必要"+GACHA_COST+"P、残高"+balance()+"P）。");return;}
@@ -1781,8 +1750,8 @@ function drawCard(){
   ctx.fillText("チーム力 "+teamPower().toLocaleString(),260,348);
   ctx.font="bold 27px sans-serif";ctx.fillStyle="#ffd94d";
   ctx.fillText("チーム称号「"+teamTitleOf(teamPower()).name+"」",700,222);
-  var _eq=S.partners.equip.map(function(id){return partnerOf(id);}).filter(Boolean);
-  if(_eq.length){ctx.font="22px sans-serif";ctx.fillStyle="#fff";ctx.fillText("相棒："+_eq.map(function(pt){return pt.name+" ★"+pt.star;}).join("／")+"（+"+partnerBonus()+"）",260,390);}
+  var _eq=PARTNERS_ENABLED?S.partners.equip.map(function(id){return partnerOf(id);}).filter(Boolean):[];
+  if(_eq.length){ctx.font="22px sans-serif";ctx.fillStyle="#fff";ctx.fillText("相棒："+_eq.map(function(pt){return pt.name+" ★"+pt.star;}).join("／"),260,390);}
   ctx.font="16px sans-serif";ctx.fillStyle="#fff";
   function cardLine(label,slotId){
     var sl=slotById(slotId),p=playerById(S.team[slotId]);
