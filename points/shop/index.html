@@ -98,6 +98,22 @@
 </div>
 <!-- /pug-adsense-slot-baseball-news-mid -->
 
+  <section class="card" id="shop-training-card" style="display:none">
+    <h2>🐾 育成しっぽルーレット</h2>
+    <p id="shop-training-msg"></p>
+    <p><a href="/training/play.html">育成しっぽルーレットで遊ぶ →</a>　<a href="/training/">育成しっぽルーレットの入口 →</a></p>
+  </section>
+<!-- pug-adsense-slot-baseball-news-mid -->
+<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2884391934" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="5073239879" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-baseball-news-mid -->
+
   <section class="card">
     <h2>🎁 今後の特典（順次展開）</h2>
     <ul style="font-size:1.05rem;line-height:2">
@@ -178,6 +194,54 @@
           (afford ? '' : ' disabled') + '>' + it.cost + 'Pで交換する</button>' +
           (afford ? '' : ' あと' + (it.cost - s.total) + 'P必要です');
     });
+    // 育成しっぽルーレット相棒2枠目解放（Ikeda 2026-12-23）：
+    // 18人を育成した時だけショップに並ぶ（それまでは表示しない）
+    (function () {
+      var card = document.getElementById('shop-training-card');
+      var box = document.getElementById('shop-training-msg');
+      if (!card || !box) return;
+      var tr = null;
+      try { tr = JSON.parse(localStorage.getItem('pagusta-training-v1') || 'null'); } catch (e) {}
+      var done = 0, unlocked = false;
+      if (tr && Array.isArray(tr.players)) {
+        done = tr.players.filter(function (p) { return p && p.done; }).length;
+      }
+      if (tr && tr.partners && tr.partners.slot2Unlocked) unlocked = true;
+      if (!unlocked && done < 18) { card.style.display = 'none'; return; }
+      card.style.display = '';
+      if (unlocked) {
+        box.innerHTML = '<b>相棒2枠目の解放</b>：解放済みです。相棒を2人装備できます。';
+        return;
+      }
+      var cost = 100, afford = s.total >= cost;
+      box.innerHTML = '18人の育成おめでとうございます！ <b>相棒2枠目の解放</b>が並びました。' +
+        '相棒を2人装備できるようになり、スペシャルタッグ効果も狙えます。<br>' +
+        '<button type="button" id="shop-training-buy"' + (afford ? '' : ' disabled') + '>' +
+        cost + 'Pで交換する</button>' +
+        (afford ? '' : ' あと' + (cost - s.total) + 'P必要です');
+      var btn = document.getElementById('shop-training-buy');
+      if (btn) btn.addEventListener('click', function () {
+        if (!confirm('相棒2枠目の解放を' + cost + 'Pで交換します。残高は減りますが、称号は累計判定のため下がりません。よろしいですか？')) return;
+        var r = P.spendPoints(cost, 'training-partner-slot2');
+        var msg = document.getElementById('shop-msg');
+        if (r.ok) {
+          try {
+            var cur = JSON.parse(localStorage.getItem('pagusta-training-v1') || '{}');
+            if (!cur.partners || typeof cur.partners !== 'object') {
+              cur.partners = {owned: {}, equip: [null, null], slot2Unlocked: false, gachaFreeUsed: false, pulls: 0};
+            }
+            cur.partners.slot2Unlocked = true;
+            localStorage.setItem('pagusta-training-v1', JSON.stringify(cur));
+          } catch (e) {}
+          if (msg) msg.textContent = '相棒2枠目を解放しました。育成しっぽルーレットで2人目の相棒を装備できます。残高は' +
+            r.total.toLocaleString('ja-JP') + 'Pです。';
+        } else if (msg) {
+          msg.textContent = 'ポイントが足りません（必要' + cost + 'P、残高' +
+            r.total.toLocaleString('ja-JP') + 'P）。';
+        }
+        render();
+      });
+    })();
     document.querySelectorAll('[data-shop]').forEach(function (b) {
       b.addEventListener('click', function () {
         var it = null;
