@@ -1856,14 +1856,16 @@ $("btn-copy-post").addEventListener("click",function(){
 $("btn-gacha").addEventListener("click",pullGacha);
 /* 18人先着5000P企画（Ikeda 2026-12-23）：一番最初に18人埋めた人限定。
    ポイントはブラウザ保存で運営から見えないため、申請ボタン＋先着コード方式。
-   18枠すべて埋めたら申請コードを発行し、掲示板（/board.html）へ申請文を
-   書き込んでもらう。書き込まれた順番が先着順で、運営が一番最初の申請を
-   確認して受け取りコード（申請コードへの電子署名）を掲示板で返信する。
+   18枠すべて埋めたら申請ボタンが出る。押すと申請コードを発行して
+   計測イベント（pagusta_training18_apply、application_code付き）を送る。
+   利用者の書き込みは不要で、運営が計測イベントの順番で一番最初の申請を
+   確認し、受け取りコード（申請コードへの電子署名）をこのページで公開する。
    受け取りコードは当選者の申請コードでしか検証が通らず、入力すると
-   5000Pを1回だけ加算する。個人情報は集めない（掲示板は名前・メール不要）。
-   当選確定後は FIRST18_CLOSED を true、FIRST18_WINNER に当選申請コードを
-   入れて再公開すると、新規申請を止めて終了表示にできる。 */
-var FIRST18_PTS=5000, FIRST18_CLOSED=false, FIRST18_WINNER="";
+   5000Pを1回だけ加算する。個人情報は集めない。
+   当選確定後は FIRST18_CLOSED=true、FIRST18_WINNER=当選申請コード、
+   FIRST18_REDEEM=受け取りコード を入れて再公開する（新規申請停止＋
+   受け取りコード公開。当選者本人は終了後も入力可能）。 */
+var FIRST18_PTS=5000, FIRST18_CLOSED=false, FIRST18_WINNER="", FIRST18_REDEEM="";
 var FIRST18_PUBKEY={kty:"EC",crv:"P-256",x:"3ZSBvCCsU8Q775i-gKrPJA4QksCJwqwjIBB3Z03k5dA",y:"DkHkDgzLdj9MZG_ytZMT39Ewxixy3is57Mg0LUchXwA"};
 function first18Filled(){
   /* 枠に入っている選手で数える（done フラグの有無で取りこぼさない。
@@ -1899,19 +1901,19 @@ function renderFirst18(){
   if(first18Claimed()){
     html='<div class="f18-msg">🎉 5000ポイントを受け取り済みです。おめでとうございます！</div>';
   }else if(FIRST18_CLOSED&&(!S.first18||S.first18.code!==FIRST18_WINNER)){
-    html='<div class="f18-msg">この企画は終了しました。'+(FIRST18_WINNER?"当選した申請コードは "+esc(FIRST18_WINNER)+" でした。":"")+'ご参加ありがとうございました。</div>';
+    html='<div class="f18-msg">この企画は終了しました。'+(FIRST18_WINNER?"当選した申請コードは "+esc(FIRST18_WINNER)+" でした。":"")+'ご参加ありがとうございました。</div>'
+      +(FIRST18_REDEEM?'<div class="note" style="margin-top:10px">当選者用の受け取りコードです（当選した申請コードの端末でだけ使えます）。</div><div class="f18-code">'+esc(FIRST18_REDEEM)+'</div>':"");
   }else if(!full){
     html='<div class="note">18枠すべてを育成した選手で埋めると、ここに申請ボタンが出ます。</div>'
       +'<button class="btn gold big" disabled style="margin-top:10px">18人埋めたら申請できます（あと'+(18-filled)+'人）</button>';
   }else if(!S.first18){
-    html='<div class="note">18人チーム完成！下のボタンで申請コードを発行し、掲示板へ申請文を書き込んでください。<b>書き込んだ順番が先着順</b>です。</div>'
+    html='<div class="note">18人チーム完成！下の申請ボタンを押すだけで申請完了です。<b>ボタンを押した順番が先着順</b>です。書き込みなどは不要です。</div>'
       +'<button class="btn gold big" id="f18-apply" style="margin-top:10px">🎁 5000ポイントに申請する</button>';
   }else{
-    html='<div class="note">あなたの申請コードです。下のボタンで申請文をコピーして、<a href="/board.html#board" target="_blank" rel="noopener">みんなの野球掲示板</a>にそのまま書き込んでください（名前・メールアドレスの入力は不要です。個人情報は書かないでください）。</div>'
+    html='<div class="note">申請完了です！あなたの申請コードです（この端末に保存されています）。</div>'
       +'<div class="f18-code">'+esc(S.first18.code)+'</div>'
-      +'<div class="row"><button class="btn gold" id="f18-copy">申請文をコピー</button>'
-      +'<a class="btn ghost" href="/board.html#board" target="_blank" rel="noopener" style="text-decoration:none;text-align:center">掲示板を開く</a></div>'
-      +'<div class="note" style="margin-top:10px">運営が掲示板で一番最初の申請を確認し、当選者へ<b>受け取りコード</b>を返信します。受け取りコードを受け取ったら、下に入力してください。</div>'
+      +'<div class="note" style="margin-top:10px">運営が申請の順番を確認し、一番最初の人用の<b>受け取りコード</b>をこのページで公開します。公開されたら、下に入力してください（当選した申請コードの端末でだけ使えます）。</div>'
+      +(FIRST18_REDEEM?'<div class="note" style="margin-top:10px">受け取りコードを公開しました。</div><div class="f18-code">'+esc(FIRST18_REDEEM)+'</div>':"")
       +'<label class="lab">受け取りコード</label>'
       +'<input type="text" id="f18-redeem" placeholder="P5000-…" autocomplete="off">'
       +'<button class="btn gold big" id="f18-claim">5000ポイントを受け取る</button>'
@@ -1920,12 +1922,6 @@ function renderFirst18(){
   body.innerHTML=html;
   var applyBtn=$("f18-apply");
   if(applyBtn)applyBtn.addEventListener("click",first18Apply);
-  var copyBtn=$("f18-copy");
-  if(copyBtn)copyBtn.addEventListener("click",function(){
-    var txt=first18ApplyText();
-    if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){alert("申請文をコピーしました。掲示板に貼り付けて書き込んでください。");});
-    else prompt("申請文",txt);
-  });
   var claimBtn=$("f18-claim");
   if(claimBtn)claimBtn.addEventListener("click",first18Claim);
 }
@@ -1953,7 +1949,7 @@ function first18Claim(){
   var redeem=(input.value||"").replace(/\s+/g,"");
   if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
   if(first18Filled()<18||!S.first18){msg.textContent="18人チームを完成させて申請してから入力してください。";return;}
-  if(redeem.indexOf("P5000-")!==0){msg.textContent="受け取りコードの形式が違います。掲示板の返信をそのまま貼り付けてください。";return;}
+  if(redeem.indexOf("P5000-")!==0){msg.textContent="受け取りコードの形式が違います。このページで公開されたコードをそのまま貼り付けてください。";return;}
   if(!window.crypto||!crypto.subtle){msg.textContent="このブラウザでは受け取りコードを確認できません。別のブラウザでお試しください。";return;}
   msg.textContent="確認しています…";
   var sig;
