@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-rakuten-maeda-kenta-ryu-hyunjin-reunion-korea.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T02:00:00+09:00</news:publication_date>
+      <news:title>楽天・前田健太、韓国でドジャース時代の同僚・柳賢振と再会　通算78勝のレジェンド左腕と2ショット、2016〜19年の地区7連覇を共に戦った仲</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-seibu-sumida-chihiro-omura-sports-ambassador.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T02:00:00+09:00</news:publication_date>
+      <news:title>西武・隅田知一郎、地元・大村市のスポーツ親善大使に就任　10勝・防御率2.27とWBCの活躍で市政功労表彰、任期は2028年12月まで</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-sato-teruaki-cubs-three-walls-posting-fee.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T02:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明、カブス移籍で阪神への譲渡金約31億8000万円の半額が入金　左打者を阻むリグレーの風・右翼守備・シカゴの熱狂という三つの壁</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-offseason-training-asano-izumi.html</loc>
     <news:news>
       <news:publication>
