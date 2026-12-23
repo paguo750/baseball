@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-giants-venus-fan-event-2026-final.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:00:00+09:00</news:publication_date>
+      <news:title>巨人ヴィーナス、ファン感謝イベントに約1000人　新メンバー11人と新キャプテン大倉かりん発表、松井秀喜監督初年度へ浦田俊輔もビデオメッセージ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-carp-ogata-koichi-2026-review-scoring.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:00:00+09:00</news:publication_date>
+      <news:title>広島・緒方孝市氏が2026年を総括、得点431点は12球団ワースト　若手の経験が翌年の成長につながらず、栗林良吏・岡本駿の先発転向は収穫も柱不在を指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-fighters-yamazaki-sachiya-tamiya-talk-35wins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T21:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・山崎福也＆田宮裕涼「さちゆあ」トークショー　伊藤大海の代わりに同学年トリオで35勝誓い、田宮は10本塁打＆10盗塁と2023年の「クビかと」挫折を告白</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-new-staff-terahara-mise-scouts.html</loc>
     <news:news>
       <news:publication>
