@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hiroshima-suekane-nakagawa-keita-toyo-classmates.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:00:00+09:00</news:publication_date>
+      <news:title>広島・末包昇大、阪神入り中川圭太と「同じ舞台で戦えるよう」　東洋大同級生トークショーで刺激、打撃テーマはタイミング</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-contract-renewals-urada-tanaka-eito-raise-ranking.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:00:00+09:00</news:publication_date>
+      <news:title>巨人、全選手の契約更改が終了し増額率トップは浦田俊輔の215.4％増　田中瑛斗5650万円増で1億円突破、8選手が倍増以上</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-orix-miyagi-hiroya-only-unsigned-rehab-may-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:00:00+09:00</news:publication_date>
+      <news:title>オリックス・宮城大弥、チーム唯一の契約未更改で年内サインが理想　左肘手術から来年5月の競技復帰へ、リハビリ優先の日々</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-rakuten-kishi-takayuki-wins-era-200wins.html</loc>
     <news:news>
       <news:publication>
