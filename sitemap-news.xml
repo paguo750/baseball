@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-nomura-isami-49m-opening-shortstop.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・野村勇、300万円減の4900万円で契約更改　右肘と腰の手術から復活へ、庄子雄大・今宮健太らとの開幕遊撃手争いに「負けるつもりはない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-giants-uniform-numbers-inoue-26-kadowaki-38-asano-051.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:00:00+09:00</news:publication_date>
+      <news:title>巨人、来季の背番号追加・変更24選手を正式発表　井上温大97から26、門脇誠5から38、浅野翔吾51から051、織田翔希55・代木大和48</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-foreign-pitchers-palzinho-jimenez-payano-development.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:00:00+09:00</news:publication_date>
+      <news:title>阪神、外国人右腕3投手と育成契約　WBCブラジル代表パルジーニョ136・196センチのヒメネス138・22歳パヤノ139、全員25歳以下で支配下昇格へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-sato-toshiya-122m-uniform-22.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T13:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・佐藤都志也、5000万円増の1億2200万円で契約更改し背番号32から22へ　球団捕手最多18本塁打の正捕手が複数年提示を断り単年勝負</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-multi-year-contracts-azuma-yamamoto-yudai-kai-takuya.html</loc>
     <news:news>
       <news:publication>
