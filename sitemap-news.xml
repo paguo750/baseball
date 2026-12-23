@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-giants-matsui-hideki-first-game-feb16-dena-camp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00+09:00</news:publication_date>
+      <news:title>巨人・松井秀喜監督の初陣は2月16日DeNA戦　春季キャンプ対外試合日程を発表、那覇で韓国ハンファ・サムスンとも練習試合</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-softbank-nakamura-akira-skill-coach-nakamura-toshiya.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・中村晃がスキルコーチ就任、中村稔弥は1軍チーム広報　鷹一筋19年1522安打の経験還元、戦力外から再スタートの左腕も球団スタッフへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-hiroshima-lotte-spring-camp-2027-schedule.html</loc>
     <news:news>
       <news:publication>
