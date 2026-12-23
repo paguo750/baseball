@@ -195,11 +195,14 @@
           (afford ? '' : ' あと' + (it.cost - s.total) + 'P必要です');
     });
     // 育成しっぽルーレット相棒2枠目解放（Ikeda 2026-12-23）：
-    // 18人を育成した時だけショップに並ぶ（それまでは表示しない）
+    // 相棒の公開はまだしない（同日指示で取り下げ）。PARTNER_SHOP_ENABLED=false の間は
+    // カードを表示せず購入もできない。既存セーブの解放状態は消さない。
     (function () {
+      var PARTNER_SHOP_ENABLED = false;
       var card = document.getElementById('shop-training-card');
       var box = document.getElementById('shop-training-msg');
       if (!card || !box) return;
+      if (!PARTNER_SHOP_ENABLED) { card.style.display = 'none'; return; }
       var tr = null;
       try { tr = JSON.parse(localStorage.getItem('pagusta-training-v1') || 'null'); } catch (e) {}
       var done = 0, unlocked = false;
