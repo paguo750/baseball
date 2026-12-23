@@ -643,12 +643,12 @@ function spendProd(cost){
   return window.PagustaP.spendPoints(cost, 'training');
 }
 var COST=2, MAX_SPINS=20, CAP=100, PENALTY=0.85, MAX_PLAYERS=50;
-var WEIGHTS=[3,23,26.5,19,12.5,7.5,4.5,2.2,1.0,0.5,0.3]; /* 通常配分。平均約+2.78。裾を太くして分散を大きくし、イベント40%込みで1能力平均約65・選手合計平均約325に収める（Ikeda 2026-12-22 平均65へ） */
-var KIAI_WEIGHTS=[1.5,5,10,18.5,23,19.5,12,6.5,2.8,0.8,0.4]; /* 気合い中の次のルーレット（0〜10）平均約+4.2、5以上42% */
-var FOCUS1_WEIGHTS=[1,8.5,14,18.5,20,15.5,11,6.5,3,1.25,0.75]; /* 中心能力1つのタイプの中心能力（平均約+4.03、通常+2.78） */
-var LOW1_WEIGHTS=[4,26,28.5,19.5,11,6,2.8,1.3,0.55,0.2,0.15]; /* 中心能力1つのタイプの中心でない能力（メンタル含む、平均約+2.49） */
-var FOCUS2_WEIGHTS=[1.5,11,17,21,19.5,14,8.5,4.2,1.9,0.8,0.6]; /* 中心能力2つのタイプの中心能力（平均約+3.64） */
-var LOW2_WEIGHTS=[5,30.5,30.5,17.5,8.5,4.2,2,1,0.45,0.2,0.15]; /* 中心能力2つのタイプの中心でない能力（メンタル含む、平均約+2.24） */
+var WEIGHTS=[3.76, 26.49, 28.03, 18.45, 11.15, 6.14, 3.38, 1.52, 0.63, 0.29, 0.16]; /* 通常配分。大きな数字ほど出にくい */
+var KIAI_WEIGHTS=[2.06, 6.35, 11.75, 20.12, 23.14, 18.17, 10.35, 5.19, 2.07, 0.55, 0.25]; /* 気合い中の次のルーレット（0〜10） */
+var FOCUS1_WEIGHTS=[1.29, 10.29, 15.87, 19.64, 19.9, 14.43, 9.59, 5.31, 2.29, 0.89, 0.5]; /* 中心能力1つのタイプの中心能力 */
+var LOW1_WEIGHTS=[5.17, 30.13, 29.64, 18.19, 9.21, 4.51, 1.89, 0.79, 0.3, 0.1, 0.07]; /* 中心能力1つのタイプの中心でない能力（メンタル含む） */
+var FOCUS2_WEIGHTS=[1.94, 13.21, 18.99, 21.82, 18.83, 12.57, 7.1, 3.26, 1.37, 0.54, 0.37]; /* 中心能力2つのタイプの中心能力 */
+var LOW2_WEIGHTS=[6.51, 35.03, 30.95, 15.69, 6.73, 2.94, 1.23, 0.55, 0.22, 0.09, 0.06]; /* 中心能力2つのタイプの中心でない能力（メンタル含む） */
 var TYPES={
  fielder:[
   {id:"hr",name:"ホームランバッター",focus:[1],desc:"パワーが上がりやすいタイプです。"},
@@ -665,7 +665,7 @@ var TYPES={
   {id:"balance",name:"バランス型",focus:[],desc:"偏りなく全能力が通常配分で上がるタイプです。"}
  ]
 };
-/* タイプ選択時はメンタル（index 4）も中心でない能力として低配分にする（偏りを強めるため）。中心の上振れと他能力の下振れを釣り合わせ、合計平均約325を維持する */
+/* タイプ選択時はメンタル（index 4）も中心でない能力として低配分にする（偏りを強めるため）。中心の上振れと他能力の下振れを釣り合わせ、合計の平均をそろえる */
 function typeOf(p){
   var list=TYPES[p.kind]||TYPES.fielder;
   for(var i=0;i<list.length;i++)if(list[i].id===p.type)return list[i];
@@ -677,7 +677,7 @@ function weightsFor(p,i){
   if(t.focus.indexOf(i)>=0)return t.focus.length===1?FOCUS1_WEIGHTS:FOCUS2_WEIGHTS;
   return t.focus.length===1?LOW1_WEIGHTS:LOW2_WEIGHTS;
 }
-var TEASE_WEIGHTS=[10,25,30,20,10,4,1]; /* 溜め発生リールの結果（4〜10）: 4が10%・5が25%・6が30%・7が20%・8が10%・9が4%・10が1%、平均約6.1 */
+var TEASE_WEIGHTS=[13.44, 28.95, 29.93, 17.18, 7.4, 2.55, 0.55]; /* 溜め発生リールの結果（4〜10） */
 var EVENT_RATE=0.40, EVENT_PITY=4, EVENT_EFFECT=4, POS_RATE=0.01, SUB_RATE=0.03;
 /* 育成アイテム（ぱぐスタPで購入・次の1回だけ有効・最初に各1個配布） */
 var ITEMS=[
@@ -702,23 +702,23 @@ var PARTNERS=[
  {id:"osanpo",name:"おさんぽぱぐお",star:1,kind:"event",acc:"scarf",col:"#7fb069",desc:"散歩のあとは調子がいい。育成中、イベントが起きやすくなる。"},
  {id:"ohirune",name:"おひるねぱぐお",star:1,kind:"mental",acc:"nightcap",col:"#8ea7e9",desc:"よく寝て集中力ばっちり。育成中、メンタルが上がりやすくなる。"},
  {id:"oyatsu",name:"おやつぱぐお",star:1,kind:"tease",acc:"cookie",col:"#e0a458",desc:"おやつで気分が乗る。育成中、溜め演出が出やすくなる。"},
- {id:"asagohan",name:"あさごはんぱぐお",star:1,kind:"all",acc:"toast",col:"#e8b93e",desc:"朝ごはんをしっかり食べる。育成中、どれかの能力が上がりやすくなる。"},
+ {id:"asagohan",name:"あさごはんぱぐお",star:1,kind:"early",acc:"toast",col:"#e8b93e",desc:"朝ごはんをしっかり食べる。育成のはじめの頃、どれかの能力が上がりやすくなる。"},
  {id:"yuugata",name:"ゆうがたぱぐお",star:1,kind:"weak",acc:"sunset",col:"#e07a5f",desc:"夕方の自主練が日課。育成中、いちばん低い能力が上がりやすくなる。"},
- {id:"honyomi",name:"バットボーイくん",star:1,kind:"tease",acc:"batboy",col:"#81b29a",human:true,desc:"バットを運ぶ元気な少年。育成中、溜め演出が出やすくなる。"},
- {id:"bat",name:"バットぱぐお",star:2,kind:"focus",acc:"bat",col:"#c96f7b",desc:"素振りの鬼。育成中、タイプの中心能力が上がりやすくなる。"},
- {id:"glove",name:"グローブぱぐお",star:2,kind:"weak",acc:"glove",col:"#5b7fa6",desc:"守備の名手。育成中、いちばん低い能力が上がりやすくなる。"},
- {id:"uniform",name:"ユニフォームぱぐお",star:2,kind:"all",acc:"uniform",col:"#4d96ff",desc:"ユニフォームを着ると気合いが入る。育成中、どれかの能力が上がりやすくなる。"},
- {id:"catcher",name:"キャッチャーぱぐお",star:2,kind:"weak",acc:"mitt",col:"#3d405b",desc:"配球で投手を助ける。育成中、いちばん低い能力が上がりやすくなる。"},
- {id:"runner",name:"ランナーぱぐお",star:2,kind:"focus",acc:"shoe",col:"#2a9d8f",desc:"足の速さに自信あり。育成中、タイプの中心能力が上がりやすくなる。"},
- {id:"captain",name:"キャプテンぱぐお",star:3,kind:"mental",acc:"cap",col:"#12294d",desc:"チームを引っ張る主将。育成中、メンタルがかなり上がりやすくなる。"},
- {id:"scorer",name:"スコアラーさん",star:3,kind:"tease",acc:"book",col:"#14666b",human:true,desc:"記録と分析のプロ。育成中、溜め演出がかなり出やすくなる。"},
+ {id:"honyomi",name:"バットボーイくん",star:1,kind:"item",acc:"batboy",col:"#81b29a",human:true,desc:"バットを運ぶ元気な少年。たまに育成アイテムをもらえることがある。"},
+ {id:"bat",name:"バットぱぐお",star:2,kind:"ab1",acc:"bat",col:"#c96f7b",desc:"素振りの鬼。パワーやコントロールが上がりやすくなる。"},
+ {id:"glove",name:"グローブぱぐお",star:2,kind:"ab3",acc:"glove",col:"#5b7fa6",desc:"守備の名手。守備や変化球が上がりやすくなる。"},
+ {id:"uniform",name:"ユニフォームぱぐお",star:2,kind:"sub",acc:"uniform",col:"#4d96ff",desc:"ユニフォームを着ると気合いが入る。サブポジションを習得しやすくなる。"},
+ {id:"catcher",name:"キャッチャーぱぐお",star:2,kind:"second",acc:"mitt",col:"#3d405b",desc:"配球で投手を助ける。2番目に低い能力が上がりやすくなる。"},
+ {id:"runner",name:"ランナーぱぐお",star:2,kind:"ab2",acc:"shoe",col:"#2a9d8f",desc:"足の速さに自信あり。走力やスタミナが上がりやすくなる。"},
+ {id:"captain",name:"キャプテンぱぐお",star:3,kind:"kiai",acc:"cap",col:"#12294d",desc:"チームを引っ張る主将。たまに気合いが入って、次のルーレットが良くなりやすくなる。"},
+ {id:"scorer",name:"スコアラーさん",star:3,kind:"eventup",acc:"book",col:"#14666b",human:true,desc:"記録と分析のプロ。下がるイベントを避けやすくなる。"},
  {id:"ouendan",name:"応援団長ぱぐお",star:3,kind:"event",acc:"megaphone",col:"#d64545",desc:"応援で場が盛り上がる。育成中、イベントがかなり起きやすくなる。"},
  {id:"coach",name:"コーチさん",star:3,kind:"cap",acc:"clipboard",col:"#6d597a",human:true,desc:"的確な指導で伸ばすコーチ。育成中、全能力がさらに上がりやすくなる。"},
- {id:"ace",name:"エースぱぐお",star:4,kind:"focus",acc:"ball",col:"#1b3a6b",desc:"マウンドの支配者。育成中、タイプの中心能力が大きく上がりやすくなる。"},
- {id:"yonban",name:"監督さん",star:4,kind:"cap",acc:"manager",col:"#8a5d00",human:true,desc:"采配と声かけでチームを伸ばす監督。育成中、全能力がさらに上がりやすくなる。"},
- {id:"shugoshin",name:"守護神ぱぐお",star:4,kind:"weak",acc:"sunglasses",col:"#333a45",desc:"最後を締める守護神。育成中、いちばん低い能力が大きく上がりやすくなる。"},
- {id:"golden",name:"黄金のぱぐお",star:5,kind:"all",acc:"crown",col:"#e8b93e",desc:"願いを叶えてくれる、きらきらの黄金の相棒。育成中、どれかの能力が大きく上がりやすくなる。"},
- {id:"legend",name:"ヒーローぱぐお",star:5,kind:"focus",acc:"cape",col:"#d64545",desc:"マントをなびかせて駆けつける、みんなのヒーロー。育成中、タイプの中心能力がとても上がりやすくなる。"}
+ {id:"ace",name:"エースぱぐお",star:4,kind:"ab0",acc:"ball",col:"#1b3a6b",desc:"マウンドの支配者。ミートや球速が大きく上がりやすくなる。"},
+ {id:"yonban",name:"監督さん",star:4,kind:"pity",acc:"manager",col:"#8a5d00",human:true,desc:"采配と声かけでチームを伸ばす監督。イベントが間を置かず起きやすくなる。"},
+ {id:"shugoshin",name:"守護神ぱぐお",star:4,kind:"guard",acc:"sunglasses",col:"#333a45",desc:"最後を締める守護神。下がるイベントを防いでくれることがある。"},
+ {id:"golden",name:"黄金のぱぐお",star:5,kind:"comeback",acc:"crown",col:"#e8b93e",desc:"願いを叶えてくれる、きらきらの黄金の相棒。育成が伸び悩んでいる時に、どれかの能力が大きく上がりやすくなる。"},
+ {id:"legend",name:"ヒーローぱぐお",star:5,kind:"late",acc:"cape",col:"#d64545",desc:"マントをなびかせて駆けつける、みんなのヒーロー。育成の終盤、タイプの中心能力がとても上がりやすくなる。"}
 ];
 function partnerOf(id){for(var i=0;i<PARTNERS.length;i++)if(PARTNERS[i].id===id)return PARTNERS[i];return null;}
 /* スペシャルタッグ：特定の2枠の組み合わせで発動（チーム力ボーナス＋お助け追加） */
@@ -726,13 +726,18 @@ var PARTNER_TAGS=[
  {a:"osanpo",b:"ohirune",name:"のんびりタッグ",bonus:5,kind:"mental",desc:"のんびりペースでメンタルが上がりやすくなる"},
  {a:"osanpo",b:"oyatsu",name:"おさんぽおやつタッグ",bonus:10,kind:"event",desc:"イベントが起きやすくなる"},
  {a:"bat",b:"glove",name:"攻守タッグ",bonus:10,kind:"weak",desc:"いちばん低い能力が上がりやすくなる"},
- {a:"captain",b:"ouendan",name:"応援タッグ",bonus:15,kind:"event",desc:"イベントがかなり起きやすくなる"},
+ {a:"captain",b:"ouendan",name:"応援タッグ",bonus:15,kind:"kiai",desc:"気合いが入りやすくなる"},
  {a:"captain",b:"yonban",name:"主将と監督タッグ",bonus:20,kind:"cap",desc:"全能力がさらに上がりやすくなる"},
- {a:"ace",b:"shugoshin",name:"投手タッグ",bonus:20,kind:"focus",desc:"タイプの中心能力が大きく上がりやすくなる"},
+ {a:"ace",b:"shugoshin",name:"投手タッグ",bonus:20,kind:"guard",desc:"下がるイベントを防ぎやすくなる"},
  {a:"golden",b:"legend",name:"黄金ヒーロータッグ",bonus:30,kind:"all",desc:"どれかの能力が大きく上がりやすくなる"},
- {a:"ace",b:"catcher",name:"バッテリータッグ",bonus:20,kind:"weak",desc:"いちばん低い能力が大きく上がりやすくなる"},
- {a:"coach",b:"captain",name:"指導者タッグ",bonus:15,kind:"cap",desc:"全能力がさらに上がりやすくなる"},
- {a:"asagohan",b:"osanpo",name:"あさのタッグ",bonus:5,kind:"all",desc:"どれかの能力が上がりやすくなる"}
+ {a:"ace",b:"catcher",name:"バッテリータッグ",bonus:20,kind:"second",desc:"2番目に低い能力が大きく上がりやすくなる"},
+ {a:"coach",b:"captain",name:"指導者タッグ",bonus:15,kind:"diminish",desc:"能力が高くなっても伸びやすくなる"},
+ {a:"asagohan",b:"osanpo",name:"あさのタッグ",bonus:5,kind:"early",desc:"育成のはじめの頃に伸びやすくなる"},
+ {a:"scorer",b:"coach",name:"分析タッグ",bonus:15,kind:"eventup",desc:"下がるイベントを避けやすくなる"},
+ {a:"bat",b:"runner",name:"走攻タッグ",bonus:10,kind:"high",desc:"いちばん高い能力が上がりやすくなる"},
+ {a:"uniform",b:"captain",name:"チームタッグ",bonus:15,kind:"sub",desc:"サブポジションを習得しやすくなる"},
+ {a:"oyatsu",b:"honyomi",name:"おやつタッグ",bonus:5,kind:"item",desc:"育成アイテムをもらえることがある"},
+ {a:"golden",b:"ohirune",name:"夢のタッグ",bonus:20,kind:"free",desc:"たまに無料で回せることがある"}
 ];
 function activeTag(){
   if(!PARTNERS_ENABLED)return null;
@@ -760,16 +765,28 @@ function trainedCount(){return S.players.filter(function(p){return p.done;}).len
 function slot2Eligible(){return trainedCount()>=SLOT2_NEED;}
 /* 育成中のお助け（装備中の相棒＋タッグの合算。確率は公開面に出さない） */
 function partnerMods(){
-  var m={event:0,tease:0,cap:0,focus:0,weak:0,mental:0,all:0};
+  var m={event:0,tease:0,cap:0,focus:0,weak:0,mental:0,all:0,second:0,high:0,
+    ab0:0,ab1:0,ab2:0,ab3:0,early:0,late:0,comeback:0,kiai:0,guard:0,eventup:0,
+    item:0,free:0,sub:0,pity:0,diminish:0};
   if(!PARTNERS_ENABLED)return m;
   function add(kind,star){
     if(kind==="event")m.event+=0.015*star;
     else if(kind==="tease")m.tease+=0.03*star;
     else if(kind==="cap")m.cap+=0.03*star;
     else if(kind==="focus")m.focus+=0.09*star;
-    else if(kind==="weak")m.weak+=0.10*star;
+    else if(kind==="weak"||kind==="second"||kind==="high")m[kind]+=0.10*star;
     else if(kind==="mental")m.mental+=0.10*star;
     else if(kind==="all")m.all+=0.13*star;
+    else if(kind==="ab0"||kind==="ab1"||kind==="ab2"||kind==="ab3")m[kind]+=0.10*star;
+    else if(kind==="early"||kind==="late"||kind==="comeback")m[kind]+=0.12*star;
+    else if(kind==="kiai")m.kiai+=0.04*star;
+    else if(kind==="guard")m.guard+=0.07*star;
+    else if(kind==="eventup")m.eventup+=0.08*star;
+    else if(kind==="item")m.item+=0.02*star;
+    else if(kind==="free")m.free+=0.015*star;
+    else if(kind==="sub")m.sub+=0.01*star;
+    else if(kind==="pity")m.pity+=star>=3?1:0;
+    else if(kind==="diminish")m.diminish+=0.06*star;
   }
   S.partners.equip.forEach(function(id){var pt=partnerOf(id);if(pt)add(pt.kind,pt.star);});
   var t=activeTag();if(t)add(t.kind,3);
@@ -787,9 +804,10 @@ function partnerSvg(pt){
 }
 
 /* 能力100近くで伸びにくくする逓減：現在85〜89は伸び70%、90〜94は50%、95〜99は30%（四捨五入、100は0）。ルーレットとイベントの伸びの両方にかかる */
-function diminished(gain,current){
+function diminished(gain,current,relief){
   if(gain<=0||current>=CAP)return 0;
   var f=current>=95?0.3:(current>=90?0.5:(current>=85?0.7:1));
+  if(relief)f=Math.min(1,f+(1-f)*Math.min(1,relief)); /* 相棒のお助け：高能力でも伸びやすく */
   return Math.round(gain*f);
 }
 /* チーム力の節目称号（ぱぐスタP称号とは別枠。チーム力の上限併記は出さない） */
@@ -1255,7 +1273,7 @@ var EV_ROULETTE_TIME=1900; /* 縦ルーレットが回って止まるまでの�
 /* イベント39種類（Ikeda案5＋おすすめ4を2026-12-22夜に追加。pctは重みで合計は100を超える）。
    条件付き：practice（ぱぐおと一緒に練習）は5〜10回目の期間中のみ抽選対象。
    golden（黄金のぱぐお）は通常抽選には入らず、16〜20回目のイベント時に合計300未満なら20%で置き換わる救済（special）。
-   マイナス系の重みは据え置きで、追加分で割合は少し下がる。増えた期待値は基礎配分を少し下げて相殺し、平均約325を維持する */
+   マイナス系の重みは据え置きで、追加分で割合は少し下がる。増えた期待値は基礎配分を少し下げて相殺し、平均をそろえる */
 var EVENTS=[
 {id:"up",label:"能力アップ",pct:8,cat:"up",desc:"ランダムな1能力+4"},
 {id:"kiai",label:"🔥 気合い",pct:10,cat:"kiai",desc:"次のルーレットはいい数字が出やすい"},
@@ -1541,17 +1559,30 @@ function spin(){
     if(mods.weak>0&&Math.random()<mods.weak){var wi=0;p.abilities.forEach(function(v,i){if(v<p.abilities[wi])wi=i;});bump(wi);}
     if(mods.mental>0&&Math.random()<mods.mental)bump(4);
     if(mods.all>0&&Math.random()<mods.all)bump(Math.floor(Math.random()*gains.length));
+    ["ab0","ab1","ab2","ab3"].forEach(function(k,i){if(mods[k]>0&&Math.random()<mods[k])bump(i);});
+    var order=p.abilities.map(function(v,i){return i;}).sort(function(a,b){return p.abilities[a]-p.abilities[b];});
+    if(mods.second>0&&Math.random()<mods.second)bump(order[1]);
+    if(mods.high>0&&Math.random()<mods.high)bump(order[4]);
+    if(mods.early>0&&p.spins<=5&&Math.random()<mods.early)bump(Math.floor(Math.random()*gains.length));
+    if(mods.late>0&&p.spins>=16&&Math.random()<mods.late)bump(focus.length?focus[Math.floor(Math.random()*focus.length)]:Math.floor(Math.random()*gains.length));
+    if(mods.comeback>0&&total(p)<p.spins*13&&Math.random()<mods.comeback)bump(Math.floor(Math.random()*gains.length));
   })();
   var gainsTotal=gains.reduce(function(a,b){return a+b;},0);
   var aka=gainsTotal>=24||wasPractice; /* 赤い確定演出：その回の合計24以上。ぱぐおと一緒に練習中も赤くなる */
   var evts=[];
-  var guaranteed=p.sinceEvent>=EVENT_PITY;
+  var guaranteed=p.sinceEvent>=Math.max(2,EVENT_PITY-mods.pity);
   if(guaranteed||Math.random()<Math.min(0.95,(armed.drink?0.70:EVENT_RATE)+mods.event)){ /* きらめきドリンク＋相棒のお助けでイベントが起きやすくなる */
     p.sinceEvent=0;
     /* 黄金のぱぐお（救済）：16〜20回目のイベント時、合計300未満なら20%で発生 */
     var kind=(p.spins>=16&&p.spins<=MAX_SPINS&&(total(p)+gainsTotal)<300&&Math.random()<0.20)
       ?"golden":rollEventKind(p);
-    evts.push(applyEvent(kind,p,gains,preAbilities));
+    var DOWN_KINDS={down:1,fatigue:1,injury:1,slump:1,sleep:1,tool:1};
+    if(DOWN_KINDS[kind]&&mods.eventup>0&&Math.random()<mods.eventup)kind=rollEventKind(p); /* 相棒のお助け：下がるイベントを避ける */
+    if(DOWN_KINDS[kind]&&mods.guard>0&&Math.random()<mods.guard){
+      evts.push({type:"info",title:"イベント発生！",flavor:"相棒が守ってくれた！",text:"下がるイベントを相棒が防いでくれた"});
+    }else{
+      evts.push(applyEvent(kind,p,gains,preAbilities));
+    }
   }else{
     p.sinceEvent+=1;
   }
@@ -1568,7 +1599,7 @@ function spin(){
       text:"適性が"+p.apt+"→"+na+"に変わった"});
     p.apt=na;
   }
-  if(Math.random()<SUB_RATE){
+  if(Math.random()<SUB_RATE+mods.sub){
     var cands=pool.filter(function(x){return x!==p.apt&&p.subs.indexOf(x)<0;});
     if(cands.length){
       var sp=cands[Math.floor(Math.random()*cands.length)];
@@ -1577,8 +1608,18 @@ function spin(){
         text:sp+"も低下なしで守れるようになった"});
     }
   }
+  /* 相棒のお助け：気合い・アイテム・無料ルーレット */
+  if(mods.kiai>0&&p.spins<MAX_SPINS&&Math.random()<mods.kiai)p.kiai=true;
+  if(mods.item>0&&Math.random()<mods.item){
+    var gift=ITEMS[Math.floor(Math.random()*ITEMS.length)];S.items[gift.id]+=1;
+    evts.push({type:"info",title:"イベント発生！",flavor:"相棒からのプレゼント！",text:gift.name+"をもらった"});
+  }
+  if(mods.free>0&&Math.random()<mods.free){
+    S.freeSpins+=1;
+    evts.push({type:"info",title:"イベント発生！",flavor:"相棒のおかげで臨時収入！",text:"次はポイントの消費なしでルーレットが1回できる"});
+  }
   /* 能力100近くで伸びにくくする逓減（現在値基準。イベントの伸びにもかかる） */
-  gains=gains.map(function(g,i){return diminished(g,p.abilities[i]);});
+  gains=gains.map(function(g,i){return diminished(g,p.abilities[i],mods.diminish);});
   evts.forEach(function(e){p.events.push({spin:p.spins,type:e.type,text:e.text});});
   save();renderStatus();renderTraining();
   var reelsEl=$("tr-reels");
