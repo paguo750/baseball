@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-fujita-kento-kojima-compensation-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤田健斗、小島和哉FAの人的補償候補に浮上　2軍盗塁阻止率.548の25歳強肩捕手も1軍出場なし、ロッテの捕手事情が判断材料</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hiroshima-higashihama-nikyu-softbank-trade-revival.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:00:00+09:00</news:publication_date>
+      <news:title>広島・東浜巨は「1年越しの念願」　FA残留と1軍登板ゼロを経て無償トレード、通算76勝の36歳が森下暢仁と入れ替わり先発再起へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-mlb-lockout-manfred-congress-letter-salary-cap.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト、マンフレッド氏が米議会へ25ページの回答　球団財務は開示せず「リーグは7季連続赤字」、サラリーキャップ導入と2月1日合意の条件を主張</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-rakuten-maeda-kenta-ryu-hyunjin-reunion-korea.html</loc>
     <news:news>
       <news:publication>
