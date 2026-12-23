@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-multi-year-contracts-azuma-yamamoto-yudai-kai-takuya.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00+09:00</news:publication_date>
+      <news:title>東克樹4年20億円・山本祐大5年契約、複数年契約の裏事情　FA前の囲い込みと年俸固定のメリット、甲斐拓也の楽天移籍が示す「安泰ではない」現実</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-ohtani-favorite-athlete-survey-36-2-three-straight.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、「好きなスポーツ選手」36.2％で3回連続1位　イチロー2位・長嶋茂雄9位タイ、70歳以上では過半数の51.2％</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-lotte-suzuki-shota-donation-210man-nanbyo-children.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・鈴木昭汰、難病の子ども支援へ210万円寄付　39ホールドポイント＋1セーブの成績連動2年目、最優秀中継ぎの「誰かのために」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-ohtani-shohei-cbs-best-free-agent-contract.html</loc>
     <news:news>
       <news:publication>
