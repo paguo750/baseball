@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-orix-tajima-daiki-offseason-training-78innings.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:00:00+09:00</news:publication_date>
+      <news:title>オリックス・田嶋大樹、自主トレで毎試合7～8回投げる体作り　FA残留の左腕が防御率5.89の悔しさから先発復活へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-oyama-nakano-kenmin-show-m1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・大山悠輔＆中野拓夢、「秘密のケンミンSHOW極」収録でM-1ちゃんぴおんずと対決　地元茨城・山形の声援を力に3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-abe-shinnosuke-executive-director-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:00:00+09:00</news:publication_date>
+      <news:title>阿部慎之助氏、巨人復帰へ　来季からエグゼクティブ・ディレクターでフロント入り、松井秀喜監督を編成面から支える</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-yakult-hirosawa-yu-bullpen-stamina-training.html</loc>
     <news:news>
       <news:publication>
