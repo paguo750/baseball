@@ -18,4 +18,4 @@
 - [MLBの日本人選手一覧](https://baseball.pug-o.jp/players/teams/mlb.html): MLB所属の日本人選手（大谷翔平・ダルビッシュ有・菊池雄星・松井裕樹）の所属球団・ポジション一覧
 - [プロ入団前の選手](https://baseball.pug-o.jp/players/teams/pre-pro.html): 甲子園の記憶とつながるアーカイブページ。ドラフト指名済み・入団前の選手と、甲子園で活躍し未プロ入りの将来のドラフト候補を甲子園出場大会・進路・出典付きで掲載
 - [ぱぐスタPショップ](https://baseball.pug-o.jp/points/shop/): 貯めたぱぐスタPを交換できる全般的なショップ（ベストドラフトメーカーの2011年以前のドラフト解放1年分30Pなど、今後の特典は順次展開）
-- [運営者情報](https://baseball.pug-o.jp/about.html): サイト概要
+- [サイト情報](https://baseball.pug-o.jp/about.html): サイト概要
