@@ -442,13 +442,22 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 .pcard.unowned .pava{filter:grayscale(1)}
 .pcard .pcnt{font-size:11px;font-weight:700;color:var(--navy)}
 .shopbox{border:1px dashed var(--gold2);border-radius:12px;padding:11px 12px;margin:10px 0;background:#fffdf4;font-size:13.5px;line-height:1.75;color:#1c2430}
+.pcard.star1,.pslot.filled.star1{background:linear-gradient(160deg,#f4f8ec,#e6f0d8);border-color:#b7cf9a}
+.pcard.star2,.pslot.filled.star2{background:linear-gradient(160deg,#eaf3ff,#d3e6fd);border-color:#8fb8ea}
+.pcard.star3,.pslot.filled.star3{background:linear-gradient(160deg,#f1eafd,#dccdf7);border-color:#a98fd8}
+.pcard.star4,.pslot.filled.star4{background:linear-gradient(160deg,#fff3d6,#f3d98b);border-color:#c9971f;box-shadow:0 0 10px rgba(201,151,31,.45)}
+.pcard.star5,.pslot.filled.star5{background:linear-gradient(150deg,#ffe9a8,#fff3c4 45%,#f5c6e8);border:2px solid #e8b93e;box-shadow:0 0 16px rgba(232,185,62,.8)}
+.pcard,.pslot.filled{color:#1c2430}
+.pcard .pdesc,.pslot.filled .pdesc{color:#526174}
+.pcard .pcnt{color:#12294d}
+.gacha-result.star1{background:linear-gradient(160deg,#f4f8ec,#e6f0d8)}
+.gacha-result.star2{background:linear-gradient(160deg,#eaf3ff,#d3e6fd)}
+.gacha-result.star3{background:linear-gradient(160deg,#f1eafd,#dccdf7)}
 @media (max-width:480px){.partner-grid{grid-template-columns:repeat(2,1fr)}.pslot .pava{width:64px;height:64px}}
 @media (prefers-color-scheme:dark){
-  .pslot,.pcard{background:#141e2d}
-  .pslot.filled{background:#3a2f10}
+  .pslot{background:#141e2d}
   .pslot.locked{background:#101a2a}
-  .pslot .pdesc,.pcard .pdesc{color:#b7c2d1}
-  .pcard .pcnt{color:#ffd968}
+  .pslot:not(.filled) .pdesc{color:#b7c2d1}
   .shopbox{background:#2b2517;color:#f0dfae}
   .gacha-result{color:#1c2430}
   .gacha-result .pdesc{color:#526174}
@@ -1028,7 +1037,7 @@ function renderPartners(){
   for(var i=0;i<2;i++){
     var locked=(i===1&&!S.partners.slot2Unlocked);
     var pt=partnerOf(S.partners.equip[i]);
-    slotsHtml+='<div class="pslot'+(pt?" filled":"")+(locked?" locked":"")+'"><div class="pno">相棒枠'+(i+1)+(i===0?"（最初から解放）":(locked?"（未解放）":"（解放済み）"))+'</div>';
+    slotsHtml+='<div class="pslot'+(pt?" filled star"+pt.star:"")+(locked?" locked":"")+'"><div class="pno">相棒枠'+(i+1)+(i===0?"（最初から解放）":(locked?"（未解放）":"（解放済み）"))+'</div>';
     if(locked){
       slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">未解放</div><div class="pdesc">'+(slot2Eligible()?"ショップで解放を買えます":"18人を育成すると、ショップに解放が並びます")+'</div>';
     }else if(pt){
@@ -1082,7 +1091,7 @@ function renderPartners(){
   $("partner-grid").innerHTML=PARTNERS.map(function(pt){
     var cnt=S.partners.owned[pt.id]||0;
     var equipped=S.partners.equip.indexOf(pt.id)>=0;
-    return '<div class="pcard'+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">チーム力 +'+(cnt?partnerBonusOf(pt):pt.star*5)+"<br>"+esc(pt.desc)+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
+    return '<div class="pcard star'+pt.star+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">チーム力 +'+(cnt?partnerBonusOf(pt):pt.star*5)+"<br>"+esc(pt.desc)+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
   }).join("");
   $("partner-tag-list").innerHTML=PARTNER_TAGS.map(function(tg){
     return "<b>"+esc(tg.name)+"</b>："+esc(partnerOf(tg.a).name)+"＋"+esc(partnerOf(tg.b).name)+"（チーム力 +"+tg.bonus+"、"+esc(tg.desc)+"）";
