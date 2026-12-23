@@ -89,12 +89,18 @@
   </section>
   <section class="card">
     <h2>📜 更新履歴</h2>
+    <p class="upd-date">2026年12月24日</p>
+    <ul class="upd-list">
+      <li>ゲームの権利と利用についての表示を追加しました</li>
+    </ul>
+    <button type="button" class="hist-toggle" id="histBtn" aria-expanded="false">過去の更新履歴を見る ▼</button>
+    <div id="histPast" hidden>
+      <div class="upd-group">
     <p class="upd-date">2026年12月23日</p>
     <ul class="upd-list">
       <li>ベストドラフトメーカー専用の画像を作りました（Xなどにリンクを貼ったときに、指名ボードの画面と一緒に企画の内容が表示されます）</li>
     </ul>
-    <button type="button" class="hist-toggle" id="histBtn" aria-expanded="false">過去の更新履歴を見る ▼</button>
-    <div id="histPast" hidden>
+      </div>
       <div class="upd-group">
     <p class="upd-date">2026年12月22日</p>
     <ul class="upd-list">
@@ -169,6 +175,10 @@
     </ul>
   </section>
   <section class="card">
+    <h2>⚖️ 権利と利用について</h2>
+    <p>「ベストドラフトメーカー」の名称、画面・文章・画像（ぱぐおの素材を含む）・データの構成などの権利は、ぱぐお（ぱぐのしっぽ）に帰属します。無断転載・複製・改変・再配布・商用利用は禁止です。結果カード画像や画面のスクリーンショットは、個人のSNS共有・感想・実況の範囲で使えます（素材だけを取り出して使うことや、商用利用はできません）。詳しくは<a href="/games/#rights">ゲームの権利と利用について</a>をご覧ください。</p>
+  </section>
+  <section class="card">
     <h2>🔗 関連リンク</h2>
     <ul class="link-list">
       <li><a href="../maker.html">ゲーム本体（ベストドラフトメーカーで遊ぶ）</a><span class="d">すぐに遊びたい方はこちらから。</span></li>
@@ -188,6 +198,12 @@
   <script>
   (function(){try{var d=new Date(),k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);if(k>'2026-12-31'){var sn=document.querySelector('.shop-note');if(sn)sn.textContent='2011年以前のドラフトは1年分30Pで解放できます';}}catch(e){}if(location.hash==='#shop'){location.replace('../../points/shop/');return;}try{var y=new URLSearchParams(location.search).get('year');if(!/^20(0[0-9]|1[0-9]|2[0-6])$/.test(y||''))return;document.querySelectorAll('a[href="../maker.html"]').forEach(function(a){a.href='../maker.html?year='+y;});var n=document.querySelector('.start-note');if(n)n.textContent='※'+y+'年を選んだ状態でゲームが開きます。年度はゲーム画面で変更できます。';}catch(e){}})();
   </script>
+<!-- game-boards-links:start -->
+  <section class="card">
+    <h2>💬 掲示板</h2>
+    <p>ゲームの感想・結果報告は<a href="/game/board.html">ゲーム掲示板</a>へ。改善要望・不具合は<a href="/boards/feedback.html">改善要望・不具合の掲示板</a>へどうぞ。名前やメールアドレスの入力は不要です。</p>
+  </section>
+<!-- game-boards-links:end -->
 <!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
 <div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
@@ -195,19 +211,13 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot -->
-<!-- game-boards-links:start -->
-  <section class="card">
-    <h2>💬 掲示板</h2>
-    <p>ゲームの感想・結果報告は<a href="/game/board.html">ゲーム掲示板</a>へ。改善要望・不具合は<a href="/boards/feedback.html">改善要望・不具合の掲示板</a>へどうぞ。名前やメールアドレスの入力は不要です。</p>
-  </section>
-<!-- game-boards-links:end -->
 </main>
 <footer class="site">
   <div class="inner">
     <div>baseball.pug-o.jp</div>
     <div><a href="../../about.html">飼い主について</a>／<a href="/boards/">掲示板一覧</a>／<a href="../../privacy.html">プライバシーポリシー</a>／<a href="../../contact.html">お問い合わせ</a></div>
     <div class="hb-footer-links"><a href="https://baseball.pug-o.jp/transfers.html">移籍まとめ</a>／<a href="https://baseball.pug-o.jp/records/">記録</a>／<a href="https://baseball.pug-o.jp/metrics/">指標解説</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/players/compare.html">選手比較</a>／<a href="https://baseball.pug-o.jp/wakate.html">期待の若手</a>／<a href="https://baseball.pug-o.jp/youtubers.html">YouTuber</a>／<a href="https://baseball.pug-o.jp/draft/">ドラフト</a>／<a href="https://baseball.pug-o.jp/yosou/">順位予想</a>／<a href="https://baseball.pug-o.jp/quiz/">クイズ</a>／<a href="https://baseball.pug-o.jp/cards/">カード図鑑</a>／<a href="https://baseball.pug-o.jp/mystadium/#fav-team-news">推し球団ニュース</a>／<a href="https://baseball.pug-o.jp/tags/前田悠伍.html">前田悠伍</a>／<a href="https://baseball.pug-o.jp/tags/柴田獅子.html">柴田獅子</a>／<a href="https://baseball.pug-o.jp/game/board.html">ゲーム掲示板</a>／<a href="https://baseball.pug-o.jp/cards/rookie.html">ルーキーカード</a>／<a href="https://baseball.pug-o.jp/cards/calendar.html">発売カレンダー</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a></div>
-    <div>© 2026 ぱぐお</div>
+    <div>© 2026 ぱぐお（ぱぐのしっぽ）／無断転載・複製禁止</div>
   </div>
 </footer>
 <script src="/mission-log.js" defer></script>
