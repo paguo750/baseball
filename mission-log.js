@@ -533,12 +533,98 @@
         : 'ポイントを貯める ' + doneCount + '/' + defs.length) + '</a>';
     header.parentNode.insertBefore(bar, header.nextSibling);
   }
+  // ミッション達成ポップアップ（Ikeda 2026-12-23）：デイリーミッションを
+  // 達成した瞬間に、下から「ミッションを達成したよ。ポイントを受け取る」
+  // ポップアップを出す。押すと受け取り画面（/points/earn/）へ進み、
+  // 受け取り自体は従来通り受け取るボタンで加算する。
+  // 同じミッションは1日1回だけ通知する（pagusta-mission-toast-v1）。
+  var TOAST_KEY = 'pagusta-mission-toast-v1';
+  function toastNotified() {
+    try {
+      var o = JSON.parse(localStorage.getItem(TOAST_KEY) || '{}');
+      return (o && typeof o === 'object') ? o : {};
+    } catch (e) { return {}; }
+  }
+  function markToastNotified(ids) {
+    try {
+      var o = toastNotified();
+      var today = todayKey();
+      if (!o[today] || typeof o[today] !== 'object') o[today] = {};
+      ids.forEach(function (id) { o[today][id] = 1; });
+      var keys = Object.keys(o).sort();
+      while (keys.length > 35) delete o[keys.shift()];
+      localStorage.setItem(TOAST_KEY, JSON.stringify(o));
+    } catch (e) {}
+  }
+  function showMissionToast(missions) {
+    if (document.getElementById('pagusta-mission-toast')) return;
+    var pts = missions.reduce(function (a, m) { return a + m.pts; }, 0);
+    var names = missions.map(function (m) { return m.label; }).join('・');
+    var box = document.createElement('div');
+    box.id = 'pagusta-mission-toast';
+    box.setAttribute('role', 'status');
+    box.setAttribute('aria-live', 'polite');
+    // 下部アンカー広告と重ならないよう、画面下から少し浮かせる。
+    box.style.cssText =
+      'position:fixed;left:12px;right:12px;bottom:84px;z-index:9999;' +
+      'max-width:440px;margin:0 auto;background:#12283f;color:#fdf3d7;' +
+      'border:2px solid #c9a227;border-radius:16px;padding:14px 16px;' +
+      'box-shadow:0 8px 28px rgba(0,0,0,.45);' +
+      'transform:translateY(24px);opacity:0;transition:all .35s ease';
+    box.innerHTML =
+      '<button type="button" id="pagusta-mission-toast-close" aria-label="閉じる" ' +
+      'style="position:absolute;top:6px;right:10px;background:none;border:none;' +
+      'color:#fdf3d7;font-size:20px;line-height:1;cursor:pointer;padding:6px">×</button>' +
+      '<p style="margin:0 28px 4px 0;font-weight:800;font-size:1.05rem">' +
+      '🎉 ミッションを達成したよ！</p>' +
+      '<p style="margin:0 0 12px;font-size:.92rem;color:#e8edf2">' + names +
+      '（+' + pts + 'P）</p>' +
+      '<a href="/points/earn/#missions" style="display:block;text-align:center;' +
+      'background:#c9a227;color:#12283f;font-weight:800;font-size:16px;' +
+      'border-radius:999px;padding:12px 20px;min-height:48px;box-sizing:border-box;' +
+      'text-decoration:none">🎁 ポイントを受け取る（+' + pts + 'P）</a>';
+    document.body.appendChild(box);
+    requestAnimationFrame(function () {
+      box.style.transform = 'translateY(0)';
+      box.style.opacity = '1';
+    });
+    function close() {
+      box.style.transform = 'translateY(24px)';
+      box.style.opacity = '0';
+      setTimeout(function () { if (box.parentNode) box.parentNode.removeChild(box); }, 360);
+    }
+    document.getElementById('pagusta-mission-toast-close')
+      .addEventListener('click', close);
+    setTimeout(close, 15000);
+  }
+  function checkMissionToast() {
+    if (!POINTS_ENABLED || !document.body) return;
+    // 受け取り画面とゲームのプレイ画面では出さない（邪魔をしない）。
+    var path = location.pathname;
+    if (path.indexOf('/points/') === 0 ||
+        path === '/game/play.html' || path === '/training/play.html' ||
+        path === '/draft/maker.html' || path === '/geneki-draft/play.html')
+      return;
+    var notified = (toastNotified()[todayKey()]) || {};
+    var fresh = missionDefs(refresh()).filter(function (m) {
+      return m.claimable && !notified[m.id];
+    });
+    if (!fresh.length) return;
+    markToastNotified(fresh.map(function (m) { return m.id; }));
+    showMissionToast(fresh);
+  }
   var state = refresh();
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { strip(state); });
+    document.addEventListener('DOMContentLoaded', function () {
+      strip(state);
+      setTimeout(checkMissionToast, 700);
+    });
   } else {
     strip(state);
+    setTimeout(checkMissionToast, 700);
   }
+  // 掲示板コメントなど、ページを開いた後に達成する分も拾う。
+  setInterval(checkMissionToast, 2000);
   // 個人ページ（/points/）用API
   window.PagustaP = {
     load: load, save: save, refresh: refresh, titleOf: titleOf,
