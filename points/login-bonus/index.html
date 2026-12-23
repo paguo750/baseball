@@ -278,6 +278,11 @@
     if (!b || b.disabled || !window.PagustaP) return;
     b.disabled = true;
     var res = window.PagustaP.claimLoginBonus();
+    if (res.added > 0) {
+      location.href = '/points/claimed/?added=' + res.added +
+        '&total=' + res.total + '&from=login-bonus';
+      return;
+    }
     render();
     showClaim(res.added, res.total);
   });
