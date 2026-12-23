@@ -211,7 +211,9 @@
   }
   // デイリーミッション定義（1日1回ずつ。合計の目安は1日10〜20P）
   function missionDefs(s) {
+    s = s || load();
     var log = missionLogToday();
+    var claimedToday = (s.missions && s.missions[todayKey()]) || {};
     return [
       { id: 'comment', label: '掲示板にコメントをする', pts: 3,
         done: (log.comment || 0) >= 1, href: '/board.html' },
@@ -223,9 +225,14 @@
         done: (log.yosou || 0) >= 1, href: '/yosou/' },
       { id: 'players', label: '選手名鑑を見る', pts: 2,
         done: (log.players || 0) >= 1, href: '/players/' }
-    ];
+    ].map(function (m) {
+      m.claimed = !!claimedToday[m.id];
+      m.claimable = m.done && !m.claimed;
+      return m;
+    });
   }
-  // ログインボーナス（Ikeda 2026-12-23）：毎日来るだけで1日1回付与。
+  // ログインボーナス（Ikeda 2026-12-23）：毎日1回、受け取るボタンを
+  // 押したときに付与（自動付与ではない）。
   // 通常2P、7日連続ごとの日は合計5P、30日連続は合計10P、
   // 100日連続は合計20P。記録は awards[日付]['login-bonus'] に置き、
   // 引継ぎコード（awards含む）でも二重付与しない。称号判定 earned にも加算。
@@ -249,6 +256,7 @@
     var nextAt = Math.min.apply(null, targets);
     return { streak: streak, best: s.login.best || 0,
              todayPts: todayPts, claimed: !!todayPts,
+             availablePts: todayPts ? 0 : loginBonusPts(streak || 1),
              justGranted: lastLoginGrant,
              bonusTotal: s.login.bonusTotal || 0,
              nextAt: nextAt, nextPts: loginBonusPts(nextAt),
@@ -288,13 +296,18 @@
     return CUMULATIVE_DEFS.map(function (d) {
       var count = c.counts[d.id] || 0;
       var tiers = d.tiers.map(function (t) {
+        var awarded = !!c.awarded[d.id + '-' + t[0]];
         return { target: t[0], pts: t[1], done: count >= t[0],
-                 awarded: !!c.awarded[d.id + '-' + t[0]] };
+                 awarded: awarded,
+                 claimable: count >= t[0] && !awarded };
       });
       var next = null;
       tiers.forEach(function (t) { if (!next && !t.done) next = t; });
       return { id: d.id, label: d.label, unit: d.unit, href: d.href,
                count: count, tiers: tiers, next: next,
+               claimablePts: tiers.reduce(function (a, t) {
+                 return a + (t.claimable ? t.pts : 0);
+               }, 0),
                prevTarget: next ? (tiers[tiers.indexOf(next) - 1] || {target:0}).target
                                  : tiers[tiers.length - 1].target };
     });
@@ -318,7 +331,17 @@
         }
       });
     });
-    // ログイン累計日数：awards のログインボーナス記録日を数える
+    // ログイン累計日数：来た日を数える（過去分は awards の
+    // ログインボーナス記録日から引き継ぐ）
+    if (s.login && s.login.last) {
+      var ld = s.login.last;
+      if (!c.seen[ld] || typeof c.seen[ld] !== 'object') c.seen[ld] = {};
+      if (!c.seen[ld].login) {
+        c.seen[ld].login = 1;
+        c.counts.login = (c.counts.login || 0) + 1;
+        changed = true;
+      }
+    }
     Object.keys(s.awards).forEach(function (date) {
       if (s.awards[date] && s.awards[date]['login-bonus']) {
         if (!c.seen[date] || typeof c.seen[date] !== 'object') c.seen[date] = {};
@@ -332,18 +355,8 @@
     // seen は直近90日分だけ残す（counts 本体は消さない）
     var seenKeys = Object.keys(c.seen).sort();
     while (seenKeys.length > 90) { delete c.seen[seenKeys.shift()]; changed = true; }
-    // 節目到達で一度だけ付与
-    cumulativeMissions(s).forEach(function (m) {
-      m.tiers.forEach(function (t) {
-        var key = m.id + '-' + t.target;
-        if (t.done && !c.awarded[key]) {
-          c.awarded[key] = t.pts;
-          s.total += t.pts;
-          s.earned += t.pts;
-          changed = true;
-        }
-      });
-    });
+    // 節目ボーナスは自動付与しない（Ikeda 2026-12-23）。
+    // 受け取るボタン（claimCumulative）を押したときに一度だけ付与。
     return changed;
   }
   function refresh() {
@@ -360,31 +373,13 @@
         s.login.best = s.login.streak;
       changed = true;
     }
-    // ログインボーナス加算（1日1回だけ。今日すでに来ていた既存利用者も、
-    // 開始日に awards 記録が無ければその日に受け取れる）
+    // ログインボーナス・デイリーミッションは自動加算しない
+    // （Ikeda 2026-12-23）。受け取るボタンを押したときに加算する
+    // （claimLoginBonus / claimMission）。既に自動付与で受け取った
+    // 分の記録はそのまま残り、二重付与しない。
     if (!s.awards[today] || typeof s.awards[today] !== 'object')
       s.awards[today] = {};
-    if (!s.awards[today]['login-bonus']) {
-      var bonusPts = loginBonusPts(s.login.streak || 1);
-      s.awards[today]['login-bonus'] = bonusPts;
-      s.total += bonusPts;
-      s.earned += bonusPts;
-      s.login.lastBonusDate = today;
-      s.login.lastBonusPts = bonusPts;
-      s.login.bonusTotal = (s.login.bonusTotal || 0) + bonusPts;
-      lastLoginGrant = bonusPts;
-      changed = true;
-    }
-    // デイリーミッション加算（達成済みで未加算のものだけ）
     if (!s.missions[today]) s.missions[today] = {};
-    missionDefs(s).forEach(function (m) {
-      if (m.done && !s.missions[today][m.id]) {
-        s.missions[today][m.id] = m.pts;
-        s.total += m.pts;
-        s.earned += m.pts;
-        changed = true;
-      }
-    });
     if (refreshCumulative(s)) changed = true;
     // 古い記録は90日分だけ残す（合計・連続記録はそのまま）
     ['days', 'missions', 'awards'].forEach(function (k) {
@@ -393,6 +388,82 @@
     });
     if (changed) save(s);
     return s;
+  }
+  // 受け取るボタンで加算（Ikeda 2026-12-23）。
+  // 付与できたら {added:pts,total,earned}、済んでいたら
+  // {added:0,already:true,...}、未達成なら {added:0,notReady:true,...}。
+  function claimLoginBonus() {
+    var s = refresh();
+    if (!POINTS_ENABLED)
+      return { added: 0, paused: true, total: s.total, earned: s.earned };
+    var today = todayKey();
+    if (!s.awards[today] || typeof s.awards[today] !== 'object')
+      s.awards[today] = {};
+    if (s.awards[today]['login-bonus'])
+      return { added: 0, already: true, total: s.total, earned: s.earned };
+    var pts = loginBonusPts(s.login.streak || 1);
+    s.awards[today]['login-bonus'] = pts;
+    s.total += pts;
+    s.earned += pts;
+    s.login.lastBonusDate = today;
+    s.login.lastBonusPts = pts;
+    s.login.bonusTotal = (s.login.bonusTotal || 0) + pts;
+    lastLoginGrant = pts;
+    save(s);
+    updateStrip(s);
+    return { added: pts, total: s.total, earned: s.earned };
+  }
+  function claimMission(id) {
+    var s = refresh();
+    if (!POINTS_ENABLED)
+      return { added: 0, paused: true, total: s.total, earned: s.earned };
+    var today = todayKey();
+    if (!s.missions[today]) s.missions[today] = {};
+    var m = null;
+    missionDefs(s).forEach(function (d) { if (d.id === id) m = d; });
+    if (!m || !m.done)
+      return { added: 0, notReady: true, total: s.total, earned: s.earned };
+    if (s.missions[today][id])
+      return { added: 0, already: true, total: s.total, earned: s.earned };
+    s.missions[today][id] = m.pts;
+    s.total += m.pts;
+    s.earned += m.pts;
+    save(s);
+    updateStrip(s);
+    return { added: m.pts, total: s.total, earned: s.earned };
+  }
+  function claimCumulative(id) {
+    var s = refresh();
+    if (!POINTS_ENABLED)
+      return { added: 0, paused: true, total: s.total, earned: s.earned };
+    var c = cumulativeState(s);
+    var added = 0;
+    cumulativeMissions(s).forEach(function (m) {
+      if (id && m.id !== id) return;
+      m.tiers.forEach(function (t) {
+        var key = m.id + '-' + t.target;
+        if (t.claimable && !c.awarded[key]) {
+          c.awarded[key] = t.pts;
+          added += t.pts;
+        }
+      });
+    });
+    if (!added)
+      return { added: 0, notReady: true, total: s.total, earned: s.earned };
+    s.total += added;
+    s.earned += added;
+    save(s);
+    updateStrip(s);
+    return { added: added, total: s.total, earned: s.earned };
+  }
+  function claimableTotal(s) {
+    s = s || load();
+    var n = 0;
+    var lb = loginBonusInfo(s);
+    if (!lb.claimed) n += lb.availablePts;
+    missionDefs(s).forEach(function (m) { if (m.claimable) n += m.pts; });
+    cumulativeMissions(s).forEach(function (m) { n += m.claimablePts; });
+    return n;
   }
   // 1日1回だけの付与（Ikeda 2026-12-22：球団運営ゲームで優勝したら5P）。
   // 記録は awards[日付][id] に置く。ドラフトメーカーの加算記録 days とは
@@ -420,6 +491,14 @@
     if (!link || !POINTS_ENABLED) return;
     link.innerHTML = '🐾 ぱぐスタP <b style="color:#ffd968">' +
       s.total.toLocaleString('ja-JP') + 'P</b> ' + titleOf(s.earned).name;
+    var earn = document.getElementById('pagusta-p-strip-earn');
+    if (earn) {
+      var defs = missionDefs(s);
+      var doneCount = defs.filter(function (m) { return m.done; }).length;
+      earn.textContent = claimableTotal(s) > 0
+        ? '🎁 受け取れるポイントあり'
+        : 'ポイントを貯める ' + doneCount + '/' + defs.length;
+    }
   }
   function strip(s) {
     if (document.getElementById('pagusta-p-strip')) return;
@@ -445,11 +524,13 @@
       '<a id="pagusta-p-strip-total" href="/points/" style="color:#fdf3d7;text-decoration:none;' +
       'white-space:nowrap;overflow:hidden;text-overflow:ellipsis" ' +
       'aria-label="ぱぐスタPページへ">' + left + '</a>' +
-      '<a href="/points/earn/" style="background:#c9a227;color:#12283f;' +
+      '<a id="pagusta-p-strip-earn" href="/points/earn/" style="background:#c9a227;color:#12283f;' +
       'text-decoration:none;border-radius:999px;padding:.18em .9em;' +
       'white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35)" ' +
-      'aria-label="ポイントを貯めるコーナーへ">ポイントを貯める ' +
-      doneCount + '/' + defs.length + '</a>';
+      'aria-label="ポイントを貯めるコーナーへ">' +
+      (POINTS_ENABLED && claimableTotal(s) > 0
+        ? '🎁 受け取れるポイントあり'
+        : 'ポイントを貯める ' + doneCount + '/' + defs.length) + '</a>';
     header.parentNode.insertBefore(bar, header.nextSibling);
   }
   var state = refresh();
@@ -464,6 +545,8 @@
     missionDefs: missionDefs, todayKey: todayKey, TITLES: TITLES,
     loginBonusInfo: loginBonusInfo, loginBonusPts: loginBonusPts,
     cumulativeMissions: cumulativeMissions,
+    claimLoginBonus: claimLoginBonus, claimMission: claimMission,
+    claimCumulative: claimCumulative, claimableTotal: claimableTotal,
     awardOnce: awardOnce,
     SHOP_ITEMS: SHOP_ITEMS, spend: spend, spendPoints: spendPoints,
     isUnlocked: isUnlocked,
