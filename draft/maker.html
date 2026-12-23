@@ -37,7 +37,6 @@
 <link rel="preconnect" href="https://pagead2.googlesyndication.com">
 <link rel="preconnect" href="https://googleads.g.doubleclick.net">
 <link rel="preconnect" href="https://tpc.googlesyndication.com">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "ドラフト", "item": "https://baseball.pug-o.jp/draft/"}, {"@type": "ListItem", "position": 3, "name": "ベストドラフトメーカー", "item": "https://baseball.pug-o.jp/draft/maker.html"}]}, {"@type": "VideoGame", "name": "ベストドラフトメーカー", "description": "年度と球団を選んで、その年のプロ野球ドラフトを自分でやり直すゲーム。2012年から2026年まで無料（2011年以前はぱぐスタPショップで1年分30Pで解放）の実際に指名された選手の中から、自分の指名を選んでいきます。", "url": "https://baseball.pug-o.jp/draft/maker.html", "image": "https://baseball.pug-o.jp/images/ogp-sec-draft.png", "inLanguage": "ja", "gamePlatform": "Web browser", "author": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}, "publisher": {"@type": "Organization", "name": "ぱぐスタ", "url": "https://baseball.pug-o.jp/"}}]}</script>
@@ -231,10 +230,6 @@ a.bdm-btn{text-decoration:none;display:inline-flex;align-items:center}
 <p class="bdm-note" id="bdm-copy-msg" aria-live="polite"></p>
 <div id="bdm-card-preview"></div>
 <p class="bdm-note">結果を<a href="../board.html">みんなの野球掲示板</a>で見せ合いましょう。実際の指名は<a href="index.html">ドラフト指名選手データベース</a>で見返せます。</p>
-<div id="bdm-result-ad" hidden style="margin:28px auto 4px;max-width:100%;text-align:center;clear:both">
-<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
-<ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
-</div>
 </section>
 <section class="bdm-card bdm-result" id="bdm-lineup" hidden>
 <h2 id="bdm-lineup-title">ベストナインと投手陣を選ぶ</h2>
@@ -1568,14 +1563,6 @@ $("bdm-next-year").textContent =
 $(id).hidden = interim;
 });
 if (mode10 && decadeIdx === 4) { showLineup(); return;}
-// 結果画面の下部に通常枠を1つだけ表示（全画面広告は使わない。
-  // Ikeda決定 2026-12-15）。表示時に初めて push する。
-  var adBox = $("bdm-result-ad");
-  if (adBox) $("bdm-result").appendChild(adBox);
-  if (adBox && adBox.hidden) {
-    adBox.hidden = false;
-    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch(e){}
-  }
   $("bdm-result").scrollIntoView({block:"start"});
 }
 $("bdm-copy").addEventListener("click", function(){
@@ -1862,12 +1849,6 @@ m.player.label + "・" + m.player.pos + "・" + m.player.school + "）</span></p
 html += "<p class='bdm-note'>" + SCORE_NOTE + "</p>";
 $("bdm-decade-body").innerHTML = html;
 $("bdm-decade-result").hidden = false;
-var adBox = $("bdm-result-ad");
-$("bdm-decade-result").appendChild(adBox);
-if (adBox.hidden) {
-adBox.hidden = false;
-try { (window.adsbygoogle = window.adsbygoogle || []).push({});} catch(e){}
-}
 $("bdm-decade-result").scrollIntoView({block: "start"});
 });
 function decadeCanvas(){
