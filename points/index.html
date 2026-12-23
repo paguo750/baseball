@@ -109,31 +109,13 @@
     <p style="text-align:center;margin:14px 0 4px"><a href="/points/login-bonus/" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:800;font-size:16px;border:2px solid #c9a227;border-radius:999px;padding:12px 30px;text-decoration:none">🎁 ログインボーナスページはこちら</a></p>
   </section>
 
-  <section class="card" id="pp-cumulative">
-    <h2>🏅 累計ミッション</h2>
-    <p>デイリーミッションとは別枠で、通算の行動回数が節目に届いたら、受け取るボタンを押すとポイントが入ります。</p>
-    <div id="pp-cumulative-list">読み込み中…</div>
-    <p><a href="/points/earn/#cumulative">累計ミッションを詳しく見る</a></p>
-  </section>
-<!-- pug-adsense-slot-baseball-news-mid -->
-<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
-<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
-<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
-<div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2884391934" data-full-width-responsive="false"></ins></div>
-<div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="5073239879" data-full-width-responsive="false"></ins></div>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- /pug-adsense-slot-baseball-news-mid -->
-
-  <section class="card">
-    <h2>今日のデイリーミッション</h2>
+  <section class="card" id="pp-missions-card" style="background:#fdf3d7;color:#12283f;border:2px solid #c9a227;text-align:center">
+    <h2>🎯 ミッション</h2>
     <p style="font-size:1.5rem;font-weight:800;margin:.3em 0">
-      <a id="pp-mission-count" href="/points/earn/#missions">―/5個達成！！</a>
+      <a id="pp-mission-count" href="/points/missions/" style="color:#12283f">今日のデイリーミッション ―/5個達成！！</a>
     </p>
-    <p>毎日0時に切り替わります。各ミッションは1日1回までで、達成したら受け取るボタンを押すとポイントが入ります。タップするとミッション一覧へ進みます。</p>
-    <ul id="pp-missions"></ul>
-    <p><a href="/points/earn/">ポイントを貯めるコーナーへ（ミッション・ゲーム一覧）</a></p>
+    <p id="pp-mission-status" aria-live="polite">デイリーミッションと累計ミッションは、ミッションページにまとめました。</p><span id="cumulative"></span>
+    <p style="margin:14px 0 4px"><a href="/points/missions/" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:800;font-size:16px;border:2px solid #c9a227;border-radius:999px;padding:12px 30px;text-decoration:none">🎯 ミッションページへ</a></p>
   </section>
 
   <section class="card">
@@ -149,16 +131,6 @@
     <p>貯まる場面はこれから<b>順次増えていきます</b>（他のゲームや予想企画など）。今のうちに貯めておくと、使い道が展開されたときに先に進めます。</p>
     <p><a href="/draft/maker.html">ベストドラフトメーカーで遊ぶ</a>／<a href="/game/play.html">球団運営ゲームで遊ぶ</a>／<a href="/news/">今日のニュースを見る</a>／<a href="/players/">選手名鑑を見る</a></p>
   </section>
-<!-- pug-adsense-slot-baseball-news-mid -->
-<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
-<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
-<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
-<div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2884391934" data-full-width-responsive="false"></ins></div>
-<div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="5073239879" data-full-width-responsive="false"></ins></div>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- /pug-adsense-slot-baseball-news-mid -->
 
   <section class="card">
     <h2>称号の階段</h2>
@@ -178,16 +150,6 @@
     <p style="text-align:center;margin:16px 0 4px"><a href="/points/shop/" style="display:inline-block;background:#16283f;color:#ffffff;font-weight:800;font-size:16px;border:2px solid #c9a227;border-radius:999px;padding:12px 30px;text-decoration:none">🛍️ ぱぐスタPショップはこちら</a></p>
     <p>使い道はこれから順次増やしていきます。時期や必要ポイント数は決まり次第お知らせしますが、内容によっては実施しない場合もあります。</p>
   </section>
-<!-- pug-adsense-slot-baseball-news-mid -->
-<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
-<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
-<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
-<div class="pug-ad-mob" style="height:250px;max-height:250px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:250px;max-height:250px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2884391934" data-full-width-responsive="false"></ins></div>
-<div class="pug-ad-pc" style="height:280px;max-height:280px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:336px;max-width:100%;height:280px;max-height:280px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="5073239879" data-full-width-responsive="false"></ins></div>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- /pug-adsense-slot-baseball-news-mid -->
 
   <section class="card">
     <h2>結果カードを共有する</h2>
@@ -403,45 +365,22 @@
               : '<span aria-disabled="true" style="display:inline-block;background:#e8edf2;color:#5a6b7d;font-weight:800;font-size:16px;border:2px solid #c4cdd6;border-radius:999px;padding:14px 26px;min-height:48px;box-sizing:border-box;width:100%;max-width:480px">ドラフトメーカー、1000人達成記念プレゼント（終了）</span>';
       }
     }
-    if (P.cumulativeMissions) {
-      document.getElementById('pp-cumulative-list').innerHTML =
-        P.cumulativeMissions(s).map(function (m) {
-          var pct = m.next
-            ? Math.min(100, Math.round((m.count - m.prevTarget) /
-                Math.max(1, m.next.target - m.prevTarget) * 100))
-            : 100;
-          return '<div style="margin:12px 0">' +
-            '<p style="margin:0 0 4px"><a href="' + esc(m.href) + '"><b>' +
-            esc(m.label) + '</b></a>　累計 <b>' + m.count.toLocaleString('ja-JP') +
-            m.unit + '</b>' +
-            (m.next ? '（次の節目 ' + m.next.target + m.unit + 'で +' +
-                      m.next.pts + 'P）' : '（全ての節目を達成！）') + '</p>' +
-            '<div style="background:#e8edf2;border-radius:999px;height:10px;overflow:hidden">' +
-            '<div style="background:#c9a227;height:100%;width:' + pct + '%"></div></div>' +
-            '<p class="bdm-note" style="margin:4px 0 0">' +
-            m.tiers.map(function (t) {
-              return (t.awarded ? '✅' : t.claimable ? '🎁' : '⬜') + t.target + m.unit + ' +' + t.pts + 'P' +
-                (t.claimable ? '（受け取れます）' : '');
-            }).join('　') + '</p>' +
-            (m.claimablePts > 0
-              ? '<p style="text-align:center;margin:10px 0 0"><button type="button" data-claim-cumulative="' + esc(m.id) + '" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;font-size:16px;border:2px solid #8a6d14;border-radius:999px;padding:12px 26px;min-height:48px;cursor:pointer;width:100%;max-width:440px">🏅 節目ボーナス +' + m.claimablePts + 'Pを受け取る</button></p>'
-              : '') + '</div>';
-        }).join('');
-    }
     var defs = P.missionDefs(s);
     var doneCount = defs.filter(function (m) { return m.done; }).length;
     document.getElementById('pp-mission-count').textContent =
-      doneCount + '/' + defs.length + '個達成！！';
-    document.getElementById('pp-missions').innerHTML =
-      defs.map(function (m) {
-        return '<li style="margin:10px 0">' + (m.claimed ? '✅ ' : m.claimable ? '🎁 ' : '⬜ ') +
-          '<a href="' + esc(m.href) + '">' + esc(m.label) + '</a>' +
-          (P.enabled ? '（+' + m.pts + 'P）' : '') +
-          (m.claimed ? ' <b>受け取り済み</b>'
-            : m.claimable
-              ? ' <button type="button" data-claim-mission="' + esc(m.id) + '" style="background:#c9a227;color:#12283f;font-weight:800;border:2px solid #8a6d14;border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer">+' + m.pts + 'Pを受け取る</button>'
-              : '') + '</li>';
-      }).join('');
+      '今日のデイリーミッション ' + doneCount + '/' + defs.length + '個達成！！';
+    var missionClaimable = defs.reduce(function (a, m) {
+      return a + (m.claimable ? m.pts : 0);
+    }, 0);
+    if (P.cumulativeMissions) {
+      missionClaimable += P.cumulativeMissions(s).reduce(function (a, m) {
+        return a + (m.claimablePts || 0);
+      }, 0);
+    }
+    document.getElementById('pp-mission-status').innerHTML = missionClaimable > 0
+      ? '🎁 <b>受け取れるポイントが +' + missionClaimable.toLocaleString('ja-JP') +
+        'P あります。</b>ミッションページで受け取るボタンを押してください。'
+      : 'デイリーミッションと累計ミッションは、ミッションページにまとめました。達成したら受け取るボタンを押すとポイントが入ります。';
     var rows = P.TITLES.map(function (x) {
       var cur = x[1] === t.name;
       return '<li>' + (cur ? '<b>' : '') + esc(x[1]) +
@@ -585,7 +524,7 @@
     var claimable = defs.filter(function (m) { return m.claimable; });
     var todo = defs.filter(function (m) { return !m.done && !m.claimed; });
     claimable.slice(0, 2).forEach(function (m) {
-      card('/points/earn/#missions', '🎁', esc(m.label) + ' +' + m.pts + 'P',
+      card('/points/missions/#daily', '🎁', esc(m.label) + ' +' + m.pts + 'P',
            '達成済みです。受け取るボタンを押してください');
     });
     todo.slice(0, Math.max(0, 3 - claimable.length)).forEach(function (m) {
