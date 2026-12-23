@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-murakami-okamoto-ohtani-30-homers-japanese-first-sato-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆35本・岡本和真33本・大谷翔平30本で日本人3人が初の30本塁打超え　後進の評価を上げた1年目が佐藤輝明の大型契約にも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-seibu-nishiguchi-kuwahara-ishii-fa-comeback-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:00:00+09:00</news:publication_date>
+      <news:title>西武・西口文也監督、FA加入の桑原将志＆石井一成に来季奮起期待　桑原62試合・石井74試合の不完全燃焼を還元へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-23-hanshin-wallner-weakness-zone-whiff-sato-teruaki-dh.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T09:00:00+09:00</news:publication_date>
+      <news:title>阪神・マット・ウォルナーの弱点はストライクゾーン内の空振り　通算1107打席367三振、ポスト佐藤輝明へDH起用も鍵</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-23-ichiro-takahashi-satoshi-roommate-shippu-boxes.html</loc>
     <news:news>
       <news:publication>
