@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-yakult-hirosawa-yu-bullpen-stamina-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T04:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・広沢優、1軍ブルペン初体験の課題は毎日の準備　43試合登板から来季1軍完走へ、睡眠9時間と体力強化で守護神狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-tsuboi-nakagawa-keita-line-unread.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T04:00:00+09:00</news:publication_date>
+      <news:title>阪神・坪井智哉コーチ、FA加入の中川圭太への歓迎LINEが未読のまま　PL学園の先輩が「毎朝チェックしてる。寂しい」と苦笑い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-softbank-para-baseball-world-cup-support-shibahara.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T04:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、身体障がい者野球の世界大会を特別協力　柴原洋氏アンバサダー・近藤健介のYouTubeも支援、日本代表は4連勝で3連覇</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-fujita-kento-kojima-compensation-candidate.html</loc>
     <news:news>
       <news:publication>
