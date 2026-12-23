@@ -411,6 +411,25 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
   .past .tot::before{color:#b7c2d1}
 }
 
+/* 18人先着5000P企画（Ikeda 2026-12-23）：一番最初に18人埋めた人限定 */
+.first18{border:2px solid var(--gold);background:linear-gradient(180deg,#fff8e1,#fff3c4);color:#1c2430}
+.first18 h2{color:#12294d}
+.first18 .note{color:#3d4a5c}
+.first18 .f18-prog{font-size:15px;font-weight:800;color:#12294d;margin:8px 0}
+.first18 .f18-code{font-size:20px;font-weight:900;letter-spacing:1px;color:#12294d;background:#fff;border:2px dashed var(--gold2);border-radius:12px;padding:12px;text-align:center;margin:10px 0;overflow-wrap:anywhere}
+.first18 input[type=text]{width:100%;box-sizing:border-box;padding:13px;border:1px solid #c9b458;border-radius:10px;font-size:15px;background:#fff;color:#1c2430;margin:6px 0}
+.first18 .f18-msg{font-size:14px;font-weight:700;line-height:1.7;margin:8px 0;color:#12294d}
+.first18 a{color:#1d4f96;font-weight:700}
+@media (prefers-color-scheme:dark){
+  .first18{background:linear-gradient(180deg,#2b2517,#3a2f10);color:#f0dfae}
+  .first18 h2{color:#ffd968}
+  .first18 .note{color:#e8dcc0}
+  .first18 .f18-prog,.first18 .f18-msg{color:#ffd968}
+  .first18 .f18-code{background:#141e2d;color:#ffd968}
+  .first18 input[type=text]{background:#141e2d;color:#eef2f7;border-color:#6b5716}
+  .first18 a{color:#9fc2ff}
+}
+
 /* 相棒キャラ（Ikeda 2026-12-23）：2枠装備・ガチャ・タッグ。枠の大きさはみんな同じ（64px四方・カード高さ統一） */
 .partner-slots{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:8px;margin:10px 0}
 .pslot{border:2px solid var(--line);border-radius:13px;padding:10px;background:#fbfcfe;text-align:center;min-width:0;height:100%;box-sizing:border-box}
@@ -493,6 +512,13 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
     <button class="btn ghost" id="btn-copy-post">投稿文をコピー</button>
   </div>
 </header>
+
+<section class="card first18" id="sec-first18">
+  <h2>🔥 一番最初に18人埋めた人限定で5000ポイント！</h2>
+  <div class="note">マイチームの<b>18枠すべて</b>を育成した選手で埋めて申請した人の中で、<b>一番最初に申請した1名</b>に<b>5000ぱぐスタP</b>をプレゼントします。すでに18人埋めている人も申請できます。</div>
+  <div class="f18-prog" id="f18-prog"></div>
+  <div id="f18-body"></div>
+</section>
 
 <section class="card hidden" id="sec-training" style="position:relative">
   <h2 id="tr-title">育成中</h2>
@@ -864,7 +890,7 @@ function effTotal(p,slot){
   var ok=(p.apt===slot.apt)||(p.subs.indexOf(slot.apt)>=0);
   return ok?total(p):Math.floor(total(p)*PENALTY);
 }
-function defaultState(){return {players:[],team:{},trainingId:null,seq:0,items:{cap:1,drink:1,cookie:1},battingOrder:FIELDER_SLOTS.slice(),rotation:SP_SLOTS.slice(),freeUsed:false,freeSpins:0,partners:{owned:{},equip:[null,null],slot2Unlocked:false,gachaFreeUsed:false,pulls:0}};}
+function defaultState(){return {players:[],team:{},trainingId:null,seq:0,items:{cap:1,drink:1,cookie:1},battingOrder:FIELDER_SLOTS.slice(),rotation:SP_SLOTS.slice(),freeUsed:false,freeSpins:0,partners:{owned:{},equip:[null,null],slot2Unlocked:false,gachaFreeUsed:false,pulls:0},first18:null};}
 var S;
 try{S=JSON.parse(localStorage.getItem(KEY))||defaultState();}catch(e){S=defaultState();}
 if(!S||typeof S!=="object"||!Array.isArray(S.players))S=defaultState();
@@ -886,6 +912,7 @@ if(typeof S.partners.slot2Unlocked!=="boolean")S.partners.slot2Unlocked=false;
 if(!S.partners.slot2Unlocked)S.partners.equip[1]=null;
 if(typeof S.partners.gachaFreeUsed!=="boolean")S.partners.gachaFreeUsed=false;
 if(typeof S.partners.pulls!=="number")S.partners.pulls=0;
+if(!S.first18||typeof S.first18!=="object"||!/^T18-[A-Z2-9]{4}-[A-Z2-9]{4}$/.test(S.first18.code||""))S.first18=null; /* 18人先着5000Pの申請コード（Ikeda 2026-12-23） */
 S.battingOrder=validOrder(S.battingOrder,FIELDER_SLOTS);
 S.rotation=validOrder(S.rotation,SP_SLOTS);
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
@@ -1766,7 +1793,7 @@ $("btn-bench").addEventListener("click",function(){
 });
 $("btn-reset").addEventListener("click",function(){
   if(!confirm("育成データを全部消して最初からにしますか？（ぱぐスタPの残高・称号は減りません）"))return;
-  var _freeUsed=S.freeUsed,_freeSpins=S.freeSpins,_partners=S.partners;S=defaultState();S.freeUsed=_freeUsed;S.freeSpins=_freeSpins;S.partners=_partners; /* 相棒・2枠目解放はポイントで得たものなのでリセットでも残す */save();$("tr-reels").innerHTML="";renderAll();
+  var _freeUsed=S.freeUsed,_freeSpins=S.freeSpins,_partners=S.partners,_first18=S.first18;S=defaultState();S.freeUsed=_freeUsed;S.freeSpins=_freeSpins;S.partners=_partners;S.first18=_first18; /* 相棒・2枠目解放はポイントで得たものなのでリセットでも残す */save();$("tr-reels").innerHTML="";renderAll();
 });
 
 $("ev-prob-list").innerHTML=EVENTS.map(function(e){return "<b>"+e.label+"</b>";}).join("／");
@@ -1825,7 +1852,129 @@ $("btn-copy-post").addEventListener("click",function(){
 });
 
 $("btn-gacha").addEventListener("click",pullGacha);
-function renderAll(){renderStatus();renderPartners();renderTeam();renderPast();renderTraining();}
+/* 18人先着5000P企画（Ikeda 2026-12-23）：一番最初に18人埋めた人限定。
+   ポイントはブラウザ保存で運営から見えないため、申請ボタン＋先着コード方式。
+   18枠すべて埋めたら申請コードを発行し、掲示板（/board.html）へ申請文を
+   書き込んでもらう。書き込まれた順番が先着順で、運営が一番最初の申請を
+   確認して受け取りコード（申請コードへの電子署名）を掲示板で返信する。
+   受け取りコードは当選者の申請コードでしか検証が通らず、入力すると
+   5000Pを1回だけ加算する。個人情報は集めない（掲示板は名前・メール不要）。
+   当選確定後は FIRST18_CLOSED を true、FIRST18_WINNER に当選申請コードを
+   入れて再公開すると、新規申請を止めて終了表示にできる。 */
+var FIRST18_PTS=5000, FIRST18_CLOSED=false, FIRST18_WINNER="";
+var FIRST18_PUBKEY={kty:"EC",crv:"P-256",x:"3ZSBvCCsU8Q775i-gKrPJA4QksCJwqwjIBB3Z03k5dA",y:"DkHkDgzLdj9MZG_ytZMT39Ewxixy3is57Mg0LUchXwA"};
+function first18Filled(){
+  var seen={},n=0;
+  SLOTS.forEach(function(sl){
+    var p=playerById(S.team[sl.id]);
+    if(p&&p.done&&!seen[p.id]){seen[p.id]=1;n++;}
+  });
+  return n;
+}
+function first18Claimed(){
+  if(S.first18&&S.first18.claimed)return true;
+  try{
+    var ps=pointsState();
+    return !!(ps.cumulative&&ps.cumulative.awarded&&ps.cumulative.awarded["training-first18-5000"]);
+  }catch(e){return false;}
+}
+function first18ApplyText(){
+  return "【18人達成申請】申請コード："+S.first18.code+"（育成しっぽルーレットで18人チームが完成しました。チーム力"+teamPower().toLocaleString()+"）";
+}
+function renderFirst18(){
+  var filled=first18Filled(),full=filled>=18;
+  $("f18-prog").textContent="現在のチーム："+filled+" / 18人"+(full?"（完成！）":"（あと"+(18-filled)+"人）");
+  var body=$("f18-body"),html="";
+  if(first18Claimed()){
+    html='<div class="f18-msg">🎉 5000ポイントを受け取り済みです。おめでとうございます！</div>';
+  }else if(FIRST18_CLOSED&&(!S.first18||S.first18.code!==FIRST18_WINNER)){
+    html='<div class="f18-msg">この企画は終了しました。'+(FIRST18_WINNER?"当選した申請コードは "+esc(FIRST18_WINNER)+" でした。":"")+'ご参加ありがとうございました。</div>';
+  }else if(!full){
+    html='<div class="note">18枠すべてを育成した選手で埋めると、ここに申請ボタンが出ます。</div>'
+      +'<button class="btn gold big" disabled style="margin-top:10px">18人埋めたら申請できます（あと'+(18-filled)+'人）</button>';
+  }else if(!S.first18){
+    html='<div class="note">18人チーム完成！下のボタンで申請コードを発行し、掲示板へ申請文を書き込んでください。<b>書き込んだ順番が先着順</b>です。</div>'
+      +'<button class="btn gold big" id="f18-apply" style="margin-top:10px">🎁 5000ポイントに申請する</button>';
+  }else{
+    html='<div class="note">あなたの申請コードです。下のボタンで申請文をコピーして、<a href="/board.html#board" target="_blank" rel="noopener">みんなの野球掲示板</a>にそのまま書き込んでください（名前・メールアドレスの入力は不要です。個人情報は書かないでください）。</div>'
+      +'<div class="f18-code">'+esc(S.first18.code)+'</div>'
+      +'<div class="row"><button class="btn gold" id="f18-copy">申請文をコピー</button>'
+      +'<a class="btn ghost" href="/board.html#board" target="_blank" rel="noopener" style="text-decoration:none;text-align:center">掲示板を開く</a></div>'
+      +'<div class="note" style="margin-top:10px">運営が掲示板で一番最初の申請を確認し、当選者へ<b>受け取りコード</b>を返信します。受け取りコードを受け取ったら、下に入力してください。</div>'
+      +'<label class="lab">受け取りコード</label>'
+      +'<input type="text" id="f18-redeem" placeholder="P5000-…" autocomplete="off">'
+      +'<button class="btn gold big" id="f18-claim">5000ポイントを受け取る</button>'
+      +'<div class="f18-msg" id="f18-msg"></div>';
+  }
+  body.innerHTML=html;
+  var applyBtn=$("f18-apply");
+  if(applyBtn)applyBtn.addEventListener("click",first18Apply);
+  var copyBtn=$("f18-copy");
+  if(copyBtn)copyBtn.addEventListener("click",function(){
+    var txt=first18ApplyText();
+    if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){alert("申請文をコピーしました。掲示板に貼り付けて書き込んでください。");});
+    else prompt("申請文",txt);
+  });
+  var claimBtn=$("f18-claim");
+  if(claimBtn)claimBtn.addEventListener("click",first18Claim);
+}
+function first18Apply(){
+  if(first18Filled()<18||S.first18||FIRST18_CLOSED)return;
+  var alpha="ABCDEFGHJKMNPQRSTUVWXYZ23456789",bytes=new Uint8Array(8);
+  (window.crypto||{}).getRandomValues?crypto.getRandomValues(bytes):bytes.forEach(function(_,i){bytes[i]=Math.floor(Math.random()*256);});
+  var part=function(a,b){var t="";for(var i=a;i<b;i++)t+=alpha[bytes[i]%alpha.length];return t;};
+  S.first18={code:"T18-"+part(0,4)+"-"+part(4,8),appliedAt:new Date().toISOString(),claimed:false};
+  save();
+  try{
+    if(typeof window.gtag==="function")window.gtag("event","pagusta_training18_apply",{application_code:S.first18.code,transport_type:"beacon"});
+  }catch(e){}
+  renderFirst18();
+}
+function first18B64UrlToBytes(t){
+  t=t.replace(/-/g,"+").replace(/_/g,"/");
+  while(t.length%4)t+="=";
+  var bin=atob(t),out=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);
+  return out;
+}
+function first18Claim(){
+  var msg=$("f18-msg"),input=$("f18-redeem");
+  var redeem=(input.value||"").replace(/\s+/g,"");
+  if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
+  if(first18Filled()<18||!S.first18){msg.textContent="18人チームを完成させて申請してから入力してください。";return;}
+  if(redeem.indexOf("P5000-")!==0){msg.textContent="受け取りコードの形式が違います。掲示板の返信をそのまま貼り付けてください。";return;}
+  if(!window.crypto||!crypto.subtle){msg.textContent="このブラウザでは受け取りコードを確認できません。別のブラウザでお試しください。";return;}
+  msg.textContent="確認しています…";
+  var sig;
+  try{sig=first18B64UrlToBytes(redeem.slice(6));}catch(e){msg.textContent="受け取りコードの形式が違います。";return;}
+  crypto.subtle.importKey("jwk",FIRST18_PUBKEY,{name:"ECDSA",namedCurve:"P-256"},false,["verify"])
+  .then(function(key){
+    return crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,sig,
+      new TextEncoder().encode("pagusta-training-first18:"+S.first18.code));
+  }).then(function(ok){
+    if(!ok){msg.textContent="この受け取りコードは、あなたの申請コード用ではありません。";return;}
+    if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
+    if(!window.PagustaP||!window.PagustaP.refresh){msg.textContent="ポイントの仕組みを読み込めませんでした。再読み込みしてください。";return;}
+    var ps=window.PagustaP.refresh();
+    if(!ps.cumulative||typeof ps.cumulative!=="object")ps.cumulative={};
+    if(!ps.cumulative.awarded||typeof ps.cumulative.awarded!=="object")ps.cumulative.awarded={};
+    if(ps.cumulative.awarded["training-first18-5000"]){msg.textContent="すでに受け取り済みです。";return;}
+    var today=window.PagustaP.todayKey?window.PagustaP.todayKey():new Date().toISOString().slice(0,10);
+    if(!ps.awards[today]||typeof ps.awards[today]!=="object")ps.awards[today]={};
+    ps.awards[today]["training-first18-5000"]=FIRST18_PTS;
+    ps.cumulative.awarded["training-first18-5000"]=FIRST18_PTS;
+    ps.total+=FIRST18_PTS;ps.earned+=FIRST18_PTS;
+    window.PagustaP.save(ps);
+    if(window.PagustaP.trackPoints)window.PagustaP.trackPoints("claim",FIRST18_PTS,"training-first18",ps.total);
+    try{
+      if(typeof window.gtag==="function")window.gtag("event","pagusta_training18_claim",{points:FIRST18_PTS,value:FIRST18_PTS,application_code:S.first18.code,total_after:ps.total,transport_type:"beacon"});
+    }catch(e){}
+    S.first18.claimed=true;S.first18.claimedAt=new Date().toISOString();save();
+    renderAll();
+    alert("🎉 おめでとうございます！5000ポイントを受け取りました。現在の残高は"+ps.total.toLocaleString()+"Pです。");
+  }).catch(function(){msg.textContent="受け取りコードを確認できませんでした。もう一度お試しください。";});
+}
+function renderAll(){renderStatus();renderPartners();renderTeam();renderPast();renderTraining();renderFirst18();}
 fillApt();renderAll();
 </script>
 </body>
