@@ -606,10 +606,10 @@
       '<a id="pagusta-p-strip-total" href="/points/" style="color:#fdf3d7;text-decoration:none;' +
       'white-space:nowrap;overflow:hidden;text-overflow:ellipsis" ' +
       'aria-label="ぱぐスタPページへ">' + left + '</a>' +
-      '<a id="pagusta-p-strip-earn" href="/points/earn/" style="background:#c9a227;color:#12283f;' +
+      '<a id="pagusta-p-strip-earn" href="/points/missions/" style="background:#c9a227;color:#12283f;' +
       'text-decoration:none;border-radius:999px;padding:.18em .9em;' +
       'white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35)" ' +
-      'aria-label="ポイントを貯めるコーナーへ">' +
+      'aria-label="ミッションページへ">' +
       (POINTS_ENABLED && claimableTotal(s) > 0
         ? '🎁 受け取れるポイントあり'
         : 'ポイントを貯める ' + doneCount + '/' + defs.length) + '</a>';
@@ -617,7 +617,7 @@
   }
   // ミッション達成ポップアップ（Ikeda 2026-12-23）：デイリーミッションを
   // 達成した瞬間に、下から「ミッションを達成したよ。ポイントを受け取る」
-  // ポップアップを出す。押すと受け取り画面（/points/earn/）へ進み、
+  // ポップアップを出す。押すとミッションページ（/points/missions/）へ進み、
   // 受け取り自体は従来通り受け取るボタンで加算する。
   // 同じミッションは1日1回だけ通知する（pagusta-mission-toast-v1）。
   var TOAST_KEY = 'pagusta-mission-toast-v1';
@@ -661,7 +661,7 @@
       '🎉 ミッションを達成したよ！</p>' +
       '<p style="margin:0 0 12px;font-size:.92rem;color:#e8edf2">' + names +
       '（+' + pts + 'P）</p>' +
-      '<a href="/points/earn/#missions" style="display:block;text-align:center;' +
+      '<a href="/points/missions/#daily" style="display:block;text-align:center;' +
       'background:#c9a227;color:#12283f;font-weight:800;font-size:16px;' +
       'border-radius:999px;padding:12px 20px;min-height:48px;box-sizing:border-box;' +
       'text-decoration:none">🎁 ポイントを受け取る（+' + pts + 'P）</a>';
