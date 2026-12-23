@@ -479,7 +479,7 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 </head>
 <body>
 <div class="wrap">
-<section class="card f18" id="sec-f18">
+<section class="card f18 hidden" id="sec-f18" style="display:none" aria-hidden="true">
   <h2>🔥 一番最初に18人埋めた人限定で5000ポイント！</h2>
   <div class="note">マイチームの<b>18枠すべて</b>を育成した選手で埋めて申請した人の中で、<b>一番最初に申請した1名</b>に<b>5000ぱぐスタP</b>をプレゼントします。すでに18人埋めている人も申請できます。</div>
   <div class="f18-prog" id="f18-prog">現在のチーム：- / 18人</div>
@@ -1875,7 +1875,11 @@ $("btn-gacha").addEventListener("click",pullGacha);
    申請コードはセーブ first18 に保存（既存データ互換）。受け取りは
    自分の申請コードを受け取りコード欄に入力する形（Ikeda 2026-12-24）。
    当選確定後は FIRST18_CLOSED=true、FIRST18_WINNER を入れて再公開。 */
-var FIRST18_PTS=5000, FIRST18_CLOSED=false, FIRST18_WINNER="";
+/* 2026-12-24 Ikeda指示: 方法を考え直すため一般公開を一旦停止。
+   企画枠は非表示、新規申請・受け取りとも受け付けない。
+   セーブ first18 とポイント残高は保持。再公開はIkedaと相談してから。 */
+var FIRST18_PUBLIC=false;
+var FIRST18_PTS=5000, FIRST18_CLOSED=true, FIRST18_WINNER="";
 function first18Filled(){
   var seen={},n=0;
   SLOTS.forEach(function(sl){var p=playerById(S.team[sl.id]);if(p&&!seen[p.id]){seen[p.id]=1;n++;}});
@@ -1886,9 +1890,10 @@ function first18Claimed(){
   try{var ps=pointsState();return !!(ps.cumulative&&ps.cumulative.awarded&&ps.cumulative.awarded["training-first18-5000"]);}catch(e){return false;}
 }
 function scrollFirst18IfFull(){
-  if(first18Filled()>=18&&!S.first18&&!FIRST18_CLOSED){var el=$("sec-f18");if(el)el.scrollIntoView({behavior:"smooth",block:"start"});}
+  if(FIRST18_PUBLIC&&first18Filled()>=18&&!S.first18&&!FIRST18_CLOSED){var el=$("sec-f18");if(el)el.scrollIntoView({behavior:"smooth",block:"start"});}
 }
 function renderFirst18(){
+  if(!FIRST18_PUBLIC){var _el=$("sec-f18");if(_el){_el.style.display="none";_el.classList.add("hidden");}return;}
   var filled=first18Filled(),full=filled>=18;
   $("f18-prog").textContent="現在のチーム："+filled+" / 18人"+(full?"（完成！）":"（あと"+(18-filled)+"人）");
   var state;
@@ -1909,6 +1914,7 @@ function renderFirst18(){
   }
 }
 function first18Apply(){
+  if(!FIRST18_PUBLIC)return;
   if(first18Filled()<18||S.first18||FIRST18_CLOSED)return;
   var alpha="ABCDEFGHJKMNPQRSTUVWXYZ23456789",bytes=new Uint8Array(8);
   if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(bytes);
@@ -1920,6 +1926,7 @@ function first18Apply(){
   renderFirst18();
 }
 function first18Claim(){
+  if(!FIRST18_PUBLIC)return;
   var msg=$("f18-msg"),redeem=($("f18-redeem").value||"").replace(/\s+/g,"").toUpperCase();
   if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
   if(first18Filled()<18||!S.first18){msg.textContent="18人チームを完成させて申請してから入力してください。";return;}
