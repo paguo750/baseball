@@ -564,7 +564,7 @@ function earnedTotal(){return pointsState().earned;}
 function spendProd(cost){
   if(!window.PagustaP||!window.PagustaP.spendPoints)
     return {ok:false,reason:"unavailable",total:0,earned:0};
-  return window.PagustaP.spendPoints(cost);
+  return window.PagustaP.spendPoints(cost, 'training');
 }
 var COST=2, MAX_SPINS=20, CAP=100, PENALTY=0.85, MAX_PLAYERS=50;
 var WEIGHTS=[3,23,26.5,19,12.5,7.5,4.5,2.2,1.0,0.5,0.3]; /* 通常配分。平均約+2.78。裾を太くして分散を大きくし、イベント40%込みで1能力平均約65・選手合計平均約325に収める（Ikeda 2026-12-22 平均65へ） */
