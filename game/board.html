@@ -12,6 +12,7 @@
 <meta property="og:title" content="球団運営ゲーム掲示板 | ぱぐスタ">
 <meta property="og:description" content="球団運営ゲームの結果報告・雑談掲示板。入力不要でそのまま書き込めます。">
 <meta property="og:url" content="https://baseball.pug-o.jp/game/board.html">
+<meta name="robots" content="max-image-preview:large">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -36,10 +37,28 @@
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "球団運営ゲーム", "item": "https://baseball.pug-o.jp/game/about/"}, {"@type": "ListItem", "position": 3, "name": "球団運営ゲーム掲示板 | ぱぐスタ", "item": "https://baseball.pug-o.jp/game/board.html"}]}</script>
+<style>
+.boards-grid{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0}
+@media(min-width:700px){.boards-grid{grid-template-columns:1fr 1fr}}
+.board-card{display:block;background:#ffffff;color:#1c2430;border:2px solid #c9a227;border-radius:16px;padding:18px;text-decoration:none;box-shadow:0 3px 10px rgba(18,40,63,.12)}
+.board-card:hover{border-color:#12283f}
+.board-card .bc-icon{font-size:30px;line-height:1}
+.board-card .bc-name{display:block;font-size:19px;font-weight:800;color:#12283f;margin:8px 0 6px}
+.board-card .bc-desc{display:block;font-size:14px;line-height:1.7;color:#3d4a5c}
+.board-card .bc-go{display:block;margin-top:10px;font-weight:800;color:#1d4f96}
+.boards-nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.boards-nav a{background:#12283f;color:#fdf3d7;border:1px solid #c9a227;border-radius:999px;padding:8px 16px;font-weight:700;text-decoration:none;font-size:14px}
+@media(prefers-color-scheme:dark){
+.board-card{background:#1a2432;color:#eef2f7;border-color:#c9a227}
+.board-card .bc-name{color:#ffd968}
+.board-card .bc-desc{color:#c8d2de}
+.board-card .bc-go{color:#9fc2ff}
+}
+</style>
 </head>
 <body>
 <header class="hb hb--navy">
-<div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/players/"><span class="hb-p-full">選手名鑑</span><span class="hb-p-short">名鑑</span></a><a href="/column/"><span class="hb-p-full">コラム</span><span class="hb-p-short">コラム</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/board.html">掲示板</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/game/about/">ゲーム</a><a href="/vote.html">投票</a><a href="/column/">コラム</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/wakate.html">期待の若手</a><a href="/cards/">カード図鑑</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/draft/">ドラフト</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
+<div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/players/"><span class="hb-p-full">選手名鑑</span><span class="hb-p-short">名鑑</span></a><a href="/column/"><span class="hb-p-full">コラム</span><span class="hb-p-short">コラム</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/scores.html">試合結果</a><a href="/boards/">掲示板一覧</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/game/about/">ゲーム</a><a href="/vote.html">投票</a><a href="/column/">コラム</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/wakate.html">期待の若手</a><a href="/cards/">カード図鑑</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/draft/">ドラフト</a><a href="/about.html">飼い主について</a></div><div class="hb-panel-sub"><a href="/about.html">飼い主について</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
 <main>
   <div class="hero">
@@ -50,6 +69,9 @@
     <p><a href="./">ゲームの紹介ページへ</a>／<a href="play.html">ゲームで遊ぶ</a></p>
   </div>
 
+<!-- boards-nav:start -->
+<nav class="boards-nav" aria-label="掲示板一覧"><a href="/boards/">📋 掲示板一覧</a><a href="/board.html">⚾ 総合掲示板</a><a href="/boards/feedback.html">🛠️ 改善要望・不具合の掲示板</a><a href="/boards/cheer.html">📣 応援・試合の感想掲示板</a></nav>
+<!-- boards-nav:end -->
   <section class="card">
     <h2>結果投稿の書き方（例）</h2>
     <p>シーズンが終わったら、こんな形で貼ってもらえると嬉しいです（ゲーム内の「結果を投稿する」ボタンから、整形したテキストをコピーして貼ることもできます）。</p>
@@ -108,7 +130,7 @@
 <footer class="site">
   <div class="inner">
     <div>baseball.pug-o.jp</div>
-    <div><a href="../about.html">飼い主について</a>／<a href="../board.html">みんなの掲示板</a>／<a href="../privacy.html">プライバシーポリシー</a>／<a href="../contact.html">お問い合わせ</a></div>
+    <div><a href="../about.html">飼い主について</a>／<a href="/boards/">掲示板一覧</a>／<a href="../privacy.html">プライバシーポリシー</a>／<a href="../contact.html">お問い合わせ</a></div>
     <div class="hb-footer-links"><a href="https://baseball.pug-o.jp/transfers.html">移籍まとめ</a>／<a href="https://baseball.pug-o.jp/records/">記録</a>／<a href="https://baseball.pug-o.jp/metrics/">指標解説</a>／<a href="https://baseball.pug-o.jp/players.html">選手一覧</a>／<a href="https://baseball.pug-o.jp/players/compare.html">選手比較</a>／<a href="https://baseball.pug-o.jp/wakate.html">期待の若手</a>／<a href="https://baseball.pug-o.jp/youtubers.html">YouTuber</a>／<a href="https://baseball.pug-o.jp/draft/">ドラフト</a>／<a href="https://baseball.pug-o.jp/yosou/">順位予想</a>／<a href="https://baseball.pug-o.jp/quiz/">クイズ</a>／<a href="https://baseball.pug-o.jp/cards/">カード図鑑</a>／<a href="https://baseball.pug-o.jp/mystadium/#fav-team-news">推し球団ニュース</a>／<a href="https://baseball.pug-o.jp/tags/前田悠伍.html">前田悠伍</a>／<a href="https://baseball.pug-o.jp/tags/柴田獅子.html">柴田獅子</a>／<a href="https://baseball.pug-o.jp/game/board.html">ゲーム掲示板</a>／<a href="https://baseball.pug-o.jp/cards/rookie.html">ルーキーカード</a>／<a href="https://baseball.pug-o.jp/cards/calendar.html">発売カレンダー</a>／<a href="https://baseball.pug-o.jp/search.html">サイト内検索</a></div>
     <div>© 2026 ぱぐお</div>
   </div>
