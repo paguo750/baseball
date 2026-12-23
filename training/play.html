@@ -413,6 +413,8 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 
 /* 18人先着5000P企画（Ikeda 2026-12-23）：一番最初に18人埋めた人限定 */
 .first18{border:2px solid var(--gold);background:linear-gradient(180deg,#fff8e1,#fff3c4);color:#1c2430}
+.first18.f18-full{border:4px solid #c23a32;box-shadow:0 0 0 4px rgba(194,58,50,.25),0 6px 20px rgba(194,58,50,.35)}
+.first18.f18-full h2{font-size:22px}
 .first18 h2{color:#12294d}
 .first18 .note{color:#3d4a5c}
 .first18 .f18-prog{font-size:15px;font-weight:800;color:#12294d;margin:8px 0}
@@ -1006,7 +1008,7 @@ function renderSuggest(){
     el.addEventListener("click",function(){
       var parts=el.getAttribute("data-suggest").split("|");
       Object.keys(S.team).forEach(function(k){if(S.team[k]===parts[1])delete S.team[k];});
-      S.team[parts[0]]=parts[1];save();renderAll();
+      S.team[parts[0]]=parts[1];save();renderAll();scrollFirst18IfFull();
     });
   });
 }
@@ -1187,7 +1189,7 @@ function assignFlow(p){
   var idx=parseInt(sel,10)-1;
   if(isNaN(idx)||idx<0||idx>=opts.length){alert("番号が正しくありません");return;}
   Object.keys(S.team).forEach(function(k){if(S.team[k]===p.id)delete S.team[k];});
-  S.team[opts[idx].id]=p.id;save();renderAll();
+  S.team[opts[idx].id]=p.id;save();renderAll();scrollFirst18IfFull();
 }
 function pickForSlot(slotId){
   var sl=SLOTS.filter(function(s){return s.id===slotId;})[0];
@@ -1200,7 +1202,7 @@ function pickForSlot(slotId){
   if(isNaN(idx)||idx<1||idx>cands.length){alert("番号が正しくありません");return;}
   var p=cands[idx-1];
   Object.keys(S.team).forEach(function(k){if(S.team[k]===p.id)delete S.team[k];});
-  S.team[slotId]=p.id;save();renderAll();
+  S.team[slotId]=p.id;save();renderAll();scrollFirst18IfFull();
 }
 
 
@@ -1786,7 +1788,7 @@ $("btn-auto-rotation").addEventListener("click",autoRotation);
 $("btn-assign").addEventListener("click",function(){
   var p=playerById(S.trainingId);if(!p)return;
   Object.keys(S.team).forEach(function(k){if(S.team[k]===p.id)delete S.team[k];});
-  S.team[$("tr-slot").value]=p.id;S.trainingId=null;save();$("tr-reels").innerHTML="";renderAll();
+  S.team[$("tr-slot").value]=p.id;S.trainingId=null;save();$("tr-reels").innerHTML="";renderAll();scrollFirst18IfFull();
 });
 $("btn-bench").addEventListener("click",function(){
   S.trainingId=null;save();$("tr-reels").innerHTML="";renderAll();
@@ -1864,12 +1866,20 @@ $("btn-gacha").addEventListener("click",pullGacha);
 var FIRST18_PTS=5000, FIRST18_CLOSED=false, FIRST18_WINNER="";
 var FIRST18_PUBKEY={kty:"EC",crv:"P-256",x:"3ZSBvCCsU8Q775i-gKrPJA4QksCJwqwjIBB3Z03k5dA",y:"DkHkDgzLdj9MZG_ytZMT39Ewxixy3is57Mg0LUchXwA"};
 function first18Filled(){
+  /* 枠に入っている選手で数える（done フラグの有無で取りこぼさない。
+     枠へ入れられるのは育成完了選手だけなので、これで18枠完成と一致する） */
   var seen={},n=0;
   SLOTS.forEach(function(sl){
     var p=playerById(S.team[sl.id]);
-    if(p&&p.done&&!seen[p.id]){seen[p.id]=1;n++;}
+    if(p&&!seen[p.id]){seen[p.id]=1;n++;}
   });
   return n;
+}
+function scrollFirst18IfFull(){
+  if(first18Filled()>=18&&!S.first18&&!FIRST18_CLOSED){
+    var el=$("sec-first18");
+    if(el)el.scrollIntoView({behavior:"smooth",block:"start"});
+  }
 }
 function first18Claimed(){
   if(S.first18&&S.first18.claimed)return true;
@@ -1883,6 +1893,7 @@ function first18ApplyText(){
 }
 function renderFirst18(){
   var filled=first18Filled(),full=filled>=18;
+  $("sec-first18").classList.toggle("f18-full",full&&!first18Claimed());
   $("f18-prog").textContent="現在のチーム："+filled+" / 18人"+(full?"（完成！）":"（あと"+(18-filled)+"人）");
   var body=$("f18-body"),html="";
   if(first18Claimed()){
