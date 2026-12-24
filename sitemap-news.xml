@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-furuta-atsuya-nagashima-kazushige-power.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T03:00:00+09:00</news:publication_date>
+      <news:title>古田敦也氏、長嶋一茂の大学時代の長打力に「一番衝撃だった」　大学ジャパン合宿で寮の上に当てたフリーバッティング、同学年のスラッガーを再評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-yamamoto-yoshinobu-espn-christmas-week-deal-first.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T03:00:00+09:00</news:publication_date>
+      <news:title>山本由伸のドジャース12年3億2500万ドル契約、ESPNのクリスマス週移籍ランキングで1990年以降の1位　2度の世界一で「最高の投資」と評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-kikuchi-yusei-angels-trade-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T03:00:00+09:00</news:publication_date>
+      <news:title>菊池雄星、エンゼルスのトレード候補に地元メディアが指名　35歳・契約最終年で「アナハイムでの将来はない」、若手先発の機会確保が再建案の狙い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-orix-fukura-junichi-gm-leaves-adviser-declined.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T03:00:00+09:00</news:publication_date>
+      <news:title>オリックス・福良淳一GM、顧問打診を辞退して退団へ　宮城大弥・紅林弘太郎を育てリーグ3連覇を支えた編成トップ、中嶋聡CBO中心の新体制へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-bobby-shantz-dies-101-mvp.html</loc>
     <news:news>
       <news:publication>
