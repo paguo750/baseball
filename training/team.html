@@ -485,7 +485,7 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 .create-grid input[type=text],.create-grid select{padding:10px;font-size:15px;min-height:46px}
 .create-grid .seg button{padding:10px 6px;min-height:46px}
 #sec-create .type-desc{margin-top:8px;padding:7px 10px;line-height:1.55}
-.create-rules{margin:8px 0 0}
+.create-rules{margin:10px 0 0}
 .create-rules summary{font-size:12.5px}
 .create-rules .note{margin-top:4px}
 .create-chars{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 10px}
@@ -658,15 +658,15 @@ body.team-mode #sec-team-nav{display:block}
     </div>
   </div>
   <div class="type-desc" id="type-desc"></div>
-  <details class="create-rules">
-    <summary>育成のルール（最初に決めたら変えられません）</summary>
-    <div class="note">ポジションと選手タイプは最初に選択し、後から変えられません。育成は最初の1人だけ無料で、2人目から1回2P・1人20回まで（合計40P）です。アイテム購入は無料枠中もポイント消費です。20回回したら終わりで、作り直しはできません。育成タイプの中心能力は上がりやすくなりますが、中心でない能力は少し上がりにくくなり、適性でないポジションに入れると能力が下がります（サブポジ習得済みなら低下なし）。選手は過去選手一覧に50人まで残せます。50人に達したら、一覧から選手を選んで削除してから新しい選手を作ってください。</div>
-  </details>
   <div class="create-chars" aria-label="キャラクター枠（準備中）">
     <div class="create-char"><div class="cava" aria-hidden="true">🐾</div><div class="cname">キャラクター枠 1</div><div class="cstate">準備中</div></div>
     <div class="create-char"><div class="cava" aria-hidden="true">🐾</div><div class="cname">キャラクター枠 2</div><div class="cstate">準備中</div></div>
   </div>
   <button class="btn gold big" id="btn-create">▶ この選手の育成を始める</button>
+  <details class="create-rules">
+    <summary>育成のルール（最初に決めたら変えられません）</summary>
+    <div class="note">ポジションと選手タイプは最初に選択し、後から変えられません。育成は最初の1人だけ無料で、2人目から1回2P・1人20回まで（合計40P）です。アイテム購入は無料枠中もポイント消費です。20回回したら終わりで、作り直しはできません。育成タイプの中心能力は上がりやすくなりますが、中心でない能力は少し上がりにくくなり、適性でないポジションに入れると能力が下がります（サブポジ習得済みなら低下なし）。選手は過去選手一覧に50人まで残せます。50人に達したら、一覧から選手を選んで削除してから新しい選手を作ってください。</div>
+  </details>
   <div class="warn hidden" id="create-err"></div>
 </section>
 
