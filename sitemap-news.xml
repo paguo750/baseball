@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-sugano-oda-roster-59-spots-left.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰と織田翔希の入団でも支配下は59人　松井秀喜監督の巨人に残る補強枠11、捕手と外野手は薄く大砲補強の余地も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-morishita-fa-compensation-protect-list-maeda.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:00:00+09:00</news:publication_date>
+      <news:title>森下暢仁のFA人的補償、高木豊氏がソフトバンクのプロテクト28人を予想　前田悠伍・山本祐大は入り、山川穂高は「年俸がネック」で外れる見立て</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-padres-suzuki-seiya-48min-five-deals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T15:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也のパドレス移籍は48分間の電撃補強の一部　5人総額496億円、ロックアウト前に代理人を出し抜いたプレラーGMの戦略</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-hiroshima-tokoda-ota-battery-fate.html</loc>
     <news:news>
       <news:publication>
