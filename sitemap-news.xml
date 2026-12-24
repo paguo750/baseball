@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-nipponham-kiyomiya-kotaro-amekaji-oceans.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T19:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・清宮幸太郎、アメカジ姿の撮影カットを公開　自己最多23本塁打のシーズン後にOCEANSでファッションを語りファン反響</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-koshien-annual-seats-no-new-applications.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T19:00:00+09:00</news:publication_date>
+      <news:title>阪神、甲子園の年間予約席は来季新規募集なし　主催72試合で299万8391人・平均4万1644人、甲子園62試合は平均4万2618人の人気</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-sugano-giants-return-teammates-yamazaki-oshiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T19:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰に山崎伊織・大城卓三ら巨人ナインが驚きと感激　松本剛は2011年ドラフト以来の縁、小笠原慎之介は東海大相模の先輩と初共闘へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-dena-ishida-yutaro-charity-musicthon.html</loc>
     <news:news>
       <news:publication>
