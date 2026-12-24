@@ -624,6 +624,18 @@ body.box-mode .status .nums{font-size:11.5px;line-height:1.5}
 body.box-mode .status .nums b{font-size:13px}
 body.box-mode .teampower .tp{font-size:19px}
 body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
+
+/* 相棒カットイン（Ikeda 2026-12-24）：効果発揮時に育成画面へ差し込む */
+.partner-cutin{position:absolute;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;pointer-events:none;overflow:hidden;border-radius:inherit}
+.partner-cutin.hidden{display:none}
+.partner-cutin .cutin-band{width:100%;background:linear-gradient(90deg,transparent,#16283f 18%,#22486e 82%,transparent);color:#fff;display:flex;align-items:center;gap:14px;padding:14px 22px;box-shadow:0 10px 28px rgba(18,40,63,.45);animation:cutin-in .28s ease-out}
+.partner-cutin .cutin-img{width:92px;height:92px;flex:none;border-radius:50%;overflow:hidden;border:3px solid #c9a227;background:#fdf3d7}
+.partner-cutin .cutin-img img{width:100%;height:100%;object-fit:contain;display:block}
+.partner-cutin .cutin-kicker{font-size:12px;font-weight:800;color:#ffd968;letter-spacing:.12em}
+.partner-cutin .cutin-name{font-size:21px;font-weight:900;line-height:1.3}
+.partner-cutin .cutin-text{font-size:14px;font-weight:700;line-height:1.55;color:#eef2f7}
+@keyframes cutin-in{from{transform:translateX(-46px);opacity:0}to{transform:translateX(0);opacity:1}}
+@media (max-width:480px){.partner-cutin .cutin-img{width:72px;height:72px}.partner-cutin .cutin-name{font-size:18px}.partner-cutin .cutin-band{gap:10px;padding:12px 16px}}
 </style>
 </head>
 <body class="box-mode">
@@ -663,6 +675,7 @@ body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
 
 <div class="game-title">🐾 育成しっぽルーレット（試作）</div>
 <section class="card hidden" id="sec-training" style="position:relative">
+  <div id="partner-cutin" class="partner-cutin hidden" aria-live="polite"></div>
   <h2 id="tr-title">育成中</h2>
   <div class="note" id="tr-meta"></div>
   <div class="progress"><i id="tr-prog" style="width:0%"></i></div>
@@ -1810,6 +1823,23 @@ function applyEvent(kind,p,gains,preAbilities){
   gains[ai]+=4; return ev("up",FLAVOR_PICK(EV_UP_FLAVOR),names[ai]+"がイベントで+4",ai,4);
 }
 
+/* 相棒カットイン：効果が実際に発動した回だけ、装備中の相棒を表示する */
+var cutinTimer=null;
+function showPartnerCutin(items){
+  var el=$("partner-cutin");if(!el||!items.length)return;
+  var idx=0;
+  function showOne(){
+    if(idx>=items.length){el.classList.add("hidden");el.innerHTML="";return;}
+    var it=items[idx++];
+    el.innerHTML='<div class="cutin-band"><div class="cutin-img">'+partnerSvg(it.pt)+'</div><div><div class="cutin-kicker">相棒のお助け発動！</div><div class="cutin-name">'+esc(it.pt.name)+'</div><div class="cutin-text">'+esc(it.text)+'</div></div></div>';
+    el.classList.remove("hidden");
+    clearTimeout(cutinTimer);
+    cutinTimer=setTimeout(showOne,1150);
+  }
+  showOne();
+}
+var CUTIN_TEXT={cap:"全能力が上がりやすくなった！",focus:"中心能力が上がりやすくなった！",weak:"いちばん低い能力が上がりやすくなった！",mental:"メンタルが上がりやすくなった！",all:"どれかの能力が上がりやすくなった！",ab0:"ミートや球速が上がりやすくなった！",ab1:"パワーやコントロールが上がりやすくなった！",ab2:"走力やスタミナが上がりやすくなった！",ab3:"守備や変化球が上がりやすくなった！",second:"2番目に低い能力が上がりやすくなった！",high:"いちばん高い能力が上がりやすくなった！",early:"序盤の伸びを後押ししてくれた！",late:"終盤の伸びを後押ししてくれた！",comeback:"伸び悩みを後押ししてくれた！",guard:"下がるイベントを防いでくれた！",eventup:"下がるイベントを避けてくれた！",kiai:"気合いが入った！次のルーレットが楽しみ！",item:"育成アイテムをプレゼントしてくれた！",free:"無料ルーレットをもらえた！"};
+
 function spin(){
   var p=playerById(S.trainingId);
   if(spinning){skipSpin=true;return;}
@@ -1829,30 +1859,31 @@ function spin(){
   var wasPractice=!!p.paguoPractice; /* ぱぐおと一緒に練習中はルーレットが赤くなり、いい数字が出やすい */
   var armed=p.armed||{};p.armed={}; /* アイテムは次の1回だけ有効で、ここで消費される */
   var mods=partnerMods(); /* 相棒キャラのお助け */
+  var cutinKinds=[];function markCutin(k){if(cutinKinds.indexOf(k)<0)cutinKinds.push(k);}
   var teaseRate=Math.min(0.95,((armed.cookie||p.teaseBoost)?0.60:TEASE_RATE)+mods.tease); /* しっぽが正直に揺れた後は溜め演出が出やすい */
   p.teaseBoost=false;
   var teaseIndex=(Math.random()<teaseRate)?Math.floor(Math.random()*p.abilities.length):-1;
   var gains=p.abilities.map(function(_,i){
     var g=(i===teaseIndex?rollTeaseNum():((kiaiActive||wasPractice)?rollKiaiNum():rollWeights(weightsFor(p,i))));
     if(armed.cap&&Math.random()<0.5)g+=1; /* 集中キャップ：全能力が50%でさらに+1 */
-    if(mods.cap>0&&Math.random()<mods.cap)g+=1; /* 相棒のお助け：全能力がさらに上がりやすい */
+    if(mods.cap>0&&Math.random()<mods.cap){g+=1;markCutin("cap");} /* 相棒のお助け：全能力がさらに上がりやすい */
     return g;
   });
   /* 相棒のお助け：中心／いちばん低い／メンタル／どれか1能力に+1が乗ることがある */
   (function(){
     function bump(idx){if(idx>=0&&idx<gains.length)gains[idx]+=1;}
     var focus=typeOf(p).focus;
-    if(mods.focus>0&&Math.random()<mods.focus)bump(focus.length?focus[Math.floor(Math.random()*focus.length)]:Math.floor(Math.random()*gains.length));
-    if(mods.weak>0&&Math.random()<mods.weak){var wi=0;p.abilities.forEach(function(v,i){if(v<p.abilities[wi])wi=i;});bump(wi);}
-    if(mods.mental>0&&Math.random()<mods.mental)bump(4);
-    if(mods.all>0&&Math.random()<mods.all)bump(Math.floor(Math.random()*gains.length));
-    ["ab0","ab1","ab2","ab3"].forEach(function(k,i){if(mods[k]>0&&Math.random()<mods[k])bump(i);});
+    if(mods.focus>0&&Math.random()<mods.focus)bump(focus.length?focus[Math.floor(Math.random()*focus.length)]:Math.floor(Math.random()*gains.length)),markCutin("focus");
+    if(mods.weak>0&&Math.random()<mods.weak){var wi=0;p.abilities.forEach(function(v,i){if(v<p.abilities[wi])wi=i;});bump(wi),markCutin("weak");}
+    if(mods.mental>0&&Math.random()<mods.mental)bump(4),markCutin("mental");
+    if(mods.all>0&&Math.random()<mods.all)bump(Math.floor(Math.random()*gains.length)),markCutin("all");
+    ["ab0","ab1","ab2","ab3"].forEach(function(k,i){if(mods[k]>0&&Math.random()<mods[k]){bump(i);markCutin(k);}});
     var order=p.abilities.map(function(v,i){return i;}).sort(function(a,b){return p.abilities[a]-p.abilities[b];});
-    if(mods.second>0&&Math.random()<mods.second)bump(order[1]);
-    if(mods.high>0&&Math.random()<mods.high)bump(order[4]);
-    if(mods.early>0&&p.spins<=5&&Math.random()<mods.early)bump(Math.floor(Math.random()*gains.length));
-    if(mods.late>0&&p.spins>=16&&Math.random()<mods.late)bump(focus.length?focus[Math.floor(Math.random()*focus.length)]:Math.floor(Math.random()*gains.length));
-    if(mods.comeback>0&&total(p)<p.spins*13&&Math.random()<mods.comeback)bump(Math.floor(Math.random()*gains.length));
+    if(mods.second>0&&Math.random()<mods.second)bump(order[1]),markCutin("second");
+    if(mods.high>0&&Math.random()<mods.high)bump(order[4]),markCutin("high");
+    if(mods.early>0&&p.spins<=5&&Math.random()<mods.early)bump(Math.floor(Math.random()*gains.length)),markCutin("early");
+    if(mods.late>0&&p.spins>=16&&Math.random()<mods.late)bump(focus.length?focus[Math.floor(Math.random()*focus.length)]:Math.floor(Math.random()*gains.length)),markCutin("late");
+    if(mods.comeback>0&&total(p)<p.spins*13&&Math.random()<mods.comeback)bump(Math.floor(Math.random()*gains.length)),markCutin("comeback");
   })();
   var gainsTotal=gains.reduce(function(a,b){return a+b;},0);
   var aka=gainsTotal>=24||wasPractice; /* 赤い確定演出：その回の合計24以上。ぱぐおと一緒に練習中も赤くなる */
@@ -1864,8 +1895,9 @@ function spin(){
     var kind=(p.spins>=16&&p.spins<=MAX_SPINS&&(total(p)+gainsTotal)<300&&Math.random()<0.20)
       ?"golden":rollEventKind(p);
     var DOWN_KINDS={down:1,fatigue:1,injury:1,slump:1,sleep:1,tool:1};
-    if(DOWN_KINDS[kind]&&mods.eventup>0&&Math.random()<mods.eventup)kind=rollEventKind(p); /* 相棒のお助け：下がるイベントを避ける */
+    if(DOWN_KINDS[kind]&&mods.eventup>0&&Math.random()<mods.eventup){kind=rollEventKind(p);markCutin("eventup");} /* 相棒のお助け：下がるイベントを避ける */
     if(DOWN_KINDS[kind]&&mods.guard>0&&Math.random()<mods.guard){
+      markCutin("guard");
       evts.push({type:"info",title:"イベント発生！",flavor:"相棒が守ってくれた！",text:"下がるイベントを相棒が防いでくれた"});
     }else{
       evts.push(applyEvent(kind,p,gains,preAbilities));
@@ -1896,12 +1928,14 @@ function spin(){
     }
   }
   /* 相棒のお助け：気合い・アイテム・無料ルーレット */
-  if(mods.kiai>0&&p.spins<MAX_SPINS&&Math.random()<mods.kiai)p.kiai=true;
+  if(mods.kiai>0&&p.spins<MAX_SPINS&&Math.random()<mods.kiai){p.kiai=true;markCutin("kiai");}
   if(mods.item>0&&Math.random()<mods.item){
+    markCutin("item");
     var gift=ITEMS[Math.floor(Math.random()*ITEMS.length)];S.items[gift.id]+=1;
     evts.push({type:"info",title:"イベント発生！",flavor:"相棒からのプレゼント！",text:gift.name+"をもらった"});
   }
   if(mods.free>0&&Math.random()<mods.free){
+    markCutin("free");
     S.freeSpins+=1;
     evts.push({type:"info",title:"イベント発生！",flavor:"相棒のおかげで臨時収入！",text:"次はポイントの消費なしでルーレットが1回できる"});
   }
@@ -1909,6 +1943,16 @@ function spin(){
   gains=gains.map(function(g,i){return diminished(g,p.abilities[i],mods.diminish);});
   evts.forEach(function(e){p.events.push({spin:p.spins,type:e.type,text:e.text});});
   save();renderStatus();renderTraining();
+  if(cutinKinds.length){
+    var _seen={},_items=[];
+    cutinKinds.forEach(function(k){
+      var pt=null;
+      S.partners.equip.forEach(function(id){var q=partnerOf(id);if(q&&q.kind===k)pt=q;});
+      if(!pt){var tg=activeTag();if(tg&&tg.kind===k)pt=partnerOf(S.partners.equip[0])||partnerOf(S.partners.equip[1]);}
+      if(pt&&!_seen[pt.id]){_seen[pt.id]=1;_items.push({pt:pt,text:CUTIN_TEXT[k]||"お助けが発動した！"});}
+    });
+    showPartnerCutin(_items.slice(0,2));
+  }
   var reelsEl=$("tr-reels");
   reelsEl.classList.toggle("aka",aka);
   if(aka&&evts.length){
