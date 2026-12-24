@@ -636,6 +636,27 @@ body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
 .partner-cutin .cutin-text{font-size:14px;font-weight:700;line-height:1.55;color:#eef2f7}
 @keyframes cutin-in{from{transform:translateX(-46px);opacity:0}to{transform:translateX(0);opacity:1}}
 @media (max-width:480px){.partner-cutin .cutin-img{width:72px;height:72px}.partner-cutin .cutin-name{font-size:18px}.partner-cutin .cutin-band{gap:10px;padding:12px 16px}}
+
+/* マイチームをモバイル1画面に収める（Ikeda 2026-12-24） */
+@media (max-width:640px){
+  body.team-mode header.top{padding:8px 10px;margin-bottom:6px}
+  body.team-mode .top h1{font-size:15px}
+  body.team-mode .status{margin-top:5px;padding:5px 8px}
+  body.team-mode .iconframe{width:34px;height:34px;flex-basis:34px;font-size:8px}
+  body.team-mode .status .nums{font-size:11px;line-height:1.45}
+  body.team-mode .teampower .tp{font-size:17px}
+  body.team-mode section.card{padding:9px 10px;margin-bottom:7px}
+  body.team-mode h2{font-size:15px;margin:0 0 5px}
+  body.team-mode .note{font-size:11.5px;line-height:1.5}
+  body.team-mode .team-nav{gap:5px}
+  body.team-mode .team-nav a{padding:6px 4px;font-size:12px}
+  body.team-mode .colhead{font-size:12px;margin-bottom:4px}
+  body.team-mode .slots.col{gap:4px}
+  body.team-mode .slot.compact{padding:4px 6px}
+  body.team-mode .slot.compact .crow{font-size:11.5px;line-height:1.35}
+  body.team-mode .slot.compact .abc{font-size:10.5px;line-height:1.35}
+  body.team-mode .teamcols{gap:6px}
+}
 </style>
 </head>
 <body>
@@ -953,6 +974,7 @@ function itemOf(id){for(var i=0;i<ITEMS.length;i++)if(ITEMS[i].id===id)return IT
    2枠目解放は18人育成後にショップで100P。 */
 var PARTNERS_ENABLED=true;
 var GACHA_COST=10, SLOT2_COST=100, SLOT2_NEED=18;
+var GACHA_OPEN=false; /* Ikeda 2026-12-24：ガチャはまだ引かせない（準備中） */
 var PARTNERS=[
  {id:"osanpo",name:"おさんぽぱぐお",star:1,kind:"event",acc:"scarf",col:"#7fb069",desc:"散歩のあとは調子がいい。育成中、イベントが起きやすくなる。"},
  {id:"ohirune",name:"おひるねぱぐお",star:1,kind:"mental",acc:"nightcap",col:"#8ea7e9",desc:"よく寝て集中力ばっちり。育成中、メンタルが上がりやすくなる。"},
@@ -1176,7 +1198,6 @@ function renderTeamCompact(){
       var pen=effTotal(p,sl)<total(p);
       var ordBadge="";
       var bo=S.battingOrder.indexOf(sl.id);if(bo>=0)ordBadge="・"+(bo+1)+"番";
-      var ro=S.rotation.indexOf(sl.id);if(ro>=0)ordBadge="・ローテ"+(ro+1);
       cols[sl.kind]+='<button class="slot compact" data-slot="'+sl.id+'"><div class="crow"><span class="cpos">'+sl.label+ordBadge+'</span><span class="cnm">'+esc(p.name)+'</span><span class="ctot">合計 <b>'+effTotal(p,sl)+'</b>'+(pen?' <span class="pen">低下</span>':"")+'</span></div><div class="abc">'+rankOnlyLine(p)+'</div></button>';
     }else{
       cols[sl.kind]+='<button class="slot compact empty" data-slot="'+sl.id+'"><div class="crow"><span class="cpos">'+sl.label+'</span><span class="cnm">空き</span><span class="ctot">タップで選ぶ</span></div></button>';
@@ -1346,11 +1367,12 @@ function renderPartners(){
     shop.innerHTML="<b>🛍️ ショップ</b>：相棒2枠目の解放は、<b>18人を育成</b>するとここに並びます（現在 "+trainedCount()+" / "+SLOT2_NEED+"人）。";
   }
   var free=!S.partners.gachaFreeUsed;
-  $("gacha-note").innerHTML=free?"<b>最初の1回は無料</b>で引けます。2回目からは1回"+GACHA_COST+"Pです。"
-    :"1回"+GACHA_COST+"Pです（残高 "+balance()+"P）。これまで"+S.partners.pulls+"回引いています。";
+  $("gacha-note").innerHTML=!GACHA_OPEN?"相棒ガチャは<b>準備中</b>です。開始までもう少しお待ちください。"
+    :(free?"<b>最初の1回は無料</b>で引けます。2回目からは1回"+GACHA_COST+"Pです。"
+    :"1回"+GACHA_COST+"Pです（残高 "+balance()+"P）。これまで"+S.partners.pulls+"回引いています。");
   var gb=$("btn-gacha");
-  gb.textContent=free?"相棒ガチャを引く（無料・最初の1回）":"相棒ガチャを引く（"+GACHA_COST+"P）";
-  gb.disabled=!free&&balance()<GACHA_COST;
+  gb.textContent=!GACHA_OPEN?"相棒ガチャ（準備中）":(free?"相棒ガチャを引く（無料・最初の1回）":"相棒ガチャを引く（"+GACHA_COST+"P）");
+  gb.disabled=!GACHA_OPEN||(!free&&balance()<GACHA_COST);
   if(lastGacha){
     var g=lastGacha;
     $("gacha-result").innerHTML='<div class="gacha-result pop star'+g.pt.star+'"><div class="pava">'+partnerSvg(g.pt)+'</div>'
@@ -1399,7 +1421,7 @@ function rollPartner(){
   return pool[Math.floor(Math.random()*pool.length)];
 }
 function pullGacha(){
-  if(!PARTNERS_ENABLED)return;
+  if(!PARTNERS_ENABLED||!GACHA_OPEN)return;
   var free=!S.partners.gachaFreeUsed;
   if(!free){
     if(balance()<GACHA_COST){alert("ぱぐスタPが足りません（必要"+GACHA_COST+"P、残高"+balance()+"P）。");return;}
