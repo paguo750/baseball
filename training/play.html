@@ -608,6 +608,22 @@ button.create-char{font:inherit;cursor:pointer;width:100%}
 .create-char .cava.img img{width:100%;height:100%;object-fit:contain;display:block}
 .create-char.filled{border-style:solid;border-color:#c9a227;background:#fdf3d7;color:#12283f}
 .create-char .cstate .off{opacity:.3}
+
+/* キャラクターBOXページ（Ikeda 2026-12-24） */
+body.box-mode #sec-create,body.box-mode #sec-training,body.box-mode #sec-team-entry,body.box-mode #sec-team-nav,body.box-mode #sec-team,body.box-mode #sec-past,body.box-mode #sec-f18,body.box-mode .game-title{display:none!important}
+body.box-mode #sec-partners{display:block!important}
+body.box-mode #sec-box-nav{display:block!important}
+body.box-mode .box-link{display:none}
+#sec-box-nav{display:none}
+body.box-mode header.top{padding:10px 12px;margin-bottom:8px}
+body.box-mode .top h1{font-size:16px}
+body.box-mode .top .sub{display:none}
+body.box-mode .status{margin-top:7px;padding:7px 9px}
+body.box-mode .iconframe{width:40px;height:40px;flex-basis:40px;font-size:9px}
+body.box-mode .status .nums{font-size:11.5px;line-height:1.5}
+body.box-mode .status .nums b{font-size:13px}
+body.box-mode .teampower .tp{font-size:19px}
+body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
 </style>
 </head>
 <body>
@@ -762,9 +778,21 @@ button.create-char{font:inherit;cursor:pointer;width:100%}
   </nav>
 </section>
 
+<section class="card" id="sec-box-nav">
+  <h2>🐾 キャラクターBOX</h2>
+  <div class="note" style="margin-bottom:9px">ガチャで迎えた相棒キャラクターの一覧です。装備の変更と相棒ガチャもここでできます。データはこの端末内に保存されます。</div>
+  <nav class="team-nav">
+    <a class="main" href="play.html">選手を育てる</a>
+    <a href="team.html">マイチーム</a>
+    <a href="./">入口・遊び方</a>
+    <a href="/games/">ゲーム一覧</a>
+    <a href="/points/earn/">ポイント</a>
+  </nav>
+</section>
+
 <section class="card hidden" id="sec-partners">
   <h2>🐾 相棒キャラ</h2>
-  <div class="note">ガチャで引いた相棒キャラ（<b>ぱぐおの派生キャラ</b>が中心で、人間の相棒もいます）を<b>2枠</b>まで装備できます。相棒は<b>チーム力を上げ</b>、育成中のお助け能力も持っています。星が多い相棒ほどお助けは強くなります。特定の相棒同士を2枠にそろえると<b>スペシャルタッグ効果</b>が発動します。</div>
+  <div class="note">ガチャで引いた相棒キャラ（<b>ぱぐおの派生キャラ</b>が中心で、人間の相棒もいます）を<b>2枠</b>まで装備できます。相棒は<b>チーム力を上げ</b>、育成中のお助け能力も持っています。星が多い相棒ほどお助けは強くなります。特定の相棒同士を2枠にそろえると<b>スペシャルタッグ効果</b>が発動します。<a class="box-link" href="box.html">キャラクターBOXページで一覧を見る</a></div>
   <div class="partner-slots" id="partner-slots"></div>
   <div id="partner-tag"></div>
   <div class="shopbox" id="partner-shop"></div>
