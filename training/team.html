@@ -1168,6 +1168,8 @@ if(!S.partners.slot2Unlocked)S.partners.equip[1]=null;
 if(typeof S.partners.gachaFreeUsed!=="boolean")S.partners.gachaFreeUsed=false;
 if(typeof S.partners.tickets!=="number")S.partners.tickets=0;
 if(typeof S.partners.ticketBought!=="number")S.partners.ticketBought=0;
+/* ガチャチケット1枚配布（Ikeda 2026-12-24）：端末ごとに1回だけ自動で付与 */
+if(!S.partners.ticketGift20261224){S.partners.ticketGift20261224=true;S.partners.tickets=(S.partners.tickets||0)+1;try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 if(typeof S.partners.pulls!=="number")S.partners.pulls=0;
 S.battingOrder=validOrder(S.battingOrder,FIELDER_SLOTS);
 S.rotation=validOrder(S.rotation,SP_SLOTS);
@@ -1369,7 +1371,7 @@ function renderPartners(){
     shop.innerHTML="<b>🛍️ ショップ</b>：相棒2枠目の解放は、<b>18人を育成</b>するとここに並びます（現在 "+trainedCount()+" / "+SLOT2_NEED+"人）。";
   }
   var tickets=S.partners.tickets||0;
-  $("gacha-note").innerHTML="ガチャチケットを<b>"+tickets+"枚</b>持っています。チケット1枚で相棒ガチャが1回引けます。チケットは<a href=\"/points/shop/\">ぱぐスタPショップ</a>で"+GACHA_TICKET_COST+"Pで買えます（最初の購入は無料）。これまで"+S.partners.pulls+"回引いています。"
+  $("gacha-note").innerHTML="ガチャチケットを<b>"+tickets+"枚</b>持っています（プレゼントの1枚を含みます）。チケット1枚で相棒ガチャが1回引けます。チケットは<a href=\"/points/shop/\">ぱぐスタPショップ</a>で"+GACHA_TICKET_COST+"Pで買えます（最初の購入は無料）。これまで"+S.partners.pulls+"回引いています。"
     +(!GACHA_OPEN?"<br><b>相棒ガチャは準備中です。</b>開始までもう少しお待ちください。":"");
   var gb=$("btn-gacha");
   gb.textContent=!GACHA_OPEN?"相棒ガチャ（準備中）":(tickets>0?"相棒ガチャを引く（チケット1枚）":"チケットがありません（ショップで買えます）");
