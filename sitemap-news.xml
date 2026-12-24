@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-giants-okada-yuki-academy-coach-kita-ryusuke-staff.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T05:00:00+09:00</news:publication_date>
+      <news:title>巨人・岡田悠希はアカデミーコーチ、喜多隆介は球団スタッフへ　戦力外とトライアウトを経て引退した2人が古巣に残り恩返し</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-shinohara-hibiki-starter-nishiguchi-rotation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T05:00:00+09:00</news:publication_date>
+      <news:title>西武・篠原響、先発転向で西口文也監督が早期ローテ入り期待　46試合31ホールド・最速158キロ、平良海馬と高橋光成の穴埋めへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-sugano-tomoyuki-giants-ogasawara-ohshiro-battery.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T05:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、小笠原慎之介は中日時代の投げ合い6試合で2勝3敗　大城卓三は2020年に20登板中19戦でバッテリーを組み再結成を熱望</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-dodgers-kerstad-toro-minor-deals.html</loc>
     <news:news>
       <news:publication>
