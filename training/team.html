@@ -1140,7 +1140,7 @@ function renderTeamCompact(){
       cols[sl.kind]+='<button class="slot compact empty" data-slot="'+sl.id+'"><div class="crow"><span class="cpos">'+sl.label+'</span><span class="cnm">空き</span><span class="ctot">タップで選ぶ</span></div></button>';
     }
   });
-  $("team").innerHTML='<div class="teamcols"><div class="teamcol"><div class="grp">投手（9人）</div><div class="slots col">'+cols.pitcher+'</div></div><div class="teamcol"><div class="grp">野手（9人）</div><div class="slots col">'+cols.fielder+'</div></div></div>';
+  $("team").innerHTML='<div class="teamcols"><div class="teamcol"><div class="grp">野手（9人）</div><div class="slots col">'+cols.fielder+'</div></div><div class="teamcol"><div class="grp">投手（9人）</div><div class="slots col">'+cols.pitcher+'</div></div></div>';
   Array.prototype.forEach.call(document.querySelectorAll(".slot"),function(el){
     el.addEventListener("click",function(){pickForSlot(el.getAttribute("data-slot"));});
   });
