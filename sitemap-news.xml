@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-sugano-giants-return-yoshida-masataka-fans.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰でファンの声は「あとは大砲」「吉田正尚、来ないかな」　補強のない西武ファンからは羨む声、巨人は貧打解消が次の課題</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-tatsu-kota-contract-8800-opening-pitcher.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・達孝太、4600万円増の8800万円で契約更改　来季開幕投手へ「エスコンで1勝目を」、カブス移籍の伊藤大海には日本人の価値向上を託す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hiroshima-sakurazaka-compensation-list-lotte.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:00:00+09:00</news:publication_date>
+      <news:title>広島、坂倉将吾のFA人的補償リストがロッテから到着　5600万円＋人的か金銭のみ8400万円か、森下暢仁分と合わせて決断は越年へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-yanagita-yuki-sos-donation-285man.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐、SOS子どもの村に285万円寄付　19本塁打×15万円で累計3330万円、背番号9の後継候補に正木智也と笹川吉康を指名</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-sugano-tomoyuki-rotation-opening-pitchers.html</loc>
     <news:news>
       <news:publication>
