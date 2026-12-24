@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-fujikawa-foreign-pitchers-ginoza-camp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川球児監督、育成外国人3投手に宜野座スタート示唆　パルジーニョ136・ヒメネス138・パヤノ139、ブレイロックは背番号43で3連覇へ競争</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hiroshima-tatsumi-pinch-run-steals-record-hiraishi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:00:00+09:00</news:publication_date>
+      <news:title>広島・辰見鴻之介、代走27盗塁のNPB新記録に平石洋介氏「なぜイーグルスは出したの」　リーグ3位28盗塁、DH制でも重宝されるスペシャリスト</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-seibu-yokota-sowa-farm-batting-title-chante4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:00:00+09:00</news:publication_date>
+      <news:title>西武・横田蒼和、ドラ5からファーム首位打者の19歳　調査書なしの地元球団で「チャンテ4を生で聞きたい」、開幕1軍へ守備・走塁が課題</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-hiroshima-suekane-nakagawa-keita-toyo-classmates.html</loc>
     <news:news>
       <news:publication>
