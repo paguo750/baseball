@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-fighters-ito-hiromi-escon-pond-shrine-glove-exhibit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:00:00+09:00</news:publication_date>
+      <news:title>カブス移籍の伊藤大海、エスコンの池に「大海ポンド」命名を熱望　28日からエスコン神社で本拠地ラストピッチのグラブ展示、ダルビッシュ・大谷級の名所狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-sugano-giants-return-iwamoto-tsutomu-lockout-rhythm.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、岩本勉氏はロックアウト下のベテランの不安を指摘　「5月開幕なら体が誤作動起こす」、3月末開幕のNPBで2桁勝利と貯金に期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-softbank-nakamura-akira-retirement-goods-donation-purple-day.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・中村晃、引退記念グッズ寄付額は767万5016円　本人の意向でてんかん啓発団体へ2027年1月に寄付、通算1500安打の誠実さが支援につながる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-lotte-ikeda-raito-sakakura-fa-compensation-candidate.html</loc>
     <news:news>
       <news:publication>
