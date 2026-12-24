@@ -973,7 +973,7 @@ function itemOf(id){for(var i=0;i<ITEMS.length;i++)if(ITEMS[i].id===id)return IT
    公開面に確率は出さない。ガチャ1回10P（最初だけ無料）、
    2枠目解放は18人育成後にショップで100P。 */
 var PARTNERS_ENABLED=true;
-var GACHA_COST=10, SLOT2_COST=100, SLOT2_NEED=18;
+var GACHA_TICKET_COST=30, SLOT2_COST=100, SLOT2_NEED=18;
 var GACHA_OPEN=false; /* Ikeda 2026-12-24：ガチャはまだ引かせない（準備中） */
 var PARTNERS=[
  {id:"osanpo",name:"おさんぽぱぐお",star:1,kind:"event",acc:"scarf",col:"#7fb069",desc:"散歩のあとは調子がいい。育成中、イベントが起きやすくなる。"},
@@ -1145,7 +1145,7 @@ function effTotal(p,slot){
   var ok=(p.apt===slot.apt)||(p.subs.indexOf(slot.apt)>=0);
   return ok?total(p):Math.floor(total(p)*PENALTY);
 }
-function defaultState(){return {players:[],team:{},trainingId:null,seq:0,items:{cap:1,drink:1,cookie:1},battingOrder:FIELDER_SLOTS.slice(),rotation:SP_SLOTS.slice(),freeUsed:false,freeSpins:0,partners:{owned:{},equip:[null,null],slot2Unlocked:false,gachaFreeUsed:false,pulls:0},first18:null};}
+function defaultState(){return {players:[],team:{},trainingId:null,seq:0,items:{cap:1,drink:1,cookie:1},battingOrder:FIELDER_SLOTS.slice(),rotation:SP_SLOTS.slice(),freeUsed:false,freeSpins:0,partners:{owned:{},equip:[null,null],slot2Unlocked:false,gachaFreeUsed:false,pulls:0,tickets:0,ticketBought:0},first18:null};}
 var S;
 try{S=JSON.parse(localStorage.getItem(KEY))||defaultState();}catch(e){S=defaultState();}
 if(!S||typeof S!=="object"||!Array.isArray(S.players))S=defaultState();
@@ -1166,6 +1166,8 @@ if(S.partners.equip[0]&&S.partners.equip[0]===S.partners.equip[1])S.partners.equ
 if(typeof S.partners.slot2Unlocked!=="boolean")S.partners.slot2Unlocked=false;
 if(!S.partners.slot2Unlocked)S.partners.equip[1]=null;
 if(typeof S.partners.gachaFreeUsed!=="boolean")S.partners.gachaFreeUsed=false;
+if(typeof S.partners.tickets!=="number")S.partners.tickets=0;
+if(typeof S.partners.ticketBought!=="number")S.partners.ticketBought=0;
 if(typeof S.partners.pulls!=="number")S.partners.pulls=0;
 S.battingOrder=validOrder(S.battingOrder,FIELDER_SLOTS);
 S.rotation=validOrder(S.rotation,SP_SLOTS);
@@ -1366,13 +1368,12 @@ function renderPartners(){
   }else{
     shop.innerHTML="<b>🛍️ ショップ</b>：相棒2枠目の解放は、<b>18人を育成</b>するとここに並びます（現在 "+trainedCount()+" / "+SLOT2_NEED+"人）。";
   }
-  var free=!S.partners.gachaFreeUsed;
-  $("gacha-note").innerHTML=!GACHA_OPEN?"相棒ガチャは<b>準備中</b>です。開始までもう少しお待ちください。"
-    :(free?"<b>最初の1回は無料</b>で引けます。2回目からは1回"+GACHA_COST+"Pです。"
-    :"1回"+GACHA_COST+"Pです（残高 "+balance()+"P）。これまで"+S.partners.pulls+"回引いています。");
+  var tickets=S.partners.tickets||0;
+  $("gacha-note").innerHTML="ガチャチケットを<b>"+tickets+"枚</b>持っています。チケット1枚で相棒ガチャが1回引けます。チケットは<a href=\"/points/shop/\">ぱぐスタPショップ</a>で"+GACHA_TICKET_COST+"Pで買えます（最初の購入は無料）。これまで"+S.partners.pulls+"回引いています。"
+    +(!GACHA_OPEN?"<br><b>相棒ガチャは準備中です。</b>開始までもう少しお待ちください。":"");
   var gb=$("btn-gacha");
-  gb.textContent=!GACHA_OPEN?"相棒ガチャ（準備中）":(free?"相棒ガチャを引く（無料・最初の1回）":"相棒ガチャを引く（"+GACHA_COST+"P）");
-  gb.disabled=!GACHA_OPEN||(!free&&balance()<GACHA_COST);
+  gb.textContent=!GACHA_OPEN?"相棒ガチャ（準備中）":(tickets>0?"相棒ガチャを引く（チケット1枚）":"チケットがありません（ショップで買えます）");
+  gb.disabled=!GACHA_OPEN||tickets<1;
   if(lastGacha){
     var g=lastGacha;
     $("gacha-result").innerHTML='<div class="gacha-result pop star'+g.pt.star+'"><div class="pava">'+partnerSvg(g.pt)+'</div>'
@@ -1422,13 +1423,8 @@ function rollPartner(){
 }
 function pullGacha(){
   if(!PARTNERS_ENABLED||!GACHA_OPEN)return;
-  var free=!S.partners.gachaFreeUsed;
-  if(!free){
-    if(balance()<GACHA_COST){alert("ぱぐスタPが足りません（必要"+GACHA_COST+"P、残高"+balance()+"P）。");return;}
-    var r=spendProd(GACHA_COST);
-    if(!r.ok){alert("ぱぐスタPが足りません（必要"+GACHA_COST+"P、残高"+r.total+"P）。");renderAll();return;}
-  }
-  S.partners.gachaFreeUsed=true;S.partners.pulls+=1;
+  if((S.partners.tickets||0)<1){alert("ガチャチケットがありません。ぱぐスタPショップで買えます（最初の購入は無料）。");return;}
+  S.partners.tickets-=1;S.partners.pulls+=1;
   var pt=rollPartner();
   var isNew=!S.partners.owned[pt.id];
   S.partners.owned[pt.id]=(S.partners.owned[pt.id]||0)+1;
