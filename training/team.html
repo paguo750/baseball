@@ -538,6 +538,43 @@ body.team-mode #sec-team-nav{display:block}
   .team-nav a{background:#141e2d;color:#e8eef7;border-color:#34445c}
   .team-nav a.main{background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2a00}
 }
+
+/* マイチーム1画面化（Ikeda 2026-12-24、特にモバイル）：18人を1画面で見渡せる密度に */
+body.team-mode header.top{padding:10px 12px;margin-bottom:8px}
+body.team-mode .top h1{font-size:16px}
+body.team-mode .top .sub{display:none}
+body.team-mode .status{margin-top:7px;padding:7px 9px}
+body.team-mode .iconframe{width:40px;height:40px;flex-basis:40px;font-size:9px}
+body.team-mode .status .nums{font-size:11.5px;line-height:1.5}
+body.team-mode .status .nums b{font-size:13px}
+body.team-mode .teampower .tp{font-size:19px}
+body.team-mode header.top .row,body.team-mode header.top canvas{display:none}
+body.team-mode #sec-team-nav{padding:10px 12px;margin-bottom:8px}
+body.team-mode #sec-team-nav h2{font-size:16px;margin-bottom:6px}
+body.team-mode #sec-team-nav .note{display:none}
+body.team-mode .team-nav{gap:6px}
+body.team-mode .team-nav a{padding:7px 3px;font-size:12px}
+body.team-mode #sec-team{padding:10px 12px}
+body.team-mode #sec-team h2{font-size:16px;margin-bottom:2px}
+body.team-mode #sec-team .grp{margin:7px 0 4px;font-size:11.5px}
+body.team-mode .slots{grid-template-columns:repeat(3,1fr);gap:5px}
+body.team-mode .slot{padding:6px 7px;border-radius:9px;min-width:0}
+body.team-mode .slot .pos{font-size:9.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.team-mode .slot .nm{font-size:13px;margin:1px 0}
+body.team-mode .slot .tot{font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.team-mode .slot .tot b{font-size:13px}
+body.team-mode .slot .rankline{font-size:9px;line-height:1.55}
+body.team-mode .slot .rank{min-width:14px;font-size:9px;padding:0 2px}
+body.team-mode .orderrow{padding:5px 7px}
+@media (max-width:480px){
+  body.team-mode .slots{grid-template-columns:repeat(3,1fr)}
+  body.team-mode .slot{padding:5px 6px}
+  body.team-mode .slot .nm{font-size:12.5px}
+  body.team-mode .slot .rankline{display:none}
+  body.team-mode .team-nav a{flex-basis:31%}
+}
+
+body.team-mode .slot .rankline .ab{display:inline-block;margin:0 3px 2px 0;padding:1px 4px}
 </style>
 </head>
 <body class="team-mode">
@@ -685,12 +722,12 @@ body.team-mode #sec-team-nav{display:block}
   <h2>⚾ マイチームページ</h2>
   <div class="note" style="margin-bottom:9px">18人の編成、打順、先発ローテーション、過去選手一覧をここでまとめています。選手データはこの端末内に保存されます。</div>
   <nav class="team-nav">
-    <a class="main" href="play.html">選手を作る・育てる</a>
-    <a href="#sec-team">マイチーム（18人）</a>
-    <a href="#sec-past">過去選手一覧</a>
+    <a class="main" href="play.html">選手を育てる</a>
+    <a href="#sec-team">マイチーム18人</a>
+    <a href="#sec-past">過去選手</a>
     <a href="./">入口・遊び方</a>
     <a href="/games/">ゲーム一覧</a>
-    <a href="/points/earn/">ポイントを貯める</a>
+    <a href="/points/earn/">ポイント</a>
   </nav>
 </section>
 
