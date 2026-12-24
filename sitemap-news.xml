@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hiroshima-tokoda-ota-battery-fate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:00:00+09:00</news:publication_date>
+      <news:title>広島・床田寛樹と太田光、7年半越しの縁で新バッテリーへ　太田のプロ初本塁打は床田から、「広島初」のFA2人がともに4年契約</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-seibu-korezawa-ryosuke-australia.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:00:00+09:00</news:publication_date>
+      <news:title>西武・是沢涼輔、1月のオーストラリア参戦に立候補　育成から支配下をつかんだ26歳捕手、キャンプ前の実戦でリードを磨く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-yakult-koga-yudai-contract-4800.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・古賀優大、1800万円増の4800万円で契約更改　2度目交渉で大トリ更改、自己最多91試合からスタメン100試合＆ゴールデングラブ賞へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-okada-yuki-retirement-26.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・岡田悠希、26歳で現役引退を発表　戦力外からトライアウトを経て決断、「毎日悩み」通算77試合・1本塁打でユニホームを脱ぐ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-sugano-giants-return-yoshida-masataka-fans.html</loc>
     <news:news>
       <news:publication>
