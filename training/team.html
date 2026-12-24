@@ -659,6 +659,18 @@ body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
 }
 
 .pcard .pava.hatena{display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;color:#8a94a6;background:#eef1f6}
+
+.tr-partners{display:flex;gap:8px;margin:7px 0}
+.tr-partners:empty{display:none}
+.tr-partner{flex:1;display:flex;align-items:center;gap:8px;border:2px solid #c9a227;background:#fdf3d7;color:#12283f;border-radius:12px;padding:6px 9px;font:inherit;cursor:pointer;text-align:left}
+.tr-partner .pava{width:44px;height:44px;flex:none;border-radius:50%;overflow:hidden;background:#fff}
+.tr-partner .pava img{width:100%;height:100%;object-fit:contain;display:block}
+.tr-partner .pn{font-size:12.5px;font-weight:800;line-height:1.35}
+.tr-partner .ps{font-size:11px;font-weight:700;color:#7a5b00;line-height:1.35}
+.tr-partner.used{border-color:#c8cfda;background:#eef1f6;color:#8a94a6;cursor:default}
+.tr-partner.used .pava{filter:grayscale(1);opacity:.55}
+.tr-partner.used .ps{color:#8a94a6}
+.tr-partner.armed{border-color:#d64545;background:#ffe9e9}
 </style>
 </head>
 <body class="team-mode">
@@ -709,6 +721,7 @@ body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
   <div class="paguo-line"><svg viewBox="0 0 64 64" role="img" aria-label="ぱぐお"><ellipse cx="13" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(14 13 26)"/><ellipse cx="51" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(-14 51 26)"/><ellipse cx="32" cy="34" rx="21" ry="20" fill="#f8f4eb" stroke="#d8d2c4"/><path d="M50 50c8 0 11-7 7-11-3-3-8-1-8 3 0 3 4 4 6 2" fill="none" stroke="#4d4f4e" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="32" cy="22" rx="13" ry="9" fill="#fff"/><path d="M18 34q5-3 10 0M36 34q5-3 10 0" fill="none" stroke="#4d4f4e" stroke-width="2.6" stroke-linecap="round"/><circle cx="23" cy="37" r="1.8" fill="#4d4f4e"/><circle cx="41" cy="37" r="1.8" fill="#4d4f4e"/><ellipse cx="17" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><ellipse cx="47" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><path d="M29 43q3-2 6 0q-1 3-3 3q-2 0-3-3Z" fill="#4d4f4e"/><path d="M32 46v3M32 49q-3 3-6 1M32 49q3 3 6 1" fill="none" stroke="#4d4f4e" stroke-width="2" stroke-linecap="round"/></svg><div class="say"><b>ぱぐお</b>「<span id="paguo-say">強がるけど、しっぽは正直だし。今日も回すし？</span>」</div></div>
   <div class="chance" id="tr-chance"></div>
   <div class="chance sure hidden" id="tr-kiai">🔥 気合い中：次のルーレットはいい数字が出やすい</div>
+  <div id="tr-partners" class="tr-partners"></div>
   <div class="grp">育成アイテム（次の1回だけ有効）</div>
   <div class="items" id="tr-items"></div>
   <button class="btn gold big" id="btn-spin">ルーレットを回す（2P）</button>
@@ -992,8 +1005,8 @@ var PARTNERS=[
  {id:"ace",name:"エースぱぐお",star:4,kind:"ab0",acc:"ball",col:"#1b3a6b",desc:"マウンドの支配者。ミートや球速が大きく上がりやすくなる。"},
  {id:"yonban",name:"監督さん",star:4,kind:"pity",acc:"manager",col:"#8a5d00",human:true,desc:"采配と声かけでチームを伸ばす監督。イベントが間を置かず起きやすくなる。"},
  {id:"shugoshin",name:"守護神ぱぐお",star:4,kind:"guard",acc:"sunglasses",col:"#333a45",desc:"最後を締める守護神。下がるイベントを防いでくれることがある。"},
- {id:"golden",name:"黄金のぱぐお",star:5,kind:"comeback",acc:"crown",col:"#e8b93e",desc:"願いを叶えてくれる、きらきらの黄金の相棒。育成が伸び悩んでいる時に、どれかの能力が大きく上がりやすくなる。"},
- {id:"legend",name:"ヒーローぱぐお",star:5,kind:"late",acc:"cape",col:"#d64545",desc:"マントをなびかせて駆けつける、みんなのヒーロー。育成の終盤、タイプの中心能力がとても上がりやすくなる。"}
+ {id:"golden",name:"黄金のぱぐお",star:5,kind:"comeback",acc:"crown",col:"#e8b93e",desc:"願いを叶えてくれる、きらきらの黄金の相棒。育成が伸び悩んでいる時に、どれかの能力が大きく上がりやすくなる。タップ能力（1選手に1回）：次の一回、ルーレットを赤に変える。"},
+ {id:"legend",name:"ヒーローぱぐお",star:5,kind:"late",acc:"cape",col:"#d64545",desc:"マントをなびかせて駆けつける、みんなのヒーロー。育成の終盤、タイプの中心能力がとても上がりやすくなる。タップ能力（1選手に1回）：直前のルーレットをやり直せる。"}
 ];
 function partnerOf(id){for(var i=0;i<PARTNERS.length;i++)if(PARTNERS[i].id===id)return PARTNERS[i];return null;}
 /* スペシャルタッグ：特定の2枠の組み合わせで発動（チーム力ボーナス＋お助け追加） */
@@ -1400,6 +1413,34 @@ function renderPartners(){
       el.addEventListener("click",function(){location.href="box.html";});
     });
   }
+}
+function rollPartner(){
+  /* 星の出やすさ（内部設定。公開面に出さない。Ikeda 2026-12-24確定）：
+     星1 50%／星2 30%／星3 15%／星4 4%／星5 1% */
+  var r=Math.random()*100,star=r<50?1:(r<80?2:(r<95?3:(r<99?4:5)));
+  var pool=PARTNERS.filter(function(pt){return pt.star===star;});
+  return pool[Math.floor(Math.random()*pool.length)];
+}
+function pullGacha(){
+  if(!PARTNERS_ENABLED||!GACHA_OPEN)return;
+  if((S.partners.tickets||0)<1){alert("ガチャチケットがありません。ぱぐスタPショップで買えます（最初の購入は無料）。");return;}
+  S.partners.tickets-=1;S.partners.pulls+=1;
+  var pt=rollPartner();
+  var isNew=!S.partners.owned[pt.id];
+  S.partners.owned[pt.id]=(S.partners.owned[pt.id]||0)+1;
+  if(isNew&&!S.partners.equip[0])S.partners.equip[0]=pt.id;
+  lastGacha={pt:pt,isNew:isNew};
+  save();renderAll();
+  var el=$("gacha-result");if(el&&el.scrollIntoView)el.scrollIntoView({block:"nearest"});
+}
+function renderPast(){
+  var list=S.players.filter(function(p){return p.done;}).slice().sort(function(a,b){return total(b)-total(a);});
+  $("past-count").textContent=S.players.length;
+  $("past-empty").style.display=list.length?"none":"block";
+  $("past").innerHTML=list.map(function(p){
+    var inTeam=Object.keys(S.team).some(function(k){return S.team[k]===p.id;});
+    return '<div class="past"><div class="info"><div class="nm">'+esc(p.name)+(inTeam?"（チーム入り）":"")+'</div><div class="meta">'+(p.kind==="pitcher"?"投手":"野手")+"・"+esc(typeOf(p).name)+"・適性"+esc(p.apt)+(p.subs.length?"／サブ"+p.subs.map(esc).join("・"):"")+"<br>"+'<span class="rankline">'+rankLine(p)+"</span>"+((p.events&&p.events.length)?"<br>イベント"+p.events.length+"回："+p.events.map(function(e){return esc(e.text);}).join("／"):"")+'</div></div><div class="tot">'+total(p)+'</div><button class="btn ghost" data-assign="'+p.id+'">入れる</button><button class="btn ghost" data-delete="'+p.id+'">削除</button></div>';
+  }).join("");
   Array.prototype.forEach.call(document.querySelectorAll("[data-assign]"),function(el){
     el.addEventListener("click",function(){assignFlow(playerById(el.getAttribute("data-assign")));});
   });
@@ -1503,6 +1544,24 @@ function renderTraining(){
   if(!done&&!p.free&&S.freeSpins>0)statuses.push("🎁 臨時収入の無料ルーレットが使えます");
   $("tr-kiai").textContent=statuses.join(" ／ ");
   $("tr-kiai").classList.toggle("hidden",!statuses.length);
+  /* 装備中の相棒アイコン（★5はタップ能力。Ikeda 2026-12-24） */
+  (function(){
+    var box=$("tr-partners");if(!box)return;
+    if(!p.activeUsed||typeof p.activeUsed!=="object")p.activeUsed={};
+    box.innerHTML=S.partners.equip.map(function(id){
+      var pt=partnerOf(id);if(!pt)return "";
+      if(pt.star<5)return '<div class="tr-partner"><div class="pava">'+partnerSvg(pt)+'</div><div><div class="pn">'+esc(pt.name)+'</div><div class="ps">お助け中</div></div></div>';
+      var used=!!p.activeUsed[pt.id];
+      var armed=(pt.id==="golden"&&p.goldenNext);
+      var canUse=!used&&!done&&!spinning&&(pt.id==="golden"?!armed:!!p.lastSnap);
+      var state=used?"使用済み":(armed?"発動中：次の1回が赤い":(pt.id==="golden"?"タップで次の一回を赤に":(p.lastSnap?"タップで直前をやり直す":"ルーレットの後に使えます")));
+      return '<button type="button" class="tr-partner'+(used?" used":"")+(armed?" armed":"")+'" data-active="'+pt.id+'"'+(canUse?"":" disabled")+'><div class="pava">'+partnerSvg(pt)+'</div><div><div class="pn">'+esc(pt.name)+'</div><div class="ps">'+state+'</div></div></button>';
+    }).join("");
+    Array.prototype.forEach.call(box.querySelectorAll("[data-active]"),function(el){
+      el.addEventListener("click",function(){useActive(el.getAttribute("data-active"));});
+    });
+  })();
+
   var log=$("tr-evlog");
   if(evCount){log.classList.remove("hidden");$("tr-evlog-list").innerHTML=p.events.map(function(e){return "<li>"+e.spin+"回目："+esc(e.text)+"</li>";}).join("");}
   else log.classList.add("hidden");
@@ -1818,12 +1877,43 @@ function showPartnerCutin(items){
 }
 var CUTIN_TEXT={cap:"全能力が上がりやすくなった！",focus:"中心能力が上がりやすくなった！",weak:"いちばん低い能力が上がりやすくなった！",mental:"メンタルが上がりやすくなった！",all:"どれかの能力が上がりやすくなった！",ab0:"ミートや球速が上がりやすくなった！",ab1:"パワーやコントロールが上がりやすくなった！",ab2:"走力やスタミナが上がりやすくなった！",ab3:"守備や変化球が上がりやすくなった！",second:"2番目に低い能力が上がりやすくなった！",high:"いちばん高い能力が上がりやすくなった！",early:"序盤の伸びを後押ししてくれた！",late:"終盤の伸びを後押ししてくれた！",comeback:"伸び悩みを後押ししてくれた！",guard:"下がるイベントを防いでくれた！",eventup:"下がるイベントを避けてくれた！",kiai:"気合いが入った！次のルーレットが楽しみ！",item:"育成アイテムをプレゼントしてくれた！",free:"無料ルーレットをもらえた！"};
 
+/* ★5タップ能力（Ikeda 2026-12-24）：1選手につき各1回 */
+function useActive(id){
+  var p=playerById(S.trainingId);
+  if(!p||spinning||modalOpen||p.done)return;
+  if(!p.activeUsed||typeof p.activeUsed!=="object")p.activeUsed={};
+  if(p.activeUsed[id])return;
+  var pt=partnerOf(id);if(!pt)return;
+  if(id==="golden"){
+    if(p.goldenNext)return;
+    if(!confirm(pt.name+"の能力を使います。次の一回、ルーレットが赤くなります（この選手では1回だけ）。よろしいですか？"))return;
+    p.activeUsed[id]=true;p.goldenNext=true;
+    save();renderAll();banner("down","✨ "+pt.name+"の能力発動！ 次の一回、ルーレットが赤い！");
+    showPartnerCutin([{pt:pt,text:"次の一回、ルーレットが赤くなる！"}]);
+  }else if(id==="legend"){
+    if(!p.lastSnap)return;
+    if(!confirm(pt.name+"の能力を使います。直前のルーレットをなかったことにして、もう一回回します（この選手では1回だけ、追加のポイントはかかりません）。よろしいですか？"))return;
+    p.activeUsed[id]=true;
+    var snap=p.lastSnap;
+    p.abilities=snap.abilities.slice();p.spins=snap.spins;p.events=snap.events.slice();
+    p.sinceEvent=snap.sinceEvent;p.apt=snap.apt;p.subs=snap.subs.slice();
+    p.kiai=snap.kiai;p.paguoPractice=snap.paguoPractice;p.teaseBoost=snap.teaseBoost;
+    p.armed=JSON.parse(JSON.stringify(snap.armed||{}));p.done=false;p.earlyFinish=false;
+    S.items=JSON.parse(JSON.stringify(snap.items));S.freeSpins=snap.freeSpins;
+    p.lastSnap=null;p.heroFree=true;
+    save();renderAll();banner("info","✨ "+pt.name+"の能力発動！ 直前のルーレットをやり直します！");
+    showPartnerCutin([{pt:pt,text:"直前のルーレットをやり直す！"}]);
+    setTimeout(function(){spin();},650);
+  }
+}
+
 function spin(){
   var p=playerById(S.trainingId);
   if(spinning){skipSpin=true;return;}
   if(!p||modalOpen||p.spins>=MAX_SPINS)return;
-  var useFreeSpin=!p.free&&S.freeSpins>0; /* 臨時収入の無料ルーレット（最初の1人の無料枠中は消費せず残す） */
-  var cost=(p.free||useFreeSpin)?0:COST; /* 最初の1人は無料、2人目から1回2P */
+  var useFreeSpin=!p.free&&S.freeSpins>0;
+  var heroFree=!!p.heroFree;p.heroFree=false; /* 臨時収入の無料ルーレット（最初の1人の無料枠中は消費せず残す） */
+  var cost=(p.free||useFreeSpin||heroFree)?0:COST; /* 最初の1人は無料、2人目から1回2P */
   if(cost>0&&balance()<cost){banner("down","ぱぐスタPが足りません（必要"+cost+"P、残高"+balance()+"P）。「ポイントを貯める」で貯めてから回してください。");renderTraining();return;}
   spinning=true;skipSpin=false;spinTimers=[];document.body.classList.add("spinning");var _tm=$("tail-mark");if(_tm)_tm.classList.remove("pop");
   if(cost>0){
@@ -1831,10 +1921,12 @@ function spin(){
     if(!spendRes.ok){spinning=false;document.body.classList.remove("spinning");banner("down","ぱぐスタPが足りません（必要"+cost+"P、残高"+spendRes.total+"P）。");renderAll();return;}
   }
   if(useFreeSpin)S.freeSpins-=1;
+  p.lastSnap={abilities:p.abilities.slice(),spins:p.spins,events:(p.events||[]).slice(),sinceEvent:p.sinceEvent,apt:p.apt,subs:(p.subs||[]).slice(),kiai:!!p.kiai,paguoPractice:!!p.paguoPractice,teaseBoost:!!p.teaseBoost,armed:JSON.parse(JSON.stringify(p.armed||{})),items:JSON.parse(JSON.stringify(S.items)),freeSpins:S.freeSpins};
   p.spins+=1;
   var preAbilities=p.abilities.slice();
   var kiaiActive=!!p.kiai;p.kiai=false;
-  var wasPractice=!!p.paguoPractice; /* ぱぐおと一緒に練習中はルーレットが赤くなり、いい数字が出やすい */
+  var wasPractice=!!p.paguoPractice;
+  var wasGolden=!!p.goldenNext;p.goldenNext=false; /* ぱぐおと一緒に練習中はルーレットが赤くなり、いい数字が出やすい */
   var armed=p.armed||{};p.armed={}; /* アイテムは次の1回だけ有効で、ここで消費される */
   var mods=partnerMods(); /* 相棒キャラのお助け */
   var cutinKinds=[];function markCutin(k){if(cutinKinds.indexOf(k)<0)cutinKinds.push(k);}
@@ -1842,7 +1934,7 @@ function spin(){
   p.teaseBoost=false;
   var teaseIndex=(Math.random()<teaseRate)?Math.floor(Math.random()*p.abilities.length):-1;
   var gains=p.abilities.map(function(_,i){
-    var g=(i===teaseIndex?rollTeaseNum():((kiaiActive||wasPractice)?rollKiaiNum():rollWeights(weightsFor(p,i))));
+    var g=(i===teaseIndex?rollTeaseNum():((kiaiActive||wasPractice||wasGolden)?rollKiaiNum():rollWeights(weightsFor(p,i))));
     if(armed.cap&&Math.random()<0.5)g+=1; /* 集中キャップ：全能力が50%でさらに+1 */
     if(mods.cap>0&&Math.random()<mods.cap){g+=1;markCutin("cap");} /* 相棒のお助け：全能力がさらに上がりやすい */
     return g;
@@ -1864,7 +1956,7 @@ function spin(){
     if(mods.comeback>0&&total(p)<p.spins*13&&Math.random()<mods.comeback)bump(Math.floor(Math.random()*gains.length)),markCutin("comeback");
   })();
   var gainsTotal=gains.reduce(function(a,b){return a+b;},0);
-  var aka=gainsTotal>=24||wasPractice; /* 赤い確定演出：その回の合計24以上。ぱぐおと一緒に練習中も赤くなる */
+  var aka=gainsTotal>=24||wasPractice||wasGolden; /* 赤い確定演出：その回の合計24以上。ぱぐおと一緒に練習中も赤くなる */
   var evts=[];
   var guaranteed=p.sinceEvent>=Math.max(2,EVENT_PITY-mods.pity);
   if(guaranteed||Math.random()<Math.min(0.95,(armed.drink?0.70:EVENT_RATE)+mods.event)){ /* きらめきドリンク＋相棒のお助けでイベントが起きやすくなる */
@@ -1935,10 +2027,10 @@ function spin(){
   reelsEl.classList.toggle("aka",aka);
   if(aka&&evts.length){
     reelsEl.classList.add("glow");
-    banner("down",wasPractice?"🐾 ぱぐおと一緒に練習中！ルーレットが赤い！ …！？ 何か起きそう！":"🔥 熱い！高めの数字が来る！ …！？ 何か起きそう！");
+    banner("down",wasGolden?"✨ 黄金のぱぐおの力でルーレットが赤い！ …！？ 何か起きそう！":(wasPractice?"🐾 ぱぐおと一緒に練習中！ルーレットが赤い！ …！？ 何か起きそう！":"🔥 熱い！高めの数字が来る！ …！？ 何か起きそう！"));
   }else if(aka){
     reelsEl.classList.remove("glow");
-    banner("down",wasPractice?"🐾 ぱぐおと一緒に練習中！ルーレットが赤い！":"🔥 熱い！高めの数字が来る！");
+    banner("down",wasGolden?"✨ 黄金のぱぐおの力でルーレットが赤い！":(wasPractice?"🐾 ぱぐおと一緒に練習中！ルーレットが赤い！":"🔥 熱い！高めの数字が来る！"));
   }else if(evts.length){
     reelsEl.classList.add("glow");
     banner("info","…！？ 何か起きそう！");
