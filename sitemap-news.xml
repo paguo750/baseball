@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-carp-sasaki-tai-fernandez-same-age.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:00:00+09:00</news:publication_date>
+      <news:title>広島・佐々木泰、24歳の誕生日に同学年の新助っ人フェルナンデスと共闘誓う　キャンプで歓迎会兼ねた同学年会、チーム本塁打の約3分の1流出の打線をけん引へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-carp-nohara-genki-tommy-john-surgery.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:00:00+09:00</news:publication_date>
+      <news:title>広島ドラフト3位・野原元気、右肘トミー・ジョン手術で1年目はリハビリ専念へ　背番号29の最速152キロ右腕、2年連続で新人投手が入団前に手術</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-wisdom-official-number26-maido.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:00:00+09:00</news:publication_date>
+      <news:title>阪神、ウィズダム獲得を正式発表し背番号26　第一声は「まいど！」、メジャー通算89発の右の大砲がウォルナーと左右両輪で佐藤輝明の穴埋めへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-fighters-escon-work-end-analysts-trajekt.html</loc>
     <news:news>
       <news:publication>
