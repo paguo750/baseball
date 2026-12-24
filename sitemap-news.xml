@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-sugano-tomoyuki-rotation-opening-pitchers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰で先発陣は開幕投手経験者6人・2桁勝利経験者8人　戸郷翔征や竹丸和幸らと競う松井秀喜監督のローテ争い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-dodgers-ohtani-shohei-two-way-plan-october.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、来季の二刀流は「10月にしっかり」　最終戦の3ランは「ちょっと遅かった」、ロックアウト下の調整と登板プランを語る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-tigers-nakano-takumu-five-year-contract-fa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:00:00+09:00</news:publication_date>
+      <news:title>阪神・中野拓夢、5年総額20億円で契約更改　来季国内FA取得予定も「タイガース一筋」、年俸4億円で近本光司に次ぐチーム2位</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-fighters-shinjo-tsuyoshi-2027-championship-tatsu-manami-nishioka.html</loc>
     <news:news>
       <news:publication>
