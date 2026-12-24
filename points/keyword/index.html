@@ -163,7 +163,7 @@
   // 'pagusta-keyword-v1:' を付けた文字列のハッシュで行う。
   // 受け取り済みは cumulative.awarded['keyword-<id>'] と
   // awards[日付]['keyword-<id>'] に記録する（引継ぎコードにも含まれる）。
-  var KEYWORDS = [{"id": "kw-20261224-a", "hash": "8e9104f46f165ae6906f712413a5dff7ed09e8ca9216ea2df1a9f123d40d6b12", "pts": 5000, "fx": "pagusta-tr-v1"}];
+  var KEYWORDS = [];
   function normalize(s) {
     return String(s || '').normalize('NFKC').trim().toLowerCase()
       .replace(/\s+/g, '');
@@ -250,9 +250,6 @@
       s.total += pts;
       s.earned += pts;
       P.save(s);
-      if (entry.fx) {
-        try { localStorage.setItem(entry.fx, '1'); } catch (e) {}
-      }
       if (P.trackPoints) P.trackPoints('claim', pts, 'keyword-' + entry.id, s.total);
       location.href = '/points/claimed/?added=' + pts +
         '&total=' + s.total + '&from=' + encodeURIComponent('keyword-' + entry.id);
