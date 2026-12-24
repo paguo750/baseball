@@ -1383,7 +1383,7 @@ function renderPartners(){
     var cnt=S.partners.owned[pt.id]||0;
     var equipped=S.partners.equip.indexOf(pt.id)>=0;
     if(!cnt)return '<div class="pcard star'+pt.star+' unowned"><div class="pava hatena">？</div><div class="pname">？？？</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">能力はひみつ</div><div class="pcnt">未所持</div></div>';
-    return '<div class="pcard star'+pt.star+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">能力はひみつ</div><div class="pcnt">所持'+cnt+(equipped?"・装備中":"")+'</div></div>';
+    return '<div class="pcard star'+pt.star+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div><div class="pcnt">所持'+cnt+(equipped?"・装備中":"")+'</div></div>';
   }).join("");
 
   /* 開始画面の相棒枠（Ikeda 2026-12-24）：装備中の相棒を表示、タップで相棒コーナーへ */
