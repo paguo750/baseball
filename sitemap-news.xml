@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-ohtani-shohei-favorite-athlete-survey-first-yamamoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、「好きなスポーツ選手」で3回連続1位　得票率36.2％でイチロー氏に34.1ポイント差、全年代でトップに山本由伸も70歳以上で3位</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-lotte-ishigaki-genki-starter-saburo-jackson-mentor.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・石垣元気、来季は先発で本格挑戦　サブロー監督が明言し1軍キャンプ帯同も「もちろん」、ジャクソン先生の英才教育プランも浮上</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-sugano-tomoyuki-giants-return-hanshin-ohyama-sakamoto-nakano.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰に阪神勢が警戒　大山悠輔は通算打率.275・4発で「今から準備」、坂本誠志郎は「かなりの強敵」、中野拓夢は通算.359でも慢心なし</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-giants-okada-yuki-academy-coach-kita-ryusuke-staff.html</loc>
     <news:news>
       <news:publication>
