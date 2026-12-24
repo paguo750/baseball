@@ -99,6 +99,12 @@
 </div>
 <!-- /pug-adsense-slot-baseball-news-mid -->
 
+  <section class="card" id="shop-ticket-card">
+    <h2>🎟️ ガチャチケット</h2>
+    <p id="shop-ticket-msg"></p>
+    <p><a href="/training/box.html">キャラクターBOXを見る →</a></p>
+  </section>
+
   <section class="card" id="shop-training-card" style="display:none">
     <h2>🐾 育成しっぽルーレット</h2>
     <p id="shop-training-msg"></p>
@@ -238,6 +244,45 @@
             localStorage.setItem('pagusta-training-v1', JSON.stringify(cur));
           } catch (e) {}
           if (msg) msg.textContent = '相棒2枠目を解放しました。育成しっぽルーレットで2人目の相棒を装備できます。残高は' +
+            r.total.toLocaleString('ja-JP') + 'Pです。';
+        } else if (msg) {
+          msg.textContent = 'ポイントが足りません（必要' + cost + 'P、残高' +
+            r.total.toLocaleString('ja-JP') + 'P）。';
+        }
+        render();
+      });
+    })();
+    // ガチャチケット（Ikeda 2026-12-24）：30Pで1枚、最初の購入は無料。チケット1枚で相棒ガチャ1回。
+    (function () {
+      var box = document.getElementById('shop-ticket-msg');
+      if (!box) return;
+      var tr = null;
+      try { tr = JSON.parse(localStorage.getItem('pagusta-training-v1') || 'null'); } catch (e) {}
+      var tickets = (tr && tr.partners && typeof tr.partners.tickets === 'number') ? tr.partners.tickets : 0;
+      var bought = (tr && tr.partners && typeof tr.partners.ticketBought === 'number') ? tr.partners.ticketBought : 0;
+      var cost = bought > 0 ? 30 : 0;
+      var afford = s.total >= cost;
+      box.innerHTML = '育成しっぽルーレットの<b>相棒ガチャ</b>を1回引けるチケットです。現在 <b>' + tickets + '枚</b>持っています。<br>' +
+        (cost === 0 ? '<b>最初の購入は無料</b>です。<br>' : '') +
+        '<button type="button" id="shop-ticket-buy"' + (afford ? '' : ' disabled') + '>' +
+        (cost === 0 ? '無料で1枚もらう' : cost + 'Pで1枚買う') + '</button>' +
+        (afford ? '' : ' あと' + (cost - s.total) + 'P必要です');
+      var btn = document.getElementById('shop-ticket-buy');
+      if (btn) btn.addEventListener('click', function () {
+        if (cost > 0 && !confirm('ガチャチケットを' + cost + 'Pで買います。残高は減りますが、称号は累計判定のため下がりません。よろしいですか？')) return;
+        var r = cost > 0 ? P.spendPoints(cost, 'training-gacha-ticket') : {ok: true, total: s.total};
+        var msg = document.getElementById('shop-msg');
+        if (r.ok) {
+          try {
+            var cur = JSON.parse(localStorage.getItem('pagusta-training-v1') || '{}');
+            if (!cur.partners || typeof cur.partners !== 'object') {
+              cur.partners = {owned: {}, equip: [null, null], slot2Unlocked: false, gachaFreeUsed: false, pulls: 0, tickets: 0, ticketBought: 0};
+            }
+            cur.partners.tickets = (cur.partners.tickets || 0) + 1;
+            cur.partners.ticketBought = (cur.partners.ticketBought || 0) + 1;
+            localStorage.setItem('pagusta-training-v1', JSON.stringify(cur));
+          } catch (e) {}
+          if (msg) msg.textContent = 'ガチャチケットを1枚手に入れました。キャラクターBOXで確認できます。残高は' +
             r.total.toLocaleString('ja-JP') + 'Pです。';
         } else if (msg) {
           msg.textContent = 'ポイントが足りません（必要' + cost + 'P、残高' +
