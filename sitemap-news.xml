@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-oisix-okajima-hideki-pitching-coach-kuwata.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:00:00+09:00</news:publication_date>
+      <news:title>オイシックス、岡島秀樹氏の投手コーチ就任を発表　背番号77、桑田真澄CBOとの師弟タッグでチーム防御率4.93の立て直しへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-dalbec-recontract-4oku-25hr-181k.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:00:00+09:00</news:publication_date>
+      <news:title>巨人・ダルベック、再契約条件は約4億円＋出来高と米報道　25本塁打・81打点のチーム2冠、球団最多181三振との評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-taguchi-kazuto-rangers-minor-contract-official.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:00:00+09:00</news:publication_date>
+      <news:title>田口麗斗、レンジャーズとマイナー契約を正式発表　ヤクルト戦力外からMLB挑戦、今永昇太との日本人リレーへ招待選手でキャンプ参加</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-sugano-tomoyuki-giants-return-3years-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T09:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰が決定　ロッキーズからFA、MLBロックアウトの中で3年ぶり古巣へ　日米通算158勝、背番号18は空き</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-fujikawa-foreign-pitchers-ginoza-camp.html</loc>
     <news:news>
       <news:publication>
