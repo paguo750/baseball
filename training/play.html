@@ -575,6 +575,10 @@ body.team-mode .orderrow{padding:5px 7px}
 }
 
 body.team-mode .slot .rankline .ab{display:inline-block;margin:0 3px 2px 0;padding:1px 4px}
+
+/* トップ題名バー（Ikeda 2026-12-24）：見出しコーナーは新しい選手を作るの下、トップには題名だけ */
+.game-title{background:linear-gradient(135deg,#16283f,#22486e);color:#fff;font-weight:800;font-size:17px;border-radius:12px;padding:10px 14px;margin-bottom:10px}
+body.team-mode .game-title{display:none}
 </style>
 </head>
 <body>
@@ -611,34 +615,8 @@ body.team-mode .slot .rankline .ab{display:inline-block;margin:0 3px 2px 0;paddi
     <div id="f18-closed-redeem" class="hidden"><div class="note">当選した人は、自分の申請コードを受け取りコード欄に入力して受け取れます。</div></div>
   </div>
 </section>
-<header class="top">
-  <h1>🐾 育成しっぽルーレット（試作）</h1>
-  <div class="sub">新作・試作版です。最初の1人はルーレット無料、2人目から1回2Pです。アイテム購入は本番のぱぐスタP残高から消費します（称号は累計判定で下がりません）。仕様は予告なく変わる場合があります。<a href="./" style="color:#ffd968">入口・遊び方へ</a>／<a href="/points/earn/" style="color:#ffd968">ポイントを貯める</a></div>
-  <div class="status">
-    <div class="iconframe">アイコン<br>準備中</div>
-    <div class="nums">
-      ぱぐスタP残高 <b id="st-balance">0</b>P<br>
-      累計ポイント <b id="st-earned">0</b>P<br>
-      称号 <b id="st-title">入団したて</b>
-    </div>
-    <div class="teampower">
-      <div class="tpsub">チーム力</div>
-      <div class="tp" id="st-power">0</div>
-      <div class="teamtitle" id="st-teamtitle"></div>
-      <div class="tpsub" id="st-partner"></div>
-    </div>
-  </div>
-  <div class="row" style="margin-top:10px">
-    <a class="btn gold" href="/points/earn/" style="text-decoration:none">ポイントを貯める</a>
-    <button class="btn ghost" id="btn-image">チームカード画像を作る</button>
-  </div>
-  <canvas id="cardimg" width="1200" height="675"></canvas>
-  <div class="row hidden" id="img-actions" style="margin-top:8px">
-    <button class="btn" id="btn-save-img">画像を保存</button>
-    <button class="btn ghost" id="btn-copy-post">投稿文をコピー</button>
-  </div>
-</header>
 
+<div class="game-title">🐾 育成しっぽルーレット（試作）</div>
 <section class="card hidden" id="sec-training" style="position:relative">
   <h2 id="tr-title">育成中</h2>
   <div class="note" id="tr-meta"></div>
@@ -708,6 +686,33 @@ body.team-mode .slot .rankline .ab{display:inline-block;margin:0 3px 2px 0;paddi
 </section>
 
 
+<header class="top">
+  <h1>🐾 育成しっぽルーレット（試作）</h1>
+  <div class="sub">新作・試作版です。最初の1人はルーレット無料、2人目から1回2Pです。アイテム購入は本番のぱぐスタP残高から消費します（称号は累計判定で下がりません）。仕様は予告なく変わる場合があります。<a href="./" style="color:#ffd968">入口・遊び方へ</a>／<a href="/points/earn/" style="color:#ffd968">ポイントを貯める</a></div>
+  <div class="status">
+    <div class="iconframe">アイコン<br>準備中</div>
+    <div class="nums">
+      ぱぐスタP残高 <b id="st-balance">0</b>P<br>
+      累計ポイント <b id="st-earned">0</b>P<br>
+      称号 <b id="st-title">入団したて</b>
+    </div>
+    <div class="teampower">
+      <div class="tpsub">チーム力</div>
+      <div class="tp" id="st-power">0</div>
+      <div class="teamtitle" id="st-teamtitle"></div>
+      <div class="tpsub" id="st-partner"></div>
+    </div>
+  </div>
+  <div class="row" style="margin-top:10px">
+    <a class="btn gold" href="/points/earn/" style="text-decoration:none">ポイントを貯める</a>
+    <button class="btn ghost" id="btn-image">チームカード画像を作る</button>
+  </div>
+  <canvas id="cardimg" width="1200" height="675"></canvas>
+  <div class="row hidden" id="img-actions" style="margin-top:8px">
+    <button class="btn" id="btn-save-img">画像を保存</button>
+    <button class="btn ghost" id="btn-copy-post">投稿文をコピー</button>
+  </div>
+</header>
 <section class="card" id="sec-team-entry">
   <div class="team-entry">
     <div class="te-main">
