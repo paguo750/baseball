@@ -1374,7 +1374,7 @@ function renderPartners(){
     var g=lastGacha;
     $("gacha-result").innerHTML='<div class="gacha-result pop star'+g.pt.star+'"><div class="pava">'+partnerSvg(g.pt)+'</div>'
       +'<div class="pstars">'+starText(g.pt.star)+'</div><div class="gname">'+esc(g.pt.name)+"</div>"
-      +'<div class="pdesc">'+esc(g.pt.desc)+"</div>"
+      +'<div class="pdesc">能力はひみつ</div>'
       +'<div style="font-weight:800">'+(g.isNew?"🎉 新しい相棒が来た！":"重なったので「なかよし」が上がった！（所持"+S.partners.owned[g.pt.id]+"）")+"</div></div>";
   }
   $("partner-grid").innerHTML=PARTNERS.map(function(pt){
@@ -1924,7 +1924,7 @@ function spin(){
       var pt=null;
       S.partners.equip.forEach(function(id){var q=partnerOf(id);if(q&&q.kind===k)pt=q;});
       if(!pt){var tg=activeTag();if(tg&&tg.kind===k)pt=partnerOf(S.partners.equip[0])||partnerOf(S.partners.equip[1]);}
-      if(pt&&!_seen[pt.id]){_seen[pt.id]=1;_items.push({pt:pt,text:CUTIN_TEXT[k]||"お助けが発動した！"});}
+      if(pt&&!_seen[pt.id]){_seen[pt.id]=1;_items.push({pt:pt,text:"お助けが発動した！"});}
     });
     showPartnerCutin(_items.slice(0,2));
   }
