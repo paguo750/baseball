@@ -579,6 +579,29 @@ body.team-mode .slot .rankline .ab{display:inline-block;margin:0 3px 2px 0;paddi
 /* トップ題名バー（Ikeda 2026-12-24）：見出しコーナーは新しい選手を作るの下、トップには題名だけ */
 .game-title{background:linear-gradient(135deg,#16283f,#22486e);color:#fff;font-weight:800;font-size:17px;border-radius:12px;padding:10px 14px;margin-bottom:10px}
 body.team-mode .game-title{display:none}
+
+/* マイチーム縦9×横2・合計とABCだけ（Ikeda 2026-12-24） */
+body.team-mode .teamcols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+body.team-mode .slots.col{display:flex;flex-direction:column;gap:5px}
+body.team-mode .slot.compact{padding:6px 8px;text-align:left}
+body.team-mode .slot.compact .crow{display:flex;align-items:baseline;gap:6px;min-width:0}
+body.team-mode .slot.compact .cpos{font-size:10.5px;color:var(--mut);white-space:nowrap;flex:none}
+body.team-mode .slot.compact .cnm{font-size:13.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+body.team-mode .slot.compact .ctot{font-size:11px;white-space:nowrap;flex:none;margin-left:auto}
+body.team-mode .slot.compact .ctot b{font-size:14px}
+body.team-mode .slot.compact .abc{display:flex;gap:7px;margin-top:3px;font-size:11px;color:var(--mut);align-items:center}
+body.team-mode .slot.compact .ab2{display:inline-flex;align-items:center;gap:2px}
+body.team-mode .slot.compact .rank{min-width:16px;font-size:10px;padding:0 3px}
+@media (max-width:480px){
+  body.team-mode .teamcols{gap:6px}
+  body.team-mode .slot.compact{padding:5px 6px}
+  body.team-mode .slot.compact .cnm{font-size:12px}
+  body.team-mode .slot.compact .crow{gap:4px}
+  body.team-mode .slot.compact .cpos{font-size:10px}
+  body.team-mode .slot.compact .ctot{font-size:10.5px}
+  body.team-mode .slot.compact .ctot b{font-size:13px}
+  body.team-mode .slot.compact .abc{gap:5px;font-size:10.5px}
+}
 </style>
 </head>
 <body>
@@ -1049,6 +1072,10 @@ function rankBadge(v){var r=rankOf(v);return '<span class="rank rank-'+r+'">'+r+
 var KMH_POINTS=[[0,130],[30,140],[60,150],[70,155],[90,165],[100,170]];
 function kmh(v){v=Math.max(0,Math.min(100,v));for(var i=1;i<KMH_POINTS.length;i++){var a=KMH_POINTS[i-1],b=KMH_POINTS[i];if(v<=b[0]){return Math.round(a[1]+(b[1]-a[1])*(v-a[0])/(b[0]-a[0]))+"km/h";}}return "170km/h";}
 function rankLine(p){return ABIL[p.kind].map(function(a,i){return '<span class="ab"><span class="abn">'+a+'</span>'+rankBadge(p.abilities[i])+'<b>'+p.abilities[i]+'</b>'+(p.kind==="pitcher"&&i===0?'<small>'+kmh(p.abilities[i])+'</small>':"")+'</span>';}).join("");}
+
+/* マイチーム表示（Ikeda 2026-12-24）：合計と各能力のABC評価だけ */
+var ABIL_SHORT={fielder:["ミ","パ","走","守","メ"],pitcher:["球","制","ス","変","メ"]};
+function rankOnlyLine(p){return ABIL_SHORT[p.kind].map(function(a,i){return '<span class="ab2">'+a+rankBadge(p.abilities[i])+'</span>';}).join("");}
 function effTotal(p,slot){
   if(!p)return 0;
   var ok=(p.apt===slot.apt)||(p.subs.indexOf(slot.apt)>=0);
@@ -1098,7 +1125,29 @@ function renderStatus(){
   if($("te-filled"))$("te-filled").textContent=_filled+" / 18人";
   if($("te-power"))$("te-power").textContent=pw.toLocaleString();
 }
+
+function renderTeamCompact(){
+  var cols={pitcher:"",fielder:""};
+  SLOTS.forEach(function(sl){
+    var p=playerById(S.team[sl.id]);
+    if(p){
+      var pen=effTotal(p,sl)<total(p);
+      var ordBadge="";
+      var bo=S.battingOrder.indexOf(sl.id);if(bo>=0)ordBadge="・"+(bo+1)+"番";
+      var ro=S.rotation.indexOf(sl.id);if(ro>=0)ordBadge="・ローテ"+(ro+1);
+      cols[sl.kind]+='<button class="slot compact" data-slot="'+sl.id+'"><div class="crow"><span class="cpos">'+sl.label+ordBadge+'</span><span class="cnm">'+esc(p.name)+'</span><span class="ctot">合計 <b>'+effTotal(p,sl)+'</b>'+(pen?' <span class="pen">低下</span>':"")+'</span></div><div class="abc">'+rankOnlyLine(p)+'</div></button>';
+    }else{
+      cols[sl.kind]+='<button class="slot compact empty" data-slot="'+sl.id+'"><div class="crow"><span class="cpos">'+sl.label+'</span><span class="cnm">空き</span><span class="ctot">タップで選ぶ</span></div></button>';
+    }
+  });
+  $("team").innerHTML='<div class="teamcols"><div class="teamcol"><div class="grp">投手（9人）</div><div class="slots col">'+cols.pitcher+'</div></div><div class="teamcol"><div class="grp">野手（9人）</div><div class="slots col">'+cols.fielder+'</div></div></div>';
+  Array.prototype.forEach.call(document.querySelectorAll(".slot"),function(el){
+    el.addEventListener("click",function(){pickForSlot(el.getAttribute("data-slot"));});
+  });
+  renderOrder();renderRotation();renderSuggest();
+}
 function renderTeam(){
+  if(document.body.classList.contains("team-mode")){renderTeamCompact();return;}
   var html="",lastGrp="";
   SLOTS.forEach(function(sl){
     var grp=sl.kind==="pitcher"?"投手（9人）":"野手（9人）";
