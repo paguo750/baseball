@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-ishikawa-masanori-akita-prefectural-honor-188-wins.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T23:00:00+09:00</news:publication_date>
+      <news:title>石川雅規さんに秋田県民栄誉章　ヤクルト一筋25年・通算188勝、167センチの「小さな大投手」が来年1月13日に地元で顕彰式へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-yamamoto-yoshinobu-dodgers-rotation-best-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T23:00:00+09:00</news:publication_date>
+      <news:title>山本由伸、ドジャース先発陣で「最も優れていた」と地元専門メディアが総括　28先発・防御率2.53、大谷翔平は中断前1.79で上回るペースだった</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-iwamoto-sugano-tomoyuki-oda-shoki-giants-mentor.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T23:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰は織田翔希の「最高のお手本」　岩本勉氏「織田くんも持ってるね」、背番号18と55が並ぶ松井秀喜監督1年目のキャンプへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-ohtani-shohei-lockout-japanese-sponsors-trust-dodgers.html</loc>
     <news:news>
       <news:publication>
