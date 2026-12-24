@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-sugano-tomoyuki-giants-return-us-media-mlb-career.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰に米メディア「MLBキャリアは終了」も「力はまだ残っている」　2年311回1/3・MLB40位タイのタフさとロックアウトが決断を左右</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-senga-kodai-mets-trade-christmas-sports-illustrated.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:00:00+09:00</news:publication_date>
+      <news:title>千賀滉大のトレード放出はメッツファンへの「最高のクリスマスプレゼント」　米誌が皮肉、5年契約最終年で今季0勝9敗8セーブから去就注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-ohtani-shohei-psa-card-grading-murakami-munetaka-topps-luck.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、2026年カード鑑定数48万3030枚でマイケル・ジョーダン超えのスポーツ選手1位　村上宗隆は自身が表紙のパックで同僚サインと岡本和真を引き当てる豪運</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-orix-hirano-yoshihisa-kyoto-sports-hall-of-fame.html</loc>
     <news:news>
       <news:publication>
