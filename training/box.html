@@ -657,6 +657,8 @@ body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
   body.team-mode .slot.compact .abc{font-size:10.5px;line-height:1.35}
   body.team-mode .teamcols{gap:6px}
 }
+
+.pcard .pava.hatena{display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;color:#8a94a6;background:#eef1f6}
 </style>
 </head>
 <body class="box-mode">
@@ -1374,13 +1376,14 @@ function renderPartners(){
     var g=lastGacha;
     $("gacha-result").innerHTML='<div class="gacha-result pop star'+g.pt.star+'"><div class="pava">'+partnerSvg(g.pt)+'</div>'
       +'<div class="pstars">'+starText(g.pt.star)+'</div><div class="gname">'+esc(g.pt.name)+"</div>"
-      +'<div class="pdesc">能力はひみつ</div>'
+      +'<div class="pdesc">'+esc(g.pt.desc)+'</div>'
       +'<div style="font-weight:800">'+(g.isNew?"🎉 新しい相棒が来た！":"重なったので「なかよし」が上がった！（所持"+S.partners.owned[g.pt.id]+"）")+"</div></div>";
   }
   $("partner-grid").innerHTML=PARTNERS.map(function(pt){
     var cnt=S.partners.owned[pt.id]||0;
     var equipped=S.partners.equip.indexOf(pt.id)>=0;
-    return '<div class="pcard star'+pt.star+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+'能力はひみつ'+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
+    if(!cnt)return '<div class="pcard star'+pt.star+' unowned"><div class="pava hatena">？</div><div class="pname">？？？</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">能力はひみつ</div><div class="pcnt">未所持</div></div>';
+    return '<div class="pcard star'+pt.star+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">能力はひみつ</div><div class="pcnt">所持'+cnt+(equipped?"・装備中":"")+'</div></div>';
   }).join("");
 
   /* 開始画面の相棒枠（Ikeda 2026-12-24）：装備中の相棒を表示、タップで相棒コーナーへ */
