@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-koresawa-australia-early-homecoming.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:00:00+09:00</news:publication_date>
+      <news:title>西武・是沢涼輔、年末の練習場に姿なしの異例　1月オーストラリア派遣へ帰省を早め、支配下1年目の武者修行に備える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-sugano-giants-return-dave-okubo-matsui.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰にデーブ大久保氏「松井監督だから」　背番号18の空きと織田翔希の55番に松井秀喜監督の求心力を見る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-hanshin-kudo-taisei-morning-tv-closer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・工藤泰成、朝の生放送で「おはようございマッスル」　57試合12セーブ・防御率1.05の新守護神が3連覇と自己超えを宣言</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-rakuten-ito-tatsuki-kosha-juri-double-ju-rotation.html</loc>
     <news:news>
       <news:publication>
