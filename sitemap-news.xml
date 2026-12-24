@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-fighters-escon-work-end-analysts-trajekt.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、エスコンで仕事納め　観客動員は過去最高224万人、アナリスト大幅増とトラジェクトアーク導入で全体強化へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-hanshin-personnel-toyoda-retire-koyano-scout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:00:00+09:00</news:publication_date>
+      <news:title>阪神、1月1日付人事異動を発表　豊田寛は現役引退し球団広報へ、小谷野栄一はプロスカウト、岩貞祐太は石川監督に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-sugano-salary-800m-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、推定年俸8億円で巨人復帰　NPB時代の自己最高に並び日本選手トップ、背番号18で日本一へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-giants-sugano-oda-roster-59-spots-left.html</loc>
     <news:news>
       <news:publication>
