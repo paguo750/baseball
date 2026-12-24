@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-fighters-shinjo-tsuyoshi-2027-championship-tatsu-manami-nishioka.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、就任6年目の2027年は「なんとか今の選手と一緒に優勝したい」　開幕投手・達孝太と4番・万波中正、西岡剛コーチには固定500打席を求める</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-okamoto-kazuma-blue-jays-salary-lockout-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:00:00+09:00</news:publication_date>
+      <news:title>岡本和真、2027年は年俸700万ドルから1600万ドルへ倍増もロックアウトが直撃か　米メディア「支払いを守るものが何もない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-sugano-tomoyuki-giants-return-takagi-yutaka-number-18-55.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T11:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰に高木豊氏「すべての糸がつながった」　織田翔希55・菅野18の背番号にファンは「菅野サンタ」「伏線だったのか」と沸騰</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-wallner-takagi-yutaka-bass-follow-through.html</loc>
     <news:news>
       <news:publication>
