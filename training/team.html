@@ -837,10 +837,7 @@ body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
   <div class="note" style="margin-top:6px">星5の相棒はかなり出にくくなっています。同じ相棒が重なると「なかよし」が上がり、チーム力ボーナスが少し増えます。</div>
   <div class="grp">相棒一覧（<span id="partner-owned-count">0</span> / 20）</div>
   <div class="partner-grid" id="partner-grid"></div>
-  <details>
-    <summary>スペシャルタッグ一覧</summary>
-    <div class="note" id="partner-tag-list" style="margin-top:6px"></div>
-  </details>
+  <!-- スペシャルタッグ一覧は非公開（Ikeda 2026-12-24） -->
 </section>
 
 <section class="card" id="sec-team">
@@ -1401,46 +1398,6 @@ function renderPartners(){
       el.addEventListener("click",function(){location.href="box.html";});
     });
   }
-  $("partner-tag-list").innerHTML=PARTNER_TAGS.map(function(tg){
-    return "<b>"+esc(tg.name)+"</b>："+esc(partnerOf(tg.a).name)+"＋"+esc(partnerOf(tg.b).name)+"（"+esc(tg.desc)+"）";
-  }).join("<br>");
-}
-function buySlot2(){
-  if(!PARTNERS_ENABLED)return;
-  if(S.partners.slot2Unlocked||!slot2Eligible())return;
-  if(!confirm("相棒2枠目の解放を"+SLOT2_COST+"Pで買います。残高は減りますが、称号は累計判定のため下がりません。よろしいですか？"))return;
-  var r=spendProd(SLOT2_COST);
-  if(!r.ok){alert("ぱぐスタPが足りません（必要"+SLOT2_COST+"P、残高"+r.total+"P）。");renderAll();return;}
-  S.partners.slot2Unlocked=true;save();renderAll();
-  alert("相棒2枠目が解放されました！ 2人目の相棒を装備できます。");
-}
-function rollPartner(){
-  /* 星の出やすさ（内部設定。公開面に出さない。Ikeda 2026-12-24確定）：
-     星1 50%／星2 30%／星3 15%／星4 4%／星5 1% */
-  var r=Math.random()*100,star=r<50?1:(r<80?2:(r<95?3:(r<99?4:5)));
-  var pool=PARTNERS.filter(function(pt){return pt.star===star;});
-  return pool[Math.floor(Math.random()*pool.length)];
-}
-function pullGacha(){
-  if(!PARTNERS_ENABLED||!GACHA_OPEN)return;
-  if((S.partners.tickets||0)<1){alert("ガチャチケットがありません。ぱぐスタPショップで買えます（最初の購入は無料）。");return;}
-  S.partners.tickets-=1;S.partners.pulls+=1;
-  var pt=rollPartner();
-  var isNew=!S.partners.owned[pt.id];
-  S.partners.owned[pt.id]=(S.partners.owned[pt.id]||0)+1;
-  if(isNew&&!S.partners.equip[0])S.partners.equip[0]=pt.id; /* 空いていれば自動で1枠目へ */
-  lastGacha={pt:pt,isNew:isNew};
-  save();renderAll();
-  var el=$("gacha-result");if(el&&el.scrollIntoView)el.scrollIntoView({block:"nearest"});
-}
-function renderPast(){
-  var list=S.players.filter(function(p){return p.done;}).slice().sort(function(a,b){return total(b)-total(a);});
-  $("past-count").textContent=S.players.length;
-  $("past-empty").style.display=list.length?"none":"block";
-  $("past").innerHTML=list.map(function(p){
-    var inTeam=Object.keys(S.team).some(function(k){return S.team[k]===p.id;});
-    return '<div class="past"><div class="info"><div class="nm">'+esc(p.name)+(inTeam?"（チーム入り）":"")+'</div><div class="meta">'+(p.kind==="pitcher"?"投手":"野手")+"・"+esc(typeOf(p).name)+"・適性"+esc(p.apt)+(p.earlyFinish?"・"+p.spins+"回で途中完成":"")+(p.subs.length?"／サブ"+p.subs.map(esc).join("・"):"")+"<br>"+'<span class="rankline">'+rankLine(p)+"</span>"+((p.events&&p.events.length)?"<br>イベント"+p.events.length+"回："+p.events.map(function(e){return esc(e.text);}).join("／"):"")+'</div></div><div class="tot">'+total(p)+'</div><button class="btn ghost" data-assign="'+p.id+'">入れる</button><button class="btn ghost" data-delete="'+p.id+'">削除</button></div>';
-  }).join("");
   Array.prototype.forEach.call(document.querySelectorAll("[data-assign]"),function(el){
     el.addEventListener("click",function(){assignFlow(playerById(el.getAttribute("data-assign")));});
   });
