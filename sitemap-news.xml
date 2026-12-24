@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-rakuten-ito-tatsuki-kosha-juri-double-ju-rotation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T07:00:00+09:00</news:publication_date>
+      <news:title>楽天・伊藤樹と古謝樹の「ダブル樹」が来季先発の鍵　古謝は119回1/3で防御率3.17、伊藤は終盤2勝で開幕ローテ争いへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-hanshin-murakami-saiki-morishita-contract-new-year-nakagawa-yuto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・村上頌樹、才木浩人、森下翔太の契約更改は越年へ　FA人的補償の返答も年明け、中川勇斗への育成打診は1月も継続</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-ohtani-shohei-favorite-athlete-survey-first-yamamoto.html</loc>
     <news:news>
       <news:publication>
