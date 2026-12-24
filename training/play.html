@@ -673,14 +673,6 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 <script>
 "use strict";
 var KEY="pagusta-training-v1";
-var TR_FLAG_KEY="pagusta-tr-v1";
-function trFlagTake(){
-  try{
-    if(localStorage.getItem(TR_FLAG_KEY)!=="1")return false;
-    localStorage.removeItem(TR_FLAG_KEY);
-    return true;
-  }catch(e){return false;}
-}
 /* 本番ぱぐスタP接続（Ikeda 2026-12-22公開）：残高・累計・称号は
    /mission-log.js の PagustaP が正本。消費は spendPoints で残高 total
    だけを減らし、称号判定の累計 earned は減らさない。 */
@@ -921,7 +913,7 @@ function defaultState(){return {players:[],team:{},trainingId:null,seq:0,items:{
 var S;
 try{S=JSON.parse(localStorage.getItem(KEY))||defaultState();}catch(e){S=defaultState();}
 if(!S||typeof S!=="object"||!Array.isArray(S.players))S=defaultState();
-(S.players||[]).forEach(function(p){if(!Array.isArray(p.events))p.events=[];if(typeof p.sinceEvent!=="number")p.sinceEvent=0;if(!Array.isArray(p.subs))p.subs=[];if(typeof p.kiai!=="boolean")p.kiai=false;if(typeof p.type!=="string")p.type="balance";if(!p.armed||typeof p.armed!=="object")p.armed={};if(typeof p.earlyFinish!=="boolean")p.earlyFinish=false;if(typeof p.paguoPractice!=="boolean")p.paguoPractice=false;if(typeof p.teaseBoost!=="boolean")p.teaseBoost=false;if(typeof p.trBoost!=="boolean")p.trBoost=false;});
+(S.players||[]).forEach(function(p){if(!Array.isArray(p.events))p.events=[];if(typeof p.sinceEvent!=="number")p.sinceEvent=0;if(!Array.isArray(p.subs))p.subs=[];if(typeof p.kiai!=="boolean")p.kiai=false;if(typeof p.type!=="string")p.type="balance";if(!p.armed||typeof p.armed!=="object")p.armed={};if(typeof p.earlyFinish!=="boolean")p.earlyFinish=false;if(typeof p.paguoPractice!=="boolean")p.paguoPractice=false;if(typeof p.teaseBoost!=="boolean")p.teaseBoost=false;});
 if(typeof S.freeSpins!=="number"||S.freeSpins<0)S.freeSpins=0; /* 臨時収入イベントの無料ルーレット残り（選手をまたいで使える） */
 if(typeof S.freeUsed!=="boolean"){ /* 最初の1人無料（Ikeda 2026-12-22）：育成済みがいる既存セーブは無料枠使用済み */
   S.freeUsed=S.players.some(function(p){return p.spins>0||p.done;});
@@ -1272,7 +1264,6 @@ function renderTraining(){
       (p.spins>=8?"いい感じだし。頬がピンクなのは仕様だし":"強がるけど、しっぽは正直だし。今日も回すし？")))));
   }
   var statuses=[];
-  if(!done&&p.trBoost)statuses.push("🔴 ルーレットが赤い");
   if(!done&&p.paguoPractice)statuses.push("🐾 ぱぐおと一緒に練習中：ルーレットが赤くなる");
   if(!done&&p.kiai)statuses.push("🔥 気合い中：次のルーレットはいい数字が出やすい");
   if(!done&&p.teaseBoost)statuses.push("🐾 しっぽが正直に揺れた：次のルーレットは溜め演出が出やすい");
@@ -1590,8 +1581,6 @@ function spin(){
     if(!spendRes.ok){spinning=false;document.body.classList.remove("spinning");banner("down","ぱぐスタPが足りません（必要"+cost+"P、残高"+spendRes.total+"P）。");renderAll();return;}
   }
   if(useFreeSpin)S.freeSpins-=1;
-  if(!p.trBoost&&p.spins===0&&trFlagTake())p.trBoost=true;
-  var trBoost=!!p.trBoost;
   p.spins+=1;
   var preAbilities=p.abilities.slice();
   var kiaiActive=!!p.kiai;p.kiai=false;
@@ -1602,7 +1591,7 @@ function spin(){
   p.teaseBoost=false;
   var teaseIndex=(Math.random()<teaseRate)?Math.floor(Math.random()*p.abilities.length):-1;
   var gains=p.abilities.map(function(_,i){
-    var g=trBoost?10:(i===teaseIndex?rollTeaseNum():((kiaiActive||wasPractice)?rollKiaiNum():rollWeights(weightsFor(p,i))));
+    var g=(i===teaseIndex?rollTeaseNum():((kiaiActive||wasPractice)?rollKiaiNum():rollWeights(weightsFor(p,i))));
     if(armed.cap&&Math.random()<0.5)g+=1; /* 集中キャップ：全能力が50%でさらに+1 */
     if(mods.cap>0&&Math.random()<mods.cap)g+=1; /* 相棒のお助け：全能力がさらに上がりやすい */
     return g;
@@ -1624,7 +1613,7 @@ function spin(){
     if(mods.comeback>0&&total(p)<p.spins*13&&Math.random()<mods.comeback)bump(Math.floor(Math.random()*gains.length));
   })();
   var gainsTotal=gains.reduce(function(a,b){return a+b;},0);
-  var aka=gainsTotal>=24||wasPractice||trBoost; /* 赤い確定演出：その回の合計24以上。ぱぐおと一緒に練習中も赤くなる */
+  var aka=gainsTotal>=24||wasPractice; /* 赤い確定演出：その回の合計24以上。ぱぐおと一緒に練習中も赤くなる */
   var evts=[];
   var guaranteed=p.sinceEvent>=Math.max(2,EVENT_PITY-mods.pity);
   if(guaranteed||Math.random()<Math.min(0.95,(armed.drink?0.70:EVENT_RATE)+mods.event)){ /* きらめきドリンク＋相棒のお助けでイベントが起きやすくなる */
@@ -1794,7 +1783,7 @@ $("btn-create").addEventListener("click",function(){
   if(S.players.length>=MAX_PLAYERS){err.textContent="過去選手が50人の上限に達しています。下の過去選手一覧から選手を選んで削除してから、新しい選手を作ってください。";err.classList.remove("hidden");return;}
   err.classList.add("hidden");
   S.seq+=1;
-  var p={id:"p"+S.seq+"_"+Date.now(),name:name,kind:createKind,type:$("in-type").value,apt:$("in-apt").value,subs:[],abilities:[0,0,0,0,0],spins:0,done:false,events:[],sinceEvent:0,kiai:false,armed:{},earlyFinish:false,paguoPractice:false,teaseBoost:false,trBoost:trFlagTake(),free:!S.freeUsed,createdAt:new Date().toISOString()};if(p.free)S.freeUsed=true; /* 無料枠は最初の1人の作成で使用済みに（削除しての作り直し防止） */
+  var p={id:"p"+S.seq+"_"+Date.now(),name:name,kind:createKind,type:$("in-type").value,apt:$("in-apt").value,subs:[],abilities:[0,0,0,0,0],spins:0,done:false,events:[],sinceEvent:0,kiai:false,armed:{},earlyFinish:false,paguoPractice:false,teaseBoost:false,free:!S.freeUsed,createdAt:new Date().toISOString()};if(p.free)S.freeUsed=true; /* 無料枠は最初の1人の作成で使用済みに（削除しての作り直し防止） */
   S.players.push(p);S.trainingId=p.id;save();
   $("in-name").value="";$("tr-reels").innerHTML="";$("tr-banner").className="banner";
   renderAll();
