@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-dodgers-kerstad-toro-minor-deals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T04:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、元全体2位カースタッドと通算41発トロとマイナー契約　ロックアウト下でも招待選手2人で選手層を厚くする編成</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-sasaki-roki-taiwan-media-wbc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T04:00:00+09:00</news:publication_date>
+      <news:title>佐々木朗希、台湾メディアの前でだけ足を止めた理由　2023年WBCの逸話を台湾キャスターが明かし、東日本大震災への恩返しの思いが話題に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-hanshin-tigers-shop-kyoto-katsuragawa-popup.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T04:00:00+09:00</news:publication_date>
+      <news:title>阪神、タイガースショップがイオンモール京都桂川に期間限定出店　1月4日から24日まで、5000円以上購入で先着500人にBig缶バッジ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-furuta-atsuya-nagashima-kazushige-power.html</loc>
     <news:news>
       <news:publication>
