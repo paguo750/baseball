@@ -1390,7 +1390,7 @@ function renderPartners(){
     $("gacha-result").innerHTML='<div class="gacha-result pop star'+g.pt.star+'"><div class="pava">'+partnerSvg(g.pt)+'</div>'
       +'<div class="pstars">'+starText(g.pt.star)+'</div><div class="gname">'+esc(g.pt.name)+"</div>"
       +'<div class="pdesc">'+esc(g.pt.desc)+'</div>'
-      +'<div style="font-weight:800">'+(g.isNew?"🎉 新しい相棒が来た！":"重なったので「なかよし」が上がった！（所持"+S.partners.owned[g.pt.id]+"）")+"</div></div>";
+      +'<div style="font-weight:800">'+(g.first?"🎉 全体で1番に引いた記念！ ★5確定です！<br>":"")+(g.isNew?"🎉 新しい相棒が来た！":"重なったので「なかよし」が上がった！（所持"+S.partners.owned[g.pt.id]+"）")+"</div></div>";
   }
   $("partner-grid").innerHTML=PARTNERS.map(function(pt){
     var cnt=S.partners.owned[pt.id]||0;
@@ -1421,17 +1421,26 @@ function rollPartner(){
   var pool=PARTNERS.filter(function(pt){return pt.star===star;});
   return pool[Math.floor(Math.random()*pool.length)];
 }
+var gachaPulling=false;
 function pullGacha(){
-  if(!PARTNERS_ENABLED||!GACHA_OPEN)return;
+  if(!PARTNERS_ENABLED||!GACHA_OPEN||gachaPulling)return;
   if((S.partners.tickets||0)<1){alert("ガチャチケットがありません。ぱぐスタPショップで買えます（最初の購入は無料）。");return;}
-  S.partners.tickets-=1;S.partners.pulls+=1;
-  var pt=rollPartner();
+  gachaPulling=true;
+  /* 全体で1番に引いた人だけ★5確定（Ikeda 2026-12-25）。個人情報は送らず、匿名カウンターの順番だけで判定する */
+  var firstCheck=fetch("https://abacus.jasoncameron.dev/hit/pagusta-gacha-2e0d8bf44fdad152a519e98b/first",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){return d&&d.value===1;}).catch(function(){return false;});
+  var timeout=new Promise(function(res){setTimeout(function(){res(false);},4000);});
+  Promise.race([firstCheck,timeout]).then(function(isFirst){
+    gachaPulling=false;
+    if((S.partners.tickets||0)<1)return;
+    S.partners.tickets-=1;S.partners.pulls+=1;
+    var pt=isFirst?PARTNERS.filter(function(x){return x.star===5;})[Math.floor(Math.random()*2)]:rollPartner();
   var isNew=!S.partners.owned[pt.id];
   S.partners.owned[pt.id]=(S.partners.owned[pt.id]||0)+1;
   if(isNew&&!S.partners.equip[0])S.partners.equip[0]=pt.id;
-  lastGacha={pt:pt,isNew:isNew};
+  lastGacha={pt:pt,isNew:isNew,first:isFirst};
   save();renderAll();
   var el=$("gacha-result");if(el&&el.scrollIntoView)el.scrollIntoView({block:"nearest"});
+  });
 }
 function renderPast(){
   var list=S.players.filter(function(p){return p.done;}).slice().sort(function(a,b){return total(b)-total(a);});
