@@ -602,6 +602,12 @@ body.team-mode .slot.compact .rank{min-width:16px;font-size:10px;padding:0 3px}
   body.team-mode .slot.compact .ctot b{font-size:13px}
   body.team-mode .slot.compact .abc{gap:5px;font-size:10.5px}
 }
+
+button.create-char{font:inherit;cursor:pointer;width:100%}
+.create-char .cava.img{width:56px;height:56px;border-radius:50%;overflow:hidden;background:#fdf3d7}
+.create-char .cava.img img{width:100%;height:100%;object-fit:contain;display:block}
+.create-char.filled{border-style:solid;border-color:#c9a227;background:#fdf3d7;color:#12283f}
+.create-char .cstate .off{opacity:.3}
 </style>
 </head>
 <body>
@@ -696,10 +702,7 @@ body.team-mode .slot.compact .rank{min-width:16px;font-size:10px;padding:0 3px}
     </div>
   </div>
   <div class="type-desc" id="type-desc"></div>
-  <div class="create-chars" aria-label="キャラクター枠（準備中）">
-    <div class="create-char"><div class="cava" aria-hidden="true">🐾</div><div class="cname">キャラクター枠 1</div><div class="cstate">準備中</div></div>
-    <div class="create-char"><div class="cava" aria-hidden="true">🐾</div><div class="cname">キャラクター枠 2</div><div class="cstate">準備中</div></div>
-  </div>
+  <div class="create-chars" id="create-chars" aria-label="相棒キャラクター枠"></div>
   <button class="btn gold big" id="btn-create">▶ この選手の育成を始める</button>
   <details class="create-rules">
     <summary>育成のルール（最初に決めたら変えられません）</summary>
@@ -900,16 +903,14 @@ var ITEMS=[
 ];
 function itemOf(id){for(var i=0;i<ITEMS.length;i++)if(ITEMS[i].id===id)return ITEMS[i];return null;}
 
-/* 相棒キャラ（Ikeda 2026-12-23）：公開はまだしない（同日指示で取り下げ）。
-   PARTNERS_ENABLED=false の間は表示・ガチャ・装備・ボーナス・お助けを全て止める。
-   既存セーブの相棒データは消さない。再公開時は画像を公式ぱぐお素材ベース
-   （partners/<id>.png、make_partner_images.py で生成）に差し替えてから true にする。
+/* 相棒キャラ（Ikeda 2026-12-24 解放）：初期キャラ20体（partner-images-v2 確定分）を
+   partners/<id>.png に配置して公開。既存セーブの相棒データはそのまま使う。
    2枠装備・ガチャ（星5はかなり低確率）・
    スペシャルタッグ。チーム力ボーナスの数値は非公開設定。
    お助け能力は育成中の確率系の後押しで、星が多いほど強い。
    公開面に確率は出さない。ガチャ1回10P（最初だけ無料）、
    2枠目解放は18人育成後にショップで100P。 */
-var PARTNERS_ENABLED=false;
+var PARTNERS_ENABLED=true;
 var GACHA_COST=10, SLOT2_COST=100, SLOT2_NEED=18;
 var PARTNERS=[
  {id:"osanpo",name:"おさんぽぱぐお",star:1,kind:"event",acc:"scarf",col:"#7fb069",desc:"散歩のあとは調子がいい。育成中、イベントが起きやすくなる。"},
@@ -1258,6 +1259,7 @@ function autoRotation(){
 var lastGacha=null;
 function renderPartners(){
   if(!PARTNERS_ENABLED){var _sp=$("sec-partners");if(_sp)_sp.classList.add("hidden");return;}
+  var _sp2=$("sec-partners");if(_sp2)_sp2.classList.remove("hidden");
   var ownedIds=PARTNERS.filter(function(pt){return S.partners.owned[pt.id];});
   $("partner-owned-count").textContent=ownedIds.length;
   var slotsHtml="";
@@ -1320,6 +1322,21 @@ function renderPartners(){
     var equipped=S.partners.equip.indexOf(pt.id)>=0;
     return '<div class="pcard star'+pt.star+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
   }).join("");
+
+  /* 開始画面の相棒枠（Ikeda 2026-12-24）：装備中の相棒を表示、タップで相棒コーナーへ */
+  var cc=$("create-chars");
+  if(cc){
+    cc.innerHTML=[0,1].map(function(i){
+      var locked=(i===1&&!S.partners.slot2Unlocked);
+      var pt=partnerOf(S.partners.equip[i]);
+      if(locked)return '<button type="button" class="create-char" data-goto-partners="1"><div class="cava" aria-hidden="true">🔒</div><div class="cname">相棒枠 2</div><div class="cstate">未解放（タップで条件を見る）</div></button>';
+      if(pt)return '<button type="button" class="create-char filled" data-goto-partners="1"><div class="cava img">'+partnerSvg(pt)+'</div><div class="cname">'+esc(pt.name)+'</div><div class="cstate">'+starText(pt.star)+' 装備中</div></button>';
+      return '<button type="button" class="create-char" data-goto-partners="1"><div class="cava" aria-hidden="true">🐾</div><div class="cname">相棒枠 '+(i+1)+'</div><div class="cstate">空き（タップで選ぶ）</div></button>';
+    }).join("");
+    Array.prototype.forEach.call(cc.querySelectorAll("[data-goto-partners]"),function(el){
+      el.addEventListener("click",function(){var t=$("sec-partners");if(t)t.scrollIntoView({behavior:"smooth",block:"start"});});
+    });
+  }
   $("partner-tag-list").innerHTML=PARTNER_TAGS.map(function(tg){
     return "<b>"+esc(tg.name)+"</b>："+esc(partnerOf(tg.a).name)+"＋"+esc(partnerOf(tg.b).name)+"（"+esc(tg.desc)+"）";
   }).join("<br>");
