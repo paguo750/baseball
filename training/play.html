@@ -475,6 +475,42 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 .f18 input[type=text]{width:100%;box-sizing:border-box;padding:14px;border:1px solid #c9b458;border-radius:10px;font-size:16px;background:#fff;color:#1c2430;margin:6px 0}
 .f18-msg{font-size:14px;font-weight:700;line-height:1.7;margin:8px 0;color:#12294d}
 @media (prefers-color-scheme:dark){.f18{background:linear-gradient(180deg,#2b2517,#3a2f10);color:#f0dfae}.f18 h2,.f18-prog{color:#ffd968}.f18 .note{color:#e8dcc0}.f18-state,.f18-code{background:#141e2d;color:#ffd968}.f18 input[type=text]{background:#141e2d;color:#eef2f7}.f18-msg{color:#ffd968}}
+
+/* 開始画面コンパクト化（Ikeda 2026-12-24）：題名→名前/種類/ポジション/タイプ→キャラ2枠→開始ボタン */
+#sec-create{padding:14px}
+#sec-create h2{font-size:19px;margin:0 0 10px;text-align:center;color:var(--navy)}
+.create-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+.create-grid .fld{min-width:0}
+.create-grid label.lab{margin:0 0 3px;font-weight:700}
+.create-grid input[type=text],.create-grid select{padding:10px;font-size:15px;min-height:46px}
+.create-grid .seg button{padding:10px 6px;min-height:46px}
+#sec-create .type-desc{margin-top:8px;padding:7px 10px;line-height:1.55}
+.create-rules{margin:8px 0 0}
+.create-rules summary{font-size:12.5px}
+.create-rules .note{margin-top:4px}
+.create-chars{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 10px}
+.create-char{border:2px dashed #c9b458;border-radius:14px;background:#fffdf4;color:#5c4a12;min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 6px;text-align:center;box-sizing:border-box}
+.create-char .cava{width:52px;height:52px;border:2px solid #e8d48a;border-radius:50%;background:#fff8e1;color:#a8831a;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1}
+.create-char .cname{font-size:13px;font-weight:800;color:#7a5b00}
+.create-char .cstate{font-size:11.5px;font-weight:700;color:#8a7a4a}
+#btn-create{padding:19px 14px;font-size:20px;font-weight:900;border-radius:14px;border:2px solid #8a5d00;box-shadow:0 6px 18px rgba(201,151,31,.45);letter-spacing:.02em}
+#btn-create:active{transform:translateY(1px)}
+@media (max-width:480px){
+  #sec-create{padding:12px}
+  #sec-create h2{font-size:18px;margin-bottom:8px}
+  .create-grid{gap:7px 8px}
+  .create-grid .fld-name,.create-grid .fld-type{grid-column:1/-1}
+  .create-grid input[type=text],.create-grid select{padding:9px 8px;font-size:14.5px}
+  .create-char{min-height:96px}
+  #btn-create{padding:18px 10px;font-size:19px}
+}
+@media (prefers-color-scheme:dark){
+  #sec-create h2{color:#ffd968}
+  .create-char{background:#2b2517;border-color:#6b5716;color:#f0dfae}
+  .create-char .cava{background:#141e2d;border-color:#6b5716;color:#ffd968}
+  .create-char .cname{color:#ffd968}
+  .create-char .cstate{color:#d8c690}
+}
 </style>
 </head>
 <body>
@@ -572,21 +608,38 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 </section>
 
 <section class="card" id="sec-create">
-  <h2>新しい選手を作る</h2>
-  <label class="lab">名前（自由につけられます）</label>
-  <input type="text" id="in-name" maxlength="12" placeholder="例：ぱぐお">
-  <label class="lab">選手の種類</label>
-  <div class="seg">
-    <button id="seg-fielder" class="on">野手</button>
-    <button id="seg-pitcher">投手</button>
+  <h2>🐾 新しい選手を作る</h2>
+  <div class="create-grid">
+    <div class="fld fld-name">
+      <label class="lab" for="in-name">名前</label>
+      <input type="text" id="in-name" maxlength="12" placeholder="例：ぱぐお">
+    </div>
+    <div class="fld">
+      <label class="lab">選手の種類</label>
+      <div class="seg">
+        <button id="seg-fielder" class="on">野手</button>
+        <button id="seg-pitcher">投手</button>
+      </div>
+    </div>
+    <div class="fld">
+      <label class="lab" for="in-apt">ポジション</label>
+      <select id="in-apt"></select>
+    </div>
+    <div class="fld fld-type">
+      <label class="lab" for="in-type">選手タイプ</label>
+      <select id="in-type"></select>
+    </div>
   </div>
-  <label class="lab">適性ポジション（最初に選択・後から変えられません）</label>
-  <select id="in-apt"></select>
-  <label class="lab">どういう選手にしたい？（育成タイプ・最初に選択）</label>
-  <select id="in-type"></select>
   <div class="type-desc" id="type-desc"></div>
-  <div class="note" style="margin:10px 0">育成は最初の1人だけ無料で、2人目から1回2P・1人20回まで（合計40P）です。アイテム購入は無料枠中もポイント消費です。20回回したら終わりで、作り直しはできません。育成タイプの中心能力は上がりやすくなりますが、中心でない能力は少し上がりにくくなり、適性でないポジションに入れると能力が下がります（サブポジ習得済みなら低下なし）。選手は過去選手一覧に50人まで残せます。50人に達したら、一覧から選手を選んで削除してから新しい選手を作ってください。</div>
-  <button class="btn gold big" id="btn-create">この選手の育成を始める</button>
+  <details class="create-rules">
+    <summary>育成のルール（最初に決めたら変えられません）</summary>
+    <div class="note">ポジションと選手タイプは最初に選択し、後から変えられません。育成は最初の1人だけ無料で、2人目から1回2P・1人20回まで（合計40P）です。アイテム購入は無料枠中もポイント消費です。20回回したら終わりで、作り直しはできません。育成タイプの中心能力は上がりやすくなりますが、中心でない能力は少し上がりにくくなり、適性でないポジションに入れると能力が下がります（サブポジ習得済みなら低下なし）。選手は過去選手一覧に50人まで残せます。50人に達したら、一覧から選手を選んで削除してから新しい選手を作ってください。</div>
+  </details>
+  <div class="create-chars" aria-label="キャラクター枠（準備中）">
+    <div class="create-char"><div class="cava" aria-hidden="true">🐾</div><div class="cname">キャラクター枠 1</div><div class="cstate">準備中</div></div>
+    <div class="create-char"><div class="cava" aria-hidden="true">🐾</div><div class="cname">キャラクター枠 2</div><div class="cstate">準備中</div></div>
+  </div>
+  <button class="btn gold big" id="btn-create">▶ この選手の育成を始める</button>
   <div class="warn hidden" id="create-err"></div>
 </section>
 
