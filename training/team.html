@@ -1330,7 +1330,7 @@ function renderPartners(){
     if(locked){
       slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">未解放</div><div class="pdesc">'+(slot2Eligible()?"ショップで解放を買えます":"18人を育成すると、ショップに解放が並びます")+'</div>';
     }else if(pt){
-      slotsHtml+='<div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div>';
+      slotsHtml+='<div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+'能力はひみつ'+'</div>';
     }else{
       slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">空き</div><div class="pdesc">下の選択から相棒を装備できます</div>';
     }
@@ -1350,7 +1350,7 @@ function renderPartners(){
     });
   });
   var t=activeTag();
-  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！<br><span style="font-weight:700;font-size:12.5px">'+esc(t.desc)+'</span></div>':"";
+  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！</div>':"";
   /* ショップ：2枠目解放は18人育成後にだけ並ぶ */
   var shop=$("partner-shop");
   if(S.partners.slot2Unlocked){
@@ -1380,7 +1380,7 @@ function renderPartners(){
   $("partner-grid").innerHTML=PARTNERS.map(function(pt){
     var cnt=S.partners.owned[pt.id]||0;
     var equipped=S.partners.equip.indexOf(pt.id)>=0;
-    return '<div class="pcard star'+pt.star+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
+    return '<div class="pcard star'+pt.star+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+'能力はひみつ'+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
   }).join("");
 
   /* 開始画面の相棒枠（Ikeda 2026-12-24）：装備中の相棒を表示、タップで相棒コーナーへ */
