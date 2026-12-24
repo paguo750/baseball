@@ -1392,9 +1392,9 @@ function buySlot2(){
   alert("相棒2枠目が解放されました！ 2人目の相棒を装備できます。");
 }
 function rollPartner(){
-  /* 星の出やすさ（内部設定。公開面に出さない。Ikeda 2026-12-24で高レアを厳しく）：
-     星1 62%／星2 26%／星3 8.5%／星4 2.8%／星5 0.7% */
-  var r=Math.random()*100,star=r<62?1:(r<88?2:(r<96.5?3:(r<99.3?4:5)));
+  /* 星の出やすさ（内部設定。公開面に出さない。Ikeda 2026-12-24確定）：
+     星1 50%／星2 30%／星3 15%／星4 4%／星5 1% */
+  var r=Math.random()*100,star=r<50?1:(r<80?2:(r<95?3:(r<99?4:5)));
   var pool=PARTNERS.filter(function(pt){return pt.star===star;});
   return pool[Math.floor(Math.random()*pool.length)];
 }
