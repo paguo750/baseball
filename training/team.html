@@ -1332,7 +1332,7 @@ function renderPartners(){
     if(locked){
       slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">未解放</div><div class="pdesc">'+(slot2Eligible()?"ショップで解放を買えます":"18人を育成すると、ショップに解放が並びます")+'</div>';
     }else if(pt){
-      slotsHtml+='<div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+'能力はひみつ'+'</div>';
+      slotsHtml+='<div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div>';
     }else{
       slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">空き</div><div class="pdesc">下の選択から相棒を装備できます</div>';
     }
