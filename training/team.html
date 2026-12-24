@@ -1357,12 +1357,12 @@ function renderPartners(){
     cc.innerHTML=[0,1].map(function(i){
       var locked=(i===1&&!S.partners.slot2Unlocked);
       var pt=partnerOf(S.partners.equip[i]);
-      if(locked)return '<button type="button" class="create-char" data-goto-partners="1"><div class="cava" aria-hidden="true">🔒</div><div class="cname">相棒枠 2</div><div class="cstate">未解放（タップで条件を見る）</div></button>';
+      if(locked)return '<button type="button" class="create-char" data-goto-partners="1"><div class="cava" aria-hidden="true">🔒</div><div class="cname">相棒枠 2</div><div class="cstate">未解放（タップでBOXを見る）</div></button>';
       if(pt)return '<button type="button" class="create-char filled" data-goto-partners="1"><div class="cava img">'+partnerSvg(pt)+'</div><div class="cname">'+esc(pt.name)+'</div><div class="cstate">'+starText(pt.star)+' 装備中</div></button>';
-      return '<button type="button" class="create-char" data-goto-partners="1"><div class="cava" aria-hidden="true">🐾</div><div class="cname">相棒枠 '+(i+1)+'</div><div class="cstate">空き（タップで選ぶ）</div></button>';
+      return '<button type="button" class="create-char" data-goto-partners="1"><div class="cava" aria-hidden="true">🐾</div><div class="cname">相棒枠 '+(i+1)+'</div><div class="cstate">空き（タップでBOXから選ぶ）</div></button>';
     }).join("");
     Array.prototype.forEach.call(cc.querySelectorAll("[data-goto-partners]"),function(el){
-      el.addEventListener("click",function(){var t=$("sec-partners");if(t)t.scrollIntoView({behavior:"smooth",block:"start"});});
+      el.addEventListener("click",function(){location.href="box.html";});
     });
   }
   $("partner-tag-list").innerHTML=PARTNER_TAGS.map(function(tg){
