@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-dena-ishida-yutaro-charity-musicthon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:00:00+09:00</news:publication_date>
+      <news:title>DeNA・石田裕太郎、音の出る信号機普及へ募金活動　横浜スタジアムからミュージックソンに生出演し、子どもたちへの社会貢献に意欲</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-nippon-ham-yoshimura-hiroshi-gm-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・吉村浩本部長、来季GM専任で6年ぶりに復帰へ　2016年日本一の編成トップが新庄剛志監督を支え、チーム統括本部は廃止し3統括部体制に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-softbank-maeda-jun-opening-rotation-offseason.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田純、開幕ローテへ米国自主トレと空手で学びのオフ　1月は上沢直之に弟子入りし宮古島へ、今季4先発の189センチ左腕が先発争いに参戦</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-carp-sasaki-tai-fernandez-same-age.html</loc>
     <news:news>
       <news:publication>
