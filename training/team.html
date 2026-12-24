@@ -1,0 +1,2067 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12283f">
+<title>マイチーム｜育成しっぽルーレット（試作）で作った18人チームの編成・打順・ローテ | ぱぐスタ</title>
+<meta name="description" content="育成しっぽルーレット（試作）のマイチームページ。育てた選手の18人編成、打順、先発ローテーション、過去選手一覧をまとめています。データは端末内に保存されます。">
+<link rel="canonical" href="https://baseball.pug-o.jp/training/team.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ぱぐスタ">
+<meta property="og:title" content="育成しっぽルーレット（試作）｜ルーレットで選手を育てて18人チームを作る | ぱぐスタ">
+<meta property="og:description" content="ぱぐスタPを1回2P使ってルーレットを回し、選手を育てる「育成しっぽルーレット」（試作）。1人20回で完成、18人チームを作れます。">
+<meta property="og:url" content="https://baseball.pug-o.jp/training/team.html">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-v5.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-669BYPTSKL');</script>
+<script src="/mission-log.js"></script>
+<style>
+:root{--navy:#12294d;--navy2:#1b3a6b;--gold:#e8b93e;--gold2:#c9971f;--bg:#f4f6fa;--card:#fff;--ink:#1c2430;--mut:#6a7686;--line:#dde4ee;--good:#1e9e62;--bad:#d64545;--accent:#2f6fd0}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:560px;margin:0 auto;padding:10px 12px 40px}
+header.top{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:14px;padding:14px;margin-bottom:12px}
+.top h1{font-size:19px;margin:0 0 2px}
+.top .sub{font-size:12px;opacity:.85}
+.status{display:flex;gap:10px;align-items:center;margin-top:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px}
+.iconframe{width:56px;height:56px;flex:0 0 56px;border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--gold);background:rgba(0,0,0,.25);text-align:center;line-height:1.3}
+.status .nums{flex:1;font-size:13px;line-height:1.65}
+.status .nums b{color:var(--gold);font-size:16px}
+.teampower{text-align:right}
+.teampower .tp{font-size:24px;font-weight:800;color:var(--gold);line-height:1.1}
+.teampower .tpsub{font-size:11px;opacity:.85}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.card h2{font-size:15px;margin:0 0 10px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:11px 16px;font-size:14px;font-weight:700;cursor:pointer;background:var(--navy);color:#fff}
+.btn.gold{background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2a00}
+.btn.ghost{background:#eef2f8;color:var(--navy);border:1px solid var(--line)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.big{width:100%;padding:15px;font-size:17px;border-radius:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+input[type=text],select{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff;color:var(--ink)}
+label.lab{font-size:12px;color:var(--mut);display:block;margin:10px 0 4px}
+.seg{display:flex;gap:8px}
+.seg button{flex:1;padding:11px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:15px;font-weight:700;cursor:pointer;color:var(--mut)}
+.seg button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.note{font-size:12px;color:var(--mut);line-height:1.7}
+.warn{font-size:12px;color:var(--bad);line-height:1.7}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.slot{border:1px solid var(--line);border-radius:11px;padding:9px 10px;background:#fbfcfe;cursor:pointer;text-align:left;width:100%}
+.slot .pos{font-size:11px;color:var(--mut);font-weight:700}
+.slot .nm{font-size:14px;font-weight:700;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slot .tot{font-size:12px;color:var(--mut)}
+.slot .tot b{color:var(--navy);font-size:15px}
+.slot.empty .nm{color:#b6c0cf;font-weight:400}
+.slot .pen{color:var(--bad);font-size:11px;font-weight:700}
+.grp{font-size:12px;font-weight:800;color:var(--navy);margin:12px 0 6px}
+.ability{margin:9px 0}
+.ability .ahead{display:flex;justify-content:space-between;font-size:13px;margin-bottom:3px}
+.ability .ahead b{font-size:16px}
+.bar{height:10px;background:#e8edf5;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#5ea0e8);border-radius:6px;transition:width .5s}
+.bar i.max{background:linear-gradient(90deg,var(--gold2),var(--gold))}
+.reels{display:flex;gap:6px;margin:12px 0;position:relative}
+.reelwrap{position:relative}
+.tailmark{position:absolute;right:-4px;top:-18px;width:30px;height:30px;pointer-events:none;z-index:2}
+.tailmark svg{width:100%;height:100%;overflow:visible}
+.tailmark .curl{fill:none;stroke:#4d4f4e;stroke-width:4.2;stroke-linecap:round}
+.tailmark .tailbase{fill:#f8f4eb;stroke:#d8d2c4;stroke-width:1.6}
+body.spinning .tailmark svg{animation:tailSpin .55s linear infinite;transform-origin:50% 55%}
+.tailmark.pop svg{animation:tailPop .5s ease-out}
+@keyframes tailSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes tailPop{0%{transform:translateY(0) scale(1)}40%{transform:translateY(-5px) scale(1.18) rotate(-10deg)}100%{transform:translateY(0) scale(1)}}
+.reel{flex:1;background:var(--navy);border-radius:12px;padding:8px 2px 9px;text-align:center;color:#fff;border:2px solid transparent}
+.reel .rlab{font-size:10px;opacity:.85}
+.reel .rnum{font-size:34px;font-weight:800;line-height:1.25;font-variant-numeric:tabular-nums}
+.reel.spin{border-color:var(--gold)}
+.reel.done{border-color:var(--good)}
+.reel.hot{background:linear-gradient(180deg,#8a5d00,var(--navy))}
+.reel .rplus{font-size:11px;color:var(--gold);font-weight:700;min-height:14px}
+.banner{border-radius:11px;padding:11px 12px;font-size:14px;font-weight:700;margin:10px 0;display:none;line-height:1.6}
+.banner.show{display:block}
+.banner.up{background:#e6f6ee;color:#0d6b3e;border:1px solid #b6e4ca}
+.banner.down{background:#fdeaea;color:#a12c2c;border:1px solid #f3c2c2}
+.banner.info{background:#eaf1fd;color:#1d4f96;border:1px solid #c3d7f7}
+table.prob{width:100%;border-collapse:collapse;font-size:12px}
+table.prob td,table.prob th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:right}
+table.prob td:first-child,table.prob th:first-child{text-align:left}
+.past{border-top:1px solid var(--line);padding:9px 0;display:flex;gap:8px;align-items:center}
+.past:first-of-type{border-top:0}
+.past .info{flex:1;min-width:0}
+.past .nm{font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.past .meta{font-size:11px;color:var(--mut);line-height:1.6}
+.past .tot{font-weight:800;color:var(--navy);font-size:17px}
+.past button{padding:8px 10px;font-size:12px}
+details summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--navy);padding:4px 0}
+canvas#cardimg{width:100%;border-radius:12px;border:1px solid var(--line);display:none;margin-top:10px}
+footer{font-size:12px;color:var(--mut);text-align:center;line-height:1.8;margin-top:16px}
+.hidden{display:none!important}
+.progress{height:8px;background:#e8edf5;border-radius:5px;overflow:hidden;margin:6px 0 2px}
+.progress i{display:block;height:100%;background:var(--gold)}
+.type-desc{font-size:12px;color:var(--mut);line-height:1.7;margin-top:6px;background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.chance{border-radius:11px;padding:10px 12px;font-size:13px;font-weight:700;margin:10px 0;background:#fff8e1;color:#7a5b00;border:1px solid #f0d98c;line-height:1.6;text-align:center}
+.chance.sure{background:linear-gradient(180deg,#ffe9a8,#ffd94d);color:#5c4300;border-color:var(--gold);animation:chancePulse 1s ease-in-out infinite alternate}
+@keyframes chancePulse{from{transform:scale(1)}to{transform:scale(1.02)}}
+.evlog{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px}
+.evlog h3{font-size:13px;margin:0 0 6px;color:var(--navy)}
+.evlog li{font-size:12px;line-height:1.7;color:var(--ink)}
+.evlog ul{margin:0;padding-left:18px}
+.ability.flash .ahead{color:#0d6b3e}
+.ability.flashdown .ahead{color:#a12c2c}
+.reels.glow .reel{border-color:var(--gold);box-shadow:0 0 14px rgba(232,185,62,.85)}
+.reel.tease{border-color:#fff;box-shadow:0 0 18px rgba(255,217,77,1);transform:scale(1.06)}
+.reels.aka .reel{background:linear-gradient(180deg,#c81e1e,#7f1d1d);border-color:#ffd94d;box-shadow:0 0 16px rgba(220,38,38,.9)}
+.reels.aka .reel.done{background:linear-gradient(180deg,#dc2626,#991b1b)}
+.evoverlay{position:fixed;inset:0;background:rgba(10,18,36,.72);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.evoverlay.show{display:flex}
+.evcard{width:min(420px,100%);max-height:92vh;overflow:hidden;border-radius:20px;padding:26px 18px 20px;text-align:center;color:#fff;position:relative;background:linear-gradient(160deg,#8a5d00,#12294d 62%);border:3px solid var(--gold);box-shadow:0 18px 50px rgba(0,0,0,.5);animation:evPop .55s cubic-bezier(.2,1.6,.35,1) both}
+.evcard.down{background:linear-gradient(160deg,#6e2430,#12294d 62%);border-color:#ff9a9a}
+.evcard.info{background:linear-gradient(160deg,#274b8f,#12294d 62%);border-color:#9fc2ff}
+@keyframes evPop{0%{transform:scale(.25) rotate(-4deg);opacity:0}55%{transform:scale(1.12) rotate(1.5deg);opacity:1}75%{transform:scale(.96)}100%{transform:scale(1) rotate(0)}}
+.evburst{position:absolute;inset:-40% -20% auto;height:280px;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,217,77,.35) 0 10deg,transparent 10deg 24deg);border-radius:50%;animation:evSpin 9s linear infinite;pointer-events:none}
+@keyframes evSpin{to{transform:rotate(360deg)}}
+.evpaw{font-size:30px;position:relative}
+.evtitle{position:relative;font-size:clamp(34px,11vw,52px);font-weight:900;line-height:1.15;margin:2px 0 8px;color:#ffd94d;text-shadow:0 3px 0 #8a5d00,0 6px 18px rgba(0,0,0,.45);letter-spacing:.02em}
+.evcard.down .evtitle{color:#ffb3b3;text-shadow:0 3px 0 #6e2430,0 6px 18px rgba(0,0,0,.45)}
+.evcard.info .evtitle{color:#bcd6ff;text-shadow:0 3px 0 #274b8f,0 6px 18px rgba(0,0,0,.45)}
+.evflavor{position:relative;font-size:16px;font-weight:700;line-height:1.6;margin-bottom:12px}
+.evdetail{position:relative;background:rgba(255,255,255,.94);color:#1c2430;border-radius:13px;padding:12px;font-size:15px;font-weight:700;line-height:1.75;margin-bottom:14px}
+.evdetail .up{color:#0d6b3e}.evdetail .down{color:#a12c2c}.evdetail .info{color:#1d4f96}
+.evdetail .big{font-size:22px}
+.evcard .btn{position:relative;min-width:160px}
+.evsuspense{position:relative;font-size:21px;font-weight:900;color:#fff;letter-spacing:.12em;margin:12px 0 6px;animation:evSuspense .45s ease-in-out infinite alternate}
+@keyframes evSuspense{from{transform:scale(1);opacity:.65}to{transform:scale(1.1);opacity:1}}
+.evcard.stage1 .evtitle{animation:evJoy .5s ease-in-out infinite alternate}
+@keyframes evJoy{from{transform:scale(1)}to{transform:scale(1.07)}}
+.evcard.stage1 .evpaw{animation:evJoy .5s ease-in-out infinite alternate}
+.evcard.stage1 .evflavor,.evcard.stage1 .evdetail,.evcard.stage1 .btn{display:none}
+.evcard:not(.stage1) .evsuspense{display:none}
+.evroulette{position:relative;display:none;width:min(300px,88%);height:144px;margin:14px auto 4px;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.95);border:3px solid var(--gold);box-shadow:inset 0 18px 22px rgba(18,41,77,.25),inset 0 -18px 22px rgba(18,41,77,.25)}
+.evcard.rolling .evroulette{display:block}
+.evcard.rolling .evflavor,.evcard.rolling .evdetail,.evcard.rolling .btn{display:none}
+.evstrip{will-change:transform}
+.evitem{height:48px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:19px;font-weight:900;color:#1c2430;border-bottom:1px dashed #dde4ee}
+.evitem small{font-size:12px;font-weight:700;opacity:.75}
+.evitem.k-up{background:#fff3c4}.evitem.k-kiai{background:#ffe3c2}.evitem.k-all{background:#dbeafe}
+.evitem.k-kaigan{background:linear-gradient(90deg,#f5d0fe,#fde68a)}.evitem.k-weak{background:#ccfbf1}.evitem.k-down{background:#fee2e2}
+.evitem.k-focus{background:#fef08a}.evitem.k-mental{background:#e0e7ff}.evitem.k-recover{background:#dcfce7}.evitem.k-fatigue{background:#e7e5e4}
+.evitem.k-dice{background:linear-gradient(90deg,#fde68a,#fff3c4)}.evitem.k-muscle{background:#fed7aa}.evitem.k-income{background:#bbf7d0}
+.evitem.k-practice{background:#fecaca}.evitem.k-golden{background:linear-gradient(90deg,#f59e0b,#fde68a,#f59e0b)}
+.evitem.k-tail{background:#f2d3ce}.evitem.k-rain{background:#dbeafe}.evitem.k-rivaltrain{background:#fef08a}.evitem.k-number{background:#e0e7ff}
+.dicebig{font-size:68px;line-height:1.25;color:#8a5d00;text-shadow:0 2px 0 #fde68a}
+.dicebig.rolling{animation:diceShake .16s ease-in-out infinite alternate}
+@keyframes diceShake{from{transform:rotate(-9deg) scale(1)}to{transform:rotate(9deg) scale(1.12)}}
+.evcard.golden{border-color:#ffd94d;box-shadow:0 0 34px rgba(255,217,77,.95),0 18px 50px rgba(0,0,0,.5)}
+.rank{display:inline-block;min-width:22px;text-align:center;border-radius:6px;padding:1px 4px;font-weight:900;font-size:13px;line-height:1.35;color:#fff;vertical-align:1px}
+/* ランク色はぱぐスタのネイビー×ゴールド＋ぱぐおの頬ピンク（#f2d3ce）・クリーム（#f8f4eb）・耳のチャコール基調の独自配色 */
+.rank-S{background:linear-gradient(180deg,#ffd94d,#c9971f);color:#3a2a00;box-shadow:0 0 8px rgba(232,185,62,.9);border:1px solid #8a5d00}
+.rank-A{background:#12294d;color:#ffd94d;border:1px solid #e8b93e}
+.rank-B{background:#14666b;color:#fff;border:1px solid #0d4a4e}
+.rank-C{background:#c96f7b;color:#fff;border:1px solid #a85461}
+.rank-D{background:#5b7fa6;color:#fff;border:1px solid #44638a}
+.rank-E{background:#8a7a63;color:#fff;border:1px solid #6f6049}
+.rank-F{background:#f2d3ce;color:#7a3b42;border:1px solid #ddb3ad}
+.rank-G{background:#f8f4eb;color:#6a7686;border:1px solid #d8d2c4}
+.paguo-line{display:flex;gap:8px;align-items:center;margin:10px 0 2px;background:#fdf8ec;border:1px solid #f0d98c;border-radius:11px;padding:7px 10px}
+.paguo-line svg{flex:0 0 40px;width:40px;height:40px}
+.paguo-line .say{font-size:12.5px;line-height:1.6;color:#5c4a12}
+.paguo-line .say b{color:#12294d}
+.evpaguo{position:relative;width:54px;height:54px;margin:0 auto}
+.rankline{font-size:11px;line-height:1.9;color:var(--ink)}
+.rankline .rank{min-width:17px;font-size:10px;padding:0 3px}
+.slot .rankline{font-size:10px;line-height:1.8}
+.evframe{position:absolute;left:0;right:0;top:48px;height:48px;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);background:rgba(255,217,77,.16);pointer-events:none}
+.evframe:before,.evframe:after{content:"▶";position:absolute;top:50%;transform:translateY(-50%);color:var(--gold2);font-size:18px}
+.evframe:before{left:6px}.evframe:after{right:6px;content:"◀"}
+.items{display:grid;grid-template-columns:1fr;gap:8px;margin:10px 0}
+.item{border:1px solid var(--line);border-radius:11px;padding:9px 10px;background:#fbfcfe;text-align:left}
+.item .iname{font-weight:800;font-size:14px;color:var(--navy)}
+.item .idesc{font-size:12px;color:var(--mut);line-height:1.6;margin:2px 0 7px}
+.item .irow{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.item button{padding:8px 11px;font-size:12.5px}
+.item .cnt{font-size:12.5px;font-weight:700}
+.item.armed{border-color:var(--gold);background:#fff8e1;box-shadow:0 0 0 2px rgba(232,185,62,.35)}
+.orderlist{margin:6px 0 2px}
+.orderrow{display:flex;gap:7px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:7px 9px;margin-bottom:6px;background:#fbfcfe;font-size:13px}
+.orderrow .ono{font-weight:900;color:var(--navy);min-width:52px}
+.orderrow .onm{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.orderrow button{padding:5px 9px;font-size:13px}
+.suggest{border:1px solid #f0d98c;background:#fff8e1;border-radius:11px;padding:10px 12px;margin-top:10px;font-size:13px;line-height:1.7}
+.suggest button{padding:7px 10px;font-size:12.5px;margin-left:6px}
+.teamtitle{font-size:12px;color:#ffd94d;font-weight:800;margin-top:3px;line-height:1.5}
+.slot .subok{color:#0d6b3e;font-size:11px;font-weight:700}
+.evcard.revealed .evflavor,.evcard.revealed .evdetail,.evcard.revealed .btn{animation:evReveal .45s cubic-bezier(.2,1.5,.35,1) both}
+@keyframes evReveal{0%{transform:translateY(16px) scale(.92);opacity:0}100%{transform:translateY(0) scale(1);opacity:1}}
+
+/* 育成中は一画面固定（Ikeda 2026-12-22）：他セクションを隠し、育成に必要な要素だけを圧縮して上下スクロールなしに収める */
+body.training-mode{height:100dvh;overflow:hidden}
+body.training-mode .wrap{height:100dvh;padding:6px 8px;display:flex;flex-direction:column}
+body.training-mode .wrap>*:not(#sec-training):not(.evoverlay){display:none!important}
+body.training-mode #sec-training{flex:1;min-height:0;margin:0;padding:9px 11px;display:flex;flex-direction:column;overflow:hidden}
+body.training-mode #sec-training h2{font-size:15px;margin:0}
+body.training-mode #tr-meta{font-size:11px;line-height:1.45}
+body.training-mode .progress{height:5px;margin:4px 0 1px}
+body.training-mode #tr-count{font-size:11px;line-height:1.45}
+body.training-mode .ability{margin:3px 0}
+body.training-mode .ability .ahead{font-size:12px;margin-bottom:1px}
+body.training-mode .ability .ahead b{font-size:14px}
+body.training-mode .bar{height:6px}
+body.training-mode .reels{margin:6px 0 4px}
+body.training-mode .reel{padding:5px 2px 4px;border-radius:10px}
+body.training-mode .reel .rnum{font-size:29px;line-height:1.15}
+body.training-mode .reel .rplus{min-height:13px;font-size:10.5px}
+body.training-mode #tr-banner{display:block;visibility:hidden;min-height:31px;margin:3px 0;padding:5px 9px;font-size:12px;line-height:1.45}
+body.training-mode #tr-banner.show{visibility:visible}
+body.training-mode #tr-banner:not(.show){visibility:visible;background:#f7f9fc;color:var(--mut);border:1px dashed var(--line);text-align:center}
+body.training-mode #tr-banner:not(.show)::after{content:"ルーレットを回すと全能力が上がるし！"}
+body.training-mode .paguo-line{margin:2px 0;padding:3px 8px}
+body.training-mode .paguo-line svg{flex-basis:29px;width:29px;height:29px}
+body.training-mode .paguo-line .say{font-size:11.5px;line-height:1.45}
+body.training-mode .chance{margin:4px 0 0;padding:4px 8px;font-size:11.5px;line-height:1.45}
+body.training-mode .grp{margin:6px 0 4px;font-size:11.5px}
+body.training-mode .items{grid-template-columns:1fr 1fr 1fr;gap:6px;margin:0}
+body.training-mode .item{padding:6px 7px}
+body.training-mode .item .iname{font-size:11.5px;line-height:1.35;min-height:31px}
+body.training-mode .item .idesc{display:none}
+body.training-mode .item .irow{gap:4px}
+body.training-mode .item .cnt{font-size:11px;width:100%}
+body.training-mode .item button{padding:5px 6px;font-size:10.5px;flex:1}
+body.training-mode #btn-spin{padding:12px;font-size:16px;margin-top:7px}
+body.training-mode .tr-subrow{display:flex;gap:6px;margin-top:6px}
+body.training-mode .tr-subrow .btn{flex:1;padding:7px 8px;font-size:12px}
+body.training-mode .tr-longnote,body.training-mode .evlog{display:none!important}
+body.training-mode .tr-compact-note{font-size:10.5px;color:var(--mut);line-height:1.5;margin-top:5px}
+body.training-mode #tr-finish{margin-top:6px!important}
+body.training-mode #tr-finish-msg{padding:7px 9px;font-size:12px;line-height:1.55;margin:0 0 6px}
+body.training-mode #tr-finish label.lab{margin:2px 0 3px}
+body.training-mode #tr-finish select{padding:8px;font-size:14px}
+body.training-mode #tr-finish .row{margin-top:7px!important}
+body.training-mode #tr-finish .btn{padding:9px 13px;font-size:13px}
+@media (max-height:720px){
+  body.training-mode .ability{margin:2px 0}
+  body.training-mode .bar{height:5px}
+  body.training-mode .reel .rnum{font-size:26px}
+  body.training-mode #tr-banner{min-height:28px}
+  body.training-mode .paguo-line svg{flex-basis:25px;width:25px;height:25px}
+  body.training-mode .item .iname{min-height:28px}
+  body.training-mode #btn-spin{padding:10px}
+  .evcard{padding:16px 14px 14px}
+  .evpaguo{width:38px;height:38px}
+  .evtitle{font-size:clamp(29px,9vw,42px);margin-bottom:4px}
+  .evflavor{font-size:14px;margin-bottom:8px}
+  .evdetail{padding:9px;font-size:13.5px;line-height:1.6;margin-bottom:10px}
+  .evsuspense{font-size:18px;margin:7px 0 3px}
+}
+
+body.training-mode #btn-spin{margin-top:auto}
+body.training-mode .item .iname{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.training-mode .item button{white-space:nowrap}
+@media (max-height:720px){
+  body.training-mode #sec-training{padding:7px 10px}
+  body.training-mode .ability{margin:1px 0}
+  body.training-mode .ability .ahead{font-size:11.5px;line-height:1.3}
+  body.training-mode .ability .ahead b{font-size:13px}
+  body.training-mode .bar{height:4px}
+  body.training-mode .reels{margin:4px 0 2px}
+  body.training-mode .reel{padding:4px 1px 3px}
+  body.training-mode .reel .rlab{font-size:9px}
+  body.training-mode .reel .rnum{font-size:23px}
+  body.training-mode .reel .rplus{min-height:11px;font-size:10px}
+  body.training-mode #tr-banner{min-height:27px;padding:4px 8px;font-size:11px;margin:2px 0}
+  body.training-mode .paguo-line{padding:2px 7px}
+  body.training-mode .paguo-line svg{flex-basis:22px;width:22px;height:22px}
+  body.training-mode .paguo-line .say{font-size:11px}
+  body.training-mode .chance{padding:3px 7px;font-size:10.5px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  body.training-mode .grp{margin:5px 0 3px;font-size:10.5px;line-height:1.45}
+  body.training-mode .item{padding:5px 6px}
+  body.training-mode .item .iname{font-size:10.5px;min-height:0;line-height:1.3}
+  body.training-mode .item .cnt{font-size:10.5px}
+  body.training-mode .item button{padding:4px 2px;font-size:10px}
+  body.training-mode #btn-spin{padding:9px;font-size:15px}
+  body.training-mode .tr-subrow{margin-top:5px}
+  body.training-mode .tr-subrow .btn{padding:6px 8px;font-size:11.5px}
+  body.training-mode .tr-compact-note{font-size:10px;line-height:1.45;margin-top:4px}
+}
+
+body.training-mode.done-mode .paguo-line,body.training-mode.done-mode .chance,body.training-mode.done-mode .grp,body.training-mode.done-mode .items,body.training-mode.done-mode .tr-subrow{display:none!important}
+
+/* モバイル見やすさ改善（Ikeda 2026-12-22）：ステータス欄の縦潰れ修理・文字と余白・タップ領域 */
+.status{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center}
+.iconframe{width:52px;height:52px;flex:none}
+.status .nums{min-width:0;font-size:13.5px;line-height:1.8}
+.teampower{min-width:0;max-width:118px}
+.teamtitle{overflow-wrap:anywhere}
+.top h1{font-size:20px;line-height:1.45}
+.top .sub{font-size:13px;line-height:1.8;opacity:1;color:#dbe6f2}
+.top .sub a{display:inline-block;padding:2px 4px;font-weight:700}
+.card{padding:16px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:13.5px;line-height:1.85;color:#526174}
+label.lab{font-size:13.5px;font-weight:700;color:var(--ink);margin:14px 0 5px}
+input[type=text],select{font-size:16px;padding:13px;min-height:50px}
+.seg button{min-height:50px;font-size:16px}
+.btn{min-height:46px}
+.row .btn{flex:1;text-align:center}
+.grp{font-size:14px;margin:16px 0 8px}
+.slot{padding:11px}
+.slot .nm{font-size:15px}
+.slot .tot{font-size:13px}
+.rankline{font-size:11.5px;line-height:2}
+.slot .rankline{font-size:11px}
+.orderrow{font-size:14px;padding:9px 10px}
+.orderrow button{min-width:44px;min-height:40px}
+.past .meta{font-size:12.5px;line-height:1.7}
+.past button{min-height:42px}
+details summary{font-size:15px;padding:12px 0}
+details+details{border-top:1px solid var(--line);margin-top:6px}
+.item .iname{font-size:15px}
+.item .idesc{font-size:13.5px;line-height:1.75}
+.item button{min-height:42px;font-size:13px}
+.type-desc{font-size:13.5px;line-height:1.8;padding:10px 12px}
+body.training-mode #sec-training h2{font-size:17px}
+body.training-mode #tr-meta,body.training-mode #tr-count{font-size:12.5px;line-height:1.55}
+body.training-mode .ability .ahead{font-size:13.5px}
+body.training-mode .bar{height:7px}
+body.training-mode .reel .rlab{font-size:11px}
+body.training-mode #tr-banner{font-size:12.5px}
+body.training-mode .paguo-line .say{font-size:12.5px;line-height:1.55}
+body.training-mode .chance{font-size:12.5px;white-space:normal;overflow:visible;text-overflow:clip}
+body.training-mode .grp{font-size:12.5px}
+body.training-mode .item .iname{font-size:12px}
+body.training-mode .item button{min-height:36px;font-size:11px}
+body.training-mode #btn-spin{min-height:56px;font-size:17px}
+body.training-mode .tr-subrow .btn{min-height:44px;font-size:12.5px}
+body.training-mode .tr-compact-note{font-size:11.5px}
+.tailmark{left:2px;right:auto;top:-15px;width:26px;height:26px}
+body.training-mode .item .irow{display:grid;grid-template-columns:1.4fr .8fr;gap:4px}
+body.training-mode .item .cnt{grid-column:1/-1;width:auto}
+body.training-mode .item button{min-width:0;padding:5px 1px;font-size:10px;white-space:nowrap}
+@media (max-height:720px){
+  body.training-mode .ability .ahead{font-size:12.5px}
+  body.training-mode .chance{font-size:11.5px;white-space:normal;overflow:visible;text-overflow:clip}
+  body.training-mode .item button{min-height:32px}
+  body.training-mode #btn-spin{min-height:50px}
+}
+/* 選手表記の見やすさ改善（Ikeda 2026-12-23）：枠幅の崩れ・能力名の途中改行・選手名の省略を直す */
+.slots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.slot{min-width:0;color:var(--ink);font-family:inherit}
+.slot>*{display:block}
+.slot .pos{font-size:11.5px;line-height:1.55;overflow-wrap:anywhere}
+.slot .nm{font-size:16px;line-height:1.35;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;margin:3px 0}
+.slot .tot{font-size:13px;line-height:1.55}
+.slot .tot b{font-size:17px;font-variant-numeric:tabular-nums}
+.rankline{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;line-height:1.4}
+.rankline .ab{display:inline-flex;align-items:center;gap:3px;white-space:nowrap;background:#eef2f8;border:1px solid var(--line);border-radius:7px;padding:2px 5px;font-size:11.5px;color:var(--ink)}
+.rankline .abn{color:var(--mut);font-weight:700}
+.rankline .ab b{font-size:13px;font-variant-numeric:tabular-nums}
+.rankline .ab small{font-size:10.5px;color:var(--mut);font-variant-numeric:tabular-nums}
+.rankline .rank{min-width:18px;font-size:11px;padding:0 3px}
+.slot .rankline{font-size:11.5px;line-height:1.4}
+.past{flex-wrap:wrap;row-gap:7px;padding:13px 0}
+.past .info{flex:1 1 100%}
+.past .nm{font-size:16px;line-height:1.4;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+.past .meta{font-size:13px;line-height:1.65;margin-top:2px}
+.past .tot{font-size:19px;font-variant-numeric:tabular-nums;margin-right:auto}
+.past .tot::before{content:"合計 ";font-size:12px;font-weight:700;color:var(--mut)}
+.past button{min-width:88px}
+.orderrow{font-size:14.5px;line-height:1.45}
+.orderrow .ono{background:#eef2f8;border:1px solid var(--line);border-radius:7px;padding:3px 6px;text-align:center;white-space:nowrap}
+.orderrow .onm{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+.reel .rlab{white-space:nowrap;font-size:10.5px;letter-spacing:-.04em}
+.ability .ahead{align-items:center;gap:8px}
+.ability .ahead>span{font-weight:700;white-space:nowrap}
+.ability .ahead b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ability .ahead small{font-size:11px;color:var(--mut);font-weight:700}
+body.training-mode #tr-title{line-height:1.35;overflow-wrap:anywhere}
+body.training-mode #tr-meta{overflow-wrap:anywhere}
+@media (max-width:480px){
+  .slots{grid-template-columns:minmax(0,1fr)}
+  .slot{padding:11px 12px}
+  .slot .nm{font-size:17px}
+  .past button{flex:1}
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#101722;--card:#1a2434;--ink:#eef2f7;--mut:#b7c2d1;--line:#34445c}
+  .note{color:#c2cddd}
+  .slot,.item,.orderrow,.type-desc{background:#141e2d}
+  input[type=text],select,.seg button{background:#141e2d;color:var(--ink)}
+  .btn.ghost{background:#243248;color:#e8eef7}
+  .slot .tot b,.past .tot,.grp,.item .iname,.orderrow .ono,details summary,.evlog h3{color:#ffd968}
+  .paguo-line{background:#2b2517;border-color:#6b5716}
+  .paguo-line .say{color:#f0dfae}
+  .paguo-line .say b{color:#ffd968}
+  .chance,.suggest{background:#2b2517;color:#ffd968;border-color:#6b5716}
+  .item.armed{background:#3a2f10;color:#f0dfae}
+  .bar,.progress{background:#2a3850}
+  body.training-mode #tr-banner:not(.show){background:#141e2d;color:#c2cddd}
+  .banner.up{background:#e6f6ee;color:#0d6b3e}
+  .banner.down{background:#fdeaea;color:#a12c2c}
+  .banner.info{background:#eaf1fd;color:#1d4f96}
+  .rankline .ab{background:#101a2a;border-color:#34445c;color:#eef2f7}
+  .rankline .abn,.rankline .ab small{color:#b7c2d1}
+  .orderrow .ono{background:#101a2a;border-color:#34445c}
+  .past .tot::before{color:#b7c2d1}
+}
+
+@media (prefers-color-scheme:dark){
+}
+
+/* 相棒キャラ（Ikeda 2026-12-23）：2枠装備・ガチャ・タッグ。枠の大きさはみんな同じ（64px四方・カード高さ統一） */
+.partner-slots{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:8px;margin:10px 0}
+.pslot{border:2px solid var(--line);border-radius:13px;padding:10px;background:#fbfcfe;text-align:center;min-width:0;height:100%;box-sizing:border-box}
+.pslot.filled{border-color:var(--gold);background:#fff8e1}
+.pslot.locked{opacity:.75;background:#f1f4f9}
+.pslot .pno{font-size:11px;font-weight:800;color:var(--mut)}
+.pslot .pava{width:64px;height:64px;margin:4px auto}
+.pslot .pava svg,.pslot .pava img{width:100%;height:100%;display:block}
+.pslot .pname{font-weight:800;font-size:14.5px;line-height:1.4;overflow-wrap:anywhere}
+.pstars{color:#c9971f;font-size:14px;letter-spacing:1px;line-height:1.4}
+.pstars .off{color:#cfd8e4}
+.pslot .pdesc,.pcard .pdesc{font-size:11.5px;color:var(--mut);line-height:1.6;margin:3px 0}
+.pslot select{margin-top:6px;padding:9px;font-size:14px;min-height:44px}
+.tagbanner{border:2px solid var(--gold);background:linear-gradient(180deg,#fff3c4,#ffe9a8);color:#5c4300;border-radius:12px;padding:10px 12px;font-weight:800;font-size:14px;line-height:1.65;margin:10px 0;text-align:center}
+.gacha-result{border:2px solid var(--gold);border-radius:14px;padding:14px;text-align:center;margin:10px 0;background:#fff8e1;color:#1c2430}
+.gacha-result .pava{width:64px;height:64px;margin:0 auto}
+.gacha-result .pava svg,.gacha-result .pava img{width:100%;height:100%;display:block}
+.gacha-result .gname{font-size:19px;font-weight:900;line-height:1.4}
+.gacha-result.star5{background:linear-gradient(160deg,#ffe9a8,#fff8e1 55%,#f5d0fe);box-shadow:0 0 22px rgba(232,185,62,.85)}
+.gacha-result.star4{background:linear-gradient(160deg,#dbeafe,#fff8e1)}
+@keyframes gachaPop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.06)}100%{transform:scale(1);opacity:1}}
+.gacha-result.pop{animation:gachaPop .5s cubic-bezier(.2,1.5,.35,1) both}
+.partner-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:8px;margin:10px 0}
+.pcard{border:1px solid var(--line);border-radius:12px;padding:9px 7px;background:#fbfcfe;text-align:center;min-width:0;height:100%;box-sizing:border-box}
+.pcard .pava{width:64px;height:64px;margin:0 auto}
+.pcard .pava svg,.pcard .pava img{width:100%;height:100%;display:block}
+.pcard .pname{font-weight:800;font-size:12.5px;line-height:1.4;overflow-wrap:anywhere}
+.pcard.unowned{opacity:.55}
+.pcard.unowned .pava{filter:grayscale(1)}
+.pcard .pcnt{font-size:11px;font-weight:700;color:var(--navy)}
+.shopbox{border:1px dashed var(--gold2);border-radius:12px;padding:11px 12px;margin:10px 0;background:#fffdf4;font-size:13.5px;line-height:1.75;color:#1c2430}
+.pcard.star1,.pslot.filled.star1{background:linear-gradient(160deg,#f4f8ec,#e6f0d8);border-color:#b7cf9a}
+.pcard.star2,.pslot.filled.star2{background:linear-gradient(160deg,#eaf3ff,#d3e6fd);border-color:#8fb8ea}
+.pcard.star3,.pslot.filled.star3{background:linear-gradient(160deg,#f1eafd,#dccdf7);border-color:#a98fd8}
+.pcard.star4,.pslot.filled.star4{background:linear-gradient(160deg,#fff3d6,#f3d98b);border-color:#c9971f;box-shadow:0 0 10px rgba(201,151,31,.45)}
+.pcard.star5,.pslot.filled.star5{background:linear-gradient(150deg,#ffe9a8,#fff3c4 45%,#f5c6e8);border:2px solid #e8b93e;box-shadow:0 0 16px rgba(232,185,62,.8)}
+.pcard,.pslot.filled{color:#1c2430}
+.pcard .pdesc,.pslot.filled .pdesc{color:#526174}
+.pcard .pcnt{color:#12294d}
+.gacha-result.star1{background:linear-gradient(160deg,#f4f8ec,#e6f0d8)}
+.gacha-result.star2{background:linear-gradient(160deg,#eaf3ff,#d3e6fd)}
+.gacha-result.star3{background:linear-gradient(160deg,#f1eafd,#dccdf7)}
+@media (max-width:480px){.partner-grid{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-color-scheme:dark){
+  .pslot{background:#141e2d}
+  .pslot.locked{background:#101a2a}
+  .pslot:not(.filled) .pdesc{color:#b7c2d1}
+  .shopbox{background:#2b2517;color:#f0dfae}
+  .gacha-result{color:#1c2430}
+  .gacha-result .pdesc{color:#526174}
+}
+.f18{border:3px solid #c9a227;background:linear-gradient(180deg,#fff8e1,#fff3c4);color:#1c2430}
+.f18 h2{color:#12294d;font-size:19px;line-height:1.5}
+.f18 .note{color:#3d4a5c}
+.f18-prog{font-size:17px;font-weight:900;color:#12294d;margin:10px 0}
+.f18-state{font-size:19px;font-weight:900;line-height:1.55;color:#12294d;background:#fff;border:3px solid #c23a32;border-radius:12px;padding:13px;text-align:center;margin:10px 0}
+.f18-apply{display:block;width:100%;padding:22px 12px;font-size:22px;font-weight:900;border:3px solid #7a1f1a;border-radius:14px;background:linear-gradient(180deg,#ff5a4d,#c23a32);color:#fff;cursor:pointer;box-shadow:0 6px 18px rgba(194,58,50,.45)}
+.f18-code{font-size:21px;font-weight:900;letter-spacing:1px;color:#12294d;background:#fff;border:2px dashed #c9971f;border-radius:12px;padding:13px;text-align:center;margin:10px 0;overflow-wrap:anywhere}
+.f18 input[type=text]{width:100%;box-sizing:border-box;padding:14px;border:1px solid #c9b458;border-radius:10px;font-size:16px;background:#fff;color:#1c2430;margin:6px 0}
+.f18-msg{font-size:14px;font-weight:700;line-height:1.7;margin:8px 0;color:#12294d}
+@media (prefers-color-scheme:dark){.f18{background:linear-gradient(180deg,#2b2517,#3a2f10);color:#f0dfae}.f18 h2,.f18-prog{color:#ffd968}.f18 .note{color:#e8dcc0}.f18-state,.f18-code{background:#141e2d;color:#ffd968}.f18 input[type=text]{background:#141e2d;color:#eef2f7}.f18-msg{color:#ffd968}}
+
+/* 開始画面コンパクト化（Ikeda 2026-12-24）：題名→名前/種類/ポジション/タイプ→キャラ2枠→開始ボタン */
+#sec-create{padding:14px}
+#sec-create h2{font-size:19px;margin:0 0 10px;text-align:center;color:var(--navy)}
+.create-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+.create-grid .fld{min-width:0}
+.create-grid label.lab{margin:0 0 3px;font-weight:700}
+.create-grid input[type=text],.create-grid select{padding:10px;font-size:15px;min-height:46px}
+.create-grid .seg button{padding:10px 6px;min-height:46px}
+#sec-create .type-desc{margin-top:8px;padding:7px 10px;line-height:1.55}
+.create-rules{margin:8px 0 0}
+.create-rules summary{font-size:12.5px}
+.create-rules .note{margin-top:4px}
+.create-chars{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 10px}
+.create-char{border:2px dashed #c9b458;border-radius:14px;background:#fffdf4;color:#5c4a12;min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 6px;text-align:center;box-sizing:border-box}
+.create-char .cava{width:52px;height:52px;border:2px solid #e8d48a;border-radius:50%;background:#fff8e1;color:#a8831a;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1}
+.create-char .cname{font-size:13px;font-weight:800;color:#7a5b00}
+.create-char .cstate{font-size:11.5px;font-weight:700;color:#8a7a4a}
+#btn-create{padding:19px 14px;font-size:20px;font-weight:900;border-radius:14px;border:2px solid #8a5d00;box-shadow:0 6px 18px rgba(201,151,31,.45);letter-spacing:.02em}
+#btn-create:active{transform:translateY(1px)}
+@media (max-width:480px){
+  #sec-create{padding:12px}
+  #sec-create h2{font-size:18px;margin-bottom:8px}
+  .create-grid{gap:7px 8px}
+  .create-grid .fld-name,.create-grid .fld-type{grid-column:1/-1}
+  .create-grid input[type=text],.create-grid select{padding:9px 8px;font-size:14.5px}
+  .create-char{min-height:96px}
+  #btn-create{padding:18px 10px;font-size:19px}
+}
+@media (prefers-color-scheme:dark){
+  #sec-create h2{color:#ffd968}
+  .create-char{background:#2b2517;border-color:#6b5716;color:#f0dfae}
+  .create-char .cava{background:#141e2d;border-color:#6b5716;color:#ffd968}
+  .create-char .cname{color:#ffd968}
+  .create-char .cstate{color:#d8c690}
+}
+
+/* マイチーム入口化（Ikeda 2026-12-24）：育成画面は入口カード、編成はマイチームページ（team.html） */
+#sec-team,#sec-past{display:none}
+body.team-mode #sec-team,body.team-mode #sec-past{display:block}
+body.team-mode #sec-create,body.team-mode #sec-training,body.team-mode #sec-partners,body.team-mode #sec-team-entry,body.team-mode #sec-f18{display:none!important}
+#sec-team-nav{display:none}
+body.team-mode #sec-team-nav{display:block}
+.team-entry{display:flex;align-items:center;gap:12px}
+.team-entry .te-main{flex:1;min-width:0}
+.team-entry h2{margin:0 0 3px;font-size:17px;color:var(--navy)}
+.team-entry .te-sub{font-size:12.5px;color:var(--mut);line-height:1.6}
+.team-entry .te-sub b{color:var(--navy)}
+.team-entry a.te-btn{flex:0 0 auto;text-decoration:none;text-align:center;padding:14px 16px;font-size:15px;border-radius:12px}
+.team-nav{display:flex;flex-wrap:wrap;gap:8px}
+.team-nav a{flex:1 1 30%;text-align:center;text-decoration:none;padding:11px 4px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:var(--navy);background:#f7f9fc;line-height:1.4}
+.team-nav a.main{background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2a00;border-color:#8a5d00}
+@media (max-width:480px){
+  .team-entry{gap:9px}
+  .team-entry a.te-btn{padding:13px 12px;font-size:14px}
+  .team-nav a{flex-basis:45%}
+}
+@media (prefers-color-scheme:dark){
+  .team-entry h2{color:#ffd968}
+  .team-entry .te-sub b{color:#ffd968}
+  .team-nav a{background:#141e2d;color:#e8eef7;border-color:#34445c}
+  .team-nav a.main{background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2a00}
+}
+</style>
+</head>
+<body class="team-mode">
+<div class="wrap">
+<section class="card f18 hidden" id="sec-f18" style="display:none" aria-hidden="true">
+  <h2></h2>
+  <div class="note">マイチームの<b>18枠すべて</b>を育成した選手で埋めて申請した人の中で、<b>一番最初に申請した1名</b>に<b></b>をプレゼントします。すでに18人埋めている人も申請できます。</div>
+  <div class="f18-prog" id="f18-prog">現在のチーム：- / 18人</div>
+  <div id="f18-notfull">
+    <div class="note"></div>
+  </div>
+  <div id="f18-ready" class="hidden">
+    <div class="f18-state">🎉 18人チーム完成！<br>下の赤いボタンを押してください</div>
+    <button class="f18-apply" id="f18-apply-btn" type="button"></button>
+    <div class="note" style="margin-top:10px">ボタンを押すだけで申請完了です。<b>ボタンを押した順番が先着順</b>です。書き込みなどは不要です。</div>
+  </div>
+  <div id="f18-applied" class="hidden">
+    <div class="f18-state">✅ 申請済みです</div>
+    <div class="note">あなたの申請コードです（この端末に保存されています）。申請ボタンはもう押す必要はありません。</div>
+    <div class="f18-code" id="f18-code"></div>
+    <div class="note">上の<b>申請コード</b></div>
+    <label class="lab" for="f18-redeem">受け取りコード（申請コードを入力してください）</label>
+    <input type="text" id="f18-redeem" placeholder="T18-XXXX-XXXX" autocomplete="off">
+    <button class="btn gold big" id="f18-claim-btn" type="button"></button>
+    <div class="f18-msg" id="f18-msg"></div>
+  </div>
+  <div id="f18-claimed" class="hidden">
+    <div class="f18-state"></div>
+    <div class="f18-msg">おめでとうございます！この企画での手続きは完了しています。</div>
+  </div>
+  <div id="f18-closed" class="hidden">
+    <div class="f18-state">この企画は終了しました</div>
+    <div class="f18-msg" id="f18-closed-msg"></div>
+    <div id="f18-closed-redeem" class="hidden"><div class="note">当選した人は、自分の申請コードを受け取りコード欄に入力して受け取れます。</div></div>
+  </div>
+</section>
+<header class="top">
+  <h1>🐾 育成しっぽルーレット（試作）</h1>
+  <div class="sub">新作・試作版です。最初の1人はルーレット無料、2人目から1回2Pです。アイテム購入は本番のぱぐスタP残高から消費します（称号は累計判定で下がりません）。仕様は予告なく変わる場合があります。<a href="./" style="color:#ffd968">入口・遊び方へ</a>／<a href="/points/earn/" style="color:#ffd968">ポイントを貯める</a></div>
+  <div class="status">
+    <div class="iconframe">アイコン<br>準備中</div>
+    <div class="nums">
+      ぱぐスタP残高 <b id="st-balance">0</b>P<br>
+      累計ポイント <b id="st-earned">0</b>P<br>
+      称号 <b id="st-title">入団したて</b>
+    </div>
+    <div class="teampower">
+      <div class="tpsub">チーム力</div>
+      <div class="tp" id="st-power">0</div>
+      <div class="teamtitle" id="st-teamtitle"></div>
+      <div class="tpsub" id="st-partner"></div>
+    </div>
+  </div>
+  <div class="row" style="margin-top:10px">
+    <a class="btn gold" href="/points/earn/" style="text-decoration:none">ポイントを貯める</a>
+    <button class="btn ghost" id="btn-image">チームカード画像を作る</button>
+  </div>
+  <canvas id="cardimg" width="1200" height="675"></canvas>
+  <div class="row hidden" id="img-actions" style="margin-top:8px">
+    <button class="btn" id="btn-save-img">画像を保存</button>
+    <button class="btn ghost" id="btn-copy-post">投稿文をコピー</button>
+  </div>
+</header>
+
+<section class="card hidden" id="sec-training" style="position:relative">
+  <h2 id="tr-title">育成中</h2>
+  <div class="note" id="tr-meta"></div>
+  <div class="progress"><i id="tr-prog" style="width:0%"></i></div>
+  <div class="note" id="tr-count"></div>
+  <div id="tr-abilities"></div>
+  <div class="reelwrap"><div class="reels" id="tr-reels"></div><div class="tailmark" id="tail-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><ellipse class="tailbase" cx="13" cy="29" rx="10" ry="7"/><path class="curl" d="M18 27c10 1 15-6 11-12-3-5-11-4-12 1-1 4 4 7 8 5"/></svg></div></div>
+  <div class="banner" id="tr-banner"></div>
+  <div class="paguo-line"><svg viewBox="0 0 64 64" role="img" aria-label="ぱぐお"><ellipse cx="13" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(14 13 26)"/><ellipse cx="51" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(-14 51 26)"/><ellipse cx="32" cy="34" rx="21" ry="20" fill="#f8f4eb" stroke="#d8d2c4"/><path d="M50 50c8 0 11-7 7-11-3-3-8-1-8 3 0 3 4 4 6 2" fill="none" stroke="#4d4f4e" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="32" cy="22" rx="13" ry="9" fill="#fff"/><path d="M18 34q5-3 10 0M36 34q5-3 10 0" fill="none" stroke="#4d4f4e" stroke-width="2.6" stroke-linecap="round"/><circle cx="23" cy="37" r="1.8" fill="#4d4f4e"/><circle cx="41" cy="37" r="1.8" fill="#4d4f4e"/><ellipse cx="17" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><ellipse cx="47" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><path d="M29 43q3-2 6 0q-1 3-3 3q-2 0-3-3Z" fill="#4d4f4e"/><path d="M32 46v3M32 49q-3 3-6 1M32 49q3 3 6 1" fill="none" stroke="#4d4f4e" stroke-width="2" stroke-linecap="round"/></svg><div class="say"><b>ぱぐお</b>「<span id="paguo-say">強がるけど、しっぽは正直だし。今日も回すし？</span>」</div></div>
+  <div class="chance" id="tr-chance"></div>
+  <div class="chance sure hidden" id="tr-kiai">🔥 気合い中：次のルーレットはいい数字が出やすい</div>
+  <div class="grp">育成アイテム（次の1回だけ有効）</div>
+  <div class="items" id="tr-items"></div>
+  <button class="btn gold big" id="btn-spin">ルーレットを回す（2P）</button>
+  <div class="tr-subrow">
+    <button class="btn ghost hidden" id="btn-early">ここで止めて完成させる</button>
+    <a class="btn gold hidden" id="btn-grant2" href="/points/earn/" style="text-decoration:none;text-align:center">ポイントを貯める（不足しています）</a>
+  </div>
+  <div class="tr-compact-note hidden" id="tr-compact-note">回転中はタップで早送りできます。</div>
+  <div class="note tr-longnote" style="margin-top:8px">ルーレットを回すと5つの能力が上がります。大きな数字ほど出にくく、育成タイプの中心能力は上がりやすく、中心でない能力は少し上がりにくくなります。能力にはSからGまでのランクが付き、投手の球速はkm/hでも表示します。たまにイベントが起き、しばらく出なければ次は必ず起きます。適性が変わったり、サブポジションを習得したりすることもあります。能力が高くなるほど伸びはゆるやかになります。途中で止めて完成させることもできます（止めたら作り直しはできません）。アイテムは次の1回だけ効きます。演出は毎回出るわけではなく、たまに出ます。リール回転中はボタンをタップすると早送りできます。</div>
+  <div class="evlog hidden" id="tr-evlog"><h3>イベント履歴</h3><ul id="tr-evlog-list"></ul></div>
+  <div id="tr-finish" class="hidden" style="margin-top:12px">
+    <div class="banner info show" id="tr-finish-msg"></div>
+    <label class="lab">チームのどこに入れる？</label>
+    <select id="tr-slot"></select>
+    <div class="row" style="margin-top:10px">
+      <button class="btn gold" id="btn-assign">チームに入れる</button>
+      <button class="btn ghost" id="btn-bench">入れずに過去選手へ</button>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="sec-create">
+  <h2>🐾 新しい選手を作る</h2>
+  <div class="create-grid">
+    <div class="fld fld-name">
+      <label class="lab" for="in-name">名前</label>
+      <input type="text" id="in-name" maxlength="12" placeholder="例：ぱぐお">
+    </div>
+    <div class="fld">
+      <label class="lab">選手の種類</label>
+      <div class="seg">
+        <button id="seg-fielder" class="on">野手</button>
+        <button id="seg-pitcher">投手</button>
+      </div>
+    </div>
+    <div class="fld">
+      <label class="lab" for="in-apt">ポジション</label>
+      <select id="in-apt"></select>
+    </div>
+    <div class="fld fld-type">
+      <label class="lab" for="in-type">選手タイプ</label>
+      <select id="in-type"></select>
+    </div>
+  </div>
+  <div class="type-desc" id="type-desc"></div>
+  <details class="create-rules">
+    <summary>育成のルール（最初に決めたら変えられません）</summary>
+    <div class="note">ポジションと選手タイプは最初に選択し、後から変えられません。育成は最初の1人だけ無料で、2人目から1回2P・1人20回まで（合計40P）です。アイテム購入は無料枠中もポイント消費です。20回回したら終わりで、作り直しはできません。育成タイプの中心能力は上がりやすくなりますが、中心でない能力は少し上がりにくくなり、適性でないポジションに入れると能力が下がります（サブポジ習得済みなら低下なし）。選手は過去選手一覧に50人まで残せます。50人に達したら、一覧から選手を選んで削除してから新しい選手を作ってください。</div>
+  </details>
+  <div class="create-chars" aria-label="キャラクター枠（準備中）">
+    <div class="create-char"><div class="cava" aria-hidden="true">🐾</div><div class="cname">キャラクター枠 1</div><div class="cstate">準備中</div></div>
+    <div class="create-char"><div class="cava" aria-hidden="true">🐾</div><div class="cname">キャラクター枠 2</div><div class="cstate">準備中</div></div>
+  </div>
+  <button class="btn gold big" id="btn-create">▶ この選手の育成を始める</button>
+  <div class="warn hidden" id="create-err"></div>
+</section>
+
+
+<section class="card" id="sec-team-entry">
+  <div class="team-entry">
+    <div class="te-main">
+      <h2>⚾ マイチーム</h2>
+      <div class="te-sub"><b id="te-filled">0 / 18人</b>・チーム力 <b id="te-power">0</b><br>編成・打順・先発ローテ・過去選手はマイチームページで。</div>
+    </div>
+    <a class="btn gold te-btn" href="team.html">マイチームを<br>開く ▶</a>
+  </div>
+</section>
+
+<section class="card" id="sec-team-nav">
+  <h2>⚾ マイチームページ</h2>
+  <div class="note" style="margin-bottom:9px">18人の編成、打順、先発ローテーション、過去選手一覧をここでまとめています。選手データはこの端末内に保存されます。</div>
+  <nav class="team-nav">
+    <a class="main" href="play.html">選手を作る・育てる</a>
+    <a href="#sec-team">マイチーム（18人）</a>
+    <a href="#sec-past">過去選手一覧</a>
+    <a href="./">入口・遊び方</a>
+    <a href="/games/">ゲーム一覧</a>
+    <a href="/points/earn/">ポイントを貯める</a>
+  </nav>
+</section>
+
+<section class="card hidden" id="sec-partners">
+  <h2>🐾 相棒キャラ</h2>
+  <div class="note">ガチャで引いた相棒キャラ（<b>ぱぐおの派生キャラ</b>が中心で、人間の相棒もいます）を<b>2枠</b>まで装備できます。相棒は<b>チーム力を上げ</b>、育成中のお助け能力も持っています。星が多い相棒ほどお助けは強くなります。特定の相棒同士を2枠にそろえると<b>スペシャルタッグ効果</b>が発動します。</div>
+  <div class="partner-slots" id="partner-slots"></div>
+  <div id="partner-tag"></div>
+  <div class="shopbox" id="partner-shop"></div>
+  <div class="grp">相棒ガチャ</div>
+  <div class="note" id="gacha-note"></div>
+  <div id="gacha-result"></div>
+  <button class="btn gold big" id="btn-gacha">相棒ガチャを引く</button>
+  <div class="note" style="margin-top:6px">星5の相棒はかなり出にくくなっています。同じ相棒が重なると「なかよし」が上がり、チーム力ボーナスが少し増えます。</div>
+  <div class="grp">相棒一覧（<span id="partner-owned-count">0</span> / 20）</div>
+  <div class="partner-grid" id="partner-grid"></div>
+  <details>
+    <summary>スペシャルタッグ一覧</summary>
+    <div class="note" id="partner-tag-list" style="margin-top:6px"></div>
+  </details>
+</section>
+
+<section class="card" id="sec-team">
+  <h2>マイチーム（18人）</h2>
+  <div id="team"></div>
+  <div id="team-suggest"></div>
+  <div class="grp">打順（野手9人）</div>
+  <div class="orderlist" id="batting-order"></div>
+  <div class="row"><button class="btn ghost" id="btn-auto-order">おすすめ打順に自動編成</button></div>
+  <div class="note" style="margin-top:6px">↑↓で打順を入れ替えられます。自動編成は、1番=走力とミート、2番=ミートとメンタル、3番=総合、4番=パワー、5番=パワーとミート、6〜9番=残りの総合順、という目安で並べます。</div>
+  <div class="grp">先発ローテーション（6人）</div>
+  <div class="orderlist" id="rotation"></div>
+  <div class="row"><button class="btn ghost" id="btn-auto-rotation">おすすめローテに自動編成</button></div>
+  <div class="note" style="margin-top:6px">↑↓でローテの順番を入れ替えられます。自動編成は合計の高い順（エースが先頭）です。</div>
+  <div class="note" style="margin-top:8px">枠をタップすると、その枠に入れられる過去選手から選べます。チーム力は18人の合計です（適性外では下がります）。適性でなくてもサブポジ習得済みなら低下なしで補完できます（枠に「サブポジ補完」と表示）。空き・適性外の枠には、下に補完候補が出ます。チーム力の節目でチーム称号が付きます（ぱぐスタPの称号とは別枠です）。</div>
+</section>
+
+<section class="card" id="sec-past">
+  <h2>過去選手一覧（<span id="past-count">0</span> / 50人）</h2>
+  <div id="past"></div>
+  <div class="note" id="past-empty">まだ選手がいません。上の「新しい選手を作る」から育成を始めてください。</div>
+</section>
+
+<section class="card">
+  <details>
+    <summary>育ち方について</summary>
+    <div class="note" style="margin-top:8px">大きな数字ほど出にくくなります。育成タイプの中心能力は上がりやすく、中心でない能力は少し上がりにくくなります。能力が高くなるほど、伸びはゆるやかになります。</div>
+    <div class="note" style="margin-top:8px">イベントは、能力が上がるものが多い一方で、たまに下がるものもあります。気合いが入ると次のルーレットはいい数字が出やすくなります。「…！？」の溜め演出や、リールが赤く光る演出が出ることもありますが、毎回出るわけではありません。</div>
+    <div class="note" style="margin-top:10px"><b>イベントの種類</b></div>
+    <div class="note" id="ev-prob-list" style="margin-top:4px"></div>
+  </details>
+  <details>
+    <summary>遊び方・注意事項</summary>
+    <div class="note">
+      ・18人チーム（先発6・中継ぎ2・抑え1・野手9）を作る「育成しっぽルーレット」の<b>試作</b>です。仕様は予告なく変更される場合があり、データの引き継ぎができない場合もあります。<br>
+      ・ルーレットは<b>最初の1人だけ無料</b>で、<b>2人目から1回2P</b>（1人20回で合計40P）を本番のぱぐスタP残高から消費します。アイテム購入は無料枠中も同じ残高から消費します。消費しても称号は下がりません（称号は累計獲得で判定）。<br>
+      ・ぱぐスタPは無償で付与されるポイントで、購入・課金で得るものではありません。現金・景品との交換はできません。<br>
+      ・選手データはこのブラウザ内に保存されます。ブラウザのデータを消すと選手も消え、復元できません。ポイント自体はぱぐスタPページの引継ぎコードで守れます。<br>
+      ・作り直しはできません（途中で止めて完成させることはできます）。消費したポイントは戻りません。<br>
+      ・アイコンは準備中です（入手方法は未定）。<br>
+      ・育成アイテムはぱぐスタPで買えて、次の1回だけ効きます（集中キャップ12P／きらめきドリンク8P／ぱぐおクッキー6P、最初に各1個配布）。
+    </div>
+    <button class="btn ghost" id="btn-reset" style="margin-top:10px">育成データをリセット（ポイントは減りません）</button>
+  </details>
+</section>
+
+<div class="evoverlay" id="ev-overlay" role="dialog" aria-modal="true" aria-labelledby="ev-title">
+  <div class="evcard" id="ev-card">
+    <div class="evburst"></div>
+    <div class="evpaguo"><svg viewBox="0 0 64 64" role="img" aria-label="ぱぐお"><ellipse cx="13" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(14 13 26)"/><ellipse cx="51" cy="26" rx="7" ry="13" fill="#4d4f4e" transform="rotate(-14 51 26)"/><ellipse cx="32" cy="34" rx="21" ry="20" fill="#f8f4eb" stroke="#d8d2c4"/><path d="M50 50c8 0 11-7 7-11-3-3-8-1-8 3 0 3 4 4 6 2" fill="none" stroke="#4d4f4e" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="32" cy="22" rx="13" ry="9" fill="#fff"/><path d="M18 34q5-3 10 0M36 34q5-3 10 0" fill="none" stroke="#4d4f4e" stroke-width="2.6" stroke-linecap="round"/><circle cx="23" cy="37" r="1.8" fill="#4d4f4e"/><circle cx="41" cy="37" r="1.8" fill="#4d4f4e"/><ellipse cx="17" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><ellipse cx="47" cy="43" rx="5" ry="3.4" fill="#f2d3ce"/><path d="M29 43q3-2 6 0q-1 3-3 3q-2 0-3-3Z" fill="#4d4f4e"/><path d="M32 46v3M32 49q-3 3-6 1M32 49q3 3 6 1" fill="none" stroke="#4d4f4e" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <div class="evtitle" id="ev-title">イベント発生！</div>
+    <div class="evsuspense" id="ev-suspense">何がくるかな…！？</div>
+    <div class="evroulette" id="ev-roulette" aria-hidden="true"><div class="evstrip" id="ev-strip"></div><div class="evframe"></div></div>
+    <div class="evflavor" id="ev-flavor"></div>
+    <div class="evdetail" id="ev-detail"></div>
+    <button class="btn gold" id="ev-ok">OK</button>
+  </div>
+</div>
+
+<footer>育成しっぽルーレット（試作）<br><a href="./">入口・遊び方</a>／<a href="/games/">ゲーム一覧</a>／<a href="/points/">ぱぐスタPページ</a>／<a href="/points/earn/">ポイントを貯める</a><br>ぱぐお「強く育ててくれし。しっぽは正直だし」<br>© 2026 ぱぐお（ぱぐのしっぽ）／無断転載・複製禁止（<a href="/games/#rights">ゲームの権利と利用について</a>）</footer>
+</div>
+
+<script>
+"use strict";
+var KEY="pagusta-training-v1";
+/* 本番ぱぐスタP接続（Ikeda 2026-12-22公開）：残高・累計・称号は
+   /mission-log.js の PagustaP が正本。消費は spendPoints で残高 total
+   だけを減らし、称号判定の累計 earned は減らさない。 */
+function pointsState(){
+  if(window.PagustaP&&window.PagustaP.refresh)return window.PagustaP.refresh();
+  return {total:0,earned:0};
+}
+function balance(){return pointsState().total;}
+function earnedTotal(){return pointsState().earned;}
+function spendProd(cost){
+  if(!window.PagustaP||!window.PagustaP.spendPoints)
+    return {ok:false,reason:"unavailable",total:0,earned:0};
+  return window.PagustaP.spendPoints(cost, 'training');
+}
+var COST=2, MAX_SPINS=20, CAP=100, PENALTY=0.85, MAX_PLAYERS=50;
+var WEIGHTS=[3.76, 26.49, 28.03, 18.45, 11.15, 6.14, 3.38, 1.52, 0.63, 0.29, 0.16]; /* 通常配分。大きな数字ほど出にくい */
+var KIAI_WEIGHTS=[2.06, 6.35, 11.75, 20.12, 23.14, 18.17, 10.35, 5.19, 2.07, 0.55, 0.25]; /* 気合い中の次のルーレット（0〜10） */
+var FOCUS1_WEIGHTS=[1.29, 10.29, 15.87, 19.64, 19.9, 14.43, 9.59, 5.31, 2.29, 0.89, 0.5]; /* 中心能力1つのタイプの中心能力 */
+var LOW1_WEIGHTS=[5.17, 30.13, 29.64, 18.19, 9.21, 4.51, 1.89, 0.79, 0.3, 0.1, 0.07]; /* 中心能力1つのタイプの中心でない能力（メンタル含む） */
+var FOCUS2_WEIGHTS=[1.94, 13.21, 18.99, 21.82, 18.83, 12.57, 7.1, 3.26, 1.37, 0.54, 0.37]; /* 中心能力2つのタイプの中心能力 */
+var LOW2_WEIGHTS=[6.51, 35.03, 30.95, 15.69, 6.73, 2.94, 1.23, 0.55, 0.22, 0.09, 0.06]; /* 中心能力2つのタイプの中心でない能力（メンタル含む） */
+var TYPES={
+ fielder:[
+  {id:"hr",name:"ホームランバッター",focus:[1],desc:"パワーが上がりやすいタイプです。"},
+  {id:"hit",name:"安打製造機",focus:[0],desc:"ミートが上がりやすいタイプです。"},
+  {id:"speed",name:"俊足巧打",focus:[2,0],desc:"走力とミートが上がりやすいタイプです。"},
+  {id:"defense",name:"守備職人",focus:[3],desc:"守備が上がりやすいタイプです。"},
+  {id:"balance",name:"バランス型",focus:[],desc:"偏りなく全能力が通常配分で上がるタイプです。"}
+ ],
+ pitcher:[
+  {id:"fastball",name:"速球派",focus:[0],desc:"球速が上がりやすいタイプです。"},
+  {id:"control",name:"制球派",focus:[1],desc:"コントロールが上がりやすいタイプです。"},
+  {id:"breaking",name:"変化球派",focus:[3],desc:"変化球が上がりやすいタイプです。"},
+  {id:"stamina",name:"スタミナ型",focus:[2],desc:"スタミナが上がりやすいタイプです。"},
+  {id:"balance",name:"バランス型",focus:[],desc:"偏りなく全能力が通常配分で上がるタイプです。"}
+ ]
+};
+/* タイプ選択時はメンタル（index 4）も中心でない能力として低配分にする（偏りを強めるため）。中心の上振れと他能力の下振れを釣り合わせ、合計の平均をそろえる */
+function typeOf(p){
+  var list=TYPES[p.kind]||TYPES.fielder;
+  for(var i=0;i<list.length;i++)if(list[i].id===p.type)return list[i];
+  return list[list.length-1]; /* タイプ未設定の既存選手はバランス型 */
+}
+function weightsFor(p,i){
+  var t=typeOf(p);
+  if(!t.focus.length)return WEIGHTS;
+  if(t.focus.indexOf(i)>=0)return t.focus.length===1?FOCUS1_WEIGHTS:FOCUS2_WEIGHTS;
+  return t.focus.length===1?LOW1_WEIGHTS:LOW2_WEIGHTS;
+}
+var TEASE_WEIGHTS=[13.44, 28.95, 29.93, 17.18, 7.4, 2.55, 0.55]; /* 溜め発生リールの結果（4〜10） */
+var EVENT_RATE=0.40, EVENT_PITY=4, EVENT_EFFECT=4, POS_RATE=0.01, SUB_RATE=0.03;
+/* 育成アイテム（ぱぐスタPで購入・次の1回だけ有効・最初に各1個配布） */
+var ITEMS=[
+ {id:"cap",name:"🧢 集中キャップ",price:12,desc:"次のルーレットで全能力がさらに上がりやすくなる"},
+ {id:"drink",name:"✨ きらめきドリンク",price:8,desc:"次のルーレットでイベントが起きやすくなる"},
+ {id:"cookie",name:"🍪 ぱぐおクッキー",price:6,desc:"次のルーレットで溜め演出（…！？）が出やすくなる"}
+];
+function itemOf(id){for(var i=0;i<ITEMS.length;i++)if(ITEMS[i].id===id)return ITEMS[i];return null;}
+
+/* 相棒キャラ（Ikeda 2026-12-23）：公開はまだしない（同日指示で取り下げ）。
+   PARTNERS_ENABLED=false の間は表示・ガチャ・装備・ボーナス・お助けを全て止める。
+   既存セーブの相棒データは消さない。再公開時は画像を公式ぱぐお素材ベース
+   （partners/<id>.png、make_partner_images.py で生成）に差し替えてから true にする。
+   2枠装備・ガチャ（星5はかなり低確率）・
+   スペシャルタッグ。チーム力ボーナスの数値は非公開設定。
+   お助け能力は育成中の確率系の後押しで、星が多いほど強い。
+   公開面に確率は出さない。ガチャ1回10P（最初だけ無料）、
+   2枠目解放は18人育成後にショップで100P。 */
+var PARTNERS_ENABLED=false;
+var GACHA_COST=10, SLOT2_COST=100, SLOT2_NEED=18;
+var PARTNERS=[
+ {id:"osanpo",name:"おさんぽぱぐお",star:1,kind:"event",acc:"scarf",col:"#7fb069",desc:"散歩のあとは調子がいい。育成中、イベントが起きやすくなる。"},
+ {id:"ohirune",name:"おひるねぱぐお",star:1,kind:"mental",acc:"nightcap",col:"#8ea7e9",desc:"よく寝て集中力ばっちり。育成中、メンタルが上がりやすくなる。"},
+ {id:"oyatsu",name:"おやつぱぐお",star:1,kind:"tease",acc:"cookie",col:"#e0a458",desc:"おやつで気分が乗る。育成中、溜め演出が出やすくなる。"},
+ {id:"asagohan",name:"あさごはんぱぐお",star:1,kind:"early",acc:"toast",col:"#e8b93e",desc:"朝ごはんをしっかり食べる。育成のはじめの頃、どれかの能力が上がりやすくなる。"},
+ {id:"yuugata",name:"ゆうがたぱぐお",star:1,kind:"weak",acc:"sunset",col:"#e07a5f",desc:"夕方の自主練が日課。育成中、いちばん低い能力が上がりやすくなる。"},
+ {id:"honyomi",name:"バットボーイくん",star:1,kind:"item",acc:"batboy",col:"#81b29a",human:true,desc:"バットを運ぶ元気な少年。たまに育成アイテムをもらえることがある。"},
+ {id:"bat",name:"バットぱぐお",star:2,kind:"ab1",acc:"bat",col:"#c96f7b",desc:"素振りの鬼。パワーやコントロールが上がりやすくなる。"},
+ {id:"glove",name:"グローブぱぐお",star:2,kind:"ab3",acc:"glove",col:"#5b7fa6",desc:"守備の名手。守備や変化球が上がりやすくなる。"},
+ {id:"uniform",name:"ユニフォームぱぐお",star:2,kind:"sub",acc:"uniform",col:"#4d96ff",desc:"ユニフォームを着ると気合いが入る。サブポジションを習得しやすくなる。"},
+ {id:"catcher",name:"キャッチャーぱぐお",star:2,kind:"second",acc:"mitt",col:"#3d405b",desc:"配球で投手を助ける。2番目に低い能力が上がりやすくなる。"},
+ {id:"runner",name:"ランナーぱぐお",star:2,kind:"ab2",acc:"shoe",col:"#2a9d8f",desc:"足の速さに自信あり。走力やスタミナが上がりやすくなる。"},
+ {id:"captain",name:"キャプテンぱぐお",star:3,kind:"kiai",acc:"cap",col:"#12294d",desc:"チームを引っ張る主将。たまに気合いが入って、次のルーレットが良くなりやすくなる。"},
+ {id:"scorer",name:"スコアラーさん",star:3,kind:"eventup",acc:"book",col:"#14666b",human:true,desc:"記録と分析のプロ。下がるイベントを避けやすくなる。"},
+ {id:"ouendan",name:"応援団長ぱぐお",star:3,kind:"event",acc:"megaphone",col:"#d64545",desc:"応援で場が盛り上がる。育成中、イベントがかなり起きやすくなる。"},
+ {id:"coach",name:"コーチさん",star:3,kind:"cap",acc:"clipboard",col:"#6d597a",human:true,desc:"的確な指導で伸ばすコーチ。育成中、全能力がさらに上がりやすくなる。"},
+ {id:"ace",name:"エースぱぐお",star:4,kind:"ab0",acc:"ball",col:"#1b3a6b",desc:"マウンドの支配者。ミートや球速が大きく上がりやすくなる。"},
+ {id:"yonban",name:"監督さん",star:4,kind:"pity",acc:"manager",col:"#8a5d00",human:true,desc:"采配と声かけでチームを伸ばす監督。イベントが間を置かず起きやすくなる。"},
+ {id:"shugoshin",name:"守護神ぱぐお",star:4,kind:"guard",acc:"sunglasses",col:"#333a45",desc:"最後を締める守護神。下がるイベントを防いでくれることがある。"},
+ {id:"golden",name:"黄金のぱぐお",star:5,kind:"comeback",acc:"crown",col:"#e8b93e",desc:"願いを叶えてくれる、きらきらの黄金の相棒。育成が伸び悩んでいる時に、どれかの能力が大きく上がりやすくなる。"},
+ {id:"legend",name:"ヒーローぱぐお",star:5,kind:"late",acc:"cape",col:"#d64545",desc:"マントをなびかせて駆けつける、みんなのヒーロー。育成の終盤、タイプの中心能力がとても上がりやすくなる。"}
+];
+function partnerOf(id){for(var i=0;i<PARTNERS.length;i++)if(PARTNERS[i].id===id)return PARTNERS[i];return null;}
+/* スペシャルタッグ：特定の2枠の組み合わせで発動（チーム力ボーナス＋お助け追加） */
+var PARTNER_TAGS=[
+ {a:"osanpo",b:"ohirune",name:"のんびりタッグ",bonus:5,kind:"mental",desc:"のんびりペースでメンタルが上がりやすくなる"},
+ {a:"osanpo",b:"oyatsu",name:"おさんぽおやつタッグ",bonus:10,kind:"event",desc:"イベントが起きやすくなる"},
+ {a:"bat",b:"glove",name:"攻守タッグ",bonus:10,kind:"weak",desc:"いちばん低い能力が上がりやすくなる"},
+ {a:"captain",b:"ouendan",name:"応援タッグ",bonus:15,kind:"kiai",desc:"気合いが入りやすくなる"},
+ {a:"captain",b:"yonban",name:"主将と監督タッグ",bonus:20,kind:"cap",desc:"全能力がさらに上がりやすくなる"},
+ {a:"ace",b:"shugoshin",name:"投手タッグ",bonus:20,kind:"guard",desc:"下がるイベントを防ぎやすくなる"},
+ {a:"golden",b:"legend",name:"黄金ヒーロータッグ",bonus:30,kind:"all",desc:"どれかの能力が大きく上がりやすくなる"},
+ {a:"ace",b:"catcher",name:"バッテリータッグ",bonus:20,kind:"second",desc:"2番目に低い能力が大きく上がりやすくなる"},
+ {a:"coach",b:"captain",name:"指導者タッグ",bonus:15,kind:"diminish",desc:"能力が高くなっても伸びやすくなる"},
+ {a:"asagohan",b:"osanpo",name:"あさのタッグ",bonus:5,kind:"early",desc:"育成のはじめの頃に伸びやすくなる"},
+ {a:"scorer",b:"coach",name:"分析タッグ",bonus:15,kind:"eventup",desc:"下がるイベントを避けやすくなる"},
+ {a:"bat",b:"runner",name:"走攻タッグ",bonus:10,kind:"high",desc:"いちばん高い能力が上がりやすくなる"},
+ {a:"uniform",b:"captain",name:"チームタッグ",bonus:15,kind:"sub",desc:"サブポジションを習得しやすくなる"},
+ {a:"oyatsu",b:"honyomi",name:"おやつタッグ",bonus:5,kind:"item",desc:"育成アイテムをもらえることがある"},
+ {a:"golden",b:"ohirune",name:"夢のタッグ",bonus:20,kind:"free",desc:"たまに無料で回せることがある"}
+];
+function activeTag(){
+  if(!PARTNERS_ENABLED)return null;
+  var e=S.partners.equip;
+  if(!e[0]||!e[1])return null;
+  for(var i=0;i<PARTNER_TAGS.length;i++){
+    var t=PARTNER_TAGS[i];
+    if((t.a===e[0]&&t.b===e[1])||(t.a===e[1]&&t.b===e[0]))return t;
+  }
+  return null;
+}
+function partnerBonusOf(pt){
+  if(!pt)return 0;
+  var dup=Math.min(5,Math.max(0,(S.partners.owned[pt.id]||1)-1)); /* 重なりでなかよし+1ずつ（最大+5） */
+  return pt.star*5+dup;
+}
+function partnerBonus(){
+  if(!PARTNERS_ENABLED)return 0;
+  var sum=0;
+  S.partners.equip.forEach(function(id){sum+=partnerBonusOf(partnerOf(id));});
+  var t=activeTag();if(t)sum+=t.bonus;
+  return sum;
+}
+function trainedCount(){return S.players.filter(function(p){return p.done;}).length;}
+function slot2Eligible(){return trainedCount()>=SLOT2_NEED;}
+/* 育成中のお助け（装備中の相棒＋タッグの合算。確率は公開面に出さない） */
+function partnerMods(){
+  var m={event:0,tease:0,cap:0,focus:0,weak:0,mental:0,all:0,second:0,high:0,
+    ab0:0,ab1:0,ab2:0,ab3:0,early:0,late:0,comeback:0,kiai:0,guard:0,eventup:0,
+    item:0,free:0,sub:0,pity:0,diminish:0};
+  if(!PARTNERS_ENABLED)return m;
+  function add(kind,star){
+    if(kind==="event")m.event+=0.015*star;
+    else if(kind==="tease")m.tease+=0.03*star;
+    else if(kind==="cap")m.cap+=0.03*star;
+    else if(kind==="focus")m.focus+=0.09*star;
+    else if(kind==="weak"||kind==="second"||kind==="high")m[kind]+=0.10*star;
+    else if(kind==="mental")m.mental+=0.10*star;
+    else if(kind==="all")m.all+=0.13*star;
+    else if(kind==="ab0"||kind==="ab1"||kind==="ab2"||kind==="ab3")m[kind]+=0.10*star;
+    else if(kind==="early"||kind==="late"||kind==="comeback")m[kind]+=0.12*star;
+    else if(kind==="kiai")m.kiai+=0.04*star;
+    else if(kind==="guard")m.guard+=0.07*star;
+    else if(kind==="eventup")m.eventup+=0.08*star;
+    else if(kind==="item")m.item+=0.02*star;
+    else if(kind==="free")m.free+=0.015*star;
+    else if(kind==="sub")m.sub+=0.01*star;
+    else if(kind==="pity")m.pity+=star>=3?1:0;
+    else if(kind==="diminish")m.diminish+=0.06*star;
+  }
+  S.partners.equip.forEach(function(id){var pt=partnerOf(id);if(pt)add(pt.kind,pt.star);});
+  var t=activeTag();if(t)add(t.kind,3);
+  return m;
+}
+function starText(star){
+  var out="";
+  for(var i=1;i<=5;i++)out+='<span class="'+(i<=star?"":"off")+'">★</span>';
+  return out;
+}
+function partnerSvg(pt){
+  if(!pt)return '<svg viewBox="0 0 64 64" role="img" aria-label="相棒なし"><circle cx="32" cy="32" r="29" fill="#eef2f8" stroke="#cfd8e4"/><text x="32" y="38" text-anchor="middle" font-size="15" fill="#8a97a8" font-weight="700">？</text></svg>';
+  /* 公式ぱぐお素材ベースの画像（make_partner_images.py 生成。公開取り下げ中は未配置） */
+  return '<img src="partners/'+pt.id+'.png" alt="'+pt.name+'" width="64" height="64" loading="lazy" style="width:100%;height:100%;object-fit:contain">';
+}
+
+/* 能力100近くで伸びにくくする逓減：現在85〜89は伸び70%、90〜94は50%、95〜99は30%（四捨五入、100は0）。ルーレットとイベントの伸びの両方にかかる */
+function diminished(gain,current,relief){
+  if(gain<=0||current>=CAP)return 0;
+  var f=current>=95?0.3:(current>=90?0.5:(current>=85?0.7:1));
+  if(relief)f=Math.min(1,f+(1-f)*Math.min(1,relief)); /* 相棒のお助け：高能力でも伸びやすく */
+  return Math.round(gain*f);
+}
+/* チーム力の節目称号（ぱぐスタP称号とは別枠。チーム力の上限併記は出さない） */
+var TEAM_TITLES=[[0,"結成したて"],[500,"一歩目のチーム"],[1000,"形になってきた"],[2000,"侮れないチーム"],[3000,"伏兵"],[4000,"台風の目"],[4500,"強豪の入口"],[5000,"強豪"],[5500,"優勝候補"],[6000,"王者級"],[7000,"伝説級"],[8000,"神話級"]];
+function teamTitleOf(power){
+  var t=TEAM_TITLES[0],next=null;
+  for(var i=0;i<TEAM_TITLES.length;i++){if(power>=TEAM_TITLES[i][0])t=TEAM_TITLES[i];else{next=TEAM_TITLES[i];break;}}
+  return {name:t[1],next:next};
+}
+var FIELDER_SLOTS=["c","1b","2b","3b","ss","lf","cf","rf","dh"];
+var SP_SLOTS=["sp1","sp2","sp3","sp4","sp5","sp6"];
+function slotById(id){for(var i=0;i<SLOTS.length;i++)if(SLOTS[i].id===id)return SLOTS[i];return null;}
+function validOrder(arr,base){
+  if(!Array.isArray(arr))return base.slice();
+  var out=arr.filter(function(id){return base.indexOf(id)>=0;});
+  base.forEach(function(id){if(out.indexOf(id)<0)out.push(id);});
+  return out.slice(0,base.length);
+}
+var REEL_DUR=[1100,1550,2050,2650,3400];
+var TEASE_RATE=0.20; /* 溜め演出（…！？）は1回のルーレットで20%だけ発生し、起きるリールはランダムな1つ。そのリールは大きな数字が出やすい（TEASE_WEIGHTS） */
+var EV_UP_FLAVOR=["自主トレで開眼した！","コーチの指導がバッチリはまった！","練習試合で大活躍！","先輩の助言でコツをつかんだ！","体がひと回り大きくなった！","フォームを変えたら一気に良くなった！"];
+var EV_DOWN_FLAVOR=["小さな故障で練習を休んだ…","スランプ気味で調子が上がらない…","寝不足で集中できなかった…","道具が壊れて練習が止まった…"];
+var FIELD_POS=["捕手","一塁","二塁","三塁","遊撃","左翼","中堅","右翼","DH"];
+var PITCH_ROLES=["先発","中継ぎ","抑え"];
+var SLOTS=[
+ {id:"sp1",label:"先発1",kind:"pitcher",apt:"先発"},{id:"sp2",label:"先発2",kind:"pitcher",apt:"先発"},
+ {id:"sp3",label:"先発3",kind:"pitcher",apt:"先発"},{id:"sp4",label:"先発4",kind:"pitcher",apt:"先発"},
+ {id:"sp5",label:"先発5",kind:"pitcher",apt:"先発"},{id:"sp6",label:"先発6",kind:"pitcher",apt:"先発"},
+ {id:"rp1",label:"中継ぎ1",kind:"pitcher",apt:"中継ぎ"},{id:"rp2",label:"中継ぎ2",kind:"pitcher",apt:"中継ぎ"},
+ {id:"cl",label:"抑え",kind:"pitcher",apt:"抑え"},
+ {id:"c",label:"捕手",kind:"fielder",apt:"捕手"},{id:"1b",label:"一塁",kind:"fielder",apt:"一塁"},
+ {id:"2b",label:"二塁",kind:"fielder",apt:"二塁"},{id:"3b",label:"三塁",kind:"fielder",apt:"三塁"},
+ {id:"ss",label:"遊撃",kind:"fielder",apt:"遊撃"},{id:"lf",label:"左翼",kind:"fielder",apt:"左翼"},
+ {id:"cf",label:"中堅",kind:"fielder",apt:"中堅"},{id:"rf",label:"右翼",kind:"fielder",apt:"右翼"},
+ {id:"dh",label:"DH",kind:"fielder",apt:"DH"}
+];
+/* 能力名（Ikeda指示2026-12-22で元の名称に戻した。内部の並び・保存形式は不変で既存セーブ互換）。野手：ミート／パワー／走力／守備／メンタル。投手：球速／コントロール／スタミナ／変化球／メンタル */
+var ABIL={fielder:["ミート","パワー","走力","守備","メンタル"],pitcher:["球速","コントロール","スタミナ","変化球","メンタル"]};
+var TITLES=[[0,"入団したて"],[10,"二軍の星"],[30,"一軍登録"],[70,"一軍の顔"],[150,"レギュラー"],[300,"中軸・守護神"],[600,"球宴出場"],[1200,"タイトルホルダー"],[2500,"MVP級"],[5000,"球団の顔"],[12000,"レジェンド"],[25000,"殿堂入り"],[50000,"永久欠番級"],[100000,"ぱぐスタの神様"]];
+function titleOf(earned){var t=TITLES[0][1];for(var i=0;i<TITLES.length;i++){if(earned>=TITLES[i][0])t=TITLES[i][1];}return t;}
+function rollWeights(w){var r=Math.random()*100,acc=0;for(var i=0;i<w.length;i++){acc+=w[i];if(r<acc)return i;}return w.length-1;}
+function rollNum(){return rollWeights(WEIGHTS);}
+function rollTeaseNum(){var r=Math.random()*100,acc=0;for(var i=0;i<TEASE_WEIGHTS.length;i++){acc+=TEASE_WEIGHTS[i];if(r<acc)return 4+i;}return 10;}
+function rollKiaiNum(){var r=Math.random()*100,acc=0;for(var i=0;i<KIAI_WEIGHTS.length;i++){acc+=KIAI_WEIGHTS[i];if(r<acc)return i;}return 10;}
+function total(p){return p.abilities.reduce(function(a,b){return a+b;},0);}
+function rankOf(v){return v>=90?"S":v>=80?"A":v>=70?"B":v>=60?"C":v>=50?"D":v>=40?"E":v>=30?"F":"G";}
+function rankBadge(v){var r=rankOf(v);return '<span class="rank rank-'+r+'">'+r+'</span>';}
+/* 球速換算（Ikeda確定2026-12-22・非線形）：0=130／30=140／60=150／70=155／90=165／100=170km/h。区間内は線形補間、表示は整数（四捨五入） */
+var KMH_POINTS=[[0,130],[30,140],[60,150],[70,155],[90,165],[100,170]];
+function kmh(v){v=Math.max(0,Math.min(100,v));for(var i=1;i<KMH_POINTS.length;i++){var a=KMH_POINTS[i-1],b=KMH_POINTS[i];if(v<=b[0]){return Math.round(a[1]+(b[1]-a[1])*(v-a[0])/(b[0]-a[0]))+"km/h";}}return "170km/h";}
+function rankLine(p){return ABIL[p.kind].map(function(a,i){return '<span class="ab"><span class="abn">'+a+'</span>'+rankBadge(p.abilities[i])+'<b>'+p.abilities[i]+'</b>'+(p.kind==="pitcher"&&i===0?'<small>'+kmh(p.abilities[i])+'</small>':"")+'</span>';}).join("");}
+function effTotal(p,slot){
+  if(!p)return 0;
+  var ok=(p.apt===slot.apt)||(p.subs.indexOf(slot.apt)>=0);
+  return ok?total(p):Math.floor(total(p)*PENALTY);
+}
+function defaultState(){return {players:[],team:{},trainingId:null,seq:0,items:{cap:1,drink:1,cookie:1},battingOrder:FIELDER_SLOTS.slice(),rotation:SP_SLOTS.slice(),freeUsed:false,freeSpins:0,partners:{owned:{},equip:[null,null],slot2Unlocked:false,gachaFreeUsed:false,pulls:0},first18:null};}
+var S;
+try{S=JSON.parse(localStorage.getItem(KEY))||defaultState();}catch(e){S=defaultState();}
+if(!S||typeof S!=="object"||!Array.isArray(S.players))S=defaultState();
+(S.players||[]).forEach(function(p){if(!Array.isArray(p.events))p.events=[];if(typeof p.sinceEvent!=="number")p.sinceEvent=0;if(!Array.isArray(p.subs))p.subs=[];if(typeof p.kiai!=="boolean")p.kiai=false;if(typeof p.type!=="string")p.type="balance";if(!p.armed||typeof p.armed!=="object")p.armed={};if(typeof p.earlyFinish!=="boolean")p.earlyFinish=false;if(typeof p.paguoPractice!=="boolean")p.paguoPractice=false;if(typeof p.teaseBoost!=="boolean")p.teaseBoost=false;});
+if(typeof S.freeSpins!=="number"||S.freeSpins<0)S.freeSpins=0; /* 臨時収入イベントの無料ルーレット残り（選手をまたいで使える） */
+if(typeof S.freeUsed!=="boolean"){ /* 最初の1人無料（Ikeda 2026-12-22）：育成済みがいる既存セーブは無料枠使用済み */
+  S.freeUsed=S.players.some(function(p){return p.spins>0||p.done;});
+  if(!S.freeUsed&&S.players.length===1){S.players[0].free=true;S.freeUsed=true;}
+} 
+if(!S.items||typeof S.items!=="object")S.items={cap:1,drink:1,cookie:1}; /* 既存セーブへ最初に各1個配布 */
+ITEMS.forEach(function(it){if(typeof S.items[it.id]!=="number")S.items[it.id]=0;});
+if(!S.partners||typeof S.partners!=="object")S.partners={owned:{},equip:[null,null],slot2Unlocked:false,gachaFreeUsed:false,pulls:0};
+if(!S.partners.owned||typeof S.partners.owned!=="object")S.partners.owned={};
+Object.keys(S.partners.owned).forEach(function(id){if(!partnerOf(id)||typeof S.partners.owned[id]!=="number"||S.partners.owned[id]<1)delete S.partners.owned[id];});
+if(!Array.isArray(S.partners.equip))S.partners.equip=[null,null];
+S.partners.equip=[S.partners.equip[0]||null,S.partners.equip[1]||null].map(function(id){return id&&S.partners.owned[id]?id:null;});
+if(S.partners.equip[0]&&S.partners.equip[0]===S.partners.equip[1])S.partners.equip[1]=null;
+if(typeof S.partners.slot2Unlocked!=="boolean")S.partners.slot2Unlocked=false;
+if(!S.partners.slot2Unlocked)S.partners.equip[1]=null;
+if(typeof S.partners.gachaFreeUsed!=="boolean")S.partners.gachaFreeUsed=false;
+if(typeof S.partners.pulls!=="number")S.partners.pulls=0;
+S.battingOrder=validOrder(S.battingOrder,FIELDER_SLOTS);
+S.rotation=validOrder(S.rotation,SP_SLOTS);
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function playerById(id){for(var i=0;i<S.players.length;i++)if(S.players[i].id===id)return S.players[i];return null;}
+function teamPower(){var sum=0;SLOTS.forEach(function(sl){sum+=effTotal(playerById(S.team[sl.id]),sl);});return sum+partnerBonus();}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+var $=function(id){return document.getElementById(id);};
+
+function renderStatus(){
+  var ps=pointsState();
+  $("st-balance").textContent=ps.total.toLocaleString();
+  $("st-earned").textContent=ps.earned.toLocaleString();
+  $("st-title").textContent=(window.PagustaP&&window.PagustaP.titleOf)?window.PagustaP.titleOf(ps.earned).name:titleOf(ps.earned);
+  var pw=teamPower();
+  $("st-power").textContent=pw.toLocaleString();
+  var tt=teamTitleOf(pw);
+  $("st-teamtitle").textContent="チーム称号「"+tt.name+"」"+(tt.next?"（次は「"+tt.next[1]+"」）":"");
+  $("st-partner").textContent=""; /* 相棒のチーム力数値は非公開設定（Ikeda 2026-12-23）。表示せず内部計算のみ */
+  var _filled=SLOTS.filter(function(sl){return !!playerById(S.team[sl.id]);}).length;
+  if($("te-filled"))$("te-filled").textContent=_filled+" / 18人";
+  if($("te-power"))$("te-power").textContent=pw.toLocaleString();
+}
+function renderTeam(){
+  var html="",lastGrp="";
+  SLOTS.forEach(function(sl){
+    var grp=sl.kind==="pitcher"?"投手（9人）":"野手（9人）";
+    if(grp!==lastGrp){if(lastGrp)html+="</div>";html+='<div class="grp">'+grp+'</div><div class="slots">';lastGrp=grp;}
+    var p=playerById(S.team[sl.id]);
+    if(p){
+      var pen=effTotal(p,sl)<total(p);
+      var subCover=(p.apt!==sl.apt&&p.subs.indexOf(sl.apt)>=0);
+      var ordBadge="";
+      var bo=S.battingOrder.indexOf(sl.id);if(bo>=0)ordBadge="・"+(bo+1)+"番";
+      var ro=S.rotation.indexOf(sl.id);if(ro>=0)ordBadge="・ローテ"+(ro+1)+"番目";
+      html+='<button class="slot" data-slot="'+sl.id+'"><div class="pos">'+sl.label+ordBadge+"・"+esc(typeOf(p).name)+"・適性"+esc(p.apt)+(p.subs.length?"／サブ"+p.subs.map(esc).join("・"):"")+'</div><div class="nm">'+esc(p.name)+'</div><div class="tot">合計 <b>'+effTotal(p,sl)+"</b>"+(pen?' <span class="pen">適性外で低下</span>':(subCover?' <span class="subok">サブポジ補完（低下なし）</span>':""))+"</div><div class=\"rankline\">"+rankLine(p)+"</div></button>";
+    }else{
+      html+='<button class="slot empty" data-slot="'+sl.id+'"><div class="pos">'+sl.label+'</div><div class="nm">空き</div><div class="tot">タップで選手を選ぶ</div></button>';
+    }
+  });
+  html+="</div>";
+  $("team").innerHTML=html;
+  Array.prototype.forEach.call(document.querySelectorAll(".slot"),function(el){
+    el.addEventListener("click",function(){pickForSlot(el.getAttribute("data-slot"));});
+  });
+  renderOrder();renderRotation();renderSuggest();
+}
+function orderRowHtml(noLabel,slotId,attr){
+  var sl=slotById(slotId),p=playerById(S.team[slotId]);
+  return '<div class="orderrow"><span class="ono">'+noLabel+'</span><span class="onm">'+sl.label+"："+(p?esc(p.name)+"（合計"+effTotal(p,sl)+"）":"空き")+'</span><button class="btn ghost" data-'+attr+'-up="'+slotId+'" aria-label="上へ">↑</button><button class="btn ghost" data-'+attr+'-down="'+slotId+'" aria-label="下へ">↓</button></div>';
+}
+function moveInOrder(arr,slotId,dir){
+  var i=arr.indexOf(slotId),j=i+dir;
+  if(i<0||j<0||j>=arr.length)return;
+  var t=arr[i];arr[i]=arr[j];arr[j]=t;
+  save();renderAll();
+}
+function bindOrderButtons(attr,arr){
+  Array.prototype.forEach.call(document.querySelectorAll("[data-"+attr+"-up]"),function(el){
+    el.addEventListener("click",function(){moveInOrder(arr,el.getAttribute("data-"+attr+"-up"),-1);});
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-"+attr+"-down]"),function(el){
+    el.addEventListener("click",function(){moveInOrder(arr,el.getAttribute("data-"+attr+"-down"),1);});
+  });
+}
+function renderOrder(){
+  $("batting-order").innerHTML=S.battingOrder.map(function(id,i){return orderRowHtml((i+1)+"番",id,"bo");}).join("");
+  bindOrderButtons("bo",S.battingOrder);
+}
+function renderRotation(){
+  $("rotation").innerHTML=S.rotation.map(function(id,i){return orderRowHtml((i+1)+"番目",id,"ro");}).join("");
+  bindOrderButtons("ro",S.rotation);
+}
+/* 適性外サブポジ補完：空き・適性外の枠へ、適性またはサブポジで低下なしに入れる候補を提案する */
+function renderSuggest(){
+  var rows=[];
+  SLOTS.forEach(function(sl){
+    var cur=playerById(S.team[sl.id]);
+    var need=!cur||effTotal(cur,sl)<total(cur);
+    if(!need)return;
+    var cands=S.players.filter(function(p){
+      return p.done&&p.kind===sl.kind&&(!cur||p.id!==cur.id)&&(p.apt===sl.apt||p.subs.indexOf(sl.apt)>=0);
+    }).sort(function(a,b){return total(b)-total(a);});
+    if(!cands.length)return;
+    var best=cands[0];
+    var inTeam=Object.keys(S.team).some(function(k){return S.team[k]===best.id;});
+    rows.push({slot:sl,cur:cur,best:best,inTeam:inTeam});
+  });
+  var box=$("team-suggest");
+  if(!rows.length){box.innerHTML="";return;}
+  box.innerHTML='<div class="suggest"><b>サブポジ補完の提案</b>（適性・サブポジで低下なしに入れる選手）<br>'+rows.map(function(r){
+    return r.slot.label+(r.cur?"（現在は適性外で低下）":"（空き）")+" ← "+esc(r.best.name)+"（合計"+total(r.best)+"、"+(r.best.apt===r.slot.apt?"適性":"サブポジ補完")+(r.inTeam?"、現在は別の枠":"")+"）"+'<button class="btn gold" data-suggest="'+r.slot.id+"|"+r.best.id+'">この選手で補完</button>';
+  }).join("<br>")+"</div>";
+  Array.prototype.forEach.call(box.querySelectorAll("[data-suggest]"),function(el){
+    el.addEventListener("click",function(){
+      var parts=el.getAttribute("data-suggest").split("|");
+      Object.keys(S.team).forEach(function(k){if(S.team[k]===parts[1])delete S.team[k];});
+      S.team[parts[0]]=parts[1];save();renderAll();scrollFirst18IfFull();
+    });
+  });
+}
+function autoOrder(){
+  var weights=[
+    function(p){return p.abilities[2]*2+p.abilities[0];},
+    function(p){return p.abilities[0]*2+p.abilities[4];},
+    function(p){return total(p);},
+    function(p){return p.abilities[1]*2+p.abilities[0];},
+    function(p){return p.abilities[1]+p.abilities[0];},
+    function(p){return total(p);},function(p){return total(p);},
+    function(p){return total(p);},function(p){return total(p);}
+  ];
+  var rest=FIELDER_SLOTS.slice(),out=[];
+  for(var i=0;i<9;i++){
+    var best=null,bestScore=-1;
+    rest.forEach(function(id){
+      var p=playerById(S.team[id]);
+      var sc=p?weights[i](p):-1;
+      if(sc>bestScore){bestScore=sc;best=id;}
+    });
+    out.push(best);rest=rest.filter(function(id){return id!==best;});
+  }
+  S.battingOrder=out;save();renderAll();
+}
+function autoRotation(){
+  S.rotation=SP_SLOTS.slice().sort(function(a,b){
+    var pa=playerById(S.team[a]),pb=playerById(S.team[b]);
+    return (pb?effTotal(pb,slotById(b)):-1)-(pa?effTotal(pa,slotById(a)):-1);
+  });
+  save();renderAll();
+}
+
+var lastGacha=null;
+function renderPartners(){
+  if(!PARTNERS_ENABLED){var _sp=$("sec-partners");if(_sp)_sp.classList.add("hidden");return;}
+  var ownedIds=PARTNERS.filter(function(pt){return S.partners.owned[pt.id];});
+  $("partner-owned-count").textContent=ownedIds.length;
+  var slotsHtml="";
+  for(var i=0;i<2;i++){
+    var locked=(i===1&&!S.partners.slot2Unlocked);
+    var pt=partnerOf(S.partners.equip[i]);
+    slotsHtml+='<div class="pslot'+(pt?" filled star"+pt.star:"")+(locked?" locked":"")+'"><div class="pno">相棒枠'+(i+1)+(i===0?"（最初から解放）":(locked?"（未解放）":"（解放済み）"))+'</div>';
+    if(locked){
+      slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">未解放</div><div class="pdesc">'+(slot2Eligible()?"ショップで解放を買えます":"18人を育成すると、ショップに解放が並びます")+'</div>';
+    }else if(pt){
+      slotsHtml+='<div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div>';
+    }else{
+      slotsHtml+='<div class="pava">'+partnerSvg(null)+'</div><div class="pname">空き</div><div class="pdesc">下の選択から相棒を装備できます</div>';
+    }
+    if(!locked){
+      slotsHtml+='<select data-partner-equip="'+i+'" aria-label="相棒枠'+(i+1)+'の選択"><option value="">装備しない</option>'
+        +ownedIds.map(function(o){return '<option value="'+o.id+'"'+(S.partners.equip[i]===o.id?" selected":"")+">"+esc(o.name)+"（★"+o.star+"）</option>";}).join("")
+        +"</select>";
+    }
+    slotsHtml+="</div>";
+  }
+  $("partner-slots").innerHTML=slotsHtml;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-partner-equip]"),function(sel){
+    sel.addEventListener("change",function(){
+      var idx=+sel.getAttribute("data-partner-equip"),id=sel.value||null;
+      if(id&&S.partners.equip[1-idx]===id)S.partners.equip[1-idx]=null; /* 同じ相棒は2枠に入らない */
+      S.partners.equip[idx]=id;save();renderAll();
+    });
+  });
+  var t=activeTag();
+  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！<br><span style="font-weight:700;font-size:12.5px">'+esc(t.desc)+'</span></div>':"";
+  /* ショップ：2枠目解放は18人育成後にだけ並ぶ */
+  var shop=$("partner-shop");
+  if(S.partners.slot2Unlocked){
+    shop.innerHTML="<b>🛍️ ショップ</b>：相棒2枠目は解放済みです。";
+  }else if(slot2Eligible()){
+    shop.innerHTML="<b>🛍️ ショップ</b>：18人の育成おめでとうございます！ <b>相棒2枠目の解放</b>が並びました。<br>"
+      +'<button class="btn gold" id="btn-slot2" style="margin-top:7px"'+(balance()<SLOT2_COST?" disabled":"")+">相棒2枠目を解放する（"+SLOT2_COST+"P）</button>"
+      +(balance()<SLOT2_COST?"<br>あと"+(SLOT2_COST-balance())+"P必要です（残高"+balance()+"P）":"");
+    var b=$("btn-slot2");
+    if(b)b.addEventListener("click",buySlot2);
+  }else{
+    shop.innerHTML="<b>🛍️ ショップ</b>：相棒2枠目の解放は、<b>18人を育成</b>するとここに並びます（現在 "+trainedCount()+" / "+SLOT2_NEED+"人）。";
+  }
+  var free=!S.partners.gachaFreeUsed;
+  $("gacha-note").innerHTML=free?"<b>最初の1回は無料</b>で引けます。2回目からは1回"+GACHA_COST+"Pです。"
+    :"1回"+GACHA_COST+"Pです（残高 "+balance()+"P）。これまで"+S.partners.pulls+"回引いています。";
+  var gb=$("btn-gacha");
+  gb.textContent=free?"相棒ガチャを引く（無料・最初の1回）":"相棒ガチャを引く（"+GACHA_COST+"P）";
+  gb.disabled=!free&&balance()<GACHA_COST;
+  if(lastGacha){
+    var g=lastGacha;
+    $("gacha-result").innerHTML='<div class="gacha-result pop star'+g.pt.star+'"><div class="pava">'+partnerSvg(g.pt)+'</div>'
+      +'<div class="pstars">'+starText(g.pt.star)+'</div><div class="gname">'+esc(g.pt.name)+"</div>"
+      +'<div class="pdesc">'+esc(g.pt.desc)+"</div>"
+      +'<div style="font-weight:800">'+(g.isNew?"🎉 新しい相棒が来た！":"重なったので「なかよし」が上がった！（所持"+S.partners.owned[g.pt.id]+"）")+"</div></div>";
+  }
+  $("partner-grid").innerHTML=PARTNERS.map(function(pt){
+    var cnt=S.partners.owned[pt.id]||0;
+    var equipped=S.partners.equip.indexOf(pt.id)>=0;
+    return '<div class="pcard star'+pt.star+(cnt?"":" unowned")+'"><div class="pava">'+partnerSvg(pt)+'</div><div class="pname">'+esc(pt.name)+'</div><div class="pstars">'+starText(pt.star)+'</div><div class="pdesc">'+esc(pt.desc)+'</div><div class="pcnt">'+(cnt?("所持"+cnt+(equipped?"・装備中":"")):"未所持")+"</div></div>";
+  }).join("");
+  $("partner-tag-list").innerHTML=PARTNER_TAGS.map(function(tg){
+    return "<b>"+esc(tg.name)+"</b>："+esc(partnerOf(tg.a).name)+"＋"+esc(partnerOf(tg.b).name)+"（"+esc(tg.desc)+"）";
+  }).join("<br>");
+}
+function buySlot2(){
+  if(!PARTNERS_ENABLED)return;
+  if(S.partners.slot2Unlocked||!slot2Eligible())return;
+  if(!confirm("相棒2枠目の解放を"+SLOT2_COST+"Pで買います。残高は減りますが、称号は累計判定のため下がりません。よろしいですか？"))return;
+  var r=spendProd(SLOT2_COST);
+  if(!r.ok){alert("ぱぐスタPが足りません（必要"+SLOT2_COST+"P、残高"+r.total+"P）。");renderAll();return;}
+  S.partners.slot2Unlocked=true;save();renderAll();
+  alert("相棒2枠目が解放されました！ 2人目の相棒を装備できます。");
+}
+function rollPartner(){
+  /* 星の出やすさ（内部設定。公開面に出さない）：星5はかなり低く */
+  var r=Math.random()*100,star=r<50?1:(r<80?2:(r<93?3:(r<98.5?4:5)));
+  var pool=PARTNERS.filter(function(pt){return pt.star===star;});
+  return pool[Math.floor(Math.random()*pool.length)];
+}
+function pullGacha(){
+  if(!PARTNERS_ENABLED)return;
+  var free=!S.partners.gachaFreeUsed;
+  if(!free){
+    if(balance()<GACHA_COST){alert("ぱぐスタPが足りません（必要"+GACHA_COST+"P、残高"+balance()+"P）。");return;}
+    var r=spendProd(GACHA_COST);
+    if(!r.ok){alert("ぱぐスタPが足りません（必要"+GACHA_COST+"P、残高"+r.total+"P）。");renderAll();return;}
+  }
+  S.partners.gachaFreeUsed=true;S.partners.pulls+=1;
+  var pt=rollPartner();
+  var isNew=!S.partners.owned[pt.id];
+  S.partners.owned[pt.id]=(S.partners.owned[pt.id]||0)+1;
+  if(isNew&&!S.partners.equip[0])S.partners.equip[0]=pt.id; /* 空いていれば自動で1枠目へ */
+  lastGacha={pt:pt,isNew:isNew};
+  save();renderAll();
+  var el=$("gacha-result");if(el&&el.scrollIntoView)el.scrollIntoView({block:"nearest"});
+}
+function renderPast(){
+  var list=S.players.filter(function(p){return p.done;}).slice().sort(function(a,b){return total(b)-total(a);});
+  $("past-count").textContent=S.players.length;
+  $("past-empty").style.display=list.length?"none":"block";
+  $("past").innerHTML=list.map(function(p){
+    var inTeam=Object.keys(S.team).some(function(k){return S.team[k]===p.id;});
+    return '<div class="past"><div class="info"><div class="nm">'+esc(p.name)+(inTeam?"（チーム入り）":"")+'</div><div class="meta">'+(p.kind==="pitcher"?"投手":"野手")+"・"+esc(typeOf(p).name)+"・適性"+esc(p.apt)+(p.earlyFinish?"・"+p.spins+"回で途中完成":"")+(p.subs.length?"／サブ"+p.subs.map(esc).join("・"):"")+"<br>"+'<span class="rankline">'+rankLine(p)+"</span>"+((p.events&&p.events.length)?"<br>イベント"+p.events.length+"回："+p.events.map(function(e){return esc(e.text);}).join("／"):"")+'</div></div><div class="tot">'+total(p)+'</div><button class="btn ghost" data-assign="'+p.id+'">入れる</button><button class="btn ghost" data-delete="'+p.id+'">削除</button></div>';
+  }).join("");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-assign]"),function(el){
+    el.addEventListener("click",function(){assignFlow(playerById(el.getAttribute("data-assign")));});
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-delete]"),function(el){
+    el.addEventListener("click",function(){deleteFlow(playerById(el.getAttribute("data-delete")));});
+  });
+}
+function deleteFlow(p){
+  if(!p)return;
+  var inTeam=Object.keys(S.team).some(function(k){return S.team[k]===p.id;});
+  if(!confirm(p.name+"（合計"+total(p)+"）を削除しますか？"+(inTeam?"\nチーム入りしているため、枠も空きになります。":"")+"\n削除すると戻せません。"))return;
+  Object.keys(S.team).forEach(function(k){if(S.team[k]===p.id)delete S.team[k];});
+  S.players=S.players.filter(function(x){return x.id!==p.id;});
+  save();renderAll();
+}
+function slotOptions(p,selectedId){
+  return SLOTS.filter(function(sl){return sl.kind===p.kind;}).map(function(sl){
+    var cur=playerById(S.team[sl.id]);
+    var pen=(p.apt!==sl.apt&&p.subs.indexOf(sl.apt)<0);
+    var subCover=(p.apt!==sl.apt&&p.subs.indexOf(sl.apt)>=0);
+    return '<option value="'+sl.id+'"'+(sl.id===selectedId?" selected":"")+">"+sl.label+(cur?"（現在："+esc(cur.name)+" "+total(cur)+"）":"（空き）")+(pen?" ※適性外で低下":(subCover?" ※サブポジ補完（低下なし）":""))+"</option>";
+  }).join("");
+}
+function defaultSlotFor(p){
+  var same=SLOTS.filter(function(sl){return sl.kind===p.kind&&sl.apt===p.apt;});
+  for(var i=0;i<same.length;i++)if(!S.team[same[i].id])return same[i].id;
+  var any=SLOTS.filter(function(sl){return sl.kind===p.kind;});
+  for(var j=0;j<any.length;j++)if(!S.team[any[j].id])return any[j].id;
+  return same.length?same[0].id:any[0].id;
+}
+function assignFlow(p){
+  if(!p)return;
+  var opts=SLOTS.filter(function(sl){return sl.kind===p.kind;});
+  var sel=prompt(p.name+"（合計"+total(p)+"）を入れる枠の番号を選んでください\n"+opts.map(function(sl,i){var cur=playerById(S.team[sl.id]);return (i+1)+". "+sl.label+(cur?"（現在："+cur.name+"・"+typeOf(cur).name+"）":"（空き）");}).join("\n"),"1");
+  if(sel===null)return;
+  var idx=parseInt(sel,10)-1;
+  if(isNaN(idx)||idx<0||idx>=opts.length){alert("番号が正しくありません");return;}
+  Object.keys(S.team).forEach(function(k){if(S.team[k]===p.id)delete S.team[k];});
+  S.team[opts[idx].id]=p.id;save();renderAll();scrollFirst18IfFull();
+}
+function pickForSlot(slotId){
+  var sl=SLOTS.filter(function(s){return s.id===slotId;})[0];
+  var cands=S.players.filter(function(p){return p.done&&p.kind===sl.kind;}).sort(function(a,b){return effTotal(b,sl)-effTotal(a,sl);});
+  if(!cands.length){alert(sl.label+"に入れられる選手がまだいません。新しい選手を作って育成してください。");return;}
+  var sel=prompt(sl.label+"に入れる選手の番号を選んでください（0で空きに戻す）\n"+cands.map(function(p,i){return (i+1)+". "+p.name+"（"+typeOf(p).name+"） 合計"+total(p)+"（この枠では"+effTotal(p,sl)+"）適性"+p.apt+(p.apt!==sl.apt&&p.subs.indexOf(sl.apt)>=0?"／サブポジ補完（低下なし）":"");}).join("\n"),"1");
+  if(sel===null)return;
+  var idx=parseInt(sel,10);
+  if(idx===0){delete S.team[slotId];save();renderAll();return;}
+  if(isNaN(idx)||idx<1||idx>cands.length){alert("番号が正しくありません");return;}
+  var p=cands[idx-1];
+  Object.keys(S.team).forEach(function(k){if(S.team[k]===p.id)delete S.team[k];});
+  S.team[slotId]=p.id;save();renderAll();scrollFirst18IfFull();
+}
+
+
+function renderTraining(){
+  var p=playerById(S.trainingId);
+  $("sec-training").classList.toggle("hidden",!p);
+  $("sec-create").classList.toggle("hidden",!!p);
+  document.body.classList.toggle("training-mode",!!p); /* 育成中・完成直後は一画面固定 */
+  if(!p)document.body.classList.remove("done-mode");
+  if(!p)return;
+  $("tr-title").textContent="育成中："+p.name;
+  $("tr-meta").textContent=(p.kind==="pitcher"?"投手":"野手")+"・"+typeOf(p).name+"・適性"+p.apt+(p.subs.length?"／サブ"+p.subs.join("・"):"")+"・合計"+total(p)+"";
+  $("tr-prog").style.width=(p.spins/MAX_SPINS*100)+"%";
+  $("tr-count").textContent="ルーレット "+p.spins+" / "+MAX_SPINS+"回（残り"+(MAX_SPINS-p.spins)+"回）"+(p.free?"・最初の1人は無料です":"・ぱぐスタP残高 "+balance()+"P")+(S.freeSpins>0?"・無料ルーレット残り"+S.freeSpins+"回":"");
+  $("tr-abilities").innerHTML=ABIL[p.kind].map(function(a,i){
+    var v=p.abilities[i];
+    return '<div class="ability"><div class="ahead"><span>'+(typeOf(p).focus.indexOf(i)>=0?"★":"")+a+(v>=CAP?"（カンスト）":"")+'</span><b>'+rankBadge(v)+" "+v+(p.kind==="pitcher"&&i===0?' <small>'+kmh(v)+'</small>':"")+'</b></div><div class="bar"><i class="'+(v>=CAP?"max":"")+'" style="width:'+v+'%"></i></div></div>';
+  }).join("");
+  if(!$("tr-reels").children.length||$("tr-reels").getAttribute("data-kind")!==p.kind+"_"+p.id){
+    $("tr-reels").setAttribute("data-kind",p.kind+"_"+p.id);
+    $("tr-reels").innerHTML=ABIL[p.kind].map(function(a,i){
+      return '<div class="reel" id="reel'+i+'"><div class="rlab">'+(typeOf(p).focus.indexOf(i)>=0?"★":"")+a+'</div><div class="rnum">-</div><div class="rplus"></div></div>';
+    }).join("");
+  }
+  var done=!!p.done||p.spins>=MAX_SPINS;
+  document.body.classList.toggle("done-mode",done);
+  var evCount=(p.events||[]).length;
+  var ch=$("tr-chance");
+  if(done){ch.classList.add("hidden");}
+  else{
+    ch.classList.remove("hidden");
+    if(p.sinceEvent>=EVENT_PITY){ch.className="chance sure";ch.textContent="★ 次回イベント確定！ ★";}
+    else{ch.className="chance";ch.textContent="たまにイベント発生（あと"+(EVENT_PITY-p.sinceEvent)+"回で確定）";}
+  }
+  var sayEl=$("paguo-say");
+  if(sayEl){
+    var evN=(p.events||[]).length;
+    sayEl.textContent=done?"育て終わったし。強がってないで、しっぽ見れば分かるし。":
+      (p.paguoPractice?"一緒に練習するし。ルーレットが赤いし！":
+      (p.kiai?"気合い入ってるし。しっぽも立ってるし！":
+      (evN>=5?"イベントいっぱいだし。ボクは平気だし（しっぽは正直）":
+      (p.spins>=15?"あと少しだし。眠くないし、半目なだけだし":
+      (p.spins>=8?"いい感じだし。頬がピンクなのは仕様だし":"強がるけど、しっぽは正直だし。今日も回すし？")))));
+  }
+  var statuses=[];
+  if(!done&&p.paguoPractice)statuses.push("🐾 ぱぐおと一緒に練習中：ルーレットが赤くなる");
+  if(!done&&p.kiai)statuses.push("🔥 気合い中：次のルーレットはいい数字が出やすい");
+  if(!done&&p.teaseBoost)statuses.push("🐾 しっぽが正直に揺れた：次のルーレットは溜め演出が出やすい");
+  if(!done&&!p.free&&S.freeSpins>0)statuses.push("🎁 臨時収入の無料ルーレットが使えます");
+  $("tr-kiai").textContent=statuses.join(" ／ ");
+  $("tr-kiai").classList.toggle("hidden",!statuses.length);
+  var log=$("tr-evlog");
+  if(evCount){log.classList.remove("hidden");$("tr-evlog-list").innerHTML=p.events.map(function(e){return "<li>"+e.spin+"回目："+esc(e.text)+"</li>";}).join("");}
+  else log.classList.add("hidden");
+  $("tr-items").innerHTML=ITEMS.map(function(it){
+    var armed=!!(p.armed&&p.armed[it.id]);
+    return '<div class="item'+(armed?" armed":"")+'"><div class="iname">'+it.name+'</div><div class="idesc">'+it.desc+"。価格"+it.price+"P。</div>"+'<div class="irow"><span class="cnt">所持 '+S.items[it.id]+'個</span>'+'<button class="btn ghost" data-buy="'+it.id+'"'+(done||spinning||modalOpen||balance()<it.price?" disabled":"")+">"+it.price+"Pで買う</button>"+'<button class="btn '+(armed?"gold":"ghost")+'" data-use="'+it.id+'"'+(done||spinning||modalOpen||(!armed&&S.items[it.id]<=0)?" disabled":"")+">"+(armed?"使用中（解除）":"使う")+"</button></div></div>";
+  }).join("");
+  Array.prototype.forEach.call($("tr-items").querySelectorAll("[data-buy]"),function(el){
+    el.addEventListener("click",function(){
+      var it=itemOf(el.getAttribute("data-buy"));
+      if(!it)return;
+      var r=spendProd(it.price);
+      if(!r.ok){banner("down","ぱぐスタPが足りません（必要"+it.price+"P、残高"+r.total+"P）。ポイントを貯めるコーナーで貯められます。");renderAll();return;}
+      S.items[it.id]+=1;save();renderAll();
+    });
+  });
+  Array.prototype.forEach.call($("tr-items").querySelectorAll("[data-use]"),function(el){
+    el.addEventListener("click",function(){
+      var id=el.getAttribute("data-use");
+      if(!p.armed)p.armed={};
+      if(p.armed[id]){p.armed[id]=false;S.items[id]+=1;}
+      else{if(S.items[id]<=0)return;S.items[id]-=1;p.armed[id]=true;}
+      save();renderAll();
+    });
+  });
+  $("btn-grant2").classList.toggle("hidden",done||p.free||S.freeSpins>0||balance()>=COST);
+  $("tr-compact-note").classList.toggle("hidden",done);
+  $("btn-early").classList.toggle("hidden",done||p.spins<=0);
+  $("btn-early").disabled=spinning||modalOpen;
+  $("btn-spin").classList.toggle("hidden",done);
+  $("btn-spin").disabled=modalOpen||(!spinning&&!p.free&&S.freeSpins<=0&&balance()<COST);
+  $("btn-spin").textContent=spinning?"回転中…（タップで早送り）":(p.free?"ルーレットを回す（無料・最初の1人）":(S.freeSpins>0?"ルーレットを回す（無料・臨時収入）":(balance()<COST?"ぱぐスタPが足りません（下の「ポイントを貯める」へ）":"ルーレットを回す（2P）")));
+  $("tr-finish").classList.toggle("hidden",!done);
+  if(done){
+    $("tr-finish-msg").innerHTML=esc(p.name)+"（"+esc(typeOf(p).name)+"）の育成が終わりました"+(p.earlyFinish?"（"+p.spins+"回で途中で止めて完成）":"")+"。合計"+total(p)+"。作り直しはできません。<br><span class=\"rankline\">"+rankLine(p)+"</span>";
+    $("tr-slot").innerHTML=slotOptions(p,defaultSlotFor(p));
+  }
+}
+function banner(kind,msg){
+  var b=$("tr-banner");b.className="banner show "+kind;b.textContent=msg;
+}
+
+var spinning=false, modalOpen=false, skipSpin=false, spinTimers=[];
+var EV_REVEAL_DELAY=1200; /* 1段階目「イベント発生！」＋「何がくるかな…！？」の溜め時間 */
+var EV_ROULETTE_TIME=1900; /* 縦ルーレットが回って止まるまでの時間 */
+/* イベント39種類（Ikeda案5＋おすすめ4を2026-12-22夜に追加。pctは重みで合計は100を超える）。
+   条件付き：practice（ぱぐおと一緒に練習）は5〜10回目の期間中のみ抽選対象。
+   golden（黄金のぱぐお）は通常抽選には入らず、16〜20回目のイベント時に合計300未満なら20%で置き換わる救済（special）。
+   マイナス系の重みは据え置きで、追加分で割合は少し下がる。増えた期待値は基礎配分を少し下げて相殺し、平均をそろえる */
+var EVENTS=[
+{id:"up",label:"能力アップ",pct:8,cat:"up",desc:"ランダムな1能力+4"},
+{id:"kiai",label:"🔥 気合い",pct:10,cat:"kiai",desc:"次のルーレットはいい数字が出やすい"},
+{id:"all",label:"全能力+1",pct:6,cat:"all",desc:"全能力+1"},
+{id:"kaigan",label:"大開眼",pct:3,cat:"kaigan",desc:"ランダムな1能力+8"},
+{id:"weak",label:"弱点克服",pct:7,cat:"weak",desc:"いちばん低い能力+5"},
+{id:"focus",label:"得意伸長",pct:4,cat:"focus",desc:"タイプの中心能力のどれか+6（バランス型はランダムな1能力+6）"},
+{id:"mental",label:"集中力アップ",pct:4,cat:"mental",desc:"メンタル+6"},
+{id:"recover",label:"休養で回復",pct:5,cat:"recover",desc:"いちばん低い2能力がそれぞれ+3"},
+{id:"down",label:"ダウン",pct:6,cat:"down",desc:"ランダムな1能力-4"},
+{id:"fatigue",label:"疲労",pct:5,cat:"fatigue",desc:"全能力-1"},
+{id:"asaren",label:"朝練の成果",pct:5,cat:"up",desc:"ランダムな1能力+3"},
+{id:"senpai",label:"先輩の助言",pct:3,cat:"weak",desc:"2番目に低い能力+3"},
+{id:"form",label:"フォーム改造",pct:2,cat:"focus",desc:"タイプの中心能力のどれか+4（バランス型はランダムな1能力+4）"},
+{id:"nutrition",label:"栄養満点",pct:3,cat:"recover",desc:"メンタル+3といちばん低い能力+2"},
+{id:"zekkocho",label:"絶好調",pct:2,cat:"kaigan",desc:"全能力+2"},
+{id:"paguo",label:"ぱぐおの応援",pct:4,cat:"up",desc:"ランダムな1能力+4"},
+{id:"coach",label:"コーチの特訓",pct:2,cat:"all",desc:"ランダムな2能力が+3と+2"},
+{id:"rival",label:"ライバル意識",pct:2,cat:"focus",desc:"いちばん高い能力+4"},
+{id:"image",label:"イメトレ成功",pct:2,cat:"mental",desc:"メンタル+4とランダムな1能力+1"},
+{id:"game",label:"試合で大活躍",pct:2,cat:"kaigan",desc:"ランダムな1能力+6"},
+{id:"injury",label:"小さな故障",pct:2,cat:"down",desc:"ランダムな1能力-3"},
+{id:"slump",label:"スランプ",pct:1,cat:"down",desc:"いちばん高い能力-4"},
+{id:"sleep",label:"寝不足",pct:1,cat:"fatigue",desc:"メンタル-4"},
+{id:"tool",label:"道具トラブル",pct:1,cat:"down",desc:"ランダムな1能力-2とメンタル-2"},
+{id:"talent",label:"才能の片鱗",pct:1,cat:"kaigan",desc:"ランダムな1能力+8"},
+{id:"sokojikara",label:"底力",pct:2,cat:"weak",desc:"いちばん低い能力+6"},
+{id:"balanceadj",label:"バランス調整",pct:2,cat:"all",desc:"いちばん低い能力+4、いちばん高い能力-2"},
+{id:"superrecover",label:"超回復",pct:2,cat:"recover",desc:"いちばん低い3能力がそれぞれ+2"},
+{id:"fate",label:"運命の一日",pct:1,cat:"kaigan",desc:"全能力+3"},
+{id:"sanpo",label:"ぱぐおと散歩",pct:2,cat:"mental",desc:"メンタル+5"},
+{id:"dice",label:"🎲 金のサイコロ",pct:3,cat:"dice",desc:"ぱぐおが金のサイコロをくれた。出た目の数だけランダムな1能力が上がる"},
+{id:"muscle",label:"筋トレの効果",pct:3,cat:"muscle",desc:"筋トレを始めて効果が出た"},
+{id:"income",label:"臨時収入",pct:2,cat:"income",desc:"臨時収入が入った。次はポイント消費なしで1回できる"},
+{id:"practice",label:"ぱぐおと一緒に練習",pct:2,cat:"practice",desc:"ぱぐおと一緒に練習する間、ルーレットが赤くなる"},
+{id:"golden",label:"✨ 黄金のぱぐお",pct:1,cat:"golden",desc:"黄金のぱぐおが願いを叶えようとしてくれる",special:true},
+{id:"tail",label:"しっぽが正直に揺れた",pct:2,cat:"tail",desc:"次のルーレットは溜め演出が出やすい"},
+{id:"rain",label:"雨で練習が流れた",pct:2,cat:"rain",desc:"休養になってメンタルが上がる"},
+{id:"rivaltrain",label:"ライバルと自主練",pct:2,cat:"rivaltrain",desc:"タイプの中心能力が伸びる"},
+{id:"number",label:"背番号をもらった",pct:2,cat:"number",desc:"メンタルが大きく上がる"}
+];
+var EV_KINDS={};
+EVENTS.forEach(function(e){EV_KINDS[e.id]={label:e.label,pct:e.pct+"%",cat:e.cat};});
+/* 縦ルーレットはマス数＝重み（pctの数だけマスがある）。並びは固定シードで散らして偏りをなくす */
+var EV_PATTERN=(function(){
+  var cells=[];
+  EVENTS.forEach(function(e){for(var i=0;i<e.pct;i++)cells.push(e.id);});
+  var seed=20261222;
+  function rnd(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}
+  for(var i=cells.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=cells[i];cells[i]=cells[j];cells[j]=t;}
+  return cells;
+})();
+function rollEventKind(p){
+  /* 条件付きイベントの判定：goldenは通常抽選に入れない。practiceは5〜10回目の期間中だけ（同行中は重ねない） */
+  var pool=EVENTS.filter(function(e){
+    if(e.special)return false;
+    if(e.id==="practice")return p&&p.spins>=5&&p.spins<=10&&!p.paguoPractice;
+    return true;
+  });
+  var tot=pool.reduce(function(a,e){return a+e.pct;},0);
+  var r=Math.random()*tot,acc=0;
+  for(var i=0;i<pool.length;i++){acc+=pool[i].pct;if(r<acc)return pool[i].id;}
+  return pool[pool.length-1].id;
+}
+var evRevealTimer=null, evStage=0, evPending=null;
+var FLAVOR_PICK=function(a){return a[Math.floor(Math.random()*a.length)];};
+function showEventModal(evts,preAbilities,p){
+  if(!evts.length)return;
+  evPending={evts:evts,preAbilities:preAbilities,p:p};
+  var card=$("ev-card");
+  /* 1段階目：種類・上がる/下がる・ポジション系かどうかも伏せて「イベント発生！」だけを大きく出す */
+  card.className="evcard stage1";
+  $("ev-title").textContent="イベント発生！";
+  $("ev-flavor").textContent="";
+  $("ev-detail").innerHTML="";
+  modalOpen=true;evStage=1;
+  var ov=$("ev-overlay");
+  ov.classList.remove("show");void ov.offsetWidth;ov.classList.add("show");
+  renderTraining();
+  clearTimeout(evRevealTimer);
+  evRevealTimer=setTimeout(startEventRoulette,EV_REVEAL_DELAY);
+}
+function startEventRoulette(){
+  if(!modalOpen||evStage!==1||!evPending)return;
+  clearTimeout(evRevealTimer);evRevealTimer=null;
+  var main=evPending.evts[0];
+  if(!main.kind||!EV_KINDS[main.kind]){revealEventModal();return;} /* ポジション変更・サブポジのみの時はルーレットなしで開示 */
+  evStage=15;
+  var card=$("ev-card");
+  card.className="evcard rolling";
+  var items=[];
+  for(var r=0;r<2;r++)items=items.concat(EV_PATTERN);
+  var target=-1;
+  for(var i=items.length-1;i>=items.length-EV_PATTERN.length;i--){if(items[i]===main.kind){target=i;break;}}
+  $("ev-strip").innerHTML=items.map(function(k){
+    return '<div class="evitem k-'+EV_KINDS[k].cat+'">'+EV_KINDS[k].label+'</div>';
+  }).join("");
+  var strip=$("ev-strip");
+  strip.style.transition="none";
+  strip.style.transform="translateY(0px)";
+  void strip.offsetWidth;
+  strip.style.transition="transform "+EV_ROULETTE_TIME+"ms cubic-bezier(.1,.75,.05,1)";
+  strip.style.transform="translateY("+(-(target-1)*48)+"px)";
+  evRevealTimer=setTimeout(revealEventModal,EV_ROULETTE_TIME+180);
+}
+function revealEventModal(){
+  if(!modalOpen||(evStage!==1&&evStage!==15)||!evPending)return;
+  clearTimeout(evRevealTimer);evRevealTimer=null;
+  var evts=evPending.evts,preAbilities=evPending.preAbilities,p=evPending.p;
+  var main=evts[0];
+  var card=$("ev-card");
+  card.className="evcard revealed"+(main.type==="down"?" down":(main.type==="up"?"":" info"))+(main.kind==="golden"?" golden":"");
+  if(main.dice&&!evPending.diceShown){
+    /* 金のサイコロ演出：目が決まるまで焦らせる（タップで早送り） */
+    evPending.diceShown=true;evStage=25;
+    $("ev-title").textContent=main.title;
+    $("ev-flavor").textContent="ぱぐおが金のサイコロをくれた！転がるサイコロ…何が出るかな…！？";
+    var faces=["⚀","⚁","⚂","⚃","⚄","⚅"],fi=0;
+    $("ev-detail").innerHTML='<div class="dicebig rolling" id="ev-dice">🎲</div>';
+    var diceTimer=setInterval(function(){
+      var el=$("ev-dice");if(!el){clearInterval(diceTimer);return;}
+      el.textContent=faces[fi%6];fi++;
+    },110);
+    evPending.diceTimer=diceTimer;
+    evRevealTimer=setTimeout(function(){clearInterval(diceTimer);evStage=15;revealEventModal();},1500);
+    return;
+  }
+  if(evPending.diceTimer){clearInterval(evPending.diceTimer);evPending.diceTimer=null;}
+  $("ev-title").textContent=main.title;
+  $("ev-flavor").textContent=main.flavor;
+  $("ev-detail").innerHTML=evts.map(function(e){
+    var cls=e.type==="up"?"up":(e.type==="down"?"down":"info");
+    var line=(e.dice?'<div class="dicebig">'+["⚀","⚁","⚂","⚃","⚄","⚅"][e.dice-1]+"</div>":"")+'<span class="'+cls+'">'+esc(e.text)+"</span>";
+    if(typeof e.ai==="number"){
+      line+='<br><span class="big">'+ABIL[p.kind][e.ai]+" "+preAbilities[e.ai]+" → "+p.abilities[e.ai]+"</span><br>（うちイベント分 "+(e.delta>0?"+"+e.delta:e.delta)+"）";
+    }
+    return line;
+  }).join("<hr style='border:0;border-top:1px dashed #dde4ee;margin:8px 0'>");
+  evStage=2;
+  banner(main.type==="down"?"down":(main.type==="up"?"up":"info"),
+    evts.map(function(e){return e.text;}).join(" ／ "));
+  $("ev-ok").focus();
+}
+function closeEventModal(){
+  if(!modalOpen)return;
+  if(evStage===1){startEventRoulette();return;} /* 溜め中のタップ/Escは閉じずにルーレットへ早送り */
+  if(evStage===15){revealEventModal();return;} /* 回転中のタップ/Escは確定へ早送り */
+  if(evStage===25){clearTimeout(evRevealTimer);evRevealTimer=null;if(evPending&&evPending.diceTimer)clearInterval(evPending.diceTimer);evStage=15;revealEventModal();return;} /* サイコロ演出の早送り */
+  clearTimeout(evRevealTimer);evRevealTimer=null;
+  modalOpen=false;evStage=0;evPending=null;
+  $("ev-overlay").classList.remove("show");renderTraining();
+}
+$("ev-ok").addEventListener("click",closeEventModal);
+$("ev-overlay").addEventListener("click",function(e){if(e.target===$("ev-overlay")||evStage===1||evStage===15||evStage===25)closeEventModal();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"||((evStage===1||evStage===15||evStage===25)&&(e.key==="Enter"||e.key===" ")))closeEventModal();});
+
+/* イベント39種類の効果適用。上がる系はgainsへ足し（確定時に100でカンスト）、下がる系は現在の能力から引く（0未満なし） */
+function applyEvent(kind,p,gains,preAbilities){
+  var names=ABIL[p.kind];
+  var ai=Math.floor(Math.random()*5);
+  var order=[0,1,2,3,4].sort(function(x,y){return preAbilities[x]-preAbilities[y];});
+  var lo=order[0],hi=order[4];
+  var foc=typeOf(p).focus;
+  var fi=foc.length?foc[Math.floor(Math.random()*foc.length)]:ai;
+  function ev(type,flavor,text,idx,delta){
+    var e={kind:kind,type:type,title:"イベント発生！",flavor:flavor,text:text};
+    if(typeof idx==="number"){e.ai=idx;e.delta=delta;}
+    return e;
+  }
+  switch(kind){
+    case "up": gains[ai]+=4; return ev("up",FLAVOR_PICK(EV_UP_FLAVOR),names[ai]+"がイベントで+4",ai,4);
+    case "kiai":
+      if(p.spins<MAX_SPINS){p.kiai=true;return ev("up","気合いが入った！","気合い中：次のルーレットはいい数字が出やすい");}
+      for(var gi=0;gi<5;gi++)gains[gi]+=1;
+      return ev("up","最後まで気合い十分！","気合い（最終回のため全能力+1に振り替え）");
+    case "all": for(var gi=0;gi<5;gi++)gains[gi]+=1; return ev("up","全体的に調子が上がってきた！","全能力がイベントで+1");
+    case "kaigan": gains[ai]+=8; return ev("up","大開眼！一気に伸びた！",names[ai]+"が大開眼で+8",ai,8);
+    case "weak": gains[lo]+=5; return ev("up","弱点を克服した！","いちばん低い"+names[lo]+"が弱点克服で+5",lo,5);
+    case "focus": gains[fi]+=6; return ev("up","得意なところが一気に伸びた！",names[fi]+"が得意伸長で+6",fi,6);
+    case "mental": gains[4]+=6; return ev("up","集中力がぐっと上がった！","メンタルが集中力アップで+6",4,6);
+    case "recover": gains[order[0]]+=3;gains[order[1]]+=3;
+      return ev("up","しっかり休んで回復した！","いちばん低い"+names[order[0]]+"と"+names[order[1]]+"が休養で回復してそれぞれ+3");
+    case "down": p.abilities[ai]=Math.max(0,p.abilities[ai]-4);
+      return ev("down",FLAVOR_PICK(EV_DOWN_FLAVOR),names[ai]+"がイベントで-4",ai,-4);
+    case "fatigue": p.abilities=p.abilities.map(function(v){return Math.max(0,v-1);});
+      return ev("down","疲れがたまってしまった…","疲労で全能力-1");
+    case "asaren": gains[ai]+=3; return ev("up","朝練の成果が出てきた！",names[ai]+"が朝練の成果で+3",ai,3);
+    case "senpai": gains[order[1]]+=3;
+      return ev("up","先輩の助言が効いた！","2番目に低い"+names[order[1]]+"が先輩の助言で+3",order[1],3);
+    case "form": gains[fi]+=4; return ev("up","フォームを変えたら良くなった！",names[fi]+"がフォーム改造で+4",fi,4);
+    case "nutrition": gains[4]+=3;gains[lo]+=2;
+      return ev("up","栄養満点の食事で体が作れた！","メンタル+3といちばん低い"+names[lo]+"+2（栄養満点）");
+    case "zekkocho": for(var gi=0;gi<5;gi++)gains[gi]+=2; return ev("up","絶好調！ぱぐおのしっぽもブンブンだし！","全能力が絶好調で+2");
+    case "paguo": gains[ai]+=4; return ev("up","ぱぐおが応援してくれた！「がんばれし！」",names[ai]+"がぱぐおの応援で+4",ai,4);
+    case "coach": var others=[0,1,2,3,4].filter(function(x){return x!==ai;});
+      var bi=others[Math.floor(Math.random()*others.length)];
+      gains[ai]+=3;gains[bi]+=2;
+      return ev("up","コーチの特訓がはまった！",names[ai]+"+3と"+names[bi]+"+2（コーチの特訓）");
+    case "rival": gains[hi]+=4; return ev("up","ライバルに負けたくない！","いちばん高い"+names[hi]+"がライバル意識で+4",hi,4);
+    case "image": gains[4]+=4;gains[ai]+=1;
+      return ev("up","イメトレがばっちり決まった！","メンタル+4と"+names[ai]+"+1（イメトレ成功）");
+    case "game": gains[ai]+=6; return ev("up","試合で大活躍した！",names[ai]+"が試合の大活躍で+6",ai,6);
+    case "injury": p.abilities[ai]=Math.max(0,p.abilities[ai]-3);
+      return ev("down","小さな故障で練習を休んだ…",names[ai]+"が小さな故障で-3",ai,-3);
+    case "slump": p.abilities[hi]=Math.max(0,p.abilities[hi]-4);
+      return ev("down","スランプ気味で調子が上がらない…","いちばん高い"+names[hi]+"がスランプで-4",hi,-4);
+    case "sleep": p.abilities[4]=Math.max(0,p.abilities[4]-4);
+      return ev("down","寝不足で集中できなかった…","メンタルが寝不足で-4",4,-4);
+    case "tool": p.abilities[ai]=Math.max(0,p.abilities[ai]-2);
+      p.abilities[4]=Math.max(0,p.abilities[4]-2);
+      return ev("down","道具が壊れて練習が止まった…",names[ai]+"-2とメンタル-2（道具トラブル）");
+    case "talent": gains[ai]+=8; return ev("up","才能の片鱗を見せた！",names[ai]+"が才能の片鱗で+8",ai,8);
+    case "sokojikara": gains[lo]+=6; return ev("up","底力を発揮した！","いちばん低い"+names[lo]+"が底力で+6",lo,6);
+    case "balanceadj": gains[lo]+=4;p.abilities[hi]=Math.max(0,p.abilities[hi]-2);
+      return ev("up","バランスを見直した！","いちばん低い"+names[lo]+"+4、いちばん高い"+names[hi]+"-2（バランス調整）");
+    case "superrecover": gains[order[0]]+=2;gains[order[1]]+=2;gains[order[2]]+=2;
+      return ev("up","ぱぐおと昼寝して超回復！しっぽは正直に丸まってるし","いちばん低い3能力（"+names[order[0]]+"・"+names[order[1]]+"・"+names[order[2]]+"）が超回復でそれぞれ+2");
+    case "fate": for(var gi=0;gi<5;gi++)gains[gi]+=3; return ev("up","運命の一日！ぱぐおも強がれないくらい嬉しいし！","全能力が運命の一日で+3");
+    case "sanpo": gains[4]+=5; return ev("up","ぱぐおと散歩してリフレッシュ！","メンタルがぱぐおと散歩で+5",4,5);
+    case "dice": var dice=1+Math.floor(Math.random()*6); gains[ai]+=dice;
+      var de=ev("up","ぱぐおが金のサイコロをくれた！",names[ai]+"が金のサイコロの目（"+dice+"）だけ上がった",ai,dice);
+      de.dice=dice; return de;
+    case "muscle": var mi=(p.kind==="pitcher"?2:1); gains[mi]+=4;
+      return ev("up","筋トレを始めて効果が出た！体がひと回り大きくなった！",names[mi]+"が筋トレの効果で+4",mi,4);
+    case "income": S.freeSpins+=1;
+      return ev("up","臨時収入が入った！","次はポイントの消費なしでルーレットが1回できる（無料ルーレット残り"+S.freeSpins+"回）");
+    case "practice": p.paguoPractice=true;
+      return ev("up","ぱぐおと一緒に練習をしてみることにした！","ぱぐおと一緒に練習する間、ルーレットが赤くなる");
+    case "golden":
+      if(Math.random()<0.10){for(var gi=0;gi<5;gi++)gains[gi]+=10;
+        var ge=ev("up","黄金のぱぐおが願いを叶えてくれた！しっぽまで金色に光ってるし！","黄金のぱぐおの願いが叶って全能力+10");
+        ge.title="✨ 黄金のぱぐお！"; return ge;}
+      p.abilities=p.abilities.map(function(v){return Math.max(0,v-1);});
+      var ge2=ev("down","黄金のぱぐおが願いを叶えようとしてくれたけど、少しだけ力が抜けてしまった…","黄金のぱぐおの願いは届かず、全能力-1");
+      ge2.title="✨ 黄金のぱぐお…"; return ge2;
+    case "tail":
+      if(p.spins<MAX_SPINS){p.teaseBoost=true;
+        return ev("up","しっぽが正直に揺れた！何か起きそうな予感がするし","次のルーレットは溜め演出が出やすい");}
+      gains[4]+=3; return ev("up","しっぽが正直に揺れた！最後までいい感じだし","メンタルが+3（しっぽが正直に揺れた）",4,3);
+    case "rain": gains[4]+=4;
+      return ev("up","雨で練習が流れた。ゆっくり休んでリフレッシュできた！","メンタルが雨の休養で+4",4,4);
+    case "rivaltrain": gains[fi]+=5;
+      return ev("up","ライバルと自主練した！負けたくない気持ちで伸びた！",names[fi]+"がライバルと自主練して+5",fi,5);
+    case "number": gains[4]+=8;
+      return ev("up","背番号をもらった！一軍の仲間入りだし！","メンタルが背番号をもらって+8",4,8);
+  }
+  gains[ai]+=4; return ev("up",FLAVOR_PICK(EV_UP_FLAVOR),names[ai]+"がイベントで+4",ai,4);
+}
+
+function spin(){
+  var p=playerById(S.trainingId);
+  if(spinning){skipSpin=true;return;}
+  if(!p||modalOpen||p.spins>=MAX_SPINS)return;
+  var useFreeSpin=!p.free&&S.freeSpins>0; /* 臨時収入の無料ルーレット（最初の1人の無料枠中は消費せず残す） */
+  var cost=(p.free||useFreeSpin)?0:COST; /* 最初の1人は無料、2人目から1回2P */
+  if(cost>0&&balance()<cost){banner("down","ぱぐスタPが足りません（必要"+cost+"P、残高"+balance()+"P）。「ポイントを貯める」で貯めてから回してください。");renderTraining();return;}
+  spinning=true;skipSpin=false;spinTimers=[];document.body.classList.add("spinning");var _tm=$("tail-mark");if(_tm)_tm.classList.remove("pop");
+  if(cost>0){
+    var spendRes=spendProd(cost);
+    if(!spendRes.ok){spinning=false;document.body.classList.remove("spinning");banner("down","ぱぐスタPが足りません（必要"+cost+"P、残高"+spendRes.total+"P）。");renderAll();return;}
+  }
+  if(useFreeSpin)S.freeSpins-=1;
+  p.spins+=1;
+  var preAbilities=p.abilities.slice();
+  var kiaiActive=!!p.kiai;p.kiai=false;
+  var wasPractice=!!p.paguoPractice; /* ぱぐおと一緒に練習中はルーレットが赤くなり、いい数字が出やすい */
+  var armed=p.armed||{};p.armed={}; /* アイテムは次の1回だけ有効で、ここで消費される */
+  var mods=partnerMods(); /* 相棒キャラのお助け */
+  var teaseRate=Math.min(0.95,((armed.cookie||p.teaseBoost)?0.60:TEASE_RATE)+mods.tease); /* しっぽが正直に揺れた後は溜め演出が出やすい */
+  p.teaseBoost=false;
+  var teaseIndex=(Math.random()<teaseRate)?Math.floor(Math.random()*p.abilities.length):-1;
+  var gains=p.abilities.map(function(_,i){
+    var g=(i===teaseIndex?rollTeaseNum():((kiaiActive||wasPractice)?rollKiaiNum():rollWeights(weightsFor(p,i))));
+    if(armed.cap&&Math.random()<0.5)g+=1; /* 集中キャップ：全能力が50%でさらに+1 */
+    if(mods.cap>0&&Math.random()<mods.cap)g+=1; /* 相棒のお助け：全能力がさらに上がりやすい */
+    return g;
+  });
+  /* 相棒のお助け：中心／いちばん低い／メンタル／どれか1能力に+1が乗ることがある */
+  (function(){
+    function bump(idx){if(idx>=0&&idx<gains.length)gains[idx]+=1;}
+    var focus=typeOf(p).focus;
+    if(mods.focus>0&&Math.random()<mods.focus)bump(focus.length?focus[Math.floor(Math.random()*focus.length)]:Math.floor(Math.random()*gains.length));
+    if(mods.weak>0&&Math.random()<mods.weak){var wi=0;p.abilities.forEach(function(v,i){if(v<p.abilities[wi])wi=i;});bump(wi);}
+    if(mods.mental>0&&Math.random()<mods.mental)bump(4);
+    if(mods.all>0&&Math.random()<mods.all)bump(Math.floor(Math.random()*gains.length));
+    ["ab0","ab1","ab2","ab3"].forEach(function(k,i){if(mods[k]>0&&Math.random()<mods[k])bump(i);});
+    var order=p.abilities.map(function(v,i){return i;}).sort(function(a,b){return p.abilities[a]-p.abilities[b];});
+    if(mods.second>0&&Math.random()<mods.second)bump(order[1]);
+    if(mods.high>0&&Math.random()<mods.high)bump(order[4]);
+    if(mods.early>0&&p.spins<=5&&Math.random()<mods.early)bump(Math.floor(Math.random()*gains.length));
+    if(mods.late>0&&p.spins>=16&&Math.random()<mods.late)bump(focus.length?focus[Math.floor(Math.random()*focus.length)]:Math.floor(Math.random()*gains.length));
+    if(mods.comeback>0&&total(p)<p.spins*13&&Math.random()<mods.comeback)bump(Math.floor(Math.random()*gains.length));
+  })();
+  var gainsTotal=gains.reduce(function(a,b){return a+b;},0);
+  var aka=gainsTotal>=24||wasPractice; /* 赤い確定演出：その回の合計24以上。ぱぐおと一緒に練習中も赤くなる */
+  var evts=[];
+  var guaranteed=p.sinceEvent>=Math.max(2,EVENT_PITY-mods.pity);
+  if(guaranteed||Math.random()<Math.min(0.95,(armed.drink?0.70:EVENT_RATE)+mods.event)){ /* きらめきドリンク＋相棒のお助けでイベントが起きやすくなる */
+    p.sinceEvent=0;
+    /* 黄金のぱぐお（救済）：16〜20回目のイベント時、合計300未満なら20%で発生 */
+    var kind=(p.spins>=16&&p.spins<=MAX_SPINS&&(total(p)+gainsTotal)<300&&Math.random()<0.20)
+      ?"golden":rollEventKind(p);
+    var DOWN_KINDS={down:1,fatigue:1,injury:1,slump:1,sleep:1,tool:1};
+    if(DOWN_KINDS[kind]&&mods.eventup>0&&Math.random()<mods.eventup)kind=rollEventKind(p); /* 相棒のお助け：下がるイベントを避ける */
+    if(DOWN_KINDS[kind]&&mods.guard>0&&Math.random()<mods.guard){
+      evts.push({type:"info",title:"イベント発生！",flavor:"相棒が守ってくれた！",text:"下がるイベントを相棒が防いでくれた"});
+    }else{
+      evts.push(applyEvent(kind,p,gains,preAbilities));
+    }
+  }else{
+    p.sinceEvent+=1;
+  }
+  if(wasPractice&&Math.random()<0.50){ /* 練習後にぱぐおはいなくなることがある */
+    p.paguoPractice=false;
+    evts.push({type:"info",title:"ぱぐおと練習",flavor:"ぱぐおは満足そうに帰っていった。しっぽは正直に揺れてるし",
+      text:"ぱぐおとの一緒に練習は終わった。また一緒に練習できるといいね"});
+  }
+  var pool=p.kind==="pitcher"?PITCH_ROLES:FIELD_POS;
+  if(Math.random()<POS_RATE){
+    var others=pool.filter(function(x){return x!==p.apt;});
+    var na=others[Math.floor(Math.random()*others.length)];
+    evts.push({type:"pos",title:"ポジション変更！",flavor:"適性が大きく変わった！",
+      text:"適性が"+p.apt+"→"+na+"に変わった"});
+    p.apt=na;
+  }
+  if(Math.random()<SUB_RATE+mods.sub){
+    var cands=pool.filter(function(x){return x!==p.apt&&p.subs.indexOf(x)<0;});
+    if(cands.length){
+      var sp=cands[Math.floor(Math.random()*cands.length)];
+      p.subs.push(sp);
+      evts.push({type:"sub",title:"サブポジ習得！",flavor:"守れる場所が増えた！",
+        text:sp+"も低下なしで守れるようになった"});
+    }
+  }
+  /* 相棒のお助け：気合い・アイテム・無料ルーレット */
+  if(mods.kiai>0&&p.spins<MAX_SPINS&&Math.random()<mods.kiai)p.kiai=true;
+  if(mods.item>0&&Math.random()<mods.item){
+    var gift=ITEMS[Math.floor(Math.random()*ITEMS.length)];S.items[gift.id]+=1;
+    evts.push({type:"info",title:"イベント発生！",flavor:"相棒からのプレゼント！",text:gift.name+"をもらった"});
+  }
+  if(mods.free>0&&Math.random()<mods.free){
+    S.freeSpins+=1;
+    evts.push({type:"info",title:"イベント発生！",flavor:"相棒のおかげで臨時収入！",text:"次はポイントの消費なしでルーレットが1回できる"});
+  }
+  /* 能力100近くで伸びにくくする逓減（現在値基準。イベントの伸びにもかかる） */
+  gains=gains.map(function(g,i){return diminished(g,p.abilities[i],mods.diminish);});
+  evts.forEach(function(e){p.events.push({spin:p.spins,type:e.type,text:e.text});});
+  save();renderStatus();renderTraining();
+  var reelsEl=$("tr-reels");
+  reelsEl.classList.toggle("aka",aka);
+  if(aka&&evts.length){
+    reelsEl.classList.add("glow");
+    banner("down",wasPractice?"🐾 ぱぐおと一緒に練習中！ルーレットが赤い！ …！？ 何か起きそう！":"🔥 熱い！高めの数字が来る！ …！？ 何か起きそう！");
+  }else if(aka){
+    reelsEl.classList.remove("glow");
+    banner("down",wasPractice?"🐾 ぱぐおと一緒に練習中！ルーレットが赤い！":"🔥 熱い！高めの数字が来る！");
+  }else if(evts.length){
+    reelsEl.classList.add("glow");
+    banner("info","…！？ 何か起きそう！");
+  }else{
+    reelsEl.classList.remove("glow");
+    $("tr-banner").className="banner";
+  }
+  var stopped=0, settled=[false,false,false,false,false];
+  function settle(i){
+    if(settled[i])return;settled[i]=true;
+    var reel=$("reel"+i),num=reel.querySelector(".rnum"),plus=reel.querySelector(".rplus");
+    num.textContent=gains[i];plus.textContent="+"+gains[i];
+    reel.className="reel done"+(gains[i]>=7?" hot":"");
+    p.abilities[i]=Math.min(CAP,p.abilities[i]+gains[i]);
+    stopped++;
+    renderTrainingBarsOnly(p);
+    if(stopped===gains.length){
+      spinTimers.forEach(clearTimeout);spinTimers=[];
+      spinning=false;document.body.classList.remove("spinning");reelsEl.classList.remove("glow");var _tm2=$("tail-mark");if(_tm2){_tm2.classList.remove("pop");void _tm2.offsetWidth;_tm2.classList.add("pop");}
+      if(p.spins>=MAX_SPINS)p.done=true;
+      save();renderAll();
+      evts.forEach(function(e){
+        if(typeof e.ai==="number"){
+          var el=document.querySelectorAll("#tr-abilities .ability")[e.ai];
+          if(el)el.classList.add(e.type==="down"?"flashdown":"flash");
+        }
+      });
+      if(evts.length){
+        banner("info","イベント発生！ …！？");
+        showEventModal(evts,preAbilities,p);
+      }else if(gains.some(function(x){return x>=7;})){
+        banner("up","大きな数字が出た！ 合計"+total(p));
+      }
+    }
+  }
+  gains.forEach(function(g,i){
+    var reel=$("reel"+i),num=reel.querySelector(".rnum"),plus=reel.querySelector(".rplus");
+    reel.className="reel spin";plus.textContent="";
+    var start=Date.now(),dur=REEL_DUR[i]+(aka?900:0),shown=Math.floor(Math.random()*11),teased=false;
+    var teaseWill=(i===teaseIndex);
+    function tick(){
+      if(settled[i])return;
+      if(skipSpin){settle(i);return;}
+      var t=Date.now()-start;
+      if(t>=dur){settle(i);return;}
+      var remain=dur-t;
+      if(teaseWill&&!teased&&remain<=520){
+        teased=true;
+        dur+=400; /* 溜め発生時だけ少し長くする（通常時は約3.4秒のまま） */
+        num.textContent=(g>=9?g:9);
+        reel.className="reel spin tease";
+        plus.textContent="…！？";
+        spinTimers.push(setTimeout(tick,380));
+        return;
+      }
+      shown=(shown+1+Math.floor(Math.random()*3))%11;
+      num.textContent=shown;
+      var delay=remain>dur*0.55?45:(remain>dur*0.28?80:(remain>450?140:210));
+      spinTimers.push(setTimeout(tick,delay));
+    }
+    tick();
+  });
+}
+function renderTrainingBarsOnly(p){
+  $("tr-meta").textContent=(p.kind==="pitcher"?"投手":"野手")+"・"+typeOf(p).name+"・適性"+p.apt+(p.subs.length?"／サブ"+p.subs.join("・"):"")+"・合計"+total(p)+"";
+  var heads=document.querySelectorAll("#tr-abilities .ability");
+  heads.forEach(function(el,i){
+    el.querySelector("b").innerHTML=rankBadge(p.abilities[i])+" "+p.abilities[i]+(p.kind==="pitcher"&&i===0?" <small>"+kmh(p.abilities[i])+"</small>":"");
+    var bar=el.querySelector(".bar i");bar.style.width=p.abilities[i]+"%";bar.className=p.abilities[i]>=CAP?"max":"";
+  });
+}
+
+var createKind="fielder";
+function fillType(){
+  var list=TYPES[createKind];
+  $("in-type").innerHTML=list.map(function(t){
+    var center=t.focus.length?t.focus.map(function(i){return ABIL[createKind][i];}).join("・")+"が上がりやすい":"偏りなし";
+    return '<option value="'+t.id+'">'+t.name+"（"+center+"）</option>";
+  }).join("");
+  $("in-type").value="balance";
+  updateTypeDesc();
+}
+function updateTypeDesc(){
+  var list=TYPES[createKind],t=list[list.length-1];
+  for(var i=0;i<list.length;i++)if(list[i].id===$("in-type").value)t=list[i];
+  if(t.focus.length){
+    $("type-desc").textContent=t.desc+"★中心能力："+t.focus.map(function(i){return ABIL[createKind][i];}).join("・")+"。中心でない能力（メンタル含む）は少し上がりにくくなります。";
+  }else{
+    $("type-desc").textContent=t.desc+"偏りなく育ちます。";
+  }
+}
+$("in-type").addEventListener("change",updateTypeDesc);
+function fillApt(){
+  var pool=createKind==="pitcher"?PITCH_ROLES:FIELD_POS;
+  $("in-apt").innerHTML=pool.map(function(x){return '<option value="'+x+'">'+x+"</option>";}).join("");
+  fillType();
+  $("seg-fielder").className=createKind==="fielder"?"on":"";
+  $("seg-pitcher").className=createKind==="pitcher"?"on":"";
+}
+$("seg-fielder").addEventListener("click",function(){createKind="fielder";fillApt();});
+$("seg-pitcher").addEventListener("click",function(){createKind="pitcher";fillApt();});
+$("btn-create").addEventListener("click",function(){
+  var name=$("in-name").value.trim();
+  var err=$("create-err");
+  if(!name){err.textContent="名前を入力してください。";err.classList.remove("hidden");return;}
+  if(S.players.length>=MAX_PLAYERS){err.textContent="過去選手が50人の上限に達しています。下の過去選手一覧から選手を選んで削除してから、新しい選手を作ってください。";err.classList.remove("hidden");return;}
+  err.classList.add("hidden");
+  S.seq+=1;
+  var p={id:"p"+S.seq+"_"+Date.now(),name:name,kind:createKind,type:$("in-type").value,apt:$("in-apt").value,subs:[],abilities:[0,0,0,0,0],spins:0,done:false,events:[],sinceEvent:0,kiai:false,armed:{},earlyFinish:false,paguoPractice:false,teaseBoost:false,free:!S.freeUsed,createdAt:new Date().toISOString()};if(p.free)S.freeUsed=true; /* 無料枠は最初の1人の作成で使用済みに（削除しての作り直し防止） */
+  S.players.push(p);S.trainingId=p.id;save();
+  $("in-name").value="";$("tr-reels").innerHTML="";$("tr-banner").className="banner";
+  renderAll();
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+$("btn-spin").addEventListener("click",spin);
+$("btn-early").addEventListener("click",function(){
+  var p=playerById(S.trainingId);
+  if(!p||spinning||modalOpen||p.done||p.spins<=0||p.spins>=MAX_SPINS)return;
+  if(!confirm(p.name+"の育成を"+p.spins+"回で止めて完成させますか？\n残り"+(MAX_SPINS-p.spins)+"回分のルーレットは回せなくなります。作り直しはできません。\n現在の合計は"+total(p)+"です。"))return;
+  if(p.armed)ITEMS.forEach(function(it){if(p.armed[it.id])S.items[it.id]+=1;});
+  p.armed={};p.done=true;p.earlyFinish=true;
+  save();renderAll();
+  banner("info",p.name+"は"+p.spins+"回で途中で止めて完成しました。合計"+total(p));
+});
+$("btn-auto-order").addEventListener("click",autoOrder);
+$("btn-auto-rotation").addEventListener("click",autoRotation);
+$("btn-assign").addEventListener("click",function(){
+  var p=playerById(S.trainingId);if(!p)return;
+  Object.keys(S.team).forEach(function(k){if(S.team[k]===p.id)delete S.team[k];});
+  S.team[$("tr-slot").value]=p.id;S.trainingId=null;save();$("tr-reels").innerHTML="";renderAll();scrollFirst18IfFull();
+});
+$("btn-bench").addEventListener("click",function(){
+  S.trainingId=null;save();$("tr-reels").innerHTML="";renderAll();
+});
+$("btn-reset").addEventListener("click",function(){
+  if(!confirm("育成データを全部消して最初からにしますか？（ぱぐスタPの残高・称号は減りません）"))return;
+});
+
+$("ev-prob-list").innerHTML=EVENTS.map(function(e){return "<b>"+e.label+"</b>";}).join("／");
+
+function drawCard(){
+  var cv=$("cardimg"),ctx=cv.getContext("2d");
+  var g=ctx.createLinearGradient(0,0,1200,675);g.addColorStop(0,"#12294d");g.addColorStop(1,"#1b3a6b");
+  ctx.fillStyle=g;ctx.fillRect(0,0,1200,675);
+  ctx.fillStyle="#e8b93e";ctx.fillRect(0,0,1200,10);
+  ctx.fillStyle="#fff";ctx.font="bold 44px sans-serif";ctx.fillText("🐾 育成しっぽルーレット",56,84);
+  ctx.font="26px sans-serif";ctx.fillStyle="rgba(255,255,255,.85)";
+  ctx.fillText("マイチーム（試作）",56,126);
+  ctx.beginPath();ctx.arc(140,250,74,0,Math.PI*2);
+  ctx.fillStyle="rgba(0,0,0,.3)";ctx.fill();
+  ctx.lineWidth=5;ctx.strokeStyle="#e8b93e";ctx.stroke();
+  ctx.fillStyle="#e8b93e";ctx.font="bold 26px sans-serif";ctx.textAlign="center";
+  ctx.fillText("アイコン",140,242);ctx.fillText("準備中",140,278);ctx.textAlign="left";
+  ctx.fillStyle="#fff";ctx.font="30px sans-serif";
+  ctx.fillText("称号："+titleOf(earnedTotal()),260,222);
+  ctx.fillText("累計ポイント："+earnedTotal().toLocaleString()+"P",260,272);
+  ctx.font="bold 58px sans-serif";ctx.fillStyle="#e8b93e";
+  ctx.fillText("チーム力 "+teamPower().toLocaleString(),260,348);
+  ctx.font="bold 27px sans-serif";ctx.fillStyle="#ffd94d";
+  ctx.fillText("チーム称号「"+teamTitleOf(teamPower()).name+"」",700,222);
+  var _eq=PARTNERS_ENABLED?S.partners.equip.map(function(id){return partnerOf(id);}).filter(Boolean):[];
+  if(_eq.length){ctx.font="22px sans-serif";ctx.fillStyle="#fff";ctx.fillText("相棒："+_eq.map(function(pt){return pt.name+" ★"+pt.star;}).join("／"),260,390);}
+  ctx.font="16px sans-serif";ctx.fillStyle="#fff";
+  function cardLine(label,slotId){
+    var sl=slotById(slotId),p=playerById(S.team[slotId]);
+    return (label?label+" ":"")+sl.label+" "+(p?p.name+"（"+typeOf(p).name+"）"+effTotal(p,sl)+" "+p.abilities.map(function(v,i){return rankOf(v)+v+(p.kind==="pitcher"&&i===0?"("+kmh(v)+")":"");}).join(" "):"空き");
+  }
+  var leftLines=S.rotation.map(function(id,i){return cardLine("ローテ"+(i+1),id);});
+  leftLines.push(cardLine("","rp1"));leftLines.push(cardLine("","rp2"));leftLines.push(cardLine("","cl"));
+  var rightLines=S.battingOrder.map(function(id,i){return cardLine((i+1)+"番",id);});
+  ctx.font="bold 19px sans-serif";ctx.fillStyle="#ffd94d";
+  ctx.fillText("投手（ローテ順）",56,424);ctx.fillText("野手（打順）",640,424);
+  ctx.font="14px sans-serif";ctx.fillStyle="#fff";
+  for(var i=0;i<9;i++){
+    ctx.fillText(leftLines[i],56,450+i*26);
+    ctx.fillText(rightLines[i],640,450+i*26);
+  }
+  ctx.font="16px sans-serif";ctx.fillStyle="#ffd94d";ctx.fillText("© 2026 ぱぐお（ぱぐのしっぽ） baseball.pug-o.jp/training/",56,662);
+  cv.style.display="block";
+  $("img-actions").classList.remove("hidden");
+}
+$("btn-image").addEventListener("click",drawCard);
+$("btn-save-img").addEventListener("click",function(){
+  var a=document.createElement("a");
+  a.download="pagusta-training-team.png";
+  a.href=$("cardimg").toDataURL("image/png");
+  a.click();
+});
+$("btn-copy-post").addEventListener("click",function(){
+  var txt="育成しっぽルーレット（試作）でチーム力"+teamPower().toLocaleString()+"、チーム称号は「"+teamTitleOf(teamPower()).name+"」、称号は「"+titleOf(earnedTotal())+"」でした🐾";
+  if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){alert("投稿文をコピーしました");});
+  else prompt("投稿文",txt);
+});
+
+$("btn-gacha").addEventListener("click",pullGacha);
+
+/* 18人先着5000P企画（2026-12-23作り直し）：表示は静的HTMLの状態ブロックを
+   JSで切り替えるだけ。18枠すべて埋まっていて未申請なら申請ボタンを必ず出す。
+   申請コードはセーブ first18 に保存（既存データ互換）。受け取りは
+   自分の申請コードを受け取りコード欄に入力する形（Ikeda 2026-12-24）。
+   当選確定後は FIRST18_CLOSED=true、FIRST18_WINNER を入れて再公開。 */
+/* 2026-12-24 Ikeda指示: 方法を考え直すため一般公開を一旦停止。
+   企画枠は非表示、新規申請・受け取りとも受け付けない。
+   セーブ first18 とポイント残高は保持。再公開はIkedaと相談してから。 */
+var FIRST18_PUBLIC=false;
+var FIRST18_PTS=5000, FIRST18_CLOSED=true, FIRST18_WINNER="";
+function first18Filled(){
+  var seen={},n=0;
+  SLOTS.forEach(function(sl){var p=playerById(S.team[sl.id]);if(p&&!seen[p.id]){seen[p.id]=1;n++;}});
+  return n;
+}
+function first18Claimed(){
+  if(S.first18&&S.first18.claimed)return true;
+  try{var ps=pointsState();return !!(ps.cumulative&&ps.cumulative.awarded&&ps.cumulative.awarded["training-first18-5000"]);}catch(e){return false;}
+}
+function scrollFirst18IfFull(){
+  if(FIRST18_PUBLIC&&first18Filled()>=18&&!S.first18&&!FIRST18_CLOSED){var el=$("sec-f18");if(el)el.scrollIntoView({behavior:"smooth",block:"start"});}
+}
+function renderFirst18(){
+  if(!FIRST18_PUBLIC){var _el=$("sec-f18");if(_el){_el.style.display="none";_el.classList.add("hidden");}return;}
+  var filled=first18Filled(),full=filled>=18;
+  $("f18-prog").textContent="現在のチーム："+filled+" / 18人"+(full?"（完成！）":"（あと"+(18-filled)+"人）");
+  var state;
+  if(first18Claimed())state="claimed";
+  else if(FIRST18_CLOSED&&(!S.first18||S.first18.code!==FIRST18_WINNER))state="closed";
+  else if(!full)state="notfull";
+  else if(!S.first18)state="ready";
+  else state="applied";
+  ["notfull","ready","applied","claimed","closed"].forEach(function(k){
+    $("f18-"+k).classList.toggle("hidden",k!==state);
+  });
+  if(state==="applied"){
+    $("f18-code").textContent=S.first18.code;
+  }
+  if(state==="closed"){
+    $("f18-closed-msg").textContent=(FIRST18_WINNER?"当選した申請コードは "+FIRST18_WINNER+" でした。":"")+"ご参加ありがとうございました。";
+    $("f18-closed-redeem").classList.toggle("hidden",!FIRST18_WINNER);
+  }
+}
+function first18Apply(){
+  if(!FIRST18_PUBLIC)return;
+  if(first18Filled()<18||S.first18||FIRST18_CLOSED)return;
+  var alpha="ABCDEFGHJKMNPQRSTUVWXYZ23456789",bytes=new Uint8Array(8);
+  if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(bytes);
+  else for(var i=0;i<8;i++)bytes[i]=Math.floor(Math.random()*256);
+  var part=function(a,b){var t="";for(var i=a;i<b;i++)t+=alpha[bytes[i]%alpha.length];return t;};
+  S.first18={code:"T18-"+part(0,4)+"-"+part(4,8),appliedAt:new Date().toISOString(),claimed:false};
+  save();
+  try{if(typeof window.gtag==="function")window.gtag("event","pagusta_training18_apply",{application_code:S.first18.code,transport_type:"beacon"});}catch(e){}
+  renderFirst18();
+}
+function first18Claim(){
+  if(!FIRST18_PUBLIC)return;
+  var msg=$("f18-msg"),redeem=($("f18-redeem").value||"").replace(/\s+/g,"").toUpperCase();
+  if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
+  if(first18Filled()<18||!S.first18){msg.textContent="18人チームを完成させて申請してから入力してください。";return;}
+  if(!redeem){msg.textContent="申請コードを入力してください。";return;}
+  if(redeem!==String(S.first18.code).toUpperCase()){msg.textContent="申請コードが違います。上の申請コードをそのまま入力してください。";return;}
+  if(first18Claimed()){msg.textContent="すでに受け取り済みです。";return;}
+  if(!window.PagustaP||!window.PagustaP.refresh){msg.textContent="ポイントの仕組みを読み込めませんでした。再読み込みしてください。";return;}
+  var ps=window.PagustaP.refresh();
+  if(!ps.cumulative||typeof ps.cumulative!=="object")ps.cumulative={};
+  if(!ps.cumulative.awarded||typeof ps.cumulative.awarded!=="object")ps.cumulative.awarded={};
+  if(ps.cumulative.awarded["training-first18-5000"]){msg.textContent="すでに受け取り済みです。";return;}
+  var today=window.PagustaP.todayKey?window.PagustaP.todayKey():new Date().toISOString().slice(0,10);
+  if(!ps.awards||typeof ps.awards!=="object")ps.awards={};
+  if(!ps.awards[today]||typeof ps.awards[today]!=="object")ps.awards[today]={};
+  ps.awards[today]["training-first18-5000"]=FIRST18_PTS;
+  ps.cumulative.awarded["training-first18-5000"]=FIRST18_PTS;
+  ps.total+=FIRST18_PTS;ps.earned+=FIRST18_PTS;
+  window.PagustaP.save(ps);
+  if(window.PagustaP.trackPoints)window.PagustaP.trackPoints("claim",FIRST18_PTS,"training-first18",ps.total);
+  try{if(typeof window.gtag==="function")window.gtag("event","pagusta_training18_claim",{points:FIRST18_PTS,value:FIRST18_PTS,application_code:S.first18.code,total_after:ps.total,transport_type:"beacon"});}catch(e){}
+  S.first18.claimed=true;S.first18.claimedAt=new Date().toISOString();save();
+  renderAll();
+  alert("🎉 おめでとうございます！5000ポイントを受け取りました。現在の残高は"+ps.total.toLocaleString()+"Pです。");
+}
+$("f18-apply-btn").addEventListener("click",first18Apply);
+$("f18-claim-btn").addEventListener("click",first18Claim);
+function renderAll(){renderFirst18();renderStatus();renderPartners();renderTeam();renderPast();renderTraining();renderFirst18();}
+fillApt();renderAll();
+</script>
+</body>
+</html>
