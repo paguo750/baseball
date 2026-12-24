@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-lotte-ikeda-raito-sakakura-fa-compensation-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・池田来翔、坂倉将吾のFA人的補償候補に浮上　2軍打率.358の万能内野手、小園海斗・矢野雅哉退団の広島事情が判断材料</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-orix-nakajima-satoshi-cbo-baseball-operations.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:00:00+09:00</news:publication_date>
+      <news:title>オリックス・中嶋聡前監督、新設CBOに就任へ　パ3連覇の指揮官が編成含む野球部門を統括し、岸田護監督体制をフロントから支える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-24-softbank-maeda-yugo-kanji-hi-shoji-geki-30-steals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、今年の漢字は「飛」で来季は「チームで一番勝つ」　庄子雄大は「激」から30盗塁で周東佑京超えを宣言</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-24-nipponham-kiyomiya-kotaro-amekaji-oceans.html</loc>
     <news:news>
       <news:publication>
