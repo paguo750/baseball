@@ -511,6 +511,33 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
   .create-char .cname{color:#ffd968}
   .create-char .cstate{color:#d8c690}
 }
+
+/* マイチーム入口化（Ikeda 2026-12-24）：育成画面は入口カード、編成はマイチームページ（team.html） */
+#sec-team,#sec-past{display:none}
+body.team-mode #sec-team,body.team-mode #sec-past{display:block}
+body.team-mode #sec-create,body.team-mode #sec-training,body.team-mode #sec-partners,body.team-mode #sec-team-entry,body.team-mode #sec-f18{display:none!important}
+#sec-team-nav{display:none}
+body.team-mode #sec-team-nav{display:block}
+.team-entry{display:flex;align-items:center;gap:12px}
+.team-entry .te-main{flex:1;min-width:0}
+.team-entry h2{margin:0 0 3px;font-size:17px;color:var(--navy)}
+.team-entry .te-sub{font-size:12.5px;color:var(--mut);line-height:1.6}
+.team-entry .te-sub b{color:var(--navy)}
+.team-entry a.te-btn{flex:0 0 auto;text-decoration:none;text-align:center;padding:14px 16px;font-size:15px;border-radius:12px}
+.team-nav{display:flex;flex-wrap:wrap;gap:8px}
+.team-nav a{flex:1 1 30%;text-align:center;text-decoration:none;padding:11px 4px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:var(--navy);background:#f7f9fc;line-height:1.4}
+.team-nav a.main{background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2a00;border-color:#8a5d00}
+@media (max-width:480px){
+  .team-entry{gap:9px}
+  .team-entry a.te-btn{padding:13px 12px;font-size:14px}
+  .team-nav a{flex-basis:45%}
+}
+@media (prefers-color-scheme:dark){
+  .team-entry h2{color:#ffd968}
+  .team-entry .te-sub b{color:#ffd968}
+  .team-nav a{background:#141e2d;color:#e8eef7;border-color:#34445c}
+  .team-nav a.main{background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2a00}
+}
 </style>
 </head>
 <body>
@@ -644,6 +671,29 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
 </section>
 
 
+<section class="card" id="sec-team-entry">
+  <div class="team-entry">
+    <div class="te-main">
+      <h2>⚾ マイチーム</h2>
+      <div class="te-sub"><b id="te-filled">0 / 18人</b>・チーム力 <b id="te-power">0</b><br>編成・打順・先発ローテ・過去選手はマイチームページで。</div>
+    </div>
+    <a class="btn gold te-btn" href="team.html">マイチームを<br>開く ▶</a>
+  </div>
+</section>
+
+<section class="card" id="sec-team-nav">
+  <h2>⚾ マイチームページ</h2>
+  <div class="note" style="margin-bottom:9px">18人の編成、打順、先発ローテーション、過去選手一覧をここでまとめています。選手データはこの端末内に保存されます。</div>
+  <nav class="team-nav">
+    <a class="main" href="play.html">選手を作る・育てる</a>
+    <a href="#sec-team">マイチーム（18人）</a>
+    <a href="#sec-past">過去選手一覧</a>
+    <a href="./">入口・遊び方</a>
+    <a href="/games/">ゲーム一覧</a>
+    <a href="/points/earn/">ポイントを貯める</a>
+  </nav>
+</section>
+
 <section class="card hidden" id="sec-partners">
   <h2>🐾 相棒キャラ</h2>
   <div class="note">ガチャで引いた相棒キャラ（<b>ぱぐおの派生キャラ</b>が中心で、人間の相棒もいます）を<b>2枠</b>まで装備できます。相棒は<b>チーム力を上げ</b>、育成中のお助け能力も持っています。星が多い相棒ほどお助けは強くなります。特定の相棒同士を2枠にそろえると<b>スペシャルタッグ効果</b>が発動します。</div>
@@ -663,7 +713,7 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
   </details>
 </section>
 
-<section class="card">
+<section class="card" id="sec-team">
   <h2>マイチーム（18人）</h2>
   <div id="team"></div>
   <div id="team-suggest"></div>
@@ -678,7 +728,7 @@ body.training-mode #tr-meta{overflow-wrap:anywhere}
   <div class="note" style="margin-top:8px">枠をタップすると、その枠に入れられる過去選手から選べます。チーム力は18人の合計です（適性外では下がります）。適性でなくてもサブポジ習得済みなら低下なしで補完できます（枠に「サブポジ補完」と表示）。空き・適性外の枠には、下に補完候補が出ます。チーム力の節目でチーム称号が付きます（ぱぐスタPの称号とは別枠です）。</div>
 </section>
 
-<section class="card">
+<section class="card" id="sec-past">
   <h2>過去選手一覧（<span id="past-count">0</span> / 50人）</h2>
   <div id="past"></div>
   <div class="note" id="past-empty">まだ選手がいません。上の「新しい選手を作る」から育成を始めてください。</div>
@@ -1002,6 +1052,9 @@ function renderStatus(){
   var tt=teamTitleOf(pw);
   $("st-teamtitle").textContent="チーム称号「"+tt.name+"」"+(tt.next?"（次は「"+tt.next[1]+"」）":"");
   $("st-partner").textContent=""; /* 相棒のチーム力数値は非公開設定（Ikeda 2026-12-23）。表示せず内部計算のみ */
+  var _filled=SLOTS.filter(function(sl){return !!playerById(S.team[sl.id]);}).length;
+  if($("te-filled"))$("te-filled").textContent=_filled+" / 18人";
+  if($("te-power"))$("te-power").textContent=pw.toLocaleString();
 }
 function renderTeam(){
   var html="",lastGrp="";
