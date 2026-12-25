@@ -842,7 +842,7 @@ body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
 
 <section class="card hidden" id="sec-partners">
   <h2>🐾 相棒キャラ</h2>
-  <div class="note">ガチャで引いた相棒キャラ（<b>ぱぐおの派生キャラ</b>が中心で、人間の相棒もいます）を<b>2枠</b>まで装備できます。相棒は<b>チーム力を上げ</b>、育成中のお助け能力も持っています。星が多い相棒ほどお助けは強くなります。特定の相棒同士を2枠にそろえると<b>スペシャルタッグ効果</b>が発動します。<a class="box-link" href="box.html">キャラクターBOXページで一覧を見る</a></div>
+  <div class="note">ガチャで引いた相棒キャラ（<b>ぱぐおの派生キャラ</b>が中心で、人間の相棒もいます）を<b>2枠</b>まで装備できます。相棒は<b>チーム力を上げ</b>、育成中のお助け能力も持っています。星が多い相棒ほどお助けは強くなります。特定の相棒同士を2枠にそろえると<b>スペシャルタッグ</b>になり、育成中に最大1回、大きなお助けが発動することがあります。<a class="box-link" href="box.html">キャラクターBOXページで一覧を見る</a></div>
   <div class="partner-slots" id="partner-slots"></div>
   <div id="partner-tag"></div>
   <div class="shopbox" id="partner-shop"></div>
@@ -1051,7 +1051,7 @@ function partnerBonus(){
 }
 function trainedCount(){return S.players.filter(function(p){return p.done;}).length;}
 function slot2Eligible(){return trainedCount()>=SLOT2_NEED;}
-/* 育成中のお助け（装備中の相棒＋タッグの合算。確率は公開面に出さない） */
+/* 育成中のお助け（装備中の相棒のみ。タッグは1選手最大1回の発動型。確率は公開面に出さない） */
 function partnerMods(){
   var m={event:0,tease:0,cap:0,focus:0,weak:0,mental:0,all:0,second:0,high:0,
     ab0:0,ab1:0,ab2:0,ab3:0,early:0,late:0,comeback:0,kiai:0,guard:0,eventup:0,
@@ -1077,7 +1077,6 @@ function partnerMods(){
     else if(kind==="diminish")m.diminish+=0.06*star;
   }
   S.partners.equip.forEach(function(id){var pt=partnerOf(id);if(pt)add(pt.kind,pt.star);});
-  var t=activeTag();if(t)add(t.kind,3);
   return m;
 }
 function starText(star){
@@ -1365,7 +1364,7 @@ function renderPartners(){
     });
   });
   var t=activeTag();
-  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！<br><span style="font-weight:700;font-size:13px">育成中のお助け：'+esc(t.desc)+'</span></div>':"";
+  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！<br><span style="font-weight:700;font-size:13px">育成中のお助け（1選手につき最大1回発動）：'+esc(t.desc)+'</span></div>':"";
   /* ショップ：2枠目解放は18人育成後にだけ並ぶ */
   var shop=$("partner-shop");
   if(S.partners.slot2Unlocked){
@@ -1915,7 +1914,7 @@ function useActive(id){
     var snap=p.lastSnap;
     p.abilities=snap.abilities.slice();p.spins=snap.spins;p.events=snap.events.slice();
     p.sinceEvent=snap.sinceEvent;p.apt=snap.apt;p.subs=snap.subs.slice();
-    p.kiai=snap.kiai;p.paguoPractice=snap.paguoPractice;p.teaseBoost=snap.teaseBoost;
+    p.kiai=snap.kiai;p.paguoPractice=snap.paguoPractice;p.teaseBoost=snap.teaseBoost;p.tagUsed=!!snap.tagUsed;
     p.armed=JSON.parse(JSON.stringify(snap.armed||{}));p.done=false;p.earlyFinish=false;
     S.items=JSON.parse(JSON.stringify(snap.items));S.freeSpins=snap.freeSpins;
     p.lastSnap=null;p.heroFree=true;
@@ -1939,7 +1938,7 @@ function spin(){
     if(!spendRes.ok){spinning=false;document.body.classList.remove("spinning");banner("down","ぱぐスタPが足りません（必要"+cost+"P、残高"+spendRes.total+"P）。");renderAll();return;}
   }
   if(useFreeSpin)S.freeSpins-=1;
-  p.lastSnap={abilities:p.abilities.slice(),spins:p.spins,events:(p.events||[]).slice(),sinceEvent:p.sinceEvent,apt:p.apt,subs:(p.subs||[]).slice(),kiai:!!p.kiai,paguoPractice:!!p.paguoPractice,teaseBoost:!!p.teaseBoost,armed:JSON.parse(JSON.stringify(p.armed||{})),items:JSON.parse(JSON.stringify(S.items)),freeSpins:S.freeSpins};
+  p.lastSnap={abilities:p.abilities.slice(),spins:p.spins,events:(p.events||[]).slice(),sinceEvent:p.sinceEvent,apt:p.apt,subs:(p.subs||[]).slice(),kiai:!!p.kiai,paguoPractice:!!p.paguoPractice,teaseBoost:!!p.teaseBoost,tagUsed:!!p.tagUsed,armed:JSON.parse(JSON.stringify(p.armed||{})),items:JSON.parse(JSON.stringify(S.items)),freeSpins:S.freeSpins};
   p.spins+=1;
   var preAbilities=p.abilities.slice();
   var kiaiActive=!!p.kiai;p.kiai=false;
@@ -1947,6 +1946,16 @@ function spin(){
   var wasGolden=!!p.goldenNext;p.goldenNext=false; /* ぱぐおと一緒に練習中はルーレットが赤くなり、いい数字が出やすい */
   var armed=p.armed||{};p.armed={}; /* アイテムは次の1回だけ有効で、ここで消費される */
   var mods=partnerMods(); /* 相棒キャラのお助け */
+  /* スペシャルタッグ（Ikeda 2026-12-25）：1選手の20回で最大1回だけ発動。出ないこともある。
+     発動した回に意味のある育成効果をまとめて出す。チーム力加算なし。確率は公開面に出さない */
+  var tagFired=null,tagEvent=false,tagSub=false,tagItem=false,tagFree=false;
+  (function(){
+    var tg=activeTag();if(!tg||p.tagUsed)return;
+    var rate=0.07;
+    if(tg.kind==="early"){if(p.spins>6)return;rate=0.18;}
+    if(Math.random()>=rate)return;
+    p.tagUsed=true;tagFired=tg;
+  })();
   var cutinKinds=[];function markCutin(k){if(cutinKinds.indexOf(k)<0)cutinKinds.push(k);}
   var teaseRate=Math.min(0.95,((armed.cookie||p.teaseBoost)?0.60:TEASE_RATE)+mods.tease); /* しっぽが正直に揺れた後は溜め演出が出やすい */
   p.teaseBoost=false;
@@ -1973,11 +1982,32 @@ function spin(){
     if(mods.late>0&&p.spins>=16&&Math.random()<mods.late)bump(focus.length?focus[Math.floor(Math.random()*focus.length)]:Math.floor(Math.random()*gains.length)),markCutin("late");
     if(mods.comeback>0&&total(p)<p.spins*13&&Math.random()<mods.comeback)bump(Math.floor(Math.random()*gains.length)),markCutin("comeback");
   })();
+  if(tagFired){
+    var _ord=p.abilities.map(function(v,i){return i;}).sort(function(a,b){return p.abilities[a]-p.abilities[b];});
+    var _rnd=Math.floor(Math.random()*gains.length);
+    switch(tagFired.kind){
+      case "mental": gains[4]+=6; break;
+      case "weak": gains[_ord[0]]+=6; break;
+      case "second": gains[_ord[1]]+=6; break;
+      case "high": gains[_ord[4]]+=6; break;
+      case "early": gains[_rnd]+=6; break;
+      case "all": case "cap": gains=gains.map(function(g){return g+2;}); break;
+      case "diminish": mods.diminish=1; gains=gains.map(function(g){return g+2;}); break;
+      case "kiai": if(p.spins<MAX_SPINS)p.kiai=true; gains=gains.map(function(g){return g+1;}); break;
+      case "event": tagEvent=true; gains[_rnd]+=3; break;
+      case "guard": mods.guard=1; gains[_rnd]+=3; break;
+      case "eventup": mods.eventup=1; gains[_rnd]+=3; break;
+      case "sub": tagSub=true; gains[_rnd]+=3; break;
+      case "item": tagItem=true; gains[_rnd]+=3; break;
+      case "free": tagFree=true; gains[_rnd]+=3; break;
+      default: gains[_rnd]+=5;
+    }
+  }
   var gainsTotal=gains.reduce(function(a,b){return a+b;},0);
   var aka=gainsTotal>=24||wasPractice||wasGolden; /* 赤い確定演出：その回の合計24以上。ぱぐおと一緒に練習中も赤くなる */
   var evts=[];
   var guaranteed=p.sinceEvent>=Math.max(2,EVENT_PITY-mods.pity);
-  if(guaranteed||Math.random()<Math.min(0.95,(armed.drink?0.70:EVENT_RATE)+mods.event)){ /* きらめきドリンク＋相棒のお助けでイベントが起きやすくなる */
+  if(tagEvent||guaranteed||Math.random()<Math.min(0.95,(armed.drink?0.70:EVENT_RATE)+mods.event)){ /* きらめきドリンク＋相棒のお助けでイベントが起きやすくなる */
     p.sinceEvent=0;
     /* 黄金のぱぐお（救済）：16〜20回目のイベント時、合計300未満なら20%で発生 */
     var kind=(p.spins>=16&&p.spins<=MAX_SPINS&&(total(p)+gainsTotal)<300&&Math.random()<0.20)
@@ -2006,7 +2036,7 @@ function spin(){
       text:"適性が"+p.apt+"→"+na+"に変わった"});
     p.apt=na;
   }
-  if(Math.random()<SUB_RATE+mods.sub){
+  if(tagSub||Math.random()<SUB_RATE+mods.sub){
     var cands=pool.filter(function(x){return x!==p.apt&&p.subs.indexOf(x)<0;});
     if(cands.length){
       var sp=cands[Math.floor(Math.random()*cands.length)];
@@ -2017,29 +2047,30 @@ function spin(){
   }
   /* 相棒のお助け：気合い・アイテム・無料ルーレット */
   if(mods.kiai>0&&p.spins<MAX_SPINS&&Math.random()<mods.kiai){p.kiai=true;markCutin("kiai");}
-  if(mods.item>0&&Math.random()<mods.item){
-    markCutin("item");
-    var gift=ITEMS[Math.floor(Math.random()*ITEMS.length)];S.items[gift.id]+=1;
-    evts.push({type:"info",title:"イベント発生！",flavor:"相棒からのプレゼント！",text:gift.name+"をもらった"});
+  if(tagItem||(mods.item>0&&Math.random()<mods.item)){
+    if(!tagItem)markCutin("item");
+    var gift=ITEMS[Math.floor(Math.random()*ITEMS.length)];S.items[gift.id]+=tagItem?2:1;
+    evts.push({type:"info",title:"イベント発生！",flavor:"相棒からのプレゼント！",text:gift.name+"を"+(tagItem?"2個":"")+"もらった"});
   }
-  if(mods.free>0&&Math.random()<mods.free){
-    markCutin("free");
-    S.freeSpins+=1;
+  if(tagFree||(mods.free>0&&Math.random()<mods.free)){
+    if(!tagFree)markCutin("free");
+    S.freeSpins+=tagFree?2:1;
     evts.push({type:"info",title:"イベント発生！",flavor:"相棒のおかげで臨時収入！",text:"次はポイントの消費なしでルーレットが1回できる"});
   }
   /* 能力100近くで伸びにくくする逓減（現在値基準。イベントの伸びにもかかる） */
   gains=gains.map(function(g,i){return diminished(g,p.abilities[i],mods.diminish);});
   evts.forEach(function(e){p.events.push({spin:p.spins,type:e.type,text:e.text});});
   save();renderStatus();renderTraining();
-  if(cutinKinds.length){
+  if(tagFired||cutinKinds.length){
     var _seen={},_items=[];
+    if(tagFired)_items.push({pt:partnerOf(S.partners.equip[0])||partnerOf(S.partners.equip[1]),tag:tagFired,text:""});
     cutinKinds.forEach(function(k){
       var pt=null,_tag=null;
       S.partners.equip.forEach(function(id){var q=partnerOf(id);if(q&&q.kind===k)pt=q;});
       if(!pt){var tg=activeTag();if(tg&&tg.kind===k){_tag=tg;pt=partnerOf(S.partners.equip[0])||partnerOf(S.partners.equip[1]);}}
       if(pt&&!_seen[pt.id]){_seen[pt.id]=1;_items.push({pt:pt,tag:_tag,text:"お助けが発動した！"});}
     });
-    showPartnerCutin(_items.slice(0,2));
+    showPartnerCutin(_items.slice(0,3));
   }
   var reelsEl=$("tr-reels");
   reelsEl.classList.toggle("aka",aka);
