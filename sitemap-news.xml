@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-baseball-1988-generation-kyoto-trip-bs-fuji-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:00:00+09:00</news:publication_date>
+      <news:title>坂本勇人・前田健太・大野雄大らプロ野球88年世代6人が京都1泊2日旅　BSフジ特番が2027年1月3日放送、陶芸・座禅・太秦映画村で本音トーク</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-ohtani-naughty-yamamoto-nice-dodgers-christmas-list.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平は「悪い子」、山本由伸は「良い子」　ドジャース地元記者のクリスマス企画、故障抱えた大谷へ「無理をやめる時期を伝える人が必要」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-softbank-yanagita-imamiya-praise-masaki-tomoya.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐と今宮健太が正木智也を「まじバケモン」と絶賛　トレーニングと打撃改造で「モノが違う」、1億円到達の後輩に大きな期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-sugano-tomoyuki-giants-return-lockout-strategy.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰は必然だった　ロックアウトを早期想定し水面下調査、背番号18を空けて待った巨人の補強戦略</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-chunichi-farm-relocation-final-candidates-four-cities.html</loc>
     <news:news>
       <news:publication>
