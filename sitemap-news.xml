@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-moriki-daichi-padres-minor-offseason-training-kagoshima.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T17:00:00+09:00</news:publication_date>
+      <news:title>元阪神ドラ1・森木大智、パドレス傘下1Aで30登板も防御率7.63から鹿児島で自主トレ　投球動画に「山本由伸っぽい」の声</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-giants-sugano-return-maru-kishida-takemaru-welcome.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T17:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰を丸佳浩・岸田行倫・竹丸和幸が歓迎　同学年の丸は「大きな渦」、主将・岸田はメジャー流配球の吸収へ、竹丸は学生時代にプロスピで愛用</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-softbank-contract-renewals-27-raises-2026.html</loc>
     <news:news>
       <news:publication>
