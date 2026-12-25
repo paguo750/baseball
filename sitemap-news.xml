@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-cbs-holiday-gift-ohtani-sato-teruaki-cubs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平への贈り物は「全盛期の復活」、佐藤輝明加入のカブスは「新戦力の大活躍」　米CBSが30球団の来季への期待を特集</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-kaino-hiroshi-loved-closer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:00:00+09:00</news:publication_date>
+      <news:title>西武・甲斐野央、後輩に慕われる守護神の「だから何？」　56試合23セーブ・防御率1.84、古賀悠斗が語る高圧的でない人柄と3年6億6000万円契約</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-senryokugai-yano-nakamura-aoyagi-undecided.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:00:00+09:00</news:publication_date>
+      <news:title>戦力外の大物、矢野雅哉・中村奨吾・青柳晃洋は越年目前で去就未定　GG賞と最多勝・投手3冠の実績組が新天地を待つ年末</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-chunichi-yanagi-lotte-tanaka-kosei-junior.html</loc>
     <news:news>
       <news:publication>
