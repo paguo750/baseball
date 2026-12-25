@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-softbank-contract-renewals-27-raises-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク契約更改、27人増額の暖冬で山本祐大・大津亮介・正木智也が1億円到達　栗原陵矢4億5000万円、前田悠伍5600万円、越年は松本裕樹と津森宥紀</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-giants-tanaka-masahiro-sugano-first-teammates.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T16:00:00+09:00</news:publication_date>
+      <news:title>巨人・田中将大、菅野智之との初共闘は「想像つかない」　2013年日本シリーズの投げ合いから13年、ピッチクロック対応も学ぶ意欲</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-softbank-maeda-yugo-interview-sawamura-award.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T16:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、新人王インタビューで「もっと圧倒的になれば沢村賞は目指せる」　12勝でも投球回111回2/3と95奪三振を課題に挙げる</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-ebine-yudai-gunma-diamond-pegasus.html</loc>
     <news:news>
       <news:publication>
