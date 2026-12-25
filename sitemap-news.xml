@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-rakuten-kurokawa-shiyo-300-average-championship-pledge.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:00:00+09:00</news:publication_date>
+      <news:title>楽天・黒川史陽、最下位の悔しさから「3割打つ！優勝する！」　129試合で規定打席初到達、1400万円増の4700万円で来季へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-nakachi-reia-orix-joining-number-67-nakagawa-keita.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:00:00+09:00</news:publication_date>
+      <news:title>仲地礼亜、オリックス入団会見で背番号67を披露　中川圭太の番号を継ぐ元中日ドラフト1位、最速152キロ右腕が先発での再起へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-sugano-tomoyuki-giants-return-us-reaction-professional.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰に米メディアとロッキーズファンが惜別　「本物のプロフェッショナル」「コロラドでの1年は成功」、背番号18で年俸8億円へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-usami-shingo-oisix-player-battery-coach.html</loc>
     <news:news>
       <news:publication>
