@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-npb-junior-tournament-124-drafted-lotte-19.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニア出身のドラフト指名は124人、ロッテジュニアが最多19人で1位指名も5人　本日開幕のジュニアトーナメントから近藤健介・石塚裕惺に続く逸材へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-seibu-lions-human-resources-department.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:00:00+09:00</news:publication_date>
+      <news:title>西武ライオンズが人事部を新設した理由　社員約150人で管理部から独立し4人体制、「勝利の喜びを仕事を通じて味わえる」球団職員の採用へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-mlb-lockout-conditional-salary-cap-proposal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト終結へ条件付きサラリーキャップ案が浮上　大谷翔平・山本由伸・佐藤輝明の来季開幕は3月下旬妥結・5月開幕シナリオも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-sugano-tomoyuki-giants-return-2522-pitches-analysis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰で再び先発の柱になれるか　今季全2522球の分析で平均149キロの直球と7球種、四球率5.5％が健在も速球系被打率3割超が課題</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-npb-junior-tournament-2026-opening-carp-junior.html</loc>
     <news:news>
       <news:publication>
