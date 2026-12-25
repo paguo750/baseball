@@ -1380,11 +1380,13 @@ function renderPartners(){
     shop.innerHTML="<b>🛍️ ショップ</b>：相棒2枠目の解放は、<b>18人を育成</b>するとここに並びます（現在 "+trainedCount()+" / "+SLOT2_NEED+"人）。";
   }
   var tickets=S.partners.tickets||0;
-  $("gacha-note").innerHTML="ガチャチケットを<b>"+tickets+"枚</b>持っています。チケット1枚で相棒ガチャが1回引けます。チケットは<a href=\"/points/shop/\">ぱぐスタPショップ</a>で"+GACHA_TICKET_COST+"Pで買えます（最初の購入は無料）。これまで"+S.partners.pulls+"回引いています。"
+  var freeTicket=(S.partners.ticketBought||0)<1; /* 最初のチケットは無料（Ikeda 2026-12-25：BOXでワンタップ） */
+  $("gacha-note").innerHTML=(freeTicket&&GACHA_OPEN?'<div style="font-size:19px;font-weight:900;line-height:1.5;background:#fff8e1;color:#7a5b00;border:2px solid #e8b93e;border-radius:12px;padding:10px;margin-bottom:8px">🎟️ 最初のチケットは無料！<br>下のボタンで今すぐ1回引けます</div>':"")
+    +"ガチャチケットを<b>"+tickets+"枚</b>持っています。チケット1枚で相棒ガチャが1回引けます。チケットは<a href=\"/points/shop/\">ぱぐスタPショップ</a>で"+GACHA_TICKET_COST+"Pで買えます（最初の購入は無料）。これまで"+S.partners.pulls+"回引いています。"
     +(!GACHA_OPEN?"<br><b>相棒ガチャは準備中です。</b>開始までもう少しお待ちください。":"");
   var gb=$("btn-gacha");
-  gb.textContent=!GACHA_OPEN?"相棒ガチャ（準備中）":(tickets>0?"相棒ガチャを引く（チケット1枚）":"チケットがありません（ショップで買えます）");
-  gb.disabled=!GACHA_OPEN||tickets<1;
+  gb.textContent=!GACHA_OPEN?"相棒ガチャ（準備中）":(tickets>0?"相棒ガチャを引く（チケット1枚）":(freeTicket?"🎟️ 無料チケットで今すぐ引く":"チケットがありません（ショップで買えます）"));
+  gb.disabled=!GACHA_OPEN||(tickets<1&&!freeTicket);
   if(lastGacha){
     var g=lastGacha;
     $("gacha-result").innerHTML='<div class="gacha-result pop star'+g.pt.star+'"><div class="pava">'+partnerSvg(g.pt)+'</div>'
@@ -1424,7 +1426,10 @@ function rollPartner(){
 var gachaPulling=false;
 function pullGacha(){
   if(!PARTNERS_ENABLED||!GACHA_OPEN||gachaPulling)return;
-  if((S.partners.tickets||0)<1){alert("ガチャチケットがありません。ぱぐスタPショップで買えます（最初の購入は無料）。");return;}
+  if((S.partners.tickets||0)<1){
+    if((S.partners.ticketBought||0)<1){S.partners.tickets=(S.partners.tickets||0)+1;S.partners.ticketBought=(S.partners.ticketBought||0)+1;save();}
+    else{alert("ガチャチケットがありません。ぱぐスタPショップで買えます。");return;}
+  }
   gachaPulling=true;
   /* 全体で1番に引いた人だけ★5確定（Ikeda 2026-12-25）。個人情報は送らず、匿名カウンターの順番だけで判定する */
   var firstCheck=fetch("https://abacus.jasoncameron.dev/hit/pagusta-gacha-2e0d8bf44fdad152a519e98b/first",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){return d?d.value:0;}).catch(function(){return false;});
