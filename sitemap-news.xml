@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-hosei-okuda-tomoro-only-at-bat-double.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:00:00+09:00</news:publication_date>
+      <news:title>法政大・奥田知朗、偏差値30から1浪で合格しリーグ戦唯一の打席で適時二塁打　Cチームから学生コーチを経てJFEエンジニアリングへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-mlb-offseason-contract-ranking-sato-suzuki-taira-imanaga.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明はMLB今オフ高額契約3位で野手最高の6年1億2000万ドル　鈴木誠也6位・平良海馬も上位、今永昇太12位と日本人4人が並ぶ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-seibu-kuroki-yuta-hirai-kaima-cruising-christmas.html</loc>
     <news:news>
       <news:publication>
