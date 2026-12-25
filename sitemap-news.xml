@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-hanshin-otake-kotaro-kumamoto-baseball-clinic.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・大竹耕太郎、27日に故郷・熊本で被災地の子ども向け野球教室　降雪予報でも「上着を脱いで」タテジマ姿を届ける誓い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-npb-junior-2026-u12-samurai-12-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T07:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニアトーナメント2026が本日開幕、U-12アジア制覇の侍ジャパン代表15人中12人が集結　石井裕翔・堤三蔵・伊藤龍成ら将来のドラフト候補が神宮とGタウンへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-nakagawa-kota-welcomes-sugano-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・中川皓太、菅野智之の巨人復帰に「素直に嬉しい。心強い」　東海大の先輩で自主トレの師匠、若手多い投手陣をまとめる存在へ期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-marines-saburo-first-year-development-2027.html</loc>
     <news:news>
       <news:publication>
