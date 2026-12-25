@@ -1364,7 +1364,7 @@ function renderPartners(){
     });
   });
   var t=activeTag();
-  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！</div>':"";
+  $("partner-tag").innerHTML=t?'<div class="tagbanner">✨ スペシャルタッグ「'+esc(t.name)+'」発動中！<br><span style="font-weight:700;font-size:13px">育成中のお助け：'+esc(t.desc)+'</span></div>':"";
   /* ショップ：2枠目解放は18人育成後にだけ並ぶ */
   var shop=$("partner-shop");
   if(S.partners.slot2Unlocked){
@@ -2031,10 +2031,10 @@ function spin(){
   if(cutinKinds.length){
     var _seen={},_items=[];
     cutinKinds.forEach(function(k){
-      var pt=null;
+      var pt=null,_tag=null;
       S.partners.equip.forEach(function(id){var q=partnerOf(id);if(q&&q.kind===k)pt=q;});
-      if(!pt){var tg=activeTag();if(tg&&tg.kind===k)pt=partnerOf(S.partners.equip[0])||partnerOf(S.partners.equip[1]);}
-      if(pt&&!_seen[pt.id]){_seen[pt.id]=1;_items.push({pt:pt,text:"お助けが発動した！"});}
+      if(!pt){var tg=activeTag();if(tg&&tg.kind===k){_tag=tg;pt=partnerOf(S.partners.equip[0])||partnerOf(S.partners.equip[1]);}}
+      if(pt&&!_seen[pt.id]){_seen[pt.id]=1;_items.push({pt:pt,text:_tag?("スペシャルタッグ「"+_tag.name+"」発動！"):"お助けが発動した！"});}
     });
     showPartnerCutin(_items.slice(0,2));
   }
