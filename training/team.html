@@ -629,6 +629,7 @@ body.box-mode header.top .row,body.box-mode header.top canvas{display:none}
 .partner-cutin{position:absolute;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;pointer-events:none;overflow:hidden;border-radius:inherit}
 .partner-cutin.hidden{display:none}
 .partner-cutin .cutin-band{width:100%;background:linear-gradient(90deg,transparent,#16283f 18%,#22486e 82%,transparent);color:#fff;display:flex;align-items:center;gap:14px;padding:14px 22px;box-shadow:0 10px 28px rgba(18,40,63,.45);animation:cutin-in .28s ease-out}
+.cutin-tag{background:linear-gradient(90deg,#8a5d00,#d4a017 55%,#8a5d00)}
 .partner-cutin .cutin-img{width:92px;height:92px;flex:none;border-radius:50%;overflow:hidden;border:3px solid #c9a227;background:#fdf3d7}
 .partner-cutin .cutin-img img{width:100%;height:100%;object-fit:contain;display:block}
 .partner-cutin .cutin-kicker{font-size:12px;font-weight:800;color:#ffd968;letter-spacing:.12em}
@@ -1883,7 +1884,9 @@ function showPartnerCutin(items){
   function showOne(){
     if(idx>=items.length){el.classList.add("hidden");el.innerHTML="";return;}
     var it=items[idx++];
-    el.innerHTML='<div class="cutin-band"><div class="cutin-img">'+partnerSvg(it.pt)+'</div><div><div class="cutin-kicker">相棒のお助け発動！</div><div class="cutin-name">'+esc(it.pt.name)+'</div><div class="cutin-text">'+esc(it.text)+'</div></div></div>';
+    el.innerHTML=it.tag
+      ?'<div class="cutin-band cutin-tag"><div class="cutin-img">'+partnerSvg(it.pt)+'</div><div><div class="cutin-kicker">✨ スペシャルタッグ発動！</div><div class="cutin-name">'+esc(it.tag.name)+'</div><div class="cutin-text">'+esc(it.tag.desc)+'</div></div></div>'
+      :'<div class="cutin-band"><div class="cutin-img">'+partnerSvg(it.pt)+'</div><div><div class="cutin-kicker">相棒のお助け発動！</div><div class="cutin-name">'+esc(it.pt.name)+'</div><div class="cutin-text">'+esc(it.text)+'</div></div></div>';
     el.classList.remove("hidden");
     clearTimeout(cutinTimer);
     cutinTimer=setTimeout(showOne,1150);
@@ -2034,7 +2037,7 @@ function spin(){
       var pt=null,_tag=null;
       S.partners.equip.forEach(function(id){var q=partnerOf(id);if(q&&q.kind===k)pt=q;});
       if(!pt){var tg=activeTag();if(tg&&tg.kind===k){_tag=tg;pt=partnerOf(S.partners.equip[0])||partnerOf(S.partners.equip[1]);}}
-      if(pt&&!_seen[pt.id]){_seen[pt.id]=1;_items.push({pt:pt,text:_tag?("スペシャルタッグ「"+_tag.name+"」発動！"):"お助けが発動した！"});}
+      if(pt&&!_seen[pt.id]){_seen[pt.id]=1;_items.push({pt:pt,tag:_tag,text:"お助けが発動した！"});}
     });
     showPartnerCutin(_items.slice(0,2));
   }
