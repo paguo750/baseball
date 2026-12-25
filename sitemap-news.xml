@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-hirayama-kota-australia-387-ops1020.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T05:00:00+09:00</news:publication_date>
+      <news:title>巨人・平山功太、豪州ウインターリーグで打率.387・OPS1.020の猛打　育成から支配下を勝ち取った22歳が来季の1番候補へ名乗り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-orix-hidaka-haruki-staff-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T05:00:00+09:00</news:publication_date>
+      <news:title>オリックス・日高暖己が球団スタッフとして古巣復帰　西川龍馬の人的補償で広島へ移って3年、22歳で引退した“山本由伸2世”が地域貢献へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-hosei-okuda-tomoro-only-at-bat-double.html</loc>
     <news:news>
       <news:publication>
