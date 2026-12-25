@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-seibu-kuroki-yuta-hirai-kaima-cruising-christmas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T03:00:00+09:00</news:publication_date>
+      <news:title>西武・黒木優太、クリスマスデートの相手に平良海馬を選んで「クルージングを」　釣り仲間の山本由伸に続き平良も海を渡り「釣り友達、みんな海を渡っちゃう」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-nippon-ham-tamai-taisho-kimitsu-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T03:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・玉井大翔、2年ぶりに古巣・君津で自主トレ再開　先輩の「あのスライダーでやれてんの」が活力、通算380試合登板からプロ11年目の勝負へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-hanshin-wisdom-korea-35hr-142-strikeouts.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T03:00:00+09:00</news:publication_date>
+      <news:title>阪神・ウィズダムは韓国で35本塁打も142三振、得点圏打率.207が再契約を阻んだ　古巣メディアが「扇風機」と評した弱点と甲子園での長打力に注目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-npb-junior-tournament-124-drafted-lotte-19.html</loc>
     <news:news>
       <news:publication>
