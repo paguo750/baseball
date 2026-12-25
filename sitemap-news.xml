@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-lotte-marines-documentary-2026-saburo-coaching.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T23:00:00+09:00</news:publication_date>
+      <news:title>ロッテ映画『MARINES DOCUMENTARY 2026』が本日公開　横山陸人・八木彬・小川龍成が明かすサブロー監督の指導術、危機感と安心感の使い分け</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-degawa-baseball-standings-prediction-review-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T23:00:00+09:00</news:publication_date>
+      <news:title>出川哲朗のプロ野球順位予想2026「答え合わせ大反省会」が今夜23時放送　12球団ファン芸能人がソフトバンク連覇のシーズンを忖度なしで振り返る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-sugano-tomoyuki-giants-return-hirooka-warning.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T23:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰に広岡達朗氏が苦言　37歳の背番号18へ「名前と人気におぼれちゃいかん」、松井秀喜監督に過度な期待は禁物と警告</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-watanabe-seiya-wada-cleanup-expectation.html</loc>
     <news:news>
       <news:publication>
