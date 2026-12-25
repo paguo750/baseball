@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-nakamura-takeya-christmas-batting-26th-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:00:00+09:00</news:publication_date>
+      <news:title>西武・中村剛也、クリスマスの仕事納めに約100球の打ち納め　現役最多482本塁打の43歳、来季は現役最年長でプロ26年目へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-lotte-nishikawa-misho-first-cm-leo-corporation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・西川史礁、最多安打155安打の2年目に初CM出演　スーツ姿で不動産会社の社員役、12月末から千葉テレビで放映へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-tamura-matsumoto-numata-quebec-capitales-independent-league.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:00:00+09:00</news:publication_date>
+      <news:title>田村伊知郎・松本竜也・沼田翔平、北米独立リーグのケベック・キャピタルズへ移籍　トライアウトとホークアイ計測で評価、MLB傘下やメキシカンリーグへの道も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-hiroshima-matsuda-owner-reflection-arai-fifth-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:00:00+09:00</news:publication_date>
+      <news:title>広島・松田オーナー、仕事納めで「反省しかない」と総括　3年連続Bクラス4位から新井貴浩監督5年目へ「厳しく、明るく」、森下暢仁・坂倉将吾のFA補償は年明け決定</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-baseball-1988-generation-kyoto-trip-bs-fuji-2027.html</loc>
     <news:news>
       <news:publication>
