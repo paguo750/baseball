@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-rakuten-yoshii-manager-competition-muneyama.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T11:00:00+09:00</news:publication_date>
+      <news:title>楽天・吉井理人監督、来季レギュラーは「競争で勝ち取ってもらいたい」　宗山塁も特別視せず、辰己涼介と中島大輔の手術明け見通しも明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-dena-trajekt-arc-ai-batting-machine-sano.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T11:00:00+09:00</news:publication_date>
+      <news:title>DeNA、AI打撃マシン「トラジェクトアーク」導入　実在投手の球筋を再現し横浜とDOCKに各1台、佐野恵太は「たくさん使いたい」、リーグ最多557得点の打線をさらに強化へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-hanshin-nishi-yuki-special-ambassador-itoi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T11:00:00+09:00</news:publication_date>
+      <news:title>阪神・西勇輝氏、来年1月1日付でスペシャルアンバサダー就任へ　糸井嘉男氏に続く2人目、FA移籍から8年支えた右腕が引退後も球団に貢献</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-rakuten-kurokawa-shiyo-300-average-championship-pledge.html</loc>
     <news:news>
       <news:publication>
