@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-watanabe-seiya-wada-cleanup-expectation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T22:00:00+09:00</news:publication_date>
+      <news:title>西武・渡部聖弥に和田一浩氏が「1番かクリーンアップ」期待　2年目12本塁打も下位打線41試合、3年目に主軸定着を</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-okamoto-kazuma-bluejays-one-man-orchestra.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T22:00:00+09:00</news:publication_date>
+      <news:title>岡本和真33本塁打でもブルージェイズ最下位　主力3人の合計と並ぶ「一人オーケストラ」に地元メディアが叱責</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-softbank-human-compensation-kaino-tanaka-iwazaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T22:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク人的補償は「宝の山」か　森下暢仁FA補償を前に甲斐野央・田中正義・岩嵜翔の現在地、3倍超昇給と守護神定着</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-miyagi-highschool-baseball-terminology-reform.html</loc>
     <news:news>
       <news:publication>
