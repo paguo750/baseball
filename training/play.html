@@ -1009,23 +1009,23 @@ var PARTNERS=[
  {id:"legend",name:"ヒーローぱぐお",star:5,kind:"late",acc:"cape",col:"#d64545",desc:"マントをなびかせて駆けつける、みんなのヒーロー。育成の終盤、タイプの中心能力がとても上がりやすくなる。タップ能力（1選手に1回）：直前のルーレットをやり直せる。"}
 ];
 function partnerOf(id){for(var i=0;i<PARTNERS.length;i++)if(PARTNERS[i].id===id)return PARTNERS[i];return null;}
-/* スペシャルタッグ：特定の2枠の組み合わせで発動（チーム力ボーナス＋お助け追加） */
+/* スペシャルタッグ：特定の2枠の組み合わせで発動（お助け効果のみ。チーム力加算なし＝Ikeda 2026-12-25） */
 var PARTNER_TAGS=[
- {a:"osanpo",b:"ohirune",name:"のんびりタッグ",bonus:5,kind:"mental",desc:"のんびりペースでメンタルが上がりやすくなる"},
- {a:"osanpo",b:"oyatsu",name:"おさんぽおやつタッグ",bonus:10,kind:"event",desc:"イベントが起きやすくなる"},
- {a:"bat",b:"glove",name:"攻守タッグ",bonus:10,kind:"weak",desc:"いちばん低い能力が上がりやすくなる"},
- {a:"captain",b:"ouendan",name:"応援タッグ",bonus:15,kind:"kiai",desc:"気合いが入りやすくなる"},
- {a:"captain",b:"yonban",name:"主将と監督タッグ",bonus:20,kind:"cap",desc:"全能力がさらに上がりやすくなる"},
- {a:"ace",b:"shugoshin",name:"投手タッグ",bonus:20,kind:"guard",desc:"下がるイベントを防ぎやすくなる"},
- {a:"golden",b:"legend",name:"黄金ヒーロータッグ",bonus:30,kind:"all",desc:"どれかの能力が大きく上がりやすくなる"},
- {a:"ace",b:"catcher",name:"バッテリータッグ",bonus:20,kind:"second",desc:"2番目に低い能力が大きく上がりやすくなる"},
- {a:"coach",b:"captain",name:"指導者タッグ",bonus:15,kind:"diminish",desc:"能力が高くなっても伸びやすくなる"},
- {a:"asagohan",b:"osanpo",name:"あさのタッグ",bonus:5,kind:"early",desc:"育成のはじめの頃に伸びやすくなる"},
- {a:"scorer",b:"coach",name:"分析タッグ",bonus:15,kind:"eventup",desc:"下がるイベントを避けやすくなる"},
- {a:"bat",b:"runner",name:"走攻タッグ",bonus:10,kind:"high",desc:"いちばん高い能力が上がりやすくなる"},
- {a:"uniform",b:"captain",name:"チームタッグ",bonus:15,kind:"sub",desc:"サブポジションを習得しやすくなる"},
- {a:"oyatsu",b:"honyomi",name:"おやつタッグ",bonus:5,kind:"item",desc:"育成アイテムをもらえることがある"},
- {a:"golden",b:"ohirune",name:"夢のタッグ",bonus:20,kind:"free",desc:"たまに無料で回せることがある"}
+ {a:"osanpo",b:"ohirune",name:"のんびりタッグ",kind:"mental",desc:"のんびりペースでメンタルが上がりやすくなる"},
+ {a:"osanpo",b:"oyatsu",name:"おさんぽおやつタッグ",kind:"event",desc:"イベントが起きやすくなる"},
+ {a:"bat",b:"glove",name:"攻守タッグ",kind:"weak",desc:"いちばん低い能力が上がりやすくなる"},
+ {a:"captain",b:"ouendan",name:"応援タッグ",kind:"kiai",desc:"気合いが入りやすくなる"},
+ {a:"captain",b:"yonban",name:"主将と監督タッグ",kind:"cap",desc:"全能力がさらに上がりやすくなる"},
+ {a:"ace",b:"shugoshin",name:"投手タッグ",kind:"guard",desc:"下がるイベントを防ぎやすくなる"},
+ {a:"golden",b:"legend",name:"黄金ヒーロータッグ",kind:"all",desc:"どれかの能力が大きく上がりやすくなる"},
+ {a:"ace",b:"catcher",name:"バッテリータッグ",kind:"second",desc:"2番目に低い能力が大きく上がりやすくなる"},
+ {a:"coach",b:"captain",name:"指導者タッグ",kind:"diminish",desc:"能力が高くなっても伸びやすくなる"},
+ {a:"asagohan",b:"osanpo",name:"あさのタッグ",kind:"early",desc:"育成のはじめの頃に伸びやすくなる"},
+ {a:"scorer",b:"coach",name:"分析タッグ",kind:"eventup",desc:"下がるイベントを避けやすくなる"},
+ {a:"bat",b:"runner",name:"走攻タッグ",kind:"high",desc:"いちばん高い能力が上がりやすくなる"},
+ {a:"uniform",b:"captain",name:"チームタッグ",kind:"sub",desc:"サブポジションを習得しやすくなる"},
+ {a:"oyatsu",b:"honyomi",name:"おやつタッグ",kind:"item",desc:"育成アイテムをもらえることがある"},
+ {a:"golden",b:"ohirune",name:"夢のタッグ",kind:"free",desc:"たまに無料で回せることがある"}
 ];
 function activeTag(){
   if(!PARTNERS_ENABLED)return null;
@@ -1046,7 +1046,6 @@ function partnerBonus(){
   if(!PARTNERS_ENABLED)return 0;
   var sum=0;
   S.partners.equip.forEach(function(id){sum+=partnerBonusOf(partnerOf(id));});
-  var t=activeTag();if(t)sum+=t.bonus;
   return sum;
 }
 function trainedCount(){return S.players.filter(function(p){return p.done;}).length;}
