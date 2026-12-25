@@ -1439,6 +1439,8 @@ function pullGacha(){
   if(isNew&&!S.partners.equip[0])S.partners.equip[0]=pt.id;
   lastGacha={pt:pt,isNew:isNew,first:rank};
   save();renderAll();
+  /* ガチャ回数の計測（Ikeda 2026-12-25）：1回引くごとに1イベント。全体カウンターの順番も付ける */
+  try{if(typeof window.gtag==="function")window.gtag("event","pagusta_gacha_pull",{star:pt.star,is_new:isNew?1:0,global_rank:(typeof rank==="number"?rank:0),transport_type:"beacon"});}catch(e){}
   var el=$("gacha-result");if(el&&el.scrollIntoView)el.scrollIntoView({block:"nearest"});
   });
 }
