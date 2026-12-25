@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-ebine-yudai-gunma-diamond-pegasus.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:00:00+09:00</news:publication_date>
+      <news:title>大阪桐蔭4番・海老根優大、群馬ダイヤモンドペガサスへ入団決定　社会人SUBARUからBCリーグへ、背番号13でNPB挑戦への再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-kurihara-ryoya-salary-1000man-to-45oku.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・栗原陵矢、年俸1000万円の捕手から4億5000万円の三塁手へ　3度の減俸と「定位置を失う怖さ」を越え、40本塁打・118打点の2冠＆MVPで45倍に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-ohtani-shohei-decoy-cookie-christmas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、愛犬デコピンの手作りクッキー「Decoy17」をクリスマスに公開　背番号17の小さなデコピンや骨型・ツリー型がずらり、焼き上がりはかごいっぱいに</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-morishita-masahito-compensation-iwazaki-softbank.html</loc>
     <news:news>
       <news:publication>
