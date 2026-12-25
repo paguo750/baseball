@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-rakuten-suzuki-daichi-challenger-comeback-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:00:00+09:00</news:publication_date>
+      <news:title>楽天・鈴木大地、今季34試合・打率.163から「挑戦者」で復活誓う　渡辺直人2軍監督の「残りの野球人生のために」金言を胸に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-swallows-shimokawa-shunsuke-makita-curve-advice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・下川隼佑、牧田和久コーチにカーブを「細かく聞いた」　台湾ウインターリーグ3試合防御率3.60、来季は先発ローテ入りへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-sakamoto-hayato-welcomes-sugano-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:00:00+09:00</news:publication_date>
+      <news:title>巨人・坂本勇人、菅野智之の巨人復帰に「来年こそは日本一」　盟友と再び共闘、松井秀喜監督1年目で14年ぶりの日本一へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-hanshin-otake-kotaro-kumamoto-baseball-clinic.html</loc>
     <news:news>
       <news:publication>
