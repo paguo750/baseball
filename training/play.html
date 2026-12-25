@@ -1012,21 +1012,21 @@ var PARTNERS=[
 function partnerOf(id){for(var i=0;i<PARTNERS.length;i++)if(PARTNERS[i].id===id)return PARTNERS[i];return null;}
 /* スペシャルタッグ：特定の2枠の組み合わせで発動（お助け効果のみ。チーム力加算なし＝Ikeda 2026-12-25） */
 var PARTNER_TAGS=[
- {a:"osanpo",b:"ohirune",name:"のんびりタッグ",kind:"mental",desc:"のんびりペースでメンタルが上がりやすくなる"},
- {a:"osanpo",b:"oyatsu",name:"おさんぽおやつタッグ",kind:"event",desc:"イベントが起きやすくなる"},
- {a:"bat",b:"glove",name:"攻守タッグ",kind:"weak",desc:"いちばん低い能力が上がりやすくなる"},
- {a:"captain",b:"ouendan",name:"応援タッグ",kind:"kiai",desc:"気合いが入りやすくなる"},
- {a:"captain",b:"yonban",name:"主将と監督タッグ",kind:"cap",desc:"全能力がさらに上がりやすくなる"},
- {a:"ace",b:"shugoshin",name:"投手タッグ",kind:"guard",desc:"下がるイベントを防ぎやすくなる"},
- {a:"golden",b:"legend",name:"黄金ヒーロータッグ",kind:"all",desc:"どれかの能力が大きく上がりやすくなる"},
- {a:"ace",b:"catcher",name:"バッテリータッグ",kind:"second",desc:"2番目に低い能力が大きく上がりやすくなる"},
- {a:"coach",b:"captain",name:"指導者タッグ",kind:"diminish",desc:"能力が高くなっても伸びやすくなる"},
- {a:"asagohan",b:"osanpo",name:"あさのタッグ",kind:"early",desc:"育成のはじめの頃に伸びやすくなる"},
- {a:"scorer",b:"coach",name:"分析タッグ",kind:"eventup",desc:"下がるイベントを避けやすくなる"},
- {a:"bat",b:"runner",name:"走攻タッグ",kind:"high",desc:"いちばん高い能力が上がりやすくなる"},
- {a:"uniform",b:"captain",name:"チームタッグ",kind:"sub",desc:"サブポジションを習得しやすくなる"},
- {a:"oyatsu",b:"honyomi",name:"おやつタッグ",kind:"item",desc:"育成アイテムをもらえることがある"},
- {a:"golden",b:"ohirune",name:"夢のタッグ",kind:"free",desc:"たまに無料で回せることがある"}
+ {a:"osanpo",b:"ohirune",name:"のんびりタッグ",kind:"mental",desc:"のんびりペースでメンタルが大きく上がる"},
+ {a:"osanpo",b:"oyatsu",name:"おさんぽおやつタッグ",kind:"event",desc:"いいイベントが必ず起きて、能力も上がる"},
+ {a:"bat",b:"glove",name:"攻守タッグ",kind:"weak",desc:"いちばん低い能力が大きく上がる"},
+ {a:"captain",b:"ouendan",name:"応援タッグ",kind:"kiai",desc:"気合いが入って、次のルーレットが良くなり、全能力も上がる"},
+ {a:"captain",b:"yonban",name:"主将と監督タッグ",kind:"cap",desc:"全能力がまとめて上がる"},
+ {a:"ace",b:"shugoshin",name:"投手タッグ",kind:"guard",desc:"下がるイベントを防いで、全能力も上がる"},
+ {a:"golden",b:"legend",name:"黄金ヒーロータッグ",kind:"all",desc:"全能力が大きく上がる"},
+ {a:"ace",b:"catcher",name:"バッテリータッグ",kind:"second",desc:"2番目に低い能力が大きく上がる"},
+ {a:"coach",b:"captain",name:"指導者タッグ",kind:"diminish",desc:"高い能力でも伸びやすくなり、全能力も上がる"},
+ {a:"asagohan",b:"osanpo",name:"あさのタッグ",kind:"early",desc:"育成のはじめの頃に、どれかの能力が大きく上がる"},
+ {a:"scorer",b:"coach",name:"分析タッグ",kind:"eventup",desc:"下がるイベントを避けて、全能力も上がる"},
+ {a:"bat",b:"runner",name:"走攻タッグ",kind:"high",desc:"いちばん高い能力が大きく上がる"},
+ {a:"uniform",b:"captain",name:"チームタッグ",kind:"sub",desc:"サブポジションを習得して、能力も上がる"},
+ {a:"oyatsu",b:"honyomi",name:"おやつタッグ",kind:"item",desc:"育成アイテムを多めにもらえて、能力も上がる"},
+ {a:"golden",b:"ohirune",name:"夢のタッグ",kind:"free",desc:"無料ルーレットが増えて、能力も上がる"}
 ];
 function activeTag(){
   if(!PARTNERS_ENABLED)return null;
@@ -1986,21 +1986,21 @@ function spin(){
     var _ord=p.abilities.map(function(v,i){return i;}).sort(function(a,b){return p.abilities[a]-p.abilities[b];});
     var _rnd=Math.floor(Math.random()*gains.length);
     switch(tagFired.kind){
-      case "mental": gains[4]+=6; break;
-      case "weak": gains[_ord[0]]+=6; break;
-      case "second": gains[_ord[1]]+=6; break;
-      case "high": gains[_ord[4]]+=6; break;
-      case "early": gains[_rnd]+=6; break;
+      case "mental": gains[4]+=7; break;
+      case "weak": gains[_ord[0]]+=7; break;
+      case "second": gains[_ord[1]]+=7; break;
+      case "high": gains[_ord[4]]+=7; break;
+      case "early": gains[_rnd]+=7; break;
       case "all": case "cap": gains=gains.map(function(g){return g+2;}); break;
       case "diminish": mods.diminish=1; gains=gains.map(function(g){return g+2;}); break;
       case "kiai": if(p.spins<MAX_SPINS)p.kiai=true; gains=gains.map(function(g){return g+1;}); break;
-      case "event": tagEvent=true; gains[_rnd]+=3; break;
-      case "guard": mods.guard=1; gains[_rnd]+=3; break;
-      case "eventup": mods.eventup=1; gains[_rnd]+=3; break;
-      case "sub": tagSub=true; gains[_rnd]+=3; break;
-      case "item": tagItem=true; gains[_rnd]+=3; break;
-      case "free": tagFree=true; gains[_rnd]+=3; break;
-      default: gains[_rnd]+=5;
+      case "event": tagEvent=true; gains[_rnd]+=4; break;
+      case "guard": mods.guard=1; gains=gains.map(function(g){return g+1;}); break;
+      case "eventup": mods.eventup=1; gains=gains.map(function(g){return g+1;}); break;
+      case "sub": tagSub=true; gains[_rnd]+=5; break;
+      case "item": tagItem=true; gains[_rnd]+=4; break;
+      case "free": tagFree=true; gains[_rnd]+=6; break;
+      default: gains[_rnd]+=7;
     }
   }
   var gainsTotal=gains.reduce(function(a,b){return a+b;},0);
@@ -2013,6 +2013,7 @@ function spin(){
     var kind=(p.spins>=16&&p.spins<=MAX_SPINS&&(total(p)+gainsTotal)<300&&Math.random()<0.20)
       ?"golden":rollEventKind(p);
     var DOWN_KINDS={down:1,fatigue:1,injury:1,slump:1,sleep:1,tool:1};
+    if(tagEvent){var _guard=0;while(DOWN_KINDS[kind]&&_guard++<20)kind=rollEventKind(p);}
     if(DOWN_KINDS[kind]&&mods.eventup>0&&Math.random()<mods.eventup){kind=rollEventKind(p);markCutin("eventup");} /* 相棒のお助け：下がるイベントを避ける */
     if(DOWN_KINDS[kind]&&mods.guard>0&&Math.random()<mods.guard){
       markCutin("guard");
