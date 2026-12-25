@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-npb-junior-tournament-2026-opening-carp-junior.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニアトーナメント2026が本日開幕　16チームが神宮とジャイアンツタウンで対戦、広島ジュニアは465人選考から初優勝へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-chino-naoto-tbs-senryokugai-documentary-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:00:00+09:00</news:publication_date>
+      <news:title>中日戦力外の知野直人、TBS「プロ野球戦力外通告」で再起への密着放送　体調不良で実戦を離れた1年、母の支えと現役続行への思い</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-fujinami-shintaro-christmas-training-video-2026.html</loc>
     <news:news>
       <news:publication>
