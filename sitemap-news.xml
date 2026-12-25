@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-usami-shingo-oisix-player-battery-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T09:00:00+09:00</news:publication_date>
+      <news:title>前中日・宇佐見真吾、オイシックス入団で選手兼任バッテリーコーチへ　戦力外とトライアウトを経て「プレーする機会に心から感謝」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-lotte-yamazaki-tsuyoshi-giant-flounder-jigging.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T09:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・山崎剛、3年ぶりジギングで巨大ヒラメを釣り上げ大漁報告　ブリやクエにバケツ3個分、61試合出場の今季から来季へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-yamamoto-yoshinobu-orix-golden-era-christmas-reunion.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T09:00:00+09:00</news:publication_date>
+      <news:title>山本由伸、オリックス黄金期4人で「メリクリ忘年会」　杉本裕太郎・宗佑磨・福田周平と来季は全員別々の道、「ラオウ大先輩」へのサインも</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-koresawa-australia-early-homecoming.html</loc>
     <news:news>
       <news:publication>
