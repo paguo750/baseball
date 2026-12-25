@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-chunichi-farm-relocation-final-candidates-four-cities.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T18:00:00+09:00</news:publication_date>
+      <news:title>中日、ファーム拠点移転の最終候補に安城市・北名古屋市・小牧市・みよし市の4市　20自治体から絞り込み、来年5月に優先交渉権者決定へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-orix-honda-hitomi-hidaka-haruki-staff-january.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T18:00:00+09:00</news:publication_date>
+      <news:title>オリックス、本田仁海と日髙暖己が1月1日付で球団スタッフへ　打球直撃で引退の本田はスタジアム運営、日髙は人的補償移籍を経て古巣復帰</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-softbank-yanagita-yuki-boat-race-talkshow-nakamura-akira-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐、「まだ働き盛り」と中村晃スキルコーチに「スキル教えて」　ボートレース福岡のトークショーでリーグ4連覇へ意欲</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-moriki-daichi-padres-minor-offseason-training-kagoshima.html</loc>
     <news:news>
       <news:publication>
