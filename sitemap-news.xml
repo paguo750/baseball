@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-chunichi-yanagi-lotte-tanaka-kosei-junior.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:00:00+09:00</news:publication_date>
+      <news:title>中日・柳裕也、ロッテドラフト6位・田中皐晴と「初の小中学校の後輩」ツーショット　都城出身同士で10年前の写真も公開、身長を越された成長に感慨</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-ohtani-dodgers-contract-biggest-not-best-yet.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の10年7億ドル契約、ドジャース専門メディアは「最大だが最高は未確定」　2度のMVPと世界一でも契約は残り、山本由伸の12年契約も「最大」に分類</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-takahashi-kona-diamondbacks-farewell.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:00:00+09:00</news:publication_date>
+      <news:title>西武からダイヤモンドバックス移籍の高橋光成、仕事納めの球団事務所で「行ってきます！」　平良海馬も挨拶済み、1月は宮古島で自主トレへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-rakuten-yoshii-manager-competition-muneyama.html</loc>
     <news:news>
       <news:publication>
