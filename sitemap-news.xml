@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-marines-saburo-first-year-development-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・サブロー監督、5位の1年目は「育成に重き」　西川史礁・横山陸人を核に、坂倉将吾・小園海斗加入で純国産打線へ逆襲狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-swallows-ikeyama-closer-undecided-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・池山隆寛監督、来季の守護神は「全く決まってない」　星・清水と新外国人投手で争う抑え争い、チーム防御率3.68からの再建へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-tigers-shimomura-kaito-morishita-rebase-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・下村海翔、森下翔太の「叩き直してやる」で飛躍へ　故障明け初の自由なオフ、Rebaseで1週間合同トレと体幹強化</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-hirayama-kota-australia-387-ops1020.html</loc>
     <news:news>
       <news:publication>
