@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-miyagi-highschool-baseball-terminology-reform.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T21:00:00+09:00</news:publication_date>
+      <news:title>宮城県高野連、「殺・死・盗」含む野球用語を使わない方針を正式決定　死球はHP・盗塁はST・刺せは放れ、12月26日から適用</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-softbank-yanagita-yuki-sasuke-morimoto-retirement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐、「サスケくん」森本裕介の引退に「風呂に入れんかった」　史上初の3度目完全制覇にガッツポーズ直後の衝撃</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-25-giants-sugano-tomoyuki-return-rotation-quartet.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T21:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰で先発陣は15年ぶり2桁カルテットへ　右の柱・精神的支柱・織田翔希の手本、年俸8億円と背番号18の効果を検証</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-25-seibu-nakamura-takeya-christmas-batting-26th-year.html</loc>
     <news:news>
       <news:publication>
