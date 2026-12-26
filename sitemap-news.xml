@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-hanshin-koshikawa-kaisho-yamashita-kenshin-kansai-university-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ6・越川海翔と育成1位・山下健信、母校・関大で約3時間の自主トレ公開　大学時代のバッテリー再現へ「甲子園で組めるように」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-chunichi-shibasaki-seito-wada-kazuhiro-cleanup-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:00:00+09:00</news:publication_date>
+      <news:title>中日ドラ2・柴崎聖人を和田一浩氏が将来のクリーンアップ候補に指名　都市対抗で推定130メートル・打球速度181キロ、細川成也・福永裕基と並ぶ主軸像</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-sugano-tomoyuki-giants-return-us-media-japanese-yankees.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T15:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、米メディアは「日本のヤンキースと契約」と報道　投手の墓場クアーズで12勝・154回1/3、防御率5.37の裏側を評価</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-rakuten-junior-asamizu-rikuto-3hits-4rbi.html</loc>
     <news:news>
       <news:publication>
