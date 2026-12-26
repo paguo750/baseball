@@ -75,6 +75,15 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .quiz-share { display:inline-block; background:#000; color:#fff; font-weight:bold; padding:12px 30px; border-radius:999px; text-decoration:none; }
 .quiz-retry { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:12px 30px; border-radius:999px; text-decoration:none; }
 .set-cards { display:grid; gap:14px; }
+.qg-modes { display:grid; gap:12px; grid-template-columns:1fr 1fr; }
+.qg-mode { display:block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:14px; padding:16px; text-decoration:none; }
+.qg-mode:hover { border-color:#c0392b; }
+.qg-mode b { display:block; font-size:1.15rem; margin-bottom:6px; }
+.qg-status { display:flex; flex-wrap:wrap; gap:8px 18px; font-weight:700; margin:4px 0 10px; }
+.qg-hearts { letter-spacing:2px; color:#c0392b; }
+.qg-combo { color:#c0392b; }
+.qg-title { font-size:1.5rem; font-weight:800; text-align:center; margin:8px 0; }
+@media (max-width:640px){ .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;} }
 </style>
 </head>
 <body>
