@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-funakoshi-hidetora-all-frontier-retire.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:00:00+09:00</news:publication_date>
+      <news:title>元ソフトバンク・巨人育成の舟越秀虎、社会人オールフロンティアを勇退　2軍盗塁王の俊足も1軍出場はかなわず25歳で区切り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-tokumaru-tensei-ntt-west-retire-chiben-wakayama.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:00:00+09:00</news:publication_date>
+      <news:title>智弁和歌山の甲子園優勝4番・徳丸天晴、NTT西日本で引退　高校通算42本塁打もプロ志望届を出さず社会人5年、「悔しさの残る5年間」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-chino-naoto-depression-disclosure-senryokugai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:00:00+09:00</news:publication_date>
+      <news:title>元中日・知野直人、うつ病だったことを「戦力外通告」で明かす　移籍1年目は6試合出場、5月30日を最後に実戦を離れた理由</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-seibu-ito-sho-batting-practice-pitcher-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:00:00+09:00</news:publication_date>
+      <news:title>元西武・伊藤翔、打撃投手として古巣西武へ復帰へ　4度の戦力外とメキシコ・BC埼玉を経て、現役オファーを断り裏方で第二の人生</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-rakuten-nishigaki-masaya-family-home-maeda-kenta.html</loc>
     <news:news>
       <news:publication>
