@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-softbank-takahashi-takayoshi-swing-stability.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T19:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・高橋隆慶、2年目へスイングの安定感を磨く　序盤の長打が後半に崩れた反省、筑後とリベースで前で捉える軌道を取り戻す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-kadowaki-makoto-slim-down-strength.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・門脇誠、増量方針から一転して体を絞るオフへ　「強みを120％生かせる方が」守備走塁のキレで二遊間争い、背番号38で再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-hiroshima-tatsumi-konosuke-samurai-japan-again.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T19:00:00+09:00</news:publication_date>
+      <news:title>広島・辰見鴻之介、「もう1回、侍ジャパンに」と再選出へ決意　代走27盗塁のNPB新記録、母校・香住丘で恩師に報告</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-sakamoto-hayato-88-gumi-baseball-trip-kyoto.html</loc>
     <news:news>
       <news:publication>
