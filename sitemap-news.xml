@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-softbank-masaki-tomoya-yanagita-praise-breakout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・正木智也を柳田悠岐が「モノが違う」と絶賛　101試合・28本塁打の大ブレーク、今宮健太と「ミッキー級」の手足に驚く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-ohtani-shohei-healthy-right-arm-christmas-gift.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平へのクリスマスプレゼントは「健康な右腕」　米老舗誌が14先発8勝2敗・防御率1.79の先で、7月以降投げられなかった右腕を心配</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-sugano-tomoyuki-giants-return-rockies-media-blessing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、ロッキーズ地元メディアも祝福　「つらいシーズンでガッツあふれる投球」「真のプロだ」と背番号18の帰還を送り出す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-hanshin-kudo-taisei-163km-us-scout-attention.html</loc>
     <news:news>
       <news:publication>
