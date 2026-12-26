@@ -84,6 +84,21 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-hearts { letter-spacing:2px; color:#c0392b; }
 .qg-combo { color:#c0392b; }
 .qg-title { font-size:1.5rem; font-weight:800; text-align:center; margin:8px 0; }
+.qg-scoreboard { display:flex; gap:18px; align-items:center; margin:4px 0 10px; }
+.qg-diamond { position:relative; width:104px; height:104px; flex:0 0 104px; background:#e8f5e9; border:2px solid #c8e6c9; border-radius:14px; color:#2b2126; }
+.qg-base { position:absolute; width:20px; height:20px; background:#fffdf8; border:2px solid #8a7a6a; transform:rotate(45deg); }
+.qg-base.on { background:#c0392b; border-color:#c0392b; }
+.qg-base-2 { top:10px; left:42px; }
+.qg-base-3 { top:42px; left:10px; }
+.qg-base-1 { top:42px; right:10px; }
+.qg-mound { position:absolute; bottom:8px; left:0; right:0; text-align:center; font-size:1.1rem; }
+.qg-board-info p { margin:2px 0; font-weight:700; }
+.qg-inning { font-size:1.15rem; }
+.qg-timebar-wrap { background:#f3e9dc; border-radius:999px; height:12px; overflow:hidden; margin:6px 0 10px; }
+.qg-timebar { background:#2e7d32; height:12px; width:100%; transition:width .1s linear; }
+.qg-timebar.warn { background:#e67e22; }
+.qg-timebar.danger { background:#c0392b; }
+.qg-play { font-size:1.3rem; font-weight:800; }
 @media (max-width:640px){ .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;} }
 </style>
 </head>
@@ -118,7 +133,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>守備率の計算で「数える」ものはどれ？</li>
     </ol>
     <div class="quiz-actions">
-      <a class="quiz-retry" href="../play.html?cat=metrics">10問ゲームで挑戦する →</a>
+      <a class="quiz-retry" href="../play.html?cat=metrics">ピッチャーゲームで挑戦する →</a>
       <a class="quiz-retry" href="q1.html" id="quiz-start">1問ずつ解く（1問目から） →</a>
     </div>
     <p>「始める」を押すと、このセットのスコアはリセットされます。</p>
