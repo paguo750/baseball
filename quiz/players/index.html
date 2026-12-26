@@ -61,10 +61,14 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .quiz-progress { background:#f3e9dc; border-radius:999px; height:12px; overflow:hidden; margin:6px 0 4px; }
 .quiz-bar { background:#c0392b; height:12px; }
 .quiz-progress-label { color:#8a7a6a; font-size:.9rem; margin:0 0 10px; }
-.quiz-q { font-size:1.25rem; line-height:1.6; margin:8px 0 16px; }
-.quiz-choices { display:grid; gap:10px; margin:0 0 8px; }
-.quiz-choice { text-align:left; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:12px; padding:13px 15px; cursor:pointer; font-size:1rem; line-height:1.5; width:100%; }
-.quiz-choice:not(:disabled):hover { border-color:#c0392b; }
+.quiz-q { font-size:1.3rem; font-weight:800; line-height:1.55; margin:8px 0 16px; color:#2b2126; }
+.quiz-choices { display:grid; gap:10px; margin:0 0 8px; counter-reset:qgchoice; }
+.quiz-choice { position:relative; text-align:left; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:12px; padding:13px 40px 13px 52px; cursor:pointer; font-size:1.02rem; font-weight:600; line-height:1.5; width:100%; transition:border-color .15s, transform .15s, background .15s; }
+.quiz-choice::before { counter-increment:qgchoice; content:counter(qgchoice); position:absolute; left:12px; top:50%; transform:translateY(-50%); width:26px; height:26px; border-radius:50%; background:#f3e9dc; color:#7a4a21; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:.9rem; }
+.quiz-choice.correct::after { content:'✓'; position:absolute; right:14px; top:50%; transform:translateY(-50%); color:#2e7d32; font-weight:900; font-size:1.2rem; }
+.quiz-choice.wrong::after { content:'×'; position:absolute; right:14px; top:50%; transform:translateY(-50%); color:#c0392b; font-weight:900; font-size:1.2rem; }
+.quiz-choice:not(:disabled):hover { border-color:#c0392b; transform:translateY(-1px); }
+.quiz-choice:focus-visible { outline:3px solid #c9a227; outline-offset:2px; }
 .quiz-choice.correct { border-color:#2e7d32; background:#e8f5e9; }
 .quiz-choice.wrong { border-color:#c0392b; background:#fdecea; }
 .quiz-choice:disabled { cursor:default; opacity:.92; }
@@ -84,7 +88,10 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-hearts { letter-spacing:2px; color:#c0392b; }
 .qg-combo { color:#c0392b; }
 .qg-title { font-size:1.5rem; font-weight:800; text-align:center; margin:8px 0; }
-.qg-scoreboard { display:flex; gap:18px; align-items:center; margin:4px 0 10px; }
+.qg-scoreboard { display:flex; gap:18px; align-items:center; margin:4px 0 10px; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#fff; border-radius:14px; padding:12px 16px; }
+.qg-scoreboard .qg-board-info p { color:#fff; }
+#qg-score-line { font-size:1.25rem; letter-spacing:.04em; }
+.qg-scoreboard #qg-outs { color:#ffd54f; letter-spacing:.15em; }
 .qg-diamond { position:relative; width:104px; height:104px; flex:0 0 104px; background:#e8f5e9; border:2px solid #c8e6c9; border-radius:14px; color:#2b2126; }
 .qg-base { position:absolute; width:20px; height:20px; background:#fffdf8; border:2px solid #8a7a6a; transform:rotate(45deg); }
 .qg-base.on { background:#c0392b; border-color:#c0392b; }
@@ -94,13 +101,25 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-mound { position:absolute; bottom:8px; left:0; right:0; text-align:center; font-size:1.1rem; }
 .qg-board-info p { margin:2px 0; font-weight:700; }
 .qg-inning { font-size:1.15rem; }
-.qg-timebar-wrap { background:#f3e9dc; border-radius:999px; height:12px; overflow:hidden; margin:6px 0 10px; }
-.qg-timebar { background:#2e7d32; height:12px; width:100%; transition:width .1s linear; }
+.qg-timebar-wrap { background:#f3e9dc; border-radius:999px; height:14px; overflow:hidden; margin:6px 0 10px; }
+.qg-timebar { background:linear-gradient(90deg,#43a047,#2e7d32); height:14px; width:100%; transition:width .1s linear; }
 .qg-timebar.warn { background:#e67e22; }
 .qg-timebar.danger { background:#c0392b; }
-.qg-play { font-size:1.3rem; font-weight:800; }
+.qg-play { font-size:1.35rem; font-weight:900; text-align:center; border-radius:12px; padding:12px 10px; margin:10px 0 6px; animation:qgPop .45s ease both; }
+.qg-play-out { background:#e8f5e9; color:#1b5e20; border:2px solid #2e7d32; }
+.qg-play-hit { background:#fff8e1; color:#7a4a21; border:2px solid #c9a227; }
+.qg-play-hr { background:#fdecea; color:#b71c1c; border:2px solid #c0392b; animation:qgShake .45s ease both; }
+@keyframes qgShake { 0%{transform:translateX(0);} 25%{transform:translateX(-5px);} 55%{transform:translateX(5px);} 80%{transform:translateX(-3px);} 100%{transform:translateX(0);} }
+#qg-hint { display:inline-block; background:#fff8e1; color:#7a4a21; border:2px dashed #c9a227; border-radius:999px; padding:7px 16px; text-decoration:none; font-weight:700; }
+#qg-link { display:inline-block; background:#12283f; color:#fff; border:2px solid #c9a227; border-radius:999px; padding:9px 22px; text-decoration:none; font-weight:800; }
+#qg-link:hover { background:#1d4e6b; }
+#qg-explain { background:#fffdf8; color:#2b2126; border-left:5px solid #c9a227; border-radius:8px; padding:10px 14px; line-height:1.65; }
+.qg-diff-list { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 14px; }
+.qg-diff { display:inline-block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:999px; padding:10px 18px; text-decoration:none; font-weight:700; }
+.qg-diff:hover { border-color:#c0392b; }
 .qg-quit { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:999px; padding:8px 22px; cursor:pointer; font-size:.95rem; }
-.qg-season-table { border-collapse:collapse; margin:8px 0; }
+.qg-season-table-wrap { overflow-x:auto; }
+.qg-season-table { border-collapse:collapse; margin:8px 0; white-space:nowrap; }
 .qg-season-table th, .qg-season-table td { border:1px solid #e8ddd8; padding:6px 10px; text-align:center; }
 .qg-season-table th { background:#f3e9dc; color:#2b2126; }
 .qg-ceremony { text-align:center; padding:22px 10px; border-radius:16px; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#fff; margin:0 0 14px; overflow:hidden; position:relative; }
@@ -112,8 +131,54 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 @keyframes qgFall { from { transform:translateY(0) rotate(0);} to { transform:translateY(190px) rotate(300deg); opacity:.15;} }
 .qg-pitch-ball { display:inline-block; animation:qgPitch .55s ease both; }
 @keyframes qgPitch { from { transform:translateX(-46px) scale(.6); opacity:0;} to { transform:none; opacity:1;} }
-@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball{animation:none;} }
-@media (max-width:640px){ .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;} }
+.qg-cutin { position:fixed; inset:0; z-index:60; display:flex; align-items:center; justify-content:center; visibility:hidden; pointer-events:none; }
+.qg-cutin.show { visibility:visible; pointer-events:auto; cursor:pointer; }
+.qg-cutin-band { width:124%; margin-left:-12%; transform:rotate(-4deg); background:linear-gradient(90deg,transparent,#12283f 16%,#1d4e6b 84%,transparent); color:#fff; text-align:center; padding:26px 16px 20px; box-shadow:0 10px 34px rgba(18,40,63,.45); opacity:0; }
+.qg-cutin.shutout .qg-cutin-band { background:linear-gradient(90deg,transparent,#c9a227 14%,#f3d27a 50%,#c9a227 86%,transparent); color:#12283f; }
+.qg-cutin.show .qg-cutin-band { animation:qgCutin 1.75s ease both; }
+.qg-cutin.scored.show .qg-cutin-band { animation-duration:1.5s; }
+.qg-cutin-big { font-size:clamp(1.9rem,7vw,3.1rem); font-weight:900; letter-spacing:.08em; line-height:1.25; max-width:min(92vw,920px); margin:0 auto; }
+.qg-cutin-sub { max-width:min(92vw,920px); margin-left:auto; margin-right:auto; }
+.qg-cutin-sub { margin-top:6px; font-weight:800; font-size:clamp(.95rem,3.6vw,1.15rem); }
+.qg-cutin-skip { margin-top:8px; font-size:.78rem; font-weight:700; opacity:.75; }
+@keyframes qgCutin { 0%{transform:translateX(-62%) rotate(-4deg);opacity:0;} 16%{transform:translateX(0) rotate(-4deg);opacity:1;} 80%{transform:translateX(0) rotate(-4deg);opacity:1;} 100%{transform:translateX(48%) rotate(-4deg);opacity:0;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-cutin.show .qg-cutin-band{animation:none;} .qg-cutin.show .qg-cutin-band{opacity:1;} }
+.qg-resume { border:2px solid #c9a227; background:#fff8e1; color:#2b2126; border-radius:14px; padding:14px 16px; margin:0 0 14px; }
+.qg-resume p { margin:0 0 10px; color:#2b2126; font-weight:700; }
+.qg-resume .qg-resume-btn { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:11px 26px; border-radius:999px; text-decoration:none; margin-right:10px; }
+.qg-resume .qg-restart-btn { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:999px; padding:9px 20px; cursor:pointer; font-size:.95rem; }
+.qg-timebar-row { display:flex; align-items:center; gap:10px; margin:6px 0 8px; }
+.qg-timebar-row .qg-timebar-wrap { flex:1; margin:0; }
+@media (max-width:640px){
+  .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;}
+  /* ゲーム中はモバイルで1画面に収める（スコア・イニング・アウト・走者・投手・問題・4択・ヒント・中断ボタン） */
+  body.qg-playing .hero{ display:none; }
+  body.qg-playing main{ padding:8px 10px 16px; }
+  body.qg-playing section.card#qg-game{ padding:10px 12px; margin-bottom:0; }
+  body.qg-playing .qg-scoreboard{ gap:12px; margin:0 0 6px; padding:8px 12px; }
+  body.qg-playing .qg-diamond{ width:68px; height:68px; flex:0 0 68px; border-radius:10px; }
+  body.qg-playing .qg-base{ width:14px; height:14px; }
+  body.qg-playing .qg-base-2{ top:6px; left:27px; }
+  body.qg-playing .qg-base-3{ top:27px; left:6px; }
+  body.qg-playing .qg-base-1{ top:27px; right:6px; }
+  body.qg-playing .qg-mound{ bottom:3px; font-size:1rem; }
+  body.qg-playing .qg-board-info{ display:grid; grid-template-columns:auto auto; gap:1px 14px; align-content:center; }
+  body.qg-playing .qg-board-info p{ margin:0; font-size:.92rem; line-height:1.45; }
+  body.qg-playing .qg-inning{ font-size:1.05rem; }
+  body.qg-playing .qg-timebar-row{ margin:4px 0 6px; }
+  body.qg-playing .qg-quit{ padding:6px 16px; font-size:.9rem; white-space:nowrap; }
+  body.qg-playing .quiz-progress-label{ margin:0 0 4px; font-size:.85rem; }
+  body.qg-playing .quiz-q{ font-size:1.08rem; line-height:1.5; margin:2px 0 10px; }
+  body.qg-playing .quiz-choices{ gap:8px; margin:0 0 6px; }
+  body.qg-playing .quiz-choice{ padding:10px 36px 10px 46px; font-size:.98rem; line-height:1.4; border-radius:10px; }
+  body.qg-playing .quiz-choice::before{ left:10px; width:23px; height:23px; }
+  body.qg-playing .qg-play{ font-size:1.15rem; padding:9px 8px; margin:8px 0 4px; }
+  body.qg-playing #qg-hint-wrap{ margin:4px 0 0; font-size:.92rem; }
+  body.qg-playing #qg-feedback p{ margin:6px 0; }
+  body.qg-playing .qg-play{ font-size:1.15rem; }
+  body.qg-playing #qg-explain{ font-size:.92rem; line-height:1.55; }
+  body.qg-playing .quiz-next{ padding:10px 28px; }
+}
 </style>
 </head>
 <body>
@@ -121,6 +186,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 <div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/games/"><span class="hb-p-full">ゲーム一覧</span><span class="hb-p-short">ゲーム</span></a><a href="/board.html"><span class="hb-p-full">掲示板</span><span class="hb-p-short">掲示板</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/standings/">順位表</a><a href="/scores.html">試合結果</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/players/salary.html">年俸</a><a href="/draft/">ドラフト</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/metrics/">野球指標</a><a href="/cards/">カード図鑑</a><a href="/column/">コラム</a><a href="/youtubers.html">プロ野球YouTuber</a><a href="/season2027/">2027年シーズン</a><a href="/games/">ゲーム一覧</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/vote.html">投票</a><a href="/board.html">掲示板</a><a href="/mystadium/">マイスタジアム</a><a href="/wakate.html">期待の若手</a><a href="/about.html">このサイトについて</a></div><div class="hb-panel-sub"><a href="/about.html">このサイトについて</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
 <main>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
   <div class="hero">
     <span class="badge">野球クイズ</span>
     <h1>選手名鑑・順位表クイズ</h1>
@@ -167,6 +242,13 @@ document.getElementById('quiz-start').addEventListener('click', function(){
   try { localStorage.removeItem('baseball-quiz-players'); } catch(e){}
 });
 </script>
+<!-- pug-adsense-slot-bottom -->
+<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-bottom -->
 </main>
 <footer class="site">
   <div class="inner">
