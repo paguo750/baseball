@@ -98,6 +98,20 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-timebar.warn { background:#e67e22; }
 .qg-timebar.danger { background:#c0392b; }
 .qg-play { font-size:1.3rem; font-weight:800; }
+.qg-quit { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:999px; padding:8px 22px; cursor:pointer; font-size:.95rem; }
+.qg-season-table { border-collapse:collapse; margin:8px 0; }
+.qg-season-table th, .qg-season-table td { border:1px solid #e8ddd8; padding:6px 10px; text-align:center; }
+.qg-season-table th { background:#f3e9dc; color:#2b2126; }
+.qg-ceremony { text-align:center; padding:22px 10px; border-radius:16px; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#fff; margin:0 0 14px; overflow:hidden; position:relative; }
+.qg-ceremony .qg-ceremony-big { font-size:2rem; font-weight:900; letter-spacing:.12em; animation:qgPop .7s ease both; }
+.qg-ceremony .qg-ceremony-sub { margin-top:6px; animation:qgPop .7s .25s ease both; }
+.qg-ceremony.season { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-ball-rain span { position:absolute; top:-30px; font-size:1.3rem; animation:qgFall 2.4s ease-in both; }
+@keyframes qgPop { from { opacity:0; transform:scale(.7) translateY(14px);} to { opacity:1; transform:none;} }
+@keyframes qgFall { from { transform:translateY(0) rotate(0);} to { transform:translateY(190px) rotate(300deg); opacity:.15;} }
+.qg-pitch-ball { display:inline-block; animation:qgPitch .55s ease both; }
+@keyframes qgPitch { from { transform:translateX(-46px) scale(.6); opacity:0;} to { transform:none; opacity:1;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball{animation:none;} }
 @media (max-width:640px){ .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;} }
 </style>
 </head>
@@ -121,10 +135,14 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <h3>カテゴリから選ぶ</h3>
     <div id="qg-cat-list" class="qg-modes"></div>
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
+    <div id="qg-season"></div>
     <ul>
       <li>速く正解するとアウト。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなります。</li>
       <li>不正解と時間切れはホームランです。残り時間はバーで分かります。</li>
-      <li>3アウトでイニング終了。全3イニングを投げ切って、失点が少ないほど良い結果です。</li>
+      <li>3アウトでイニング終了。9イニング制で、5失点すると降板です。</li>
+      <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
+      <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
+      <li>途中で辞めたいときは「辞める」ボタンでいつでも終わりにできます（その試合は成績に数えません）。</li>
       <li>走者はヒットで進み、ホームに帰ると失点になります。</li>
     </ul>
     <p><a href="index.html">野球クイズのトップへ →</a></p>
@@ -142,11 +160,13 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         <p class="qg-inning" id="qg-inning"></p>
         <p id="qg-outs"></p>
         <p id="qg-runs"></p>
+        <p id="qg-score-line"></p>
         <p id="qg-batter"></p>
       </div>
     </div>
+    <p style="text-align:right;margin:0;"><button type="button" class="qg-quit" id="qg-quit">辞める</button></p>
     <div class="qg-timebar-wrap"><div class="qg-timebar" id="qg-timebar"></div></div>
-    <p class="quiz-progress-label" id="qg-cat"></p>
+    <p class="quiz-progress-label"><span class="qg-pitch-ball" id="qg-pitch-ball">⚾</span> <span id="qg-cat"></span></p>
     <h2 class="quiz-q" id="qg-q"></h2>
     <div class="quiz-choices" id="qg-choices"></div>
     <div id="qg-feedback" hidden>
@@ -155,14 +175,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <p id="qg-explain"></p>
       <p><a id="qg-link" href="#"></a></p>
       <p><button type="button" class="quiz-next" id="qg-next">次の打者へ →</button></p>
+      <p><button type="button" class="qg-quit" id="qg-quit2">辞める</button></p>
     </div>
   </section>
 
   <section class="card" id="qg-result" hidden>
-    <h2 style="text-align:center;">試合終了</h2>
+    <div class="qg-ceremony" id="qg-ceremony"><div class="qg-ball-rain" id="qg-ball-rain"></div><div class="qg-ceremony-big" id="qg-ceremony-big">試合終了</div><div class="qg-ceremony-sub" id="qg-ceremony-sub"></div></div>
     <p class="qg-title" id="qg-title"></p>
     <p class="quiz-score" id="qg-result-score"></p>
     <p id="qg-result-note" style="text-align:center;"></p>
+    <div id="qg-result-season"></div>
     <div class="quiz-actions">
       <a class="quiz-share" href="#" id="qg-share" target="_blank" rel="noopener">結果をXでシェアする</a>
       <button type="button" class="quiz-retry" id="qg-copy">シェア文をコピーする</button>
@@ -177,7 +199,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var POOL = [{"cat": "metrics", "catTitle": "指標クイズ", "q": "OPSは、どの2つの指標を足したもの？", "choices": ["打率と出塁率", "出塁率と長打率", "長打率と打点", "出塁率と盗塁数"], "answer": 1, "explain": "OPSは出塁率（OBP）と長打率（SLG）を足した打撃指標です。", "link": "/metrics/ops.html", "linkLabel": "OPSの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "投手のWHIPが表すものは？", "choices": ["1試合あたりの奪三振数", "1イニングあたりに許した走者（安打＋四球）の数", "9回を投げ切る確率", "被本塁打の割合"], "answer": 1, "explain": "WHIPは（被安打＋与四球）÷投球回で、1イニングに何人走者を出したかを見る指標です。", "link": "/metrics/whip.html", "linkLabel": "WHIPの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "防御率の計算で「数えない」失点はどれ？", "choices": ["本塁打で入った失点", "失策などが絡んで入った失点（自責点でない失点）", "押し出し四球の失点", "タイムリーで入った失点"], "answer": 1, "explain": "防御率は自責点だけで計算します。失策絡みの失点は自責点にならないため数えません。", "link": "/metrics/era.html", "linkLabel": "防御率の解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "QS（クオリティ・スタート）の達成条件は？", "choices": ["先発が5回を無失点", "先発が6回以上を投げて自責点3以内", "先発が7回以上を投げて自責点2以内", "先発が完投して自責点3以内"], "answer": 1, "explain": "QSは先発投手が6回以上を自責点3以内に抑えた登板のことです。", "link": "/metrics/qs.html", "linkLabel": "QSの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "FIPが評価しようとしているものは？", "choices": ["守備の上手さ", "守備の影響を受けない投手自身の内容（三振・四球・被本塁打）", "打線の援護の多さ", "球場の広さ"], "answer": 1, "explain": "FIPは奪三振・与四球・被本塁打だけから投手を評価し、守備や運の影響を取り除こうとする指標です。", "link": "/metrics/fip.html", "linkLabel": "FIPの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "打率を計算するとき、打数に「数えない」ものはどれ？", "choices": ["三振", "ゴロアウト", "四球", "フライアウト"], "answer": 2, "explain": "打数は安打数÷打率の分母で、四球・死球・犠打は打数に含めません。", "link": "/metrics/avg.html", "linkLabel": "打率の解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "wOBAがほかの打撃指標と違う点は？", "choices": ["本塁打だけを数える", "四球・単打・本塁打など出塁の種類ごとに価値の重みを変えて評価する", "守備位置で補正する", "盗塁も加算する"], "answer": 1, "explain": "wOBAは出塁の種類ごとに得点価値を重み付けして、打者の打撃貢献を1つの数字で表す指標です。", "link": "/metrics/woba.html", "linkLabel": "wOBAの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "BABIPが表すものは？", "choices": ["本塁打の飛距離", "インプレーになった打球のうち安打になった割合", "三振の割合", "ファウルの数"], "answer": 1, "explain": "BABIPは本塁打と三振を除くインプレー打球の安打割合で、運の影響を受けやすい指標として知られます。", "link": "/metrics/babip.html", "linkLabel": "BABIPの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "奪三振率（K/9）が9.0の投手は、どういう投手？", "choices": ["9回投げると三振を1つ取る", "9イニング換算で三振を9つ取る計算になる", "三振の割合が9％", "9試合に1回完封する"], "answer": 1, "explain": "K/9は奪三振を9イニング換算した数で、9.0なら「9回投げれば9個の三振」のペースです。", "link": "/metrics/k9.html", "linkLabel": "奪三振率の解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "OPS+がちょうど100の打者は？", "choices": ["リーグで一番OPSが高い", "リーグ平均と同じ水準のOPS", "OPSが1.000ある", "平均の2倍打っている"], "answer": 1, "explain": "OPS+はリーグ平均を100として調整した指標で、100なら平均どおり、120なら平均より2割ほど上です。", "link": "/metrics/opsplus.html", "linkLabel": "OPS+の解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "出塁率の計算で、分母に入るものはどれ？", "choices": ["打数だけ", "打数＋四球＋死球＋犠飛", "打席すべて", "打数＋犠打"], "answer": 1, "explain": "出塁率は（安打＋四球＋死球）÷（打数＋四球＋死球＋犠飛）で計算します。犠打は分母に入りません。", "link": "/metrics/obp.html", "linkLabel": "出塁率の解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "長打率（SLG）が表すものは？", "choices": ["1打数あたりの塁打数", "本塁打の割合", "出塁した割合", "盗塁成功率"], "answer": 0, "explain": "長打率は塁打÷打数で、1打数あたり何塁進んだかを見る指標です。", "link": "/metrics/ops.html", "linkLabel": "OPSの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "K/BBが高い投手は、どういう投手？", "choices": ["三振が少なく四球が多い", "三振が多く四球が少ない", "被本塁打が少ない", "完投が多い"], "answer": 1, "explain": "K/BBは奪三振÷与四球で、制球力と三振を取る力のバランスを見る指標です。", "link": "/metrics/kbb.html", "linkLabel": "K/BBの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "ISO（純粋長打率）は、どの計算で求める？", "choices": ["長打率−打率", "出塁率−打率", "OPS−打率", "長打率−出塁率"], "answer": 0, "explain": "ISOは長打率から打率を引いた値で、長打力だけを取り出して見る指標です。", "link": "/metrics/iso.html", "linkLabel": "ISOの解説を読む"}, {"cat": "metrics", "catTitle": "指標クイズ", "q": "守備率の計算で「数える」ものはどれ？", "choices": ["刺殺と補殺と失策", "刺殺だけ", "補殺だけ", "失策だけ"], "answer": 0, "explain": "守備率は（刺殺＋補殺）÷（刺殺＋補殺＋失策）で計算します。", "link": "/metrics/fpct.html", "linkLabel": "守備率の解説を読む"}, {"cat": "records", "catTitle": "記録クイズ", "q": "プロ野球の通算本塁打記録「868本」を持つのは誰？", "choices": ["王貞治", "野村克也", "落合博満", "松井秀喜"], "answer": 0, "explain": "王貞治さんの868本はNPBの通算記録で、世界記録としても知られています。", "link": "/records/giants.html", "linkLabel": "巨人の記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "2215試合連続出場の日本記録を持つのは誰？", "choices": ["金本知憲", "衣笠祥雄", "鳥谷敬", "福本豊"], "answer": 1, "explain": "衣笠祥雄さんの2215試合連続出場は「鉄人」と呼ばれた広島時代の記録です。", "link": "/records/carp.html", "linkLabel": "広島の記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "通算400勝を達成した唯一の投手は誰？", "choices": ["金田正一", "米田哲也", "稲尾和久", "別所毅彦"], "answer": 0, "explain": "金田正一さんの通算400勝は今も破られていないNPB記録です。", "link": "/records/giants.html", "linkLabel": "巨人の記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "イチローがMLBで作ったシーズン最多安打記録は何本？", "choices": ["242本", "257本", "262本", "278本"], "answer": 2, "explain": "2004年の262安打がMLBのシーズン最多安打記録です。", "link": "/records/orix.html", "linkLabel": "オリックスの記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "ヤクルトの球団通算本塁打記録（313本）を持つのは誰？", "choices": ["村上宗隆", "山田哲人", "バレンティン", "青木宣親"], "answer": 1, "explain": "山田哲人選手の313本がヤクルトの球団記録です（2026年12月に当サイトの記録ページで確認）。", "link": "/records/yakult.html", "linkLabel": "ヤクルトの記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "楽天の球団最多勝投手は誰？", "choices": ["田中将大", "則本昂大", "岸孝之", "涌井秀章"], "answer": 1, "explain": "則本昂大投手の120勝が楽天の球団記録です。", "link": "/records/eagles.html", "linkLabel": "楽天の記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "オリックスの平野佳寿投手が達成した節目の記録は？", "choices": ["200勝", "250セーブ", "2000奪三振", "300ホールド"], "answer": 1, "explain": "平野佳寿投手は日米通算ではなくNPBで250セーブを達成しています。", "link": "/records/orix.html", "linkLabel": "オリックスの記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "西武ライオンズのリーグ優勝回数は何回？", "choices": ["17回", "20回", "23回", "26回"], "answer": 2, "explain": "西武のリーグ優勝は23回で、1951年は含まれません（当サイトの記録ページで確認）。", "link": "/records/seibu.html", "linkLabel": "西武の記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "千葉ロッテマリーンズのリーグ優勝回数は何回？", "choices": ["3回", "5回", "7回", "9回"], "answer": 1, "explain": "ロッテのリーグ優勝は5回です。", "link": "/records/lotte.html", "linkLabel": "ロッテの記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "北海道日本ハムファイターズのリーグ優勝回数は何回？", "choices": ["5回", "6回", "7回", "8回"], "answer": 2, "explain": "日本ハムのリーグ優勝は7回です。", "link": "/records/fighters.html", "linkLabel": "日本ハムの記録ページを見る"}, {"cat": "records", "catTitle": "記録クイズ", "q": "シーズン最多本塁打「60本」の記録を持つのは誰？", "choices": ["王貞治", "バレンティン", "野村克也", "村上宗隆"], "answer": 1, "explain": "2013年にヤクルトのバレンティンが60本塁打を記録し、王貞治の55本を超えました。", "link": "/records/rankings/batting-hr.html", "linkLabel": "本塁打 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "通算安打3085本の日本記録を持つのは誰？", "choices": ["張本勲", "野村克也", "イチロー", "衣笠祥雄"], "answer": 0, "explain": "張本勲が通算3085安打で歴代1位です。3000安打到達者は張本勲だけです。", "link": "/records/rankings/batting-h.html", "linkLabel": "安打 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "通算盗塁1065個の日本記録を持つのは誰？", "choices": ["福本豊", "高木守道", "柴田勲", "赤星憲広"], "answer": 0, "explain": "福本豊が通算1065盗塁で歴代1位。シーズン最多106盗塁（1972年）も福本豊の記録です。", "link": "/records/rankings/batting-sb.html", "linkLabel": "盗塁 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "シーズン最多勝利「42勝」の記録を持つ投手は誰？", "choices": ["金田正一", "スタルヒン", "稲尾和久", "江夏豊"], "answer": 1, "explain": "1939年に巨人のスタルヒンが42勝を挙げました。現在も破られていないシーズン記録です。", "link": "/records/rankings/pitching-w.html", "linkLabel": "勝利 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "通算セーブ407個の日本記録を持つ投手は誰？", "choices": ["岩瀬仁紀", "佐々木主浩", "平野佳寿", "益田直也"], "answer": 0, "explain": "岩瀬仁紀が通算407セーブで歴代1位です。", "link": "/records/rankings/pitching-sv.html", "linkLabel": "セーブ 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "シーズン最高打率「.389」の記録を持つのは誰？", "choices": ["バース", "落合博満", "イチロー", "張本勲"], "answer": 0, "explain": "1986年に阪神のバースが打率.389を記録しました。", "link": "/records/rankings/batting-avg.html", "linkLabel": "打率 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "通算奪三振4490個の日本記録を持つ投手は誰？", "choices": ["江夏豊", "金田正一", "野茂英雄", "ダルビッシュ有"], "answer": 1, "explain": "金田正一が通算4490奪三振で歴代1位。シーズン最多401奪三振は江夏豊（1968年）です。", "link": "/records/rankings/pitching-so.html", "linkLabel": "奪三振 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "シーズン最多安打「216本」の記録を持つのは誰？", "choices": ["イチロー", "秋山翔吾", "青木宣親", "マートン"], "answer": 1, "explain": "2015年に西武の秋山翔吾が216安打を記録し、イチローの210安打を超えました。", "link": "/records/rankings/batting-h.html", "linkLabel": "安打 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "通算打点2170打点の日本記録を持つのは誰？", "choices": ["野村克也", "王貞治", "門田博光", "落合博満"], "answer": 1, "explain": "王貞治が通算2170打点で歴代1位です。", "link": "/records/rankings/batting-rbi.html", "linkLabel": "打点 歴代記録ランキング"}, {"cat": "records", "catTitle": "記録クイズ", "q": "シーズン最多セーブ「54セーブ」の記録を持つ投手は誰？", "choices": ["サファテ", "岩瀬仁紀", "平野佳寿", "藤川球児"], "answer": 0, "explain": "2017年にソフトバンクのサファテが54セーブを記録しました。", "link": "/records/rankings/pitching-sv.html", "linkLabel": "セーブ 歴代記録ランキング"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "2026年ドラフトで、ソフトバンクが1位指名した選手は誰？", "choices": ["鈴木泰成", "織田翔希", "藤澤涼介", "榊原七斗"], "answer": 0, "explain": "2026年ドラフトのソフトバンク1位は鈴木泰成（投手）です。", "link": "/draft/2026.html", "linkLabel": "2026年ドラフト指名選手一覧"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "現役ドラフトが始まったのは何年？", "choices": ["2020年", "2021年", "2022年", "2023年"], "answer": 2, "explain": "現役ドラフトは2022年に第1回が開催されました。", "link": "/draft/geneki/", "linkLabel": "現役ドラフト 歴代結果一覧"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "現役ドラフトで第2巡目が成立したのは、何年の誰？", "choices": ["2022年の渡邉大樹", "2023年の水谷瞬", "2024年の鈴木健矢", "2025年の茶野篤政"], "answer": 2, "explain": "第2巡目で移籍が決まったのは2024年に広島が指名した鈴木健矢だけです。", "link": "/draft/geneki/2024.html", "linkLabel": "現役ドラフト2024 結果一覧"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "2026年の現役ドラフトで、ソフトバンクが獲得した選手は誰？", "choices": ["大竹風雅", "上川畑大悟", "津田淳哉", "橋本星哉"], "answer": 1, "explain": "ソフトバンクは日本ハムから上川畑大悟を獲得しました。", "link": "/draft/geneki/2026.html", "linkLabel": "現役ドラフト2026 結果一覧"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "2022年の第1回現役ドラフトで、阪神が獲得した投手は誰？", "choices": ["大竹耕太郎", "細川成也", "オコエ瑠偉", "陽川尚将"], "answer": 0, "explain": "阪神はソフトバンクから大竹耕太郎を獲得しました。", "link": "/draft/geneki/2022.html", "linkLabel": "現役ドラフト2022 結果一覧"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "ドラフトの「育成選手」とは、どういう選手？", "choices": ["1軍登録できない育成枠の選手", "海外からの選手", "高校生だけの枠", "社会人だけの枠"], "answer": 0, "explain": "育成選手は支配下登録とは別の育成枠で、1軍公式戦には出場できません。支配下登録されると出場できます。", "link": "/draft/", "linkLabel": "ドラフト指名選手データベース"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "2026年ドラフトで、巨人が1位指名した選手は誰？", "choices": ["鈴木泰成", "織田翔希", "星野世那", "宮原廉"], "answer": 1, "explain": "2026年ドラフトの巨人1位は織田翔希です。", "link": "/draft/2026.html", "linkLabel": "2026年ドラフト指名選手一覧"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "現役ドラフトの目的として正しいものは？", "choices": ["新人選手の獲得", "出場機会に恵まれない選手の移籍活性化", "外国人選手の獲得", "年俸の抑制"], "answer": 1, "explain": "現役ドラフトは、出場機会に恵まれない選手の移籍を活性化するために始まりました。", "link": "/draft/geneki/", "linkLabel": "現役ドラフト 歴代結果一覧"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "2023年の現役ドラフトで、日本ハムが獲得した外野手は誰？", "choices": ["愛斗", "水谷瞬", "北村拓己", "櫻井周斗"], "answer": 1, "explain": "日本ハムはソフトバンクから水谷瞬を獲得しました。", "link": "/draft/geneki/2023.html", "linkLabel": "現役ドラフト2023 結果一覧"}, {"cat": "draft", "catTitle": "ドラフトクイズ", "q": "2025年の現役ドラフトで、ソフトバンクが獲得した投手は誰？", "choices": ["中村稔弥", "菊地大稀", "大道温貴", "松浦慶斗"], "answer": 0, "explain": "ソフトバンクはロッテから中村稔弥を獲得しました。", "link": "/draft/geneki/2025.html", "linkLabel": "現役ドラフト2025 結果一覧"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2026年オフにFA宣言した選手は何人？", "choices": ["6人", "8人", "10人", "12人"], "answer": 2, "explain": "2026年オフのFA宣言は国内8人・海外2人の計10人でした。", "link": "/transfers/2026.html", "linkLabel": "2026年オフ FA・移籍まとめ"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2026年オフ、広島からソフトバンクへFA移籍した投手は誰？", "choices": ["床田寛樹", "森下暢仁", "坂倉将吾", "九里亜蓮"], "answer": 1, "explain": "森下暢仁が国内FAでソフトバンクへ移籍しました。", "link": "/transfers/2026.html", "linkLabel": "2026年オフ FA・移籍まとめ"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2022年オフ、海外FAでソフトバンクからメジャーへ移籍した投手は誰？", "choices": ["千賀滉大", "近藤健介", "森友哉", "嶺井博希"], "answer": 0, "explain": "千賀滉大が海外FAでメッツへ移籍しました。", "link": "/transfers/2022.html", "linkLabel": "2022年オフ FA・移籍まとめ"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2023年オフ、西武からソフトバンクへFA移籍した選手は誰？", "choices": ["山川穂高", "西川龍馬", "山﨑福也", "平井克典"], "answer": 0, "explain": "山川穂高が国内FAでソフトバンクへ移籍しました。", "link": "/transfers/2023.html", "linkLabel": "2023年オフ FA・移籍まとめ"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2024年オフ、ソフトバンクから巨人へFA移籍した捕手は誰？", "choices": ["石川柊太", "甲斐拓也", "茂木栄五郎", "福谷浩司"], "answer": 1, "explain": "甲斐拓也が国内FAで巨人へ移籍しました。", "link": "/transfers/2024.html", "linkLabel": "2024年オフ FA・移籍まとめ"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "FA宣言して元の球団に残留することを何という？", "choices": ["宣言残留", "ポスティング", "人的補償", "自由契約"], "answer": 0, "explain": "FA宣言後に元の球団と再契約することを宣言残留といいます。", "link": "/transfers/", "linkLabel": "FA・移籍まとめ（年度別）"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2025年オフ、日本ハムから巨人へFA移籍した外野手は誰？", "choices": ["石井一成", "松本剛", "辰己涼介", "東浜巨"], "answer": 1, "explain": "松本剛が国内FAで巨人へ移籍しました。", "link": "/transfers/2025.html", "linkLabel": "2025年オフ FA・移籍まとめ"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2026年オフ、ロッテから阪神へFA移籍した投手は誰？", "choices": ["小島和哉", "中川圭太", "上林誠知", "宗佑磨"], "answer": 0, "explain": "小島和哉が国内FAで阪神へ移籍しました。", "link": "/transfers/2026.html", "linkLabel": "2026年オフ FA・移籍まとめ"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2022年オフ、西武からオリックスへFA移籍した捕手は誰？", "choices": ["伏見寅威", "森友哉", "外崎修汰", "嶺井博希"], "answer": 1, "explain": "森友哉が国内FAでオリックスへ移籍しました。", "link": "/transfers/2022.html", "linkLabel": "2022年オフ FA・移籍まとめ"}, {"cat": "transfers", "catTitle": "FA・移籍クイズ", "q": "2024年オフ、海外FAで巨人からメジャーへ移籍した投手は誰？", "choices": ["菅野智之", "九里亜蓮", "大山悠輔", "原口文仁"], "answer": 0, "explain": "菅野智之が海外FAでオリオールズへ移籍しました。", "link": "/transfers/2024.html", "linkLabel": "2024年オフ FA・移籍まとめ"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "2025年夏の選手権で優勝したのはどの高校？", "choices": ["横浜", "沖縄尚学", "日大三", "智弁和歌山"], "answer": 1, "explain": "2025年夏は沖縄尚学（沖縄）が決勝で日大三を3－1で破って優勝しました。", "link": "/amateur/koukou/koshien/2025/", "linkLabel": "2025年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "2025年春のセンバツで優勝したのはどの高校？", "choices": ["健大高崎", "智弁和歌山", "横浜", "山梨学院"], "answer": 2, "explain": "2025年春は横浜（神奈川）が決勝で智弁和歌山を11－4で破って優勝しました。", "link": "/amateur/koukou/koshien/2025/", "linkLabel": "2025年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "2024年夏の選手権で、春夏ともに初優勝校が生まれた年の夏の優勝校は？", "choices": ["京都国際", "関東第一", "健大高崎", "報徳学園"], "answer": 0, "explain": "2024年夏は京都国際が決勝で関東第一を2－1（延長10回タイブレーク）で破って初優勝しました。", "link": "/amateur/koukou/koshien/2024/", "linkLabel": "2024年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "2023年夏、107年ぶりの優勝を果たしたのはどの高校？", "choices": ["仙台育英", "慶応", "山梨学院", "報徳学園"], "answer": 1, "explain": "2023年夏は慶応（神奈川）が決勝で仙台育英を8－2で破り、107年ぶりに優勝しました。", "link": "/amateur/koukou/koshien/2023/", "linkLabel": "2023年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "2018年に史上初の2度目の春夏連覇を果たしたのはどの高校？", "choices": ["金足農", "智弁和歌山", "大阪桐蔭", "横浜"], "answer": 2, "explain": "2018年は大阪桐蔭が春夏連覇を果たし、史上初の2度目の春夏連覇となりました。夏の決勝は金足農に13－2でした。", "link": "/amateur/koukou/koshien/2018/", "linkLabel": "2018年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "2018年夏、「金農旋風」で全国を沸かせた金足農のエースは誰？", "choices": ["吉田輝星", "根尾昂", "藤原恭大", "柿木蓮"], "answer": 0, "explain": "2018年夏は金足農・吉田輝星投手の活躍が「金農旋風」と呼ばれ、決勝まで進みました。", "link": "/amateur/koukou/koshien/2018/", "linkLabel": "2018年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "2006年夏の決勝再試合で、斎藤佑樹投手が投げ勝った相手校は？", "choices": ["横浜", "早稲田実", "駒大苫小牧", "清峰"], "answer": 2, "explain": "2006年夏の決勝は早稲田実と駒大苫小牧が引き分けて再試合となり、早稲田実が4－3で優勝しました。", "link": "/amateur/koukou/koshien/2006/", "linkLabel": "2006年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "1998年に春夏連覇を決勝ノーヒットノーランで締めくくった投手は誰？", "choices": ["杉内俊哉", "松坂大輔", "新垣渚", "東出輝裕"], "answer": 1, "explain": "1998年は横浜が春夏連覇し、松坂大輔投手が夏の決勝でノーヒットノーランを達成しました。", "link": "/amateur/koukou/koshien/1998/", "linkLabel": "1998年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "2024年春のセンバツで優勝したのはどの高校？", "choices": ["報徳学園", "京都国際", "健大高崎", "関東第一"], "answer": 2, "explain": "2024年春は健大高崎（群馬）が決勝で報徳学園を3－2で破って優勝しました。", "link": "/amateur/koukou/koshien/2024/", "linkLabel": "2024年の甲子園を見る"}, {"cat": "koshien", "catTitle": "甲子園クイズ", "q": "1980年夏、1年生エース荒木大輔投手の早稲田実を破って初優勝したのは？", "choices": ["高知商", "帝京", "横浜", "PL学園"], "answer": 2, "explain": "1980年夏は横浜が決勝で早稲田実を6－4で破って初優勝しました。", "link": "/amateur/koukou/koshien/1980/", "linkLabel": "1980年の甲子園を見る"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "プロ野球の球団は全部で何球団？", "choices": ["10球団", "12球団", "14球団", "16球団"], "answer": 1, "explain": "プロ野球はセ・リーグ6球団とパ・リーグ6球団の、合わせて12球団です。", "link": "/teams.html", "linkLabel": "球団別ページを見る"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "次のうち、パ・リーグの球団はどれ？", "choices": ["阪神タイガース", "読売ジャイアンツ", "福岡ソフトバンクホークス", "中日ドラゴンズ"], "answer": 2, "explain": "ソフトバンクはパ・リーグの球団です。阪神・巨人・中日はセ・リーグです。", "link": "/teams.html", "linkLabel": "球団別ページを見る"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "次のうち、セ・リーグの球団はどれ？", "choices": ["千葉ロッテマリーンズ", "広島東洋カープ", "埼玉西武ライオンズ", "東北楽天ゴールデンイーグルス"], "answer": 1, "explain": "広島はセ・リーグの球団です。ロッテ・西武・楽天はパ・リーグです。", "link": "/teams.html", "linkLabel": "球団別ページを見る"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "1イニングの攻撃が終わるのは、何アウトになったとき？", "choices": ["2アウト", "3アウト", "4アウト", "5アウト"], "answer": 1, "explain": "攻撃側が3アウトになると、攻守が交代します。", "link": "/metrics/", "linkLabel": "指標解説を見る"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "打者が四球で一塁へ進めるのは、ボールが何球になったとき？", "choices": ["3球", "4球", "5球", "6球"], "answer": 1, "explain": "ボールが4球になると四球となり、打者は一塁へ進めます。", "link": "/metrics/obp.html", "linkLabel": "出塁率の解説を読む"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "打者が三振になるのは、ストライクが何球になったとき？", "choices": ["2球", "3球", "4球", "5球"], "answer": 1, "explain": "ストライクが3球になると三振でアウトになります。", "link": "/metrics/k9.html", "linkLabel": "奪三振率の解説を読む"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "走者がいない場面で打者が本塁打を打つと、何点入る？", "choices": ["1点", "2点", "3点", "4点"], "answer": 0, "explain": "走者がいない本塁打は打者本人の1点だけが入るため、正解は「1点」です。", "link": "/records/", "linkLabel": "記録コーナーを見る"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "満塁で本塁打を打つことを何という？", "choices": ["サヨナラ本塁打", "満塁本塁打", "ランニング本塁打", "代打本塁打"], "answer": 1, "explain": "走者が一・二・三塁すべてにいる満塁で打つ本塁打は、満塁本塁打と呼ばれ4点が入ります。", "link": "/records/", "linkLabel": "記録コーナーを見る"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "フライを捕られたあと、走者が塁に戻ってから次の塁へ進むことを何という？", "choices": ["盗塁", "タッチアップ", "スクイズ", "バスター"], "answer": 1, "explain": "フライが捕球されたあとに塁へ戻ってから進塁するのがタッチアップです。", "link": "/metrics/", "linkLabel": "指標解説を見る"}, {"cat": "teams", "catTitle": "球団・ルールクイズ", "q": "投手が1イニングを3人で終わらせることを何という？", "choices": ["完封", "三者凡退", "継投", "セーブ"], "answer": 1, "explain": "3人の打者で攻撃を終わらせるのが三者凡退です。", "link": "/metrics/whip.html", "linkLabel": "WHIPの解説を読む"}];
   var CATS = [{"id": "metrics", "title": "指標クイズ"}, {"id": "records", "title": "記録クイズ"}, {"id": "draft", "title": "ドラフトクイズ"}, {"id": "transfers", "title": "FA・移籍クイズ"}, {"id": "koshien", "title": "甲子園クイズ"}, {"id": "teams", "title": "球団・ルールクイズ"}];
   var KEY = 'pagusta-quiz-game-v1';
-  var INNINGS = 3;
+  var INNINGS = 9, RUN_LIMIT = 5, SEASON_GAMES = 25;
   // 内部の時間区分（公開面には出さない）
   var T_OUT = 6000, T_SINGLE = 11000, T_DOUBLE = 16000, T_LIMIT = 20000;
   function $(id){ return document.getElementById(id); }
@@ -196,13 +218,46 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     for (var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
     return a;
   }
-  function titleFor(runs, hits){
+  function titleFor(runs, hits, result){
     if (runs===0 && hits===0) return 'パーフェクトピッチング';
+    if (runs===0 && result==='win') return '完封勝利のエース';
     if (runs===0) return '無失点のエース級';
-    if (runs===1) return '好投のエース候補';
+    if (result==='win' && runs<=2) return '好投のエース候補';
+    if (result==='win') return '打線に助けられた勝利投手';
+    if (runs>=RUN_LIMIT) return '炎上降板からの立て直し待ち';
     if (runs<=3) return '粘りの先発投手';
-    if (runs<=6) return '打たれても投げ切る中継ぎ';
-    return '炎上からの立て直し待ち';
+    return '打たれても投げ切る中継ぎ';
+  }
+  // 味方打線のイニング得点（内部設定。公開面には出さない）
+  function allyInningRuns(){
+    var r = Math.random();
+    if (r < 0.74) return 0;
+    if (r < 0.88) return 1;
+    if (r < 0.95) return 2;
+    if (r < 0.98) return 3;
+    if (r < 0.995) return 4;
+    return 5;
+  }
+  function emptyStats(){ return {games:0,wins:0,losses:0,draws:0,outs:0,runs:0,hits:0,homers:0,strikeouts:0,correct:0,batters:0}; }
+  function ensureSeason(st){
+    if (!st.season || typeof st.season !== 'object') st.season = {number:1, stats:emptyStats()};
+    if (!st.season.stats) st.season.stats = emptyStats();
+    if (!st.career || typeof st.career !== 'object') st.career = {stats:emptyStats(), seasons:[]};
+    if (!st.career.stats) st.career.stats = emptyStats();
+    if (!Array.isArray(st.career.seasons)) st.career.seasons = [];
+    return st;
+  }
+  function eraText(stats){
+    if (!stats.outs) return '-';
+    return (stats.runs / (stats.outs/3) * 9).toFixed(2);
+  }
+  function inningsText(outs){
+    var whole = Math.floor(outs/3), rem = outs%3;
+    return whole + (rem ? '.'+rem : '') + '回';
+  }
+  function statsTable(label, stats){
+    return '<h3>'+label+'</h3><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>分</th><th>投球回</th><th>失点</th><th>防御率</th><th>奪三振</th></tr>'
+      + '<tr><td>'+stats.games+'</td><td>'+stats.wins+'</td><td>'+stats.losses+'</td><td>'+stats.draws+'</td><td>'+inningsText(stats.outs)+'</td><td>'+stats.runs+'</td><td>'+eraText(stats)+'</td><td>'+stats.strikeouts+'</td></tr></table>';
   }
   var params = new URLSearchParams(location.search);
   var mode = params.get('mode') || '';
@@ -223,6 +278,11 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   if (st0.bestRuns && typeof st0.bestRuns.challenge==='number') parts.push('腕試しの最少失点 '+st0.bestRuns.challenge+'失点');
   if (st0.daily && st0.daily.date && typeof st0.daily.runs==='number') parts.push('今日のクイズの記録（'+st0.daily.date+'）'+st0.daily.runs+'失点・'+st0.daily.title);
   if (parts.length) $('qg-record').textContent = parts.join('／');
+  ensureSeason(st0);
+  $('qg-season').innerHTML = '<p><strong>今シーズン（'+st0.season.number+'シーズン目）</strong>：'
+    + st0.season.stats.games + '試合登板／' + SEASON_GAMES + '試合（あと' + (SEASON_GAMES-st0.season.stats.games) + '試合で次のシーズンへ）</p>'
+    + statsTable('今シーズンの成績', st0.season.stats)
+    + statsTable('通算成績', st0.career.stats);
 
   if (!mode && !cat) return;
   var modeLabel = cat ? catTitle : (mode==='daily' ? '今日のクイズ' : '腕試し');
@@ -245,7 +305,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     questions = shuffle(POOL);
   }
 
-  var idx=0, inning=1, outs=0, runs=0, hits=0, homers=0, correct=0, batters=0;
+  var idx=0, inning=1, outs=0, runs=0, allyRuns=0, hits=0, homers=0, correct=0, batters=0, strikeouts=0, totalOuts=0, quit=false;
   var bases=[false,false,false]; // 1塁,2塁,3塁
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
   var OUT_PLAYS=['三振！','ゴロアウト！','フライアウト！','見逃し三振！'];
@@ -256,6 +316,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var o=''; for (var i=0;i<3;i++) o += (i<outs ? '●' : '○');
     $('qg-outs').textContent = 'アウト ' + o;
     $('qg-runs').textContent = '失点 ' + runs + '点';
+    $('qg-score-line').textContent = '味方 ' + allyRuns + ' - ' + runs + ' 相手';
     $('qg-batter').textContent = '打者 ' + (batters+1) + '人目';
     $('qg-base-1').classList.toggle('on', bases[0]);
     $('qg-base-2').classList.toggle('on', bases[1]);
@@ -284,7 +345,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     answered=false;
     var q = questions[idx % questions.length];
     renderBoard();
-    $('qg-cat').textContent = q.catTitle;
+    $('qg-cat').textContent = q.catTitle + 'の打者へ投球！';
+    var pb=$('qg-pitch-ball'); pb.classList.remove('qg-pitch-ball'); void pb.offsetWidth; pb.classList.add('qg-pitch-ball');
     $('qg-q').textContent = q.q;
     $('qg-feedback').hidden = true;
     var box = $('qg-choices'); box.innerHTML='';
@@ -327,7 +389,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var play='', scored=0;
     if (ok){
       correct++;
-      if (ms<=T_OUT){ outs++; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+      if (ms<=T_OUT){ outs++; totalOuts++; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; if (play.indexOf('三振')>=0) strikeouts++; }
       else if (ms<=T_SINGLE){ hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
       else if (ms<=T_DOUBLE){ hits++; scored=advanceHit(2); play='二塁打を打たれた…'; }
       else { hits++; scored=advanceHit(3); play='三塁打を打たれた…'; }
@@ -346,8 +408,21 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     v.className = ok ? 'quiz-ok' : 'quiz-ng';
     $('qg-explain').textContent = q.explain;
     var link=$('qg-link'); link.href=q.link; link.textContent=q.linkLabel+' →';
+    var knockedOut = runs>=RUN_LIMIT;
     var inningDone = outs>=3;
-    var gameDone = inningDone && inning>=INNINGS;
+    if (inningDone && !knockedOut){
+      // その裏の味方打線（9回裏はリードしていればなし）
+      if (inning>=INNINGS && allyRuns>runs){
+        play += '／9回裏はリードのためなし';
+      } else {
+        var ar = allyInningRuns();
+        allyRuns += ar;
+        play += '／その裏、味方打線が' + ar + '点';
+        $('qg-play').textContent = play;
+      }
+    }
+    if (knockedOut) { play += '／'+RUN_LIMIT+'失点で降板…'; $('qg-play').textContent = play; }
+    var gameDone = knockedOut || (inningDone && inning>=INNINGS);
     $('qg-next').textContent = gameDone ? '試合終了・結果を見る →'
       : (inningDone ? (inning+1)+'回の守りへ →' : '次の打者へ →');
     $('qg-feedback').hidden=false;
@@ -355,6 +430,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     gaEv('quiz_game_answer', {mode: modeId, inning: inning, result: ok?'correct':'incorrect', play: play});
   }
   $('qg-next').addEventListener('click', function(){
+    if (runs>=RUN_LIMIT){ finish(); return; }
     if (outs>=3){
       if (inning>=INNINGS){ finish(); return; }
       inning++; outs=0; bases=[false,false,false];
@@ -365,32 +441,78 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   function finish(){
     $('qg-game').hidden=true;
     $('qg-result').hidden=false;
-    var title = titleFor(runs, hits);
-    $('qg-title').textContent = '称号：' + title;
-    $('qg-result-score').textContent = INNINGS + 'イニング ' + runs + '失点';
-    var note = '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '。';
-    var st = load();
-    st.bestRuns = st.bestRuns || {}; st.plays = (st.plays||0)+1;
-    if (typeof st.bestRuns[modeId] !== 'number' || runs < st.bestRuns[modeId]) {
-      st.bestRuns[modeId]=runs; note += 'このモードの最少失点を更新しました！';
+    var result = allyRuns>runs ? 'win' : (allyRuns<runs ? 'loss' : 'draw');
+    var resultLabel = result==='win' ? '勝利投手' : (result==='loss' ? '敗戦投手' : '引き分け');
+    var title = titleFor(runs, hits, result);
+    $('qg-title').textContent = quit ? '途中降板（辞めました）' : ('称号：' + title + '／' + resultLabel);
+    $('qg-result-score').textContent = '味方 ' + allyRuns + ' - ' + runs + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）';
+    var note = '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・奪三振' + strikeouts + '。';
+    var st = ensureSeason(load());
+    var seasonNote = ''; var seasonEnded = false; var seasonSummary = '';
+    if (quit) {
+      note += '途中で辞めたため、この試合はシーズン成績に数えません。';
     } else {
-      note += 'このモードの最少失点は ' + st.bestRuns[modeId] + '失点です。';
-    }
-    if (mode==='daily' && !cat) {
-      var tk=todayKey();
-      if (!st.daily || st.daily.date !== tk) {
-        st.daily = {date: tk, runs: runs, correct: correct, title: title};
-        note += '今日の記録として保存しました。';
-      } else if (typeof st.daily.runs === 'number') {
-        note += '今日の記録は最初の挑戦（'+st.daily.runs+'失点）のままです。';
+      st.plays = (st.plays||0)+1;
+      st.bestRuns = st.bestRuns || {};
+      if (typeof st.bestRuns[modeId] !== 'number' || runs < st.bestRuns[modeId]) {
+        st.bestRuns[modeId]=runs; note += 'このモードの最少失点を更新しました！';
       } else {
-        st.daily = {date: tk, runs: runs, correct: correct, title: title};
-        note += '今日の記録として保存しました。';
+        note += 'このモードの最少失点は ' + st.bestRuns[modeId] + '失点です。';
+      }
+      if (mode==='daily' && !cat) {
+        var tk=todayKey();
+        if (!st.daily || st.daily.date !== tk || typeof st.daily.runs !== 'number') {
+          st.daily = {date: tk, runs: runs, allyRuns: allyRuns, correct: correct, title: title};
+          note += '今日の記録として保存しました。';
+        } else {
+          note += '今日の記録は最初の挑戦（'+st.daily.runs+'失点）のままです。';
+        }
+      }
+      // シーズン・通算成績へ積み上げる
+      [st.season.stats, st.career.stats].forEach(function(stats){
+        stats.games++; stats.outs+=totalOuts; stats.runs+=runs; stats.hits+=hits;
+        stats.homers+=homers; stats.strikeouts+=strikeouts; stats.correct+=correct; stats.batters+=batters;
+        if (result==='win') stats.wins++; else if (result==='loss') stats.losses++; else stats.draws++;
+      });
+      seasonNote = '<p><strong>今シーズン（'+st.season.number+'シーズン目）</strong>：'
+        + st.season.stats.games + '試合登板／' + SEASON_GAMES + '試合</p>';
+      if (st.season.stats.games >= SEASON_GAMES) { 
+        seasonEnded = true;
+        var finished = st.season;
+        st.career.seasons.push({number: finished.number, stats: finished.stats});
+        seasonNote += '<p><strong>シーズン終了！</strong> ' + finished.number + 'シーズン目は'
+          + finished.stats.wins + '勝' + finished.stats.losses + '敗' + finished.stats.draws + '分、防御率' + eraText(finished.stats)
+          + 'でした。次の試合から' + (finished.number+1) + 'シーズン目が始まります。</p>';
+        st.season = {number: finished.number+1, stats: emptyStats()};
+      }
+      save(st);
+    }
+    // 試合終了・シーズン終了の演出
+    var cer=$('qg-ceremony');
+    if (seasonEnded) {
+      cer.classList.add('season');
+      $('qg-ceremony-big').textContent = 'シーズン終了！';
+      $('qg-ceremony-sub').textContent = 'お疲れさまでした。次のシーズンも投げ続けましょう。';
+    } else if (quit) {
+      $('qg-ceremony-big').textContent = '途中降板';
+      $('qg-ceremony-sub').textContent = 'また次の試合で投げましょう。';
+    } else {
+      $('qg-ceremony-big').textContent = '試合終了';
+      $('qg-ceremony-sub').textContent = resultLabel + '・' + title;
+    }
+    if (!quit && result==='win') {
+      var rain=$('qg-ball-rain'); rain.innerHTML='';
+      for (var bi=0; bi<14; bi++){
+        var sp=document.createElement('span'); sp.textContent='⚾';
+        sp.style.left=(4+bi*7)+'%'; sp.style.animationDelay=(bi*0.13)+'s';
+        rain.appendChild(sp);
       }
     }
-    save(st);
     $('qg-result-note').textContent = note;
-    var text = '野球クイズ「'+modeLabel+'」で'+INNINGS+'イニング'+runs+'失点、称号は「'+title+'」でした！ #野球クイズ #プロ野球';
+    $('qg-result-season').innerHTML = seasonNote
+      + statsTable('今シーズンの成績', st.season.stats)
+      + statsTable('通算成績', st.career.stats);
+    var text = '野球クイズ「'+modeLabel+'」で味方'+allyRuns+'-'+runs+'相手、'+resultLabel+'・称号は「'+title+'」でした！ #野球クイズ #プロ野球';
     $('qg-share').href = 'https://twitter.com/intent/tweet?text='+encodeURIComponent(text)
       + '&url=' + encodeURIComponent('https://baseball.pug-o.jp/quiz/');
     $('qg-share').addEventListener('click', function(){ gaEv('quiz_game_share',{mode:modeId,method:'x',runs:runs}); });
@@ -402,9 +524,17 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       gaEv('quiz_game_share',{mode:modeId,method:'copy',runs:runs});
     });
     $('qg-retry').href = location.pathname + location.search;
-    gaEv('quiz_game_complete', {mode: modeId, runs: runs, correct: correct, hits: hits, homers: homers});
+    $('qg-retry').textContent = quit ? 'もう一度投げる' : '次の試合へ';
+    gaEv('quiz_game_complete', {mode: modeId, runs: runs, ally_runs: allyRuns, result: result, quit: quit, correct: correct, hits: hits, homers: homers});
     window.scrollTo({top:0, behavior:'smooth'});
   }
+  function doQuit(){
+    if (quit) return; quit=true;
+    clearInterval(timer);
+    finish();
+  }
+  $('qg-quit').addEventListener('click', doQuit);
+  $('qg-quit2').addEventListener('click', doQuit);
   renderQuestion();
 })();
 </script>
