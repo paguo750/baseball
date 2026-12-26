@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-sakamoto-hayato-88-gumi-baseball-trip-kyoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:00:00+09:00</news:publication_date>
+      <news:title>坂本勇人・前田健太ら88年組6人の「実況解説野球旅」第4弾、2027年1月3日にBSフジ放送　京都で陶芸・座禅、打撃改造の参考選手も明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-hawks-junior-comeback-win-shikoku-il-4-1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:00:00+09:00</news:publication_date>
+      <news:title>ホークスジュニアが四国ILジュニアに4-1逆転勝ちで白星スタート　宇左美蓮翔の決勝三塁打と最終回の三塁守備、安永煌虎は3回1失点</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-junior-nagayama-haruwa-comeback-win-orix.html</loc>
     <news:news>
       <news:publication>
