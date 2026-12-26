@@ -111,6 +111,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-play-hr { background:#fdecea; color:#b71c1c; border:2px solid #c0392b; animation:qgShake .45s ease both; }
 @keyframes qgShake { 0%{transform:translateX(0);} 25%{transform:translateX(-5px);} 55%{transform:translateX(5px);} 80%{transform:translateX(-3px);} 100%{transform:translateX(0);} }
 #qg-hint { display:inline-block; background:#fff8e1; color:#7a4a21; border:2px dashed #c9a227; border-radius:999px; padding:7px 16px; text-decoration:none; font-weight:700; }
+#qg-link { display:inline-block; background:#12283f; color:#fff; border:2px solid #c9a227; border-radius:999px; padding:9px 22px; text-decoration:none; font-weight:800; }
+#qg-link:hover { background:#1d4e6b; }
 #qg-explain { background:#fffdf8; color:#2b2126; border-left:5px solid #c9a227; border-radius:8px; padding:10px 14px; line-height:1.65; }
 .qg-diff-list { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 14px; }
 .qg-diff { display:inline-block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:999px; padding:10px 18px; text-decoration:none; font-weight:700; }
@@ -129,7 +131,18 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 @keyframes qgFall { from { transform:translateY(0) rotate(0);} to { transform:translateY(190px) rotate(300deg); opacity:.15;} }
 .qg-pitch-ball { display:inline-block; animation:qgPitch .55s ease both; }
 @keyframes qgPitch { from { transform:translateX(-46px) scale(.6); opacity:0;} to { transform:none; opacity:1;} }
-@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play{animation:none;} }
+.qg-cutin { position:fixed; inset:0; z-index:60; display:flex; align-items:center; justify-content:center; visibility:hidden; pointer-events:none; }
+.qg-cutin.show { visibility:visible; pointer-events:auto; cursor:pointer; }
+.qg-cutin-band { width:124%; margin-left:-12%; transform:rotate(-4deg); background:linear-gradient(90deg,transparent,#12283f 16%,#1d4e6b 84%,transparent); color:#fff; text-align:center; padding:26px 16px 20px; box-shadow:0 10px 34px rgba(18,40,63,.45); opacity:0; }
+.qg-cutin.shutout .qg-cutin-band { background:linear-gradient(90deg,transparent,#c9a227 14%,#f3d27a 50%,#c9a227 86%,transparent); color:#12283f; }
+.qg-cutin.show .qg-cutin-band { animation:qgCutin 1.75s ease both; }
+.qg-cutin.scored.show .qg-cutin-band { animation-duration:1.5s; }
+.qg-cutin-big { font-size:clamp(1.9rem,7vw,3.1rem); font-weight:900; letter-spacing:.08em; line-height:1.25; max-width:min(92vw,920px); margin:0 auto; }
+.qg-cutin-sub { max-width:min(92vw,920px); margin-left:auto; margin-right:auto; }
+.qg-cutin-sub { margin-top:6px; font-weight:800; font-size:clamp(.95rem,3.6vw,1.15rem); }
+.qg-cutin-skip { margin-top:8px; font-size:.78rem; font-weight:700; opacity:.75; }
+@keyframes qgCutin { 0%{transform:translateX(-62%) rotate(-4deg);opacity:0;} 16%{transform:translateX(0) rotate(-4deg);opacity:1;} 80%{transform:translateX(0) rotate(-4deg);opacity:1;} 100%{transform:translateX(48%) rotate(-4deg);opacity:0;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-cutin.show .qg-cutin-band{animation:none;} .qg-cutin.show .qg-cutin-band{opacity:1;} }
 .qg-resume { border:2px solid #c9a227; background:#fff8e1; color:#2b2126; border-radius:14px; padding:14px 16px; margin:0 0 14px; }
 .qg-resume p { margin:0 0 10px; color:#2b2126; font-weight:700; }
 .qg-resume .qg-resume-btn { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:11px 26px; border-radius:999px; text-decoration:none; margin-right:10px; }
@@ -174,6 +187,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 <div class="hb-bar"><a class="hb-brand" href="/"><img class="hb-icon" src="/images/favicon.png" alt="ぱぐスタ" width="34" height="34">ぱぐスタ<span class="hb-sub">PUG BASEBALL STADIUM</span></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/news/"><span class="hb-p-full">ニュース</span><span class="hb-p-short">ニュース</span></a><a href="/scores.html"><span class="hb-p-full">試合結果</span><span class="hb-p-short">結果</span></a><a href="/games/"><span class="hb-p-full">ゲーム一覧</span><span class="hb-p-short">ゲーム</span></a><a href="/board.html"><span class="hb-p-full">掲示板</span><span class="hb-p-short">掲示板</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/search.html">🔍 サイト内検索</a><a href="/news/">ニュース</a><a href="/standings/">順位表</a><a href="/scores.html">試合結果</a><a href="/teams.html">球団別</a><a href="/players/">選手名鑑</a><a href="/players/salary.html">年俸</a><a href="/draft/">ドラフト</a><a href="/records/">記録・成績</a><a href="/transfers.html">移籍まとめ</a><a href="/metrics/">野球指標</a><a href="/cards/">カード図鑑</a><a href="/column/">コラム</a><a href="/youtubers.html">プロ野球YouTuber</a><a href="/season2027/">2027年シーズン</a><a href="/games/">ゲーム一覧</a><a href="/quiz/">クイズ</a><a href="/yosou/">順位予想</a><a href="/vote.html">投票</a><a href="/board.html">掲示板</a><a href="/mystadium/">マイスタジアム</a><a href="/wakate.html">期待の若手</a><a href="/about.html">このサイトについて</a></div><div class="hb-panel-sub"><a href="/about.html">このサイトについて</a><a href="/privacy.html">プライバシーポリシー</a><a href="/contact.html">お問い合わせ</a></div></nav></div></details></div>
 </header>
 <main>
+<!-- pug-adsense-slot-top -->
+<div class="pug-ad-slot" style="margin:16px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:50px;max-height:50px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:320px;max-width:100%;height:50px;max-height:50px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="6574344604" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-top -->
   <div class="hero">
     <span class="badge">野球クイズ</span>
     <h1>野球クイズ</h1>
@@ -306,6 +329,13 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   } catch(e){}
 })();
 </script>
+<!-- pug-adsense-slot-bottom -->
+<div class="pug-ad-slot" style="margin:32px auto;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-bottom -->
 <p data-no-registration-notice="short" style="background:#fff8e6;color:#333;border:1px solid #e5cf9a;border-radius:10px;padding:12px 14px;margin:16px auto;max-width:760px;font-size:.92em;line-height:1.7;text-align:left">登録不要です。セーブデータはこの端末内に保存されるため、失われた場合の復旧はできません。</p></main>
 <footer class="site">
   <div class="inner">
