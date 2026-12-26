@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-mlb-murakami-munetaka-okamoto-kazuma-first-year-review.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T07:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆35本塁打・岡本和真33本塁打、メジャー1年目は成功か　Full-Count検証で三振増もOPSとWARは平均的レギュラー超え</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-dena-fukasawa-hosuke-sidearm-training-ogata.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T07:00:00+09:00</news:publication_date>
+      <news:title>DeNA・深沢鳳介、サイドスローに最適化した体づくりへ尾形に弟子入り　今季プロ初勝利から7戦5勝、胸郭トレで平均球速3キロ向上</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hiroshima-aizawa-tsubasa-yanagita-talkshow-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T07:00:00+09:00</news:publication_date>
+      <news:title>広島・會澤翼、柳田悠岐とのトークショーで配球論を披露　プロ21年目の来季はコーチ補佐兼任「責任は重大」、88年世代の盟友から刺激</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-yakult-yamada-tetsuto-defense-comeback-dh.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T07:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・山田哲人、DH制導入の来季も「守備にはこだわりたい」　今季30試合・先発14試合は全て一塁、グラブ2種を用意して完全復活へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-giants-nagashima-shigeo-ishiyama-kenichi-prince-hotel.html</loc>
     <news:news>
       <news:publication>
