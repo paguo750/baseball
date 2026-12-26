@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-dena-murata-eigo-junior-tournament-number25.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:00:00+09:00</news:publication_date>
+      <news:title>DeNA村田修一2軍監督の三男・村田瑛梧、父と同じ背番号25で4番・三塁　NPBジュニア初戦は広島に2-1勝利、最速114キロで最終回を締める</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-seibu-no-external-reinforcement-taira-takahashi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:00:00+09:00</news:publication_date>
+      <news:title>西武、外部補強ゼロは12球団で唯一　平良海馬・高橋光成の計21勝流出も越年濃厚、広池浩司本部長「外国人獲得は非常に難しいオフ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-sugano-tomoyuki-giants-return-npb-ball-adjustment.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰1年目の懸念はNPB球への再適応　MLB2年連続2桁勝利でも球界OB「感覚に慣れる時間が必要」、織田翔希への波及効果に期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-softbank-masaki-tomoya-yanagita-praise-breakout.html</loc>
     <news:news>
       <news:publication>
