@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-mets-senga-kodai-starter-return-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T20:00:00+09:00</news:publication_date>
+      <news:title>メッツ・千賀滉大、先発復帰へ残る枠は2つ　0勝9敗・防御率7.34から救援8セーブ、契約最終年はトレードの可能性も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-inoue-haruto-number26-utsumi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・井上温大、新背番号26は師匠・内海哲也コーチからの継承　地元・前橋の700人の前で「内海さん以上の活躍を」と誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-softbank-takahashi-takayoshi-swing-stability.html</loc>
     <news:news>
       <news:publication>
