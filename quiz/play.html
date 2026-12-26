@@ -128,7 +128,18 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 @keyframes qgFall { from { transform:translateY(0) rotate(0);} to { transform:translateY(190px) rotate(300deg); opacity:.15;} }
 .qg-pitch-ball { display:inline-block; animation:qgPitch .55s ease both; }
 @keyframes qgPitch { from { transform:translateX(-46px) scale(.6); opacity:0;} to { transform:none; opacity:1;} }
-@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play{animation:none;} }
+.qg-cutin { position:fixed; inset:0; z-index:60; display:flex; align-items:center; justify-content:center; visibility:hidden; pointer-events:none; }
+.qg-cutin.show { visibility:visible; pointer-events:auto; cursor:pointer; }
+.qg-cutin-band { width:124%; margin-left:-12%; transform:rotate(-4deg); background:linear-gradient(90deg,transparent,#12283f 16%,#1d4e6b 84%,transparent); color:#fff; text-align:center; padding:26px 16px 20px; box-shadow:0 10px 34px rgba(18,40,63,.45); opacity:0; }
+.qg-cutin.shutout .qg-cutin-band { background:linear-gradient(90deg,transparent,#c9a227 14%,#f3d27a 50%,#c9a227 86%,transparent); color:#12283f; }
+.qg-cutin.show .qg-cutin-band { animation:qgCutin 1.75s ease both; }
+.qg-cutin.scored.show .qg-cutin-band { animation-duration:1.5s; }
+.qg-cutin-big { font-size:clamp(1.9rem,7vw,3.1rem); font-weight:900; letter-spacing:.08em; line-height:1.25; max-width:min(92vw,920px); margin:0 auto; }
+.qg-cutin-sub { max-width:min(92vw,920px); margin-left:auto; margin-right:auto; }
+.qg-cutin-sub { margin-top:6px; font-weight:800; font-size:clamp(.95rem,3.6vw,1.15rem); }
+.qg-cutin-skip { margin-top:8px; font-size:.78rem; font-weight:700; opacity:.75; }
+@keyframes qgCutin { 0%{transform:translateX(-62%) rotate(-4deg);opacity:0;} 16%{transform:translateX(0) rotate(-4deg);opacity:1;} 80%{transform:translateX(0) rotate(-4deg);opacity:1;} 100%{transform:translateX(48%) rotate(-4deg);opacity:0;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-cutin.show .qg-cutin-band{animation:none;} .qg-cutin.show .qg-cutin-band{opacity:1;} }
 .qg-resume { border:2px solid #c9a227; background:#fff8e1; color:#2b2126; border-radius:14px; padding:14px 16px; margin:0 0 14px; }
 .qg-resume p { margin:0 0 10px; color:#2b2126; font-weight:700; }
 .qg-resume .qg-resume-btn { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:11px 26px; border-radius:999px; text-decoration:none; margin-right:10px; }
@@ -193,11 +204,11 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <ul>
       <li>速く正解するとアウト。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなります。</li>
       <li>不正解と時間切れはホームランです。残り時間はバーで分かります。</li>
-      <li>3アウトでイニング終了。9イニング制で、5失点すると降板です。</li>
+      <li>3アウトでイニング終了。9イニング制で、5失点すると降板です。イニングを無失点で抑えると、カットイン演出が入ります。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
       <li>途中でやめたいときは「中断して保存」ボタンでいつでも止められます。試合の途中状態が保存され、次に開いたときに続きから再開できます（そのまま閉じても保存されます）。</li>
-      <li>問題の下の「ヒント」から、答えが書いてあるページを別タブで見られます。調べている間も時間は進みますが、調べて正解すればアウトを取りやすくなります。</li>
+      <li>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みますが、調べて正解すればアウトを取りやすくなります。</li>
       <li>走者はヒットで進み、ホームに帰ると失点になります。</li>
     </ul>
     <p><a href="index.html">野球クイズのトップへ →</a></p>
@@ -223,7 +234,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <p class="quiz-progress-label"><span class="qg-pitch-ball" id="qg-pitch-ball">⚾</span> <span id="qg-cat"></span></p>
     <h2 class="quiz-q" id="qg-q"></h2>
     <div class="quiz-choices" id="qg-choices"></div>
-    <p id="qg-hint-wrap"><a id="qg-hint" href="#" target="_blank" rel="noopener">ヒント：答えが書いてあるページを見る（別タブ）</a></p>
+    <p id="qg-hint-wrap"><a id="qg-hint" href="#" target="_blank" rel="noopener">ヒントページを見る（別タブ）</a></p>
+    <div class="qg-cutin" id="qg-cutin" role="status" aria-live="polite" aria-hidden="true"><div class="qg-cutin-band"><div class="qg-cutin-big" id="qg-cutin-big"></div><div class="qg-cutin-sub" id="qg-cutin-sub"></div><div class="qg-cutin-skip">タップで閉じる</div></div></div>
     <div id="qg-feedback" hidden>
       <p id="qg-play" class="qg-play"></p>
       <p id="qg-verdict"></p>
@@ -447,6 +459,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var gameId = Date.now().toString(36) + Math.random().toString(36).slice(2,8);
   var bases=[false,false,false]; // 1塁,2塁,3塁
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
+  var inningRuns=0, inningHits=0, inningBatters=0, cutinTimer=null;
   var finished=false, lastFb=null, startedDate=todayKey();
   var seasonPos={number:st0.season.number, game:st0.season.stats.games+1};
   if (wantResume) {
@@ -458,6 +471,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (ip.startedDate) startedDate=ip.startedDate;
     if (ip.seasonNumber) seasonPos={number:ip.seasonNumber, game:ip.seasonGame||seasonPos.game};
     if (ip.phase==='feedback' && ip.feedback) lastFb=ip.feedback;
+    inningRuns=ip.inningRuns||0; inningHits=ip.inningHits||0; inningBatters=ip.inningBatters||0;
     $('qg-lead').textContent = '続きから再開します（' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
   }
   function saveProgress(phase, fb){
@@ -467,6 +481,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       startedDate:startedDate, seasonNumber:seasonPos.number, seasonGame:seasonPos.game,
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
       correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
+      inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters,
       questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
     save(st);
@@ -485,6 +500,49 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     $('qg-base-2').classList.toggle('on', bases[1]);
     $('qg-base-3').classList.toggle('on', bases[2]);
   }
+  function hideCutin(){
+    clearTimeout(cutinTimer);
+    var c=$('qg-cutin'); c.classList.remove('show'); c.setAttribute('aria-hidden','true');
+  }
+  // カットイン文言（無失点／失点で出し分け、ランダム表示）
+  var CUTIN_SHUTOUT=['ナイスピッチング！どんどんいこう！','無失点で抑えた！この調子でいこう！','いいボールだ！次も抑えよう！','ゼロで切り抜けた！さすがだ！','完璧なマウンドさばき！いこう！'];
+  var CUTIN_SCORED=['味方打線を信じて、どんどん抑えていこう！','取られた分は、味方打線が返してくれる！','切り替えて、次の回をゼロでいこう！','まだまだこれから！粘っていこう！','味方を信じて、腕を振っていこう！'];
+  var lastCutinIdx={shutout:-1, scored:-1};
+  function cutinPhrase(kind){
+    var list = kind==='scored' ? CUTIN_SCORED : CUTIN_SHUTOUT;
+    var i = Math.floor(Math.random()*list.length);
+    if (list.length>1 && i===lastCutinIdx[kind]) i = (i+1) % list.length;
+    lastCutinIdx[kind]=i;
+    return list[i];
+  }
+  function showCutin(){
+    // イニング終了のカットイン：無失点は金色で祝福、三者凡退は特別表示、失点した回は落ち着いた帯
+    var kind = inningRuns===0 ? ((inningBatters===3 && inningHits===0) ? 'perfect' : 'shutout') : 'scored';
+    var big, sub;
+    if (kind==='perfect'){ big='⚾ 三者凡退！'; sub=cutinPhrase('shutout')+'　味方 '+allyRuns+' - '+runs+' 相手'; }
+    else if (kind==='shutout'){
+      big='⚾ '+(inning>=INNINGS ? 'ナイスピッチング！投げ切った！' : cutinPhrase('shutout'));
+      sub=inning+'回表を無失点で抑えた！　味方 '+allyRuns+' - '+runs+' 相手';
+    }
+    else {
+      big='⚾ '+(inning>=INNINGS ? '最後まで投げ切った！味方打線を信じよう！' : cutinPhrase('scored'));
+      sub=inning+'回表 終了・'+inningRuns+'失点　味方 '+allyRuns+' - '+runs+' 相手';
+    }
+    var c=$('qg-cutin');
+    $('qg-cutin-big').textContent=big;
+    $('qg-cutin-sub').textContent=sub;
+    c.className='qg-cutin '+(kind==='scored' ? 'scored' : 'shutout');
+    c.setAttribute('aria-hidden','false');
+    void c.offsetWidth;
+    c.classList.add('show');
+    clearTimeout(cutinTimer);
+    cutinTimer=setTimeout(hideCutin, kind==='scored' ? 1500 : 1750);
+    gaEv('quiz_game_inning_cutin', {mode: modeId, inning: inning, kind: kind});
+  }
+  $('qg-cutin').addEventListener('click', hideCutin);
+  document.addEventListener('keydown', function(e){
+    if ($('qg-cutin').classList.contains('show') && (e.key==='Escape' || e.key==='Enter' || e.key===' ')) { e.preventDefault(); hideCutin(); }
+  });
   function elapsed(){ return performance.now() - startAt - pausedMs; }
   function startTimer(){
     startAt = performance.now(); pausedMs = 0; pauseStart = 0;
@@ -578,6 +636,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       play = timeout ? '時間切れでホームラン…' : 'ホームランを打たれた…';
     }
     runs += scored;
+    inningBatters++; inningRuns += scored;
+    if (!ok || ms>T_OUT) inningHits++;
     if (scored>0) play += ' ' + scored + '失点';
     var playClass = !ok ? 'qg-play qg-play-hr' : (ms<=T_OUT ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
     $('qg-play').textContent = play; $('qg-play').className = playClass;
@@ -601,6 +661,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       }
     }
     if (knockedOut) { play += '／'+RUN_LIMIT+'失点で降板…'; $('qg-play').textContent = play; }
+    if (inningDone && !knockedOut) showCutin();
     var gameDone = knockedOut || (inningDone && inning>=INNINGS);
     $('qg-next').textContent = gameDone ? '試合終了・結果を見る →'
       : (inningDone ? (inning+1)+'回の守りへ →' : '次の打者へ →');
@@ -612,16 +673,19 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     gaEv('quiz_game_answer', {mode: modeId, inning: inning, result: ok?'correct':'incorrect', play: play});
   }
   $('qg-next').addEventListener('click', function(){
+    hideCutin();
     if (runs>=RUN_LIMIT){ finish(); return; }
     if (outs>=3){
       if (inning>=INNINGS){ finish(); return; }
       inning++; outs=0; bases=[false,false,false];
+      inningRuns=0; inningHits=0; inningBatters=0;
     }
     idx++; renderQuestion();
     window.scrollTo({top:0, behavior:'smooth'});
   });
   function finish(){
     if (finished) return; finished=true;
+    hideCutin();
     clearInterval(timer);
     document.body.classList.remove('qg-playing');
     $('qg-game').hidden=true;
@@ -730,6 +794,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   }
   function doPause(){
     if (finished) return;
+    hideCutin();
     clearInterval(timer);
     saveProgress(answered && lastFb ? 'feedback' : 'question', lastFb);
     document.body.classList.remove('qg-playing');
