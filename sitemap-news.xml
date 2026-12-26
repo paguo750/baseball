@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-lotte-chris-paddack-message-saburo-manager-championship.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:00:00+09:00</news:publication_date>
+      <news:title>ロッテ新外国人クリス・パダック「優勝に貢献できるよう全力を尽くします」　サブロー監督は「ずっとリストに載っていた」と熱望の理由を明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-tateishi-masahiro-90kg-regular-yamano-taichi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・立石正広、84キロから90キロへ増量して「レギュラーに定着します」　今季38試合・打率.192から母校OB・山野太一との対戦も熱望</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-takahashi-haruto-saiki-strikeout-tongu-japan-series.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、奪三振王・才木浩人の175奪三振に「もう少し迫りたい」　亜大後輩・頓宮裕真との日本シリーズ対戦も熱望</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-yakult-ikeyama-regular-blank-iwata-masuda-hoshi-chiya-closer.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T05:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・池山隆寛監督、来季レギュラーは白紙で競争へ　岩田幸宏39盗塁・増田珠打率.293も確約なし、星知弥は抑え争いへ下半身強化</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-giants-akahoshi-yushi-sugano-tomoyuki-pitch-clock-pitchcom.html</loc>
     <news:news>
       <news:publication>
