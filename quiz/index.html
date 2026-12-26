@@ -6,24 +6,24 @@
 <meta name="robots" content="max-image-preview:large">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
-<title>野球クイズ｜10問連続・今日のクイズと腕試し | ぱぐスタ</title>
-<meta name="description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全75問。10問連続のゲーム形式で、正解コンボとライフ、称号とシェアつき。今日のクイズは日替わりです。">
+<title>野球クイズ｜ピッチャーゲーム・今日のクイズと腕試し | ぱぐスタ</title>
+<meta name="description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全75問。ピッチャーになって打者を抑えるゲーム形式で、速い正解はアウト、遅い正解はヒット、不正解はホームラン。称号とシェアつきで、今日のクイズは日替わりです。">
 <link rel="canonical" href="https://baseball.pug-o.jp/quiz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
-<meta property="og:title" content="野球クイズ｜10問連続・今日のクイズと腕試し | ぱぐスタ">
-<meta property="og:description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全75問。10問連続のゲーム形式で、正解コンボとライフ、称号とシェアつき。今日のクイズは日替わりです。">
+<meta property="og:title" content="野球クイズ｜ピッチャーゲーム・今日のクイズと腕試し | ぱぐスタ">
+<meta property="og:description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全75問。ピッチャーになって打者を抑えるゲーム形式で、速い正解はアウト、遅い正解はヒット、不正解はホームラン。称号とシェアつきで、今日のクイズは日替わりです。">
 <meta property="og:url" content="https://baseball.pug-o.jp/quiz/">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="野球クイズ｜10問連続・今日のクイズと腕試し | ぱぐスタ">
+<meta property="og:image:alt" content="野球クイズ｜ピッチャーゲーム・今日のクイズと腕試し | ぱぐスタ">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="野球クイズ｜10問連続・今日のクイズと腕試し | ぱぐスタ">
-<meta name="twitter:description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全75問。10問連続のゲーム形式で、正解コンボとライフ、称号とシェアつき。今日のクイズは日替わりです。">
+<meta name="twitter:title" content="野球クイズ｜ピッチャーゲーム・今日のクイズと腕試し | ぱぐスタ">
+<meta name="twitter:description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全75問。ピッチャーになって打者を抑えるゲーム形式で、速い正解はアウト、遅い正解はヒット、不正解はホームラン。称号とシェアつきで、今日のクイズは日替わりです。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
-<meta name="twitter:image:alt" content="野球クイズ｜10問連続・今日のクイズと腕試し | ぱぐスタ">
+<meta name="twitter:image:alt" content="野球クイズ｜ピッチャーゲーム・今日のクイズと腕試し | ぱぐスタ">
 <link rel="stylesheet" href="../style.css?v=20261223a">
 <link rel="icon" type="image/png" href="../images/favicon.png">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
@@ -84,9 +84,24 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-hearts { letter-spacing:2px; color:#c0392b; }
 .qg-combo { color:#c0392b; }
 .qg-title { font-size:1.5rem; font-weight:800; text-align:center; margin:8px 0; }
+.qg-scoreboard { display:flex; gap:18px; align-items:center; margin:4px 0 10px; }
+.qg-diamond { position:relative; width:104px; height:104px; flex:0 0 104px; background:#e8f5e9; border:2px solid #c8e6c9; border-radius:14px; color:#2b2126; }
+.qg-base { position:absolute; width:20px; height:20px; background:#fffdf8; border:2px solid #8a7a6a; transform:rotate(45deg); }
+.qg-base.on { background:#c0392b; border-color:#c0392b; }
+.qg-base-2 { top:10px; left:42px; }
+.qg-base-3 { top:42px; left:10px; }
+.qg-base-1 { top:42px; right:10px; }
+.qg-mound { position:absolute; bottom:8px; left:0; right:0; text-align:center; font-size:1.1rem; }
+.qg-board-info p { margin:2px 0; font-weight:700; }
+.qg-inning { font-size:1.15rem; }
+.qg-timebar-wrap { background:#f3e9dc; border-radius:999px; height:12px; overflow:hidden; margin:6px 0 10px; }
+.qg-timebar { background:#2e7d32; height:12px; width:100%; transition:width .1s linear; }
+.qg-timebar.warn { background:#e67e22; }
+.qg-timebar.danger { background:#c0392b; }
+.qg-play { font-size:1.3rem; font-weight:800; }
 @media (max-width:640px){ .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;} }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "今日のクイズは毎日変わりますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。日付ごとに10問が決まり、その日は誰が開いても同じ10問です。翌日になると新しい10問になります。"}}, {"@type": "Question", "name": "スコアや記録はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。"}}, {"@type": "Question", "name": "ぱぐスタPはもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "クイズ自体でポイントは付きません。ポイントはぱぐスタPミッションの各項目で受け取れます。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "今日のクイズは毎日変わりますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。日付ごとに打順が決まり、その日は誰が開いても同じ順番で出題されます。翌日になると新しい打順になります。"}}, {"@type": "Question", "name": "失点や記録はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。"}}, {"@type": "Question", "name": "ぱぐスタPはもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "クイズ自体でポイントは付きません。ポイントはぱぐスタPミッションの各項目で受け取れます。"}}]}</script>
 </head>
 <body>
 <header class="hb hb--navy">
@@ -96,20 +111,20 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <div class="hero">
     <span class="badge">野球クイズ</span>
     <h1>野球クイズ</h1>
-    <p><strong>要点：</strong>選手・記録・ドラフト・甲子園・球団・指標をテーマにした4択クイズのゲームです。10問連続で挑戦し、正解コンボとライフでスコアを競えます。今日のクイズは日替わりで、みんな同じ10問です。</p>
+    <p><strong>要点：</strong>選手・記録・ドラフト・甲子園・球団・指標をテーマにした4択クイズのゲームです。ピッチャーになって打者を抑えるゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。今日のクイズは日替わりで、みんな同じ打順です。</p>
   </div>
 
   <section class="card">
-    <h2>ゲームで遊ぶ（10問連続）</h2>
+    <h2>ピッチャーゲームで遊ぶ</h2>
     <div class="qg-modes">
-      <a class="qg-mode" href="play.html?mode=daily"><b>今日のクイズ</b>日替わりの10問に挑戦。その日の記録が残ります。</a>
-      <a class="qg-mode" href="play.html?mode=challenge"><b>腕試し</b>全75問からランダムに10問。何度でも挑戦できます。</a>
+      <a class="qg-mode" href="play.html?mode=daily"><b>今日のクイズ</b>日替わりの打順で投げます。その日の記録が残ります。</a>
+      <a class="qg-mode" href="play.html?mode=challenge"><b>腕試し</b>全75問からランダムな打順で投げます。何度でも挑戦できます。</a>
     </div>
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
     <ul>
-      <li>正解を続けるとコンボが伸びて、スコアが伸びます。</li>
-      <li>間違えるとライフが1つ減り、ライフがなくなるとそこで終了です。</li>
-      <li>結果では称号が出て、Xでシェアしたり、文章をコピーしたりできます。</li>
+      <li>速く正解するとアウト。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなります。残り時間はバーで分かります。</li>
+      <li>不正解と時間切れはホームラン。走者はヒットで進み、ホームに帰ると失点になります。</li>
+      <li>3アウトでイニング終了。全3イニングを投げ切って、失点が少ないほど良い結果です。結果の称号はXでシェアしたり、文章をコピーしたりできます。</li>
       <li>各問題の解説から、記録・名鑑・甲子園などの関連ページへ復習に進めます。</li>
     </ul>
   </section>
@@ -155,7 +170,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <p>12球団の所属リーグと、試合の基本ルールを問う全10問の4択クイズです。各問題のあとに解説と、球団別ページや指標解説へのリンクが出ます。</p>
       <span class="card-link">セットのトップへ →</span>
     </a></div></details>
-    <p>カテゴリを選ぶと、そのテーマから10問のゲームが始まります。1問ずつじっくり解きたいときは、各セットのトップから1問1ページ形式でも遊べます。</p>
+    <p>カテゴリを選ぶと、そのテーマの打者を相手にピッチャーゲームが始まります。1問ずつじっくり解きたいときは、各セットのトップから1問1ページ形式でも遊べます。</p>
   </section>
 
   <section class="card">
@@ -173,9 +188,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <section class="card">
     <h2>称号の目安</h2>
     <ul>
-      <li>全問正解：野球博士。8問以上：かなりの野球通です。</li>
-      <li>半分以上：なかなかの野球好き。間違えた問題の解説で復習すると、観戦の見え方が変わります。</li>
-      <li>半分未満：伸びしろたっぷりです。解説ページをのぞいてから、もう一度どうぞ。</li>
+      <li>無失点：エース級。安打も許さなければパーフェクトピッチングです。</li>
+      <li>1失点：好投のエース候補。3失点まで：粘りの先発投手です。</li>
+      <li>たくさん打たれたら、解説ページで復習してからもう一度どうぞ。</li>
     </ul>
     <p>関連：<a href="/shindan/">推し選手診断</a>／<a href="/games/">ゲーム一覧</a>／<a href="/points/missions/">ぱぐスタPミッション</a>／<a href="/players/">選手名鑑</a></p>
   </section>
@@ -183,8 +198,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <section class="card">
     <h2>よくある質問</h2>
     <h3>今日のクイズは毎日変わりますか？</h3>
-    <p>はい。日付ごとに10問が決まり、その日は誰が開いても同じ10問です。翌日になると新しい10問になります。</p>
-    <h3>スコアや記録はどこに保存されますか？</h3>
+    <p>はい。日付ごとに打順が決まり、その日は誰が開いても同じ順番で出題されます。翌日になると新しい打順になります。</p>
+    <h3>失点や記録はどこに保存されますか？</h3>
     <p>この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。</p>
     <h3>ぱぐスタPはもらえますか？</h3>
     <p>クイズ自体でポイントは付きません。ポイントは<a href="/points/missions/">ぱぐスタPミッション</a>の各項目で受け取れます。</p>
@@ -195,8 +210,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var st = JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {};
     var el = document.getElementById('qg-record');
     var parts = [];
-    if (st.best && typeof st.best.challenge === 'number') parts.push('腕試しのベストスコア ' + st.best.challenge);
-    if (st.daily && st.daily.date) parts.push('今日のクイズの記録（' + st.daily.date + '）' + st.daily.correct + '問正解・' + st.daily.title);
+    if (st.bestRuns && typeof st.bestRuns.challenge === 'number') parts.push('腕試しの最少失点 ' + st.bestRuns.challenge + '失点');
+    if (st.daily && st.daily.date && typeof st.daily.runs === 'number') parts.push('今日のクイズの記録（' + st.daily.date + '）' + st.daily.runs + '失点・' + st.daily.title);
     if (parts.length) el.textContent = parts.join('／');
   } catch(e){}
 })();
