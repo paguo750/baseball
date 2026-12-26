@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-rakuten-junior-asamizu-rikuto-3hits-4rbi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:00:00+09:00</news:publication_date>
+      <news:title>楽天ジュニア・浅水陸人、NPBジュニア初戦で3安打4打点　オイシックスに8-2勝利、青森から片道4時間の練習通いで「お父さん、お母さんのおかげ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-oda-shoki-polite-behavior-facility-visit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:00:00+09:00</news:publication_date>
+      <news:title>巨人ドラ1・織田翔希、施設見学での礼儀正しい振る舞いに「好感しかない」　食堂スタッフへ丁寧に挨拶、先輩と両手で握手しユニホームも畳む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-yoshida-masataka-giants-takahashi-hisanori-release-hope.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚の巨人移籍へ、高橋尚成氏はレッドソックスの「早く放出してくれると」　残り1年契約と扱いを疑問視、ロックアウト下の大物加入にも期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-dena-murata-eigo-junior-tournament-number25.html</loc>
     <news:news>
       <news:publication>
