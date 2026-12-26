@@ -99,6 +99,20 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-timebar.warn { background:#e67e22; }
 .qg-timebar.danger { background:#c0392b; }
 .qg-play { font-size:1.3rem; font-weight:800; }
+.qg-quit { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:999px; padding:8px 22px; cursor:pointer; font-size:.95rem; }
+.qg-season-table { border-collapse:collapse; margin:8px 0; }
+.qg-season-table th, .qg-season-table td { border:1px solid #e8ddd8; padding:6px 10px; text-align:center; }
+.qg-season-table th { background:#f3e9dc; color:#2b2126; }
+.qg-ceremony { text-align:center; padding:22px 10px; border-radius:16px; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#fff; margin:0 0 14px; overflow:hidden; position:relative; }
+.qg-ceremony .qg-ceremony-big { font-size:2rem; font-weight:900; letter-spacing:.12em; animation:qgPop .7s ease both; }
+.qg-ceremony .qg-ceremony-sub { margin-top:6px; animation:qgPop .7s .25s ease both; }
+.qg-ceremony.season { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-ball-rain span { position:absolute; top:-30px; font-size:1.3rem; animation:qgFall 2.4s ease-in both; }
+@keyframes qgPop { from { opacity:0; transform:scale(.7) translateY(14px);} to { opacity:1; transform:none;} }
+@keyframes qgFall { from { transform:translateY(0) rotate(0);} to { transform:translateY(190px) rotate(300deg); opacity:.15;} }
+.qg-pitch-ball { display:inline-block; animation:qgPitch .55s ease both; }
+@keyframes qgPitch { from { transform:translateX(-46px) scale(.6); opacity:0;} to { transform:none; opacity:1;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball{animation:none;} }
 @media (max-width:640px){ .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;} }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "今日のクイズは毎日変わりますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。日付ごとに打順が決まり、その日は誰が開いても同じ順番で出題されます。翌日になると新しい打順になります。"}}, {"@type": "Question", "name": "失点や記録はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。"}}, {"@type": "Question", "name": "ぱぐスタPはもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "クイズ自体でポイントは付きません。ポイントはぱぐスタPミッションの各項目で受け取れます。"}}]}</script>
@@ -121,10 +135,12 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <a class="qg-mode" href="play.html?mode=challenge"><b>腕試し</b>全75問からランダムな打順で投げます。何度でも挑戦できます。</a>
     </div>
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
+    <div id="qg-season"></div>
     <ul>
       <li>速く正解するとアウト。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなります。残り時間はバーで分かります。</li>
       <li>不正解と時間切れはホームラン。走者はヒットで進み、ホームに帰ると失点になります。</li>
-      <li>3アウトでイニング終了。全3イニングを投げ切って、失点が少ないほど良い結果です。結果の称号はXでシェアしたり、文章をコピーしたりできます。</li>
+      <li>3アウトでイニング終了。9イニング制で、5失点すると降板です。味方打線も点を取ってくれるので、勝敗が決まります。結果の称号はXでシェアしたり、文章をコピーしたりできます。</li>
+      <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が積み上がります。途中で辞めることもできます。</li>
       <li>各問題の解説から、記録・名鑑・甲子園などの関連ページへ復習に進めます。</li>
     </ul>
   </section>
@@ -188,8 +204,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <section class="card">
     <h2>称号の目安</h2>
     <ul>
-      <li>無失点：エース級。安打も許さなければパーフェクトピッチングです。</li>
-      <li>1失点：好投のエース候補。3失点まで：粘りの先発投手です。</li>
+      <li>無失点で勝てば完封勝利。安打も許さなければパーフェクトピッチングです。</li>
+      <li>失点が少なく味方打線が点を取れば勝利投手に。5失点で降板です。</li>
       <li>たくさん打たれたら、解説ページで復習してからもう一度どうぞ。</li>
     </ul>
     <p>関連：<a href="/shindan/">推し選手診断</a>／<a href="/games/">ゲーム一覧</a>／<a href="/points/missions/">ぱぐスタPミッション</a>／<a href="/players/">選手名鑑</a></p>
