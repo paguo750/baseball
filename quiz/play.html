@@ -7,24 +7,24 @@
 <meta name="theme-color" content="#12283f">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
-<title>野球クイズ ピッチャーゲーム｜今日のクイズ・腕試し | ぱぐスタ</title>
-<meta name="description" content="ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。今日のクイズ、腕試し、カテゴリ別から選べます。">
+<title>目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ</title>
+<meta name="description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。難易度やカテゴリも選べます。">
 <link rel="canonical" href="https://baseball.pug-o.jp/quiz/play.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
-<meta property="og:title" content="野球クイズ ピッチャーゲーム｜今日のクイズ・腕試し | ぱぐスタ">
-<meta property="og:description" content="ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。今日のクイズ、腕試し、カテゴリ別から選べます。">
+<meta property="og:title" content="目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ">
+<meta property="og:description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。難易度やカテゴリも選べます。">
 <meta property="og:url" content="https://baseball.pug-o.jp/quiz/play.html">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="野球クイズ ピッチャーゲーム｜今日のクイズ・腕試し | ぱぐスタ">
+<meta property="og:image:alt" content="目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="野球クイズ ピッチャーゲーム｜今日のクイズ・腕試し | ぱぐスタ">
-<meta name="twitter:description" content="ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。今日のクイズ、腕試し、カテゴリ別から選べます。">
+<meta name="twitter:title" content="目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ">
+<meta name="twitter:description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。難易度やカテゴリも選べます。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
-<meta name="twitter:image:alt" content="野球クイズ ピッチャーゲーム｜今日のクイズ・腕試し | ぱぐスタ">
+<meta name="twitter:image:alt" content="目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ">
 <link rel="stylesheet" href="../style.css?v=20261223a">
 <link rel="icon" type="image/png" href="../images/favicon.png">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
@@ -115,7 +115,40 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-pitch-ball { display:inline-block; animation:qgPitch .55s ease both; }
 @keyframes qgPitch { from { transform:translateX(-46px) scale(.6); opacity:0;} to { transform:none; opacity:1;} }
 @media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball{animation:none;} }
-@media (max-width:640px){ .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;} }
+.qg-resume { border:2px solid #c9a227; background:#fff8e1; color:#2b2126; border-radius:14px; padding:14px 16px; margin:0 0 14px; }
+.qg-resume p { margin:0 0 10px; color:#2b2126; font-weight:700; }
+.qg-resume .qg-resume-btn { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:11px 26px; border-radius:999px; text-decoration:none; margin-right:10px; }
+.qg-resume .qg-restart-btn { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:999px; padding:9px 20px; cursor:pointer; font-size:.95rem; }
+.qg-timebar-row { display:flex; align-items:center; gap:10px; margin:6px 0 8px; }
+.qg-timebar-row .qg-timebar-wrap { flex:1; margin:0; }
+@media (max-width:640px){
+  .qg-modes{grid-template-columns:1fr;} .quiz-q{font-size:1.12rem;}
+  /* ゲーム中はモバイルで1画面に収める（スコア・イニング・アウト・走者・投手・問題・4択・ヒント・中断ボタン） */
+  body.qg-playing .hero{ display:none; }
+  body.qg-playing main{ padding:8px 10px 16px; }
+  body.qg-playing section.card#qg-game{ padding:10px 12px; margin-bottom:0; }
+  body.qg-playing .qg-scoreboard{ gap:12px; margin:0 0 6px; }
+  body.qg-playing .qg-diamond{ width:68px; height:68px; flex:0 0 68px; border-radius:10px; }
+  body.qg-playing .qg-base{ width:14px; height:14px; }
+  body.qg-playing .qg-base-2{ top:6px; left:27px; }
+  body.qg-playing .qg-base-3{ top:27px; left:6px; }
+  body.qg-playing .qg-base-1{ top:27px; right:6px; }
+  body.qg-playing .qg-mound{ bottom:3px; font-size:1rem; }
+  body.qg-playing .qg-board-info{ display:grid; grid-template-columns:auto auto; gap:1px 14px; align-content:center; }
+  body.qg-playing .qg-board-info p{ margin:0; font-size:.92rem; line-height:1.45; }
+  body.qg-playing .qg-inning{ font-size:1.05rem; }
+  body.qg-playing .qg-timebar-row{ margin:4px 0 6px; }
+  body.qg-playing .qg-quit{ padding:6px 16px; font-size:.9rem; white-space:nowrap; }
+  body.qg-playing .quiz-progress-label{ margin:0 0 4px; font-size:.85rem; }
+  body.qg-playing .quiz-q{ font-size:1.08rem; line-height:1.5; margin:2px 0 10px; }
+  body.qg-playing .quiz-choices{ gap:8px; margin:0 0 6px; }
+  body.qg-playing .quiz-choice{ padding:10px 12px; font-size:.98rem; line-height:1.4; border-radius:10px; }
+  body.qg-playing #qg-hint-wrap{ margin:4px 0 0; font-size:.92rem; }
+  body.qg-playing #qg-feedback p{ margin:6px 0; }
+  body.qg-playing .qg-play{ font-size:1.15rem; }
+  body.qg-playing #qg-explain{ font-size:.92rem; line-height:1.55; }
+  body.qg-playing .quiz-next{ padding:10px 28px; }
+}
 </style>
 </head>
 <body>
@@ -125,15 +158,15 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 <main>
   <div class="hero">
     <span class="badge">野球クイズ</span>
-    <h1 id="qg-h1">野球クイズ ピッチャーゲーム</h1>
+    <h1 id="qg-h1">目指せ！野球知識最強投手</h1>
     <p id="qg-lead">あなたはピッチャー。クイズに速く正解すればアウト、時間がかかるほど打たれて、不正解はホームラン。失点を少なく抑えましょう。</p>
   </div>
 
   <section class="card" id="qg-start">
-    <h2>モードを選ぶ</h2>
+    <div id="qg-resume"></div>
+    <h2>目指せ！野球知識最強投手</h2>
     <div class="qg-modes">
-      <a class="qg-mode" href="?mode=daily"><b>今日のクイズ</b>日替わりの打順で投げます。その日の記録が残ります。</a>
-      <a class="qg-mode" href="?mode=challenge"><b>腕試し</b>全カテゴリからランダムな打順で投げます。</a>
+      <a class="qg-mode" href="?mode=challenge"><b>目指せ！野球知識最強投手</b>全カテゴリからランダムな打順で投げます。</a>
     </div>
     <h3>難易度から選ぶ</h3>
     <div id="qg-diff-list" class="qg-diff-list"></div>
@@ -147,8 +180,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>3アウトでイニング終了。9イニング制で、5失点すると降板です。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
-      <li>途中で辞めたいときは「辞める」ボタンでいつでも終わりにできます（その試合は成績に数えません）。</li>
-      <li>問題の下の「ヒント」から、答えが書いてあるページを別タブで見られます。調べている間も時間は進むので、打たれやすくなります。</li>
+      <li>途中でやめたいときは「中断して保存」ボタンでいつでも止められます。試合の途中状態が保存され、次に開いたときに続きから再開できます（そのまま閉じても保存されます）。</li>
+      <li>問題の下の「ヒント」から、答えが書いてあるページを別タブで見られます。調べている間も時間は進みますが、調べて正解すればアウトを取りやすくなります。</li>
       <li>走者はヒットで進み、ホームに帰ると失点になります。</li>
     </ul>
     <p><a href="index.html">野球クイズのトップへ →</a></p>
@@ -170,19 +203,27 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         <p id="qg-batter"></p>
       </div>
     </div>
-    <p style="text-align:right;margin:0;"><button type="button" class="qg-quit" id="qg-quit">辞める</button></p>
-    <div class="qg-timebar-wrap"><div class="qg-timebar" id="qg-timebar"></div></div>
+    <div class="qg-timebar-row"><div class="qg-timebar-wrap"><div class="qg-timebar" id="qg-timebar"></div></div><button type="button" class="qg-quit" id="qg-quit">中断して保存</button></div>
     <p class="quiz-progress-label"><span class="qg-pitch-ball" id="qg-pitch-ball">⚾</span> <span id="qg-cat"></span></p>
     <h2 class="quiz-q" id="qg-q"></h2>
     <div class="quiz-choices" id="qg-choices"></div>
-    <p id="qg-hint-wrap"><a id="qg-hint" href="#" target="_blank" rel="noopener">ヒント：答えが書いてあるページを見る（別タブ・時間は進みます）</a></p>
+    <p id="qg-hint-wrap"><a id="qg-hint" href="#" target="_blank" rel="noopener">ヒント：答えが書いてあるページを見る（別タブ）</a></p>
     <div id="qg-feedback" hidden>
       <p id="qg-play" class="qg-play"></p>
       <p id="qg-verdict"></p>
       <p id="qg-explain"></p>
       <p><a id="qg-link" href="#"></a></p>
       <p><button type="button" class="quiz-next" id="qg-next">次の打者へ →</button></p>
-      <p><button type="button" class="qg-quit" id="qg-quit2">辞める</button></p>
+      <p><button type="button" class="qg-quit" id="qg-quit2">中断して保存</button></p>
+    </div>
+  </section>
+
+  <section class="card" id="qg-pause" hidden>
+    <h2>試合を中断しました</h2>
+    <p id="qg-pause-note">途中状態を保存しました。次に開いたときに続きから再開できます。</p>
+    <div class="quiz-actions">
+      <a class="quiz-retry" href="play.html?resume=1">続きから再開する →</a>
+      <a href="index.html">野球クイズのトップへ →</a>
     </div>
   </section>
 
@@ -196,7 +237,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <a class="quiz-share" href="#" id="qg-share" target="_blank" rel="noopener">結果をXでシェアする</a>
       <button type="button" class="quiz-retry" id="qg-copy">シェア文をコピーする</button>
       <a class="quiz-retry" href="#" id="qg-retry">もう一度投げる</a>
-      <a href="play.html">ほかのモードで遊ぶ →</a>
+      <a href="play.html">難易度・カテゴリを選んで投げる →</a>
       <a href="index.html">野球クイズのトップへ →</a>
       <a href="/points/missions/">ぱぐスタPミッションを見る →</a>
     </div>
@@ -208,7 +249,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var KEY = 'pagusta-quiz-game-v1';
   var INNINGS = 9, RUN_LIMIT = 5, SEASON_GAMES = 25;
   // 内部の時間区分（公開面には出さない）
-  var T_OUT = 6000, T_SINGLE = 11000, T_DOUBLE = 16000, T_LIMIT = 20000;
+  var T_OUT = 15000, T_SINGLE = 23000, T_DOUBLE = 31000, T_LIMIT = 42000;
   function $(id){ return document.getElementById(id); }
   function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
   function save(st){ try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e){} }
@@ -289,8 +330,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   });
   var st0 = load();
   var parts=[];
-  if (st0.bestRuns && typeof st0.bestRuns.challenge==='number') parts.push('腕試しの最少失点 '+st0.bestRuns.challenge+'失点');
-  if (st0.daily && st0.daily.date && typeof st0.daily.runs==='number') parts.push('今日のクイズの記録（'+st0.daily.date+'）'+st0.daily.runs+'失点・'+st0.daily.title);
+  if (st0.bestRuns && typeof st0.bestRuns.challenge==='number') parts.push('最少失点 '+st0.bestRuns.challenge+'失点');
   if (parts.length) $('qg-record').textContent = parts.join('／');
   ensureSeason(st0);
   $('qg-season').innerHTML = '<p><strong>今シーズン（'+st0.season.number+'シーズン目）</strong>：'
@@ -298,13 +338,38 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     + statsTable('今シーズンの成績', st0.season.stats)
     + statsTable('通算成績', st0.career.stats);
 
-  if (!mode && !cat && !diff) return;
-  var modeLabel = diff ? ('難易度'+diff) : (cat ? catTitle : (mode==='daily' ? '今日のクイズ' : '腕試し'));
+  var ip = (st0.inProgress && typeof st0.inProgress.inning === 'number'
+    && Array.isArray(st0.inProgress.questionKeys) && st0.inProgress.questionKeys.length) ? st0.inProgress : null;
+  if (params.get('new') === '1' && ip) { var stN = load(); delete stN.inProgress; save(stN); ip = null; }
+  if (ip) {
+    var restartHref = 'play.html?new=1' + (ip.diff ? '&diff=' + ip.diff : (ip.cat ? '&cat=' + encodeURIComponent(ip.cat) : '&mode=' + encodeURIComponent(ip.mode || 'challenge')));
+    var rv = $('qg-resume'); rv.className = 'qg-resume';
+    rv.innerHTML = '<p>中断中の試合があります（目指せ！野球知識最強投手・' + ip.inning + '回表・アウト' + ip.outs + '・味方 ' + ip.allyRuns + ' - ' + ip.runs + ' 相手'
+      + (ip.seasonNumber ? '・' + ip.seasonNumber + 'シーズン目' + ip.seasonGame + '試合目' : '') + '）。続きから再開できます。</p>'
+      + '<a class="qg-resume-btn" href="play.html?resume=1">続きから再開する →</a>'
+      + '<a class="qg-restart-btn" href="' + restartHref + '">最初からやり直す</a>';
+    // 中断中はモード選択リンクを新規開始として扱う
+    Array.prototype.forEach.call(document.querySelectorAll('#qg-start a.qg-mode, #qg-start a.qg-diff'), function(a){
+      a.href = a.getAttribute('href') + '&new=1';
+    });
+  }
+  var wantResume = params.get('resume') === '1' && !!ip;
+  if (!wantResume && (!mode && !cat && !diff)) return;
+  if (!wantResume && ip) {
+    $('qg-lead').textContent = '中断中の試合があります。続きから再開するか、最初からやり直してください。';
+    return;
+  }
+  if (wantResume) {
+    mode = ip.mode || ''; cat = ip.cat || ''; diff = ip.diff || 0;
+    catTitle = ''; CATS.forEach(function(c){ if (c.id === cat) catTitle = c.title; });
+  }
+  var modeLabel = '目指せ！野球知識最強投手' + (diff ? '（難易度'+diff+'）' : (cat ? '（'+catTitle+'）' : ''));
   var modeId = diff ? 'diff-'+diff : (cat ? 'cat-'+cat : mode);
   $('qg-h1').textContent = '野球クイズ｜' + modeLabel;
   $('qg-lead').textContent = modeLabel + 'の打者を相手に投げます。速く正解すればアウト、遅れるほど打たれて、不正解はホームランです。';
   $('qg-start').hidden = true;
   $('qg-game').hidden = false;
+  document.body.classList.add('qg-playing');
 
   var recentIds = (load().recent || []);
   function fresh(poolIn){
@@ -312,7 +377,12 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     return f.length >= 30 ? f : poolIn;
   }
   var questions;
-  if (diff) {
+  if (wantResume) {
+    var byKey = {};
+    POOL.forEach(function(q){ var k = q.id || q.q; if (!byKey[k]) byKey[k] = q; });
+    questions = ip.questionKeys.map(function(k){ return byKey[k]; }).filter(Boolean);
+    if (questions.length <= (ip.idx || 0)) questions = questions.concat(shuffle(POOL));
+  } else if (diff) {
     questions = shuffle(fresh(POOL.filter(function(q){ return q.diff===diff; })));
     while (questions.length < 40) questions = questions.concat(shuffle(POOL.filter(function(q){ return q.diff===diff; })));
   } else if (cat) {
@@ -331,6 +401,30 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var gameId = Date.now().toString(36) + Math.random().toString(36).slice(2,8);
   var bases=[false,false,false]; // 1塁,2塁,3塁
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
+  var finished=false, lastFb=null, startedDate=todayKey();
+  var seasonPos={number:st0.season.number, game:st0.season.stats.games+1};
+  if (wantResume) {
+    idx=ip.idx||0; inning=ip.inning||1; outs=ip.outs||0; runs=ip.runs||0; allyRuns=ip.allyRuns||0;
+    hits=ip.hits||0; homers=ip.homers||0; correct=ip.correct||0; batters=ip.batters||0;
+    strikeouts=ip.strikeouts||0; totalOuts=ip.totalOuts||0;
+    if (Array.isArray(ip.bases) && ip.bases.length===3) bases=ip.bases.map(Boolean);
+    if (ip.gameId) gameId=ip.gameId;
+    if (ip.startedDate) startedDate=ip.startedDate;
+    if (ip.seasonNumber) seasonPos={number:ip.seasonNumber, game:ip.seasonGame||seasonPos.game};
+    if (ip.phase==='feedback' && ip.feedback) lastFb=ip.feedback;
+    $('qg-lead').textContent = '続きから再開します（' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
+  }
+  function saveProgress(phase, fb){
+    if (finished) return;
+    var st = ensureSeason(load());
+    st.inProgress = {v:1, gameId:gameId, mode:mode, cat:cat, diff:diff, modeId:modeId, modeLabel:modeLabel,
+      startedDate:startedDate, seasonNumber:seasonPos.number, seasonGame:seasonPos.game,
+      idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
+      correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, bases:bases.slice(),
+      questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
+      phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
+    save(st);
+  }
   var OUT_PLAYS=['三振！','ゴロアウト！','フライアウト！','見逃し三振！'];
   gaEv('quiz_game_start', {mode: modeId});
 
@@ -359,8 +453,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       if (left<=0) answer(null, -1, true);
     }, 100);
   }
-  function renderQuestion(){
-    answered=false;
+  function renderQuestion(restoreFb){
+    answered=false; lastFb=null;
     var q = questions[idx % questions.length];
     renderBoard();
     $('qg-cat').textContent = q.catTitle + '（難易度' + q.diff + '）の打者へ投球！';
@@ -376,7 +470,25 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       b.addEventListener('click', function(){ answer(b, o.orig, false); });
       box.appendChild(b);
     });
-    startTimer();
+    if (restoreFb) {
+      answered=true; lastFb=restoreFb;
+      Array.prototype.forEach.call(box.querySelectorAll('.quiz-choice'), function(b){
+        b.disabled=true;
+        if (Number(b.dataset.orig)===q.answer) b.classList.add('correct');
+        else if (Number(b.dataset.orig)===restoreFb.chosen) b.classList.add('wrong');
+      });
+      $('qg-timebar').style.width='0%';
+      $('qg-play').textContent=restoreFb.play;
+      var v=$('qg-verdict'); v.textContent=restoreFb.verdict; v.className=restoreFb.verdictClass;
+      $('qg-explain').textContent=restoreFb.explain;
+      var link=$('qg-link'); link.href=restoreFb.link; link.textContent=restoreFb.linkLabel+' →';
+      $('qg-next').textContent=restoreFb.nextLabel;
+      $('qg-feedback').hidden=false;
+      renderBoard();
+    } else {
+      startTimer();
+      saveProgress('question');
+    }
   }
   function advanceHit(basesHit){
     // 走者の進塁：単打は走者2つ進塁、二塁打・三塁打は走者3つ進塁（本塁到達で失点）
@@ -446,6 +558,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       : (inningDone ? (inning+1)+'回の守りへ →' : '次の打者へ →');
     $('qg-feedback').hidden=false;
     renderBoard();
+    lastFb = {play:play, verdict:v.textContent, verdictClass:v.className, explain:q.explain,
+      link:q.link, linkLabel:q.linkLabel, nextLabel:$('qg-next').textContent, chosen:orig, timeout:!!timeout};
+    saveProgress('feedback', lastFb);
     gaEv('quiz_game_answer', {mode: modeId, inning: inning, result: ok?'correct':'incorrect', play: play});
   }
   $('qg-next').addEventListener('click', function(){
@@ -458,6 +573,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     window.scrollTo({top:0, behavior:'smooth'});
   });
   function finish(){
+    if (finished) return; finished=true;
+    clearInterval(timer);
+    document.body.classList.remove('qg-playing');
     $('qg-game').hidden=true;
     $('qg-result').hidden=false;
     var result = allyRuns>runs ? 'win' : (allyRuns<runs ? 'loss' : 'draw');
@@ -467,6 +585,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     $('qg-result-score').textContent = '味方 ' + allyRuns + ' - ' + runs + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）';
     var note = '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・奪三振' + strikeouts + '。';
     var st = ensureSeason(load());
+    delete st.inProgress;
     st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-60);
     if (quit) save(st);
     var seasonNote = ''; var seasonEnded = false; var seasonSummary = '';
@@ -476,11 +595,11 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       st.plays = (st.plays||0)+1;
       st.bestRuns = st.bestRuns || {};
       if (typeof st.bestRuns[modeId] !== 'number' || runs < st.bestRuns[modeId]) {
-        st.bestRuns[modeId]=runs; note += 'このモードの最少失点を更新しました！';
+        st.bestRuns[modeId]=runs; note += '最少失点を更新しました！';
       } else {
-        note += 'このモードの最少失点は ' + st.bestRuns[modeId] + '失点です。';
+        note += '最少失点は ' + st.bestRuns[modeId] + '失点です。';
       }
-      if (mode==='daily' && !cat) {
+      if (mode==='daily' && !cat && startedDate===todayKey()) {
         var tk=todayKey();
         if (!st.daily || st.daily.date !== tk || typeof st.daily.runs !== 'number') {
           st.daily = {date: tk, runs: runs, allyRuns: allyRuns, correct: correct, title: title};
@@ -555,19 +674,33 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       } else { done(); }
       gaEv('quiz_game_share',{mode:modeId,method:'copy',runs:runs});
     });
-    $('qg-retry').href = location.pathname + location.search;
+    $('qg-retry').href = 'play.html?new=1' + (diff ? '&diff='+diff : (cat ? '&cat='+encodeURIComponent(cat) : '&mode='+encodeURIComponent(mode||'challenge')));
     $('qg-retry').textContent = quit ? 'もう一度投げる' : '次の試合へ';
     gaEv('quiz_game_complete', {mode: modeId, runs: runs, ally_runs: allyRuns, result: result, quit: quit, correct: correct, hits: hits, homers: homers});
     window.scrollTo({top:0, behavior:'smooth'});
   }
-  function doQuit(){
-    if (quit) return; quit=true;
+  function doPause(){
+    if (finished) return;
     clearInterval(timer);
-    finish();
+    saveProgress(answered && lastFb ? 'feedback' : 'question', lastFb);
+    document.body.classList.remove('qg-playing');
+    $('qg-game').hidden=true;
+    $('qg-pause-note').textContent = '途中状態を保存しました（' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・'
+      + inning + '回表・アウト' + outs + '・味方 ' + allyRuns + ' - ' + runs + ' 相手）。次に開いたときに続きから再開できます。';
+    $('qg-pause').hidden=false;
+    gaEv('quiz_game_pause', {mode: modeId, inning: inning});
+    window.scrollTo({top:0, behavior:'smooth'});
   }
-  $('qg-quit').addEventListener('click', doQuit);
-  $('qg-quit2').addEventListener('click', doQuit);
-  renderQuestion();
+  $('qg-quit').addEventListener('click', doPause);
+  $('qg-quit2').addEventListener('click', doPause);
+  function saveOnLeave(){
+    if (!finished && !$('qg-game').hidden) saveProgress(answered && lastFb ? 'feedback' : 'question', lastFb);
+  }
+  window.addEventListener('pagehide', saveOnLeave);
+  document.addEventListener('visibilitychange', function(){ if (document.visibilityState==='hidden') saveOnLeave(); });
+  if (wantResume && ip.phase==='feedback' && ip.feedback) renderQuestion(ip.feedback);
+  else renderQuestion();
+  if (wantResume) gaEv('quiz_game_resume', {mode: modeId, inning: inning});
 })();
 </script>
 </main>
