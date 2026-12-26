@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-junior-nagayama-haruwa-comeback-win-orix.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:00:00+09:00</news:publication_date>
+      <news:title>ジャイアンツジュニアがオリックスに4-3逆転勝ちで白星スタート　長山晴和が同点打と決勝2点二塁打、伊藤誉が5回2/3を2失点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-junk-sports-toritani-takashi-ueda-tsuyoshi-b-class.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:00:00+09:00</news:publication_date>
+      <news:title>鳥谷敬氏と上田剛史氏がジャンクSPORTS「Bクラス大反省会」で本音　阪神はエラーで1面「夜出れない」、ヤクルトは港区まで10分の誘惑</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-senryokugai-tsukoku-last-year-three-kitamura-yamamoto-ukusa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:00:00+09:00</news:publication_date>
+      <news:title>「プロ野球戦力外通告」昨年の3人は今　北村拓己はヤクルト2軍打撃コーチ、山本大貴は社会人野球、宇草孔基はチェコで3本塁打</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-sugano-tomoyuki-salary-ranking-800million.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰で年俸8億円が12球団日本人最高額に　巨人ランキング2位則本昂大4億円、野手トップ坂本勇人2億5000万円</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-chunichi-marriage-birth-certificate-doala-1122yen.html</loc>
     <news:news>
       <news:publication>
