@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-dena-kondo-taiga-softball-daiwa-corporation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:00:00+09:00</news:publication_date>
+      <news:title>DeNA戦力外の近藤大雅、高卒3年で軟式野球へ　裏方オファーを断りダイワコーポレーションで仕事と両立、天皇賜杯を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-carp-fabian-orioles-minor-league-agreement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:00:00+09:00</news:publication_date>
+      <news:title>広島退団のファビアン、オリオールズとマイナー契約合意と海外報道　2年で33本塁打、メジャーキャンプ招待付きで再挑戦へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-sugano-tomoyuki-return-tokumitsu-korean-media.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、徳光和夫氏は織田翔希への「大きなプラス」に期待　韓国メディアは年俸8億円のエース待遇と評価</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-npb-umpire-tomoyose-masato-retires-49years.html</loc>
     <news:news>
       <news:publication>
