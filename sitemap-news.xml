@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-npb-umpire-tomoyose-masato-retires-49years.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:00:00+09:00</news:publication_date>
+      <news:title>名審判・友寄正人氏がNPB退局、49年で通算3025試合出場　野村克也・長嶋茂雄との秘話、審判長時代にリプレー検証など新ルール導入をけん引</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-dena-aikawa-ryoji-learns-from-other-sports.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:00:00+09:00</news:publication_date>
+      <news:title>DeNA・相川亮二監督、他競技の常勝軍団から「強さの理由」を学ぶ　九重部屋の朝稽古に続きサッカー・バスケ視察も検討、29年ぶりリーグ優勝へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-softbank-maeda-yugo-commentators-pitcher-mvp-19of21.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、解説陣21人中19人が投手MVPに選出　12勝1敗・新人王の「負けない印象」、来季は規定投球回とスタートの入り方へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-rakuten-suzuki-daichi-challenger-comeback-2027.html</loc>
     <news:news>
       <news:publication>
