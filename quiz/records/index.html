@@ -7,12 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
 <title>記録クイズ｜野球クイズ | ぱぐスタ</title>
-<meta name="description" content="野球クイズ「記録クイズ」のセットトップです。全20問の4択クイズに挑戦でき、答え合わせの解説から指標・記録の解説ページへ復習に進めます。">
+<meta name="description" content="野球クイズ「記録クイズ」のセットトップです。全23問の4択クイズに挑戦でき、答え合わせの解説から指標・記録の解説ページへ復習に進めます。">
 <link rel="canonical" href="https://baseball.pug-o.jp/quiz/records/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="記録クイズ｜野球クイズ | ぱぐスタ">
-<meta property="og:description" content="野球クイズ「記録クイズ」のセットトップです。全20問の4択クイズに挑戦でき、答え合わせの解説から指標・記録の解説ページへ復習に進めます。">
+<meta property="og:description" content="野球クイズ「記録クイズ」のセットトップです。全23問の4択クイズに挑戦でき、答え合わせの解説から指標・記録の解説ページへ復習に進めます。">
 <meta property="og:url" content="https://baseball.pug-o.jp/quiz/records/">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="記録クイズ｜野球クイズ | ぱぐスタ">
-<meta name="twitter:description" content="野球クイズ「記録クイズ」のセットトップです。全20問の4択クイズに挑戦でき、答え合わせの解説から指標・記録の解説ページへ復習に進めます。">
+<meta name="twitter:description" content="野球クイズ「記録クイズ」のセットトップです。全23問の4択クイズに挑戦でき、答え合わせの解説から指標・記録の解説ページへ復習に進めます。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta name="twitter:image:alt" content="記録クイズ｜野球クイズ | ぱぐスタ">
 <link rel="stylesheet" href="../../style.css?v=20261223a">
@@ -99,6 +99,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-timebar.warn { background:#e67e22; }
 .qg-timebar.danger { background:#c0392b; }
 .qg-play { font-size:1.3rem; font-weight:800; }
+.qg-diff-list { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 14px; }
+.qg-diff { display:inline-block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:999px; padding:10px 18px; text-decoration:none; font-weight:700; }
+.qg-diff:hover { border-color:#c0392b; }
 .qg-quit { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:999px; padding:8px 22px; cursor:pointer; font-size:.95rem; }
 .qg-season-table { border-collapse:collapse; margin:8px 0; }
 .qg-season-table th, .qg-season-table td { border:1px solid #e8ddd8; padding:6px 10px; text-align:center; }
@@ -124,11 +127,11 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <div class="hero">
     <span class="badge">野球クイズ</span>
     <h1>記録クイズ</h1>
-    <p>通算記録や球団記録を問う全20問の4択クイズです。各問題のあとに解説と、くわしい記録ページへのリンクが出ます。</p>
+    <p>通算記録や球団記録を問う全23問の4択クイズです。各問題のあとに解説と、くわしい記録ページへのリンクが出ます。</p>
   </div>
 
   <section class="card">
-    <h2>問題一覧（全20問）</h2>
+    <h2>問題一覧（全23問）</h2>
     <ol>
       <li>プロ野球の通算本塁打記録「868本」を持つのは誰？</li>
       <li>2215試合連続出場の日本記録を持つのは誰？</li>
@@ -150,6 +153,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>シーズン最多安打「216本」の記録を持つのは誰？</li>
       <li>通算打点2170打点の日本記録を持つのは誰？</li>
       <li>シーズン最多セーブ「54セーブ」の記録を持つ投手は誰？</li>
+      <li>通算防御率1.90で日本記録を持つ投手は誰？</li>
+      <li>シーズン最高出塁率「.487」の記録を持つのは誰？</li>
+      <li>通算防御率ランキングで、稲尾和久の1.98に次ぐ4位の投手は誰？</li>
     </ol>
     <div class="quiz-actions">
       <a class="quiz-retry" href="../play.html?cat=records">ピッチャーゲームで挑戦する →</a>
@@ -161,7 +167,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <section class="card">
     <h2>解き方のコツ</h2>
     <p>記録の問題は、「NPB通算の記録」なのか「球団ごとの記録」なのかを区別するのが分かれ目になります。同じ数字でも、通算・シーズン・球団記録で意味が変わります。解き終わったら、記録コーナーの球団別ページで前後の記録もあわせて見ると流れがつかめます。</p>
-    <p>全20問を解くと結果ページでスコアが分かります（全問正解で野球博士級、8割以上でかなりの野球通）。スコアはこの端末のブラウザに保存され、結果はXでシェアできます。</p>
+    <p>全23問を解くと結果ページでスコアが分かります（全問正解で野球博士級、8割以上でかなりの野球通）。スコアはこの端末のブラウザに保存され、結果はXでシェアできます。</p>
   </section>
   <section class="card">
     <h2>復習に使える関連ページ</h2>
@@ -171,7 +177,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li><a href="/records/orix.html">オリックスの記録ページを見る</a></li>
     </ul>
     <details class="list-more">
-      <summary>もっと見る（残り13件）</summary>
+      <summary>もっと見る（残り15件）</summary>
       <ul>
       <li><a href="/records/yakult.html">ヤクルトの記録ページを見る</a></li>
       <li><a href="/records/eagles.html">楽天の記録ページを見る</a></li>
@@ -186,13 +192,15 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li><a href="/records/rankings/batting-avg.html">打率 歴代記録ランキング</a></li>
       <li><a href="/records/rankings/pitching-so.html">奪三振 歴代記録ランキング</a></li>
       <li><a href="/records/rankings/batting-rbi.html">打点 歴代記録ランキング</a></li>
+      <li><a href="/records/rankings/pitching-era.html">通算防御率ランキングを見る</a></li>
+      <li><a href="/records/rankings/batting-obp.html">シーズン出塁率ランキングを見る</a></li>
       </ul>
     </details>
   </section>
 <script>
 function gaEv(n,extra){try{if(typeof window.gtag!=='function')return;var p={site:location.hostname,host:location.hostname,page_path:location.pathname};if(extra)for(var k in extra)p[k]=extra[k];window.gtag('event',n,p);}catch(e){}}
 document.getElementById('quiz-start').addEventListener('click', function(){
-  gaEv('quiz_start',{set_id:location.pathname.split('/').filter(Boolean).pop(),source:'set_top',total:20}); try{sessionStorage.removeItem('quiz-complete-sent');}catch(e){}
+  gaEv('quiz_start',{set_id:location.pathname.split('/').filter(Boolean).pop(),source:'set_top',total:23}); try{sessionStorage.removeItem('quiz-complete-sent');}catch(e){}
   try { localStorage.removeItem('baseball-quiz-records'); } catch(e){}
 });
 </script>
