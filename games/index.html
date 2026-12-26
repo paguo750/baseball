@@ -62,26 +62,80 @@
 .gh-wrap{max-width:920px;margin:0 auto;padding:0 16px}
 .gh-wrap .hero p{color:#d7e1ea}
 .gh-wrap .hero h1{font-size:1.9rem}
-.gh-grid{display:grid;grid-template-columns:1fr;gap:16px;margin:20px 0 8px}
+.gh-sec-h{font-size:1.15rem;font-weight:800;margin:24px 0 4px}
+.gh-grid{display:grid;grid-template-columns:1fr;gap:16px;margin:16px 0 8px}
 @media(min-width:728px){.gh-grid{grid-template-columns:1fr 1fr}}
 .gh-card{display:block;background:#14232f;color:#fff;border-radius:16px;padding:22px;text-decoration:none;border:2px solid #2c4256}
 a.gh-card:hover{border-color:#f5c86b}
 .gh-card-soon{opacity:.82}
 .gh-shot{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;margin:0 0 14px;border:1px solid #2c4256}
+.gh-shot-quiz{display:flex;align-items:center;justify-content:center;background:#1d3a52;color:#f5c86b;font-size:1.6rem;font-weight:800}
 .gh-badge{display:inline-block;background:#f5c86b;color:#14232f;font-weight:700;font-size:12px;border-radius:999px;padding:3px 12px}
 .gh-name{display:block;font-size:1.45rem;font-weight:800;margin:12px 0 8px;color:#fff}
 .gh-desc{display:block;font-size:14px;line-height:1.75;color:#d7e1ea}
+.gh-desc-short{display:none}
 .gh-go{display:block;margin-top:16px;font-weight:700;color:#f5c86b}
 .gh-soon{color:#9fb4c4}
+/* ゲームランキング（実データ・期間明記） */
+.gh-rank{list-style:none;margin:12px 0 4px;padding:6px 18px;background:#14232f;color:#fff;border:2px solid #2c4256;border-radius:16px}
+.gh-rank-row{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #2c4256}
+.gh-rank-row:last-child{border-bottom:0}
+.gh-rank-no{flex:0 0 34px;width:34px;height:34px;border-radius:999px;background:#f5c86b;color:#14232f;font-weight:800;font-size:1.05rem;display:flex;align-items:center;justify-content:center}
+.gh-rank-main{flex:1 1 auto;min-width:0}
+.gh-rank-name{display:block;color:#fff;font-weight:700;font-size:1.02rem;text-decoration:none;line-height:1.45}
+a.gh-rank-name:hover{color:#f5c86b}
+.gh-rank-bar{display:block;height:8px;border-radius:999px;background:#2c4256;margin-top:7px;overflow:hidden}
+.gh-rank-bar>span{display:block;height:100%;border-radius:999px;background:#f5c86b;min-width:6px}
+.gh-rank-pv{flex:0 0 auto;font-weight:800;color:#f5c86b;font-size:1rem;white-space:nowrap}
+.gh-rank-note{font-size:12.5px;line-height:1.7;color:#5a6b7a;margin:8px 2px 0}
+/* 掲示板ボタン（感想・不具合） */
+.gh-boards{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0 6px}
+@media(min-width:728px){.gh-boards{grid-template-columns:1fr 1fr}}
+.gh-board{display:flex;align-items:center;gap:14px;background:#fff8e6;color:#333;border:2px solid #e5cf9a;border-radius:14px;padding:16px 18px;text-decoration:none}
+a.gh-board:hover{border-color:#c9a24d}
+.gh-board-icon{font-size:1.7rem;line-height:1;flex:0 0 auto}
+.gh-board-text{flex:1 1 auto;min-width:0}
+.gh-board-name{display:block;font-size:1.08rem;font-weight:800;color:#333}
+.gh-board-desc{display:block;font-size:13.5px;line-height:1.6;color:#5a4d2a;margin-top:2px}
+.gh-board-arrow{flex:0 0 auto;font-weight:800;color:#a97e22;font-size:1.2rem}
+/* 横自動スライドはモバイルのみ（PCは従来の一覧だけ） */
+.gh-slider-wrap{display:none}
 @media(max-width:727px){
 .gh-wrap{padding:0 12px}
 .gh-wrap .hero h1{font-size:1.6rem;line-height:1.35}
 .gh-wrap .hero p{font-size:15px;line-height:1.8}
-.gh-grid{gap:12px;margin:16px 0 4px}
-.gh-card{padding:18px;border-radius:14px}
-.gh-name{font-size:1.15rem;line-height:1.4;margin:10px 0 6px}
-.gh-desc{font-size:15px;line-height:1.8}
-.gh-go{margin-top:12px;font-size:15px}
+.gh-sec-h{font-size:1.05rem;margin:20px 0 2px}
+/* --- 自動スライド --- */
+.gh-slider-wrap{display:block;margin:14px -12px 0}
+.gh-slider{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 12px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gh-slider::-webkit-scrollbar{display:none}
+.gh-slide{flex:0 0 82%;scroll-snap-align:center;display:block;background:#14232f;color:#fff;border-radius:16px;padding:16px;text-decoration:none;border:2px solid #2c4256;box-sizing:border-box}
+.gh-slide-shot{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;margin:0 0 12px;border:1px solid #2c4256;box-sizing:border-box}
+.gh-slide-name{display:block;font-size:1.2rem;font-weight:800;line-height:1.4;margin:10px 0 6px;color:#fff}
+.gh-slide-desc{display:block;font-size:14.5px;line-height:1.7;color:#d7e1ea}
+.gh-slide .gh-go{margin-top:10px;font-size:15px}
+.gh-slider-ctrl{display:flex;align-items:center;justify-content:center;gap:10px;padding:2px 12px 0}
+.gh-dots{display:flex;align-items:center;gap:2px}
+.gh-slider-ctrl .gh-dot{flex:0 0 auto;width:26px;height:30px;min-height:30px;border:0;padding:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.gh-dot span{display:block;width:9px;height:9px;border-radius:999px;background:#8fa6b8}
+.gh-dot[aria-current="true"] span{background:#f5c86b;width:22px}
+.gh-pause{border:1px solid #8fa6b8;background:#14232f;color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:5px 14px;cursor:pointer}
+/* --- 一覧は横並び行カードで見やすく --- */
+.gh-grid{gap:10px;margin:12px 0 4px}
+.gh-card{display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:14px}
+.gh-shot{flex:0 0 104px;width:104px;aspect-ratio:1/1;margin:0;border-radius:10px}
+.gh-shot-quiz{font-size:1rem}
+.gh-card-body{flex:1 1 auto;min-width:0}
+.gh-name{font-size:1.08rem;line-height:1.4;margin:8px 0 5px}
+.gh-desc{display:none}
+.gh-desc-short{display:block;font-size:13.5px;line-height:1.65;color:#d7e1ea}
+.gh-go{margin-top:8px;font-size:14.5px}
+.gh-board{padding:15px 16px}
+.gh-rank{padding:2px 14px;border-radius:14px}
+.gh-rank-row{gap:11px;padding:11px 0}
+.gh-rank-no{flex-basis:30px;width:30px;height:30px;font-size:.98rem}
+.gh-rank-name{font-size:.98rem}
+.gh-rank-pv{font-size:.94rem}
 }
 </style>
 <div class="gh-wrap">
@@ -91,50 +145,65 @@ a.gh-card:hover{border-color:#f5c86b}
       <h1>ゲーム一覧</h1>
       <p>野球を「見る」だけじゃなく「やる」ための場所です。選手を育てるか、球団を運営するか、ドラフトや現役ドラフトをやり直すか。いずれもまだ試作版です。無料で、登録なしで遊べます。セーブはブラウザに保存されます。</p>
     </div>
+    <div class="gh-slider-wrap">
+      <div class="gh-slider" id="ghSlider" role="region" aria-roledescription="カルーセル" aria-label="ゲームを順番に紹介">
+      <a class="gh-slide" href="../training/"><img class="gh-slide-shot" src="img/training-roulette.jpg" alt="育成しっぽルーレットの画面" loading="lazy"><span class="gh-badge">新作｜育成</span><span class="gh-slide-name">育成しっぽルーレット（試作）</span><span class="gh-slide-desc">ルーレットを回して選手を育て、18人のチームを作る育成ゲーム。</span><span class="gh-go">遊ぶ →</span></a>
+      <a class="gh-slide" href="../game/about/"><img class="gh-slide-shot" src="img/team-game.jpg" alt="球団運営ゲームの画面" loading="lazy"><span class="gh-badge">球団経営</span><span class="gh-slide-name">球団運営ゲーム（試作）</span><span class="gh-slide-desc">架空球団のオーナーになって143試合のシーズンを戦う経営ゲーム。</span><span class="gh-go">遊ぶ →</span></a>
+      <a class="gh-slide" href="../draft/about/"><img class="gh-slide-shot" src="img/draft-maker.jpg" alt="ベストドラフトメーカーの指名ボード画面" loading="lazy"><span class="gh-badge">ドラフト</span><span class="gh-slide-name">ベストドラフトメーカー（試作）</span><span class="gh-slide-desc">2005年から2026年までのドラフトを、年度と球団を選んでやり直すゲーム。</span><span class="gh-go">遊ぶ →</span></a>
+      <a class="gh-slide" href="../geneki-draft/"><img class="gh-slide-shot" src="img/geneki-draft.jpg" alt="現役ドラフトメーカーの提出選手画面" loading="lazy"><span class="gh-badge">新作｜現役ドラフト</span><span class="gh-slide-name">現役ドラフトメーカー（試作）</span><span class="gh-slide-desc">自チームから出す2名を決めて、現役ドラフトの指名を体験するゲーム。</span><span class="gh-go">遊ぶ →</span></a>
+      <a class="gh-slide" href="../quiz/"><span class="gh-slide-shot gh-shot-quiz" aria-hidden="true">⚾ クイズ</span><span class="gh-badge">リニューアル｜クイズ</span><span class="gh-slide-name">野球クイズ「目指せ！野球知識最強投手」</span><span class="gh-slide-desc">4択クイズで打者を抑える「目指せ！野球知識最強投手」。</span><span class="gh-go">遊ぶ →</span></a>
+      <div class="gh-slide gh-card-soon" aria-disabled="true"><img class="gh-slide-shot" src="img/yakyu-ichinichi.jpg" alt="新作ゲーム「野球選手の一日」の開発中の画面" loading="lazy"><span class="gh-badge">新作｜準備中</span><span class="gh-slide-name">野球選手の一日（準備中）</span><span class="gh-slide-desc">新作ゲームを準備中です。内容はまだひみつです。</span><span class="gh-go gh-soon">準備中 ― 近日公開</span></div>
+      </div>
+      <div class="gh-slider-ctrl">
+        <div class="gh-dots" id="ghDots">
+        <button type="button" class="gh-dot" data-gh-dot="0" aria-label="育成しっぽルーレット（試作）を表示"><span></span></button>
+        <button type="button" class="gh-dot" data-gh-dot="1" aria-label="球団運営ゲーム（試作）を表示"><span></span></button>
+        <button type="button" class="gh-dot" data-gh-dot="2" aria-label="ベストドラフトメーカー（試作）を表示"><span></span></button>
+        <button type="button" class="gh-dot" data-gh-dot="3" aria-label="現役ドラフトメーカー（試作）を表示"><span></span></button>
+        <button type="button" class="gh-dot" data-gh-dot="4" aria-label="野球クイズ「目指せ！野球知識最強投手」を表示"><span></span></button>
+        <button type="button" class="gh-dot" data-gh-dot="5" aria-label="野球選手の一日（準備中）を表示"><span></span></button>
+        </div>
+        <button type="button" class="gh-pause" id="ghPause" aria-pressed="false">一時停止</button>
+      </div>
+    </div>
+    <h2 class="gh-sec-h">ゲームランキング</h2>
+    <ol class="gh-rank">
+        <li class="gh-rank-row"><span class="gh-rank-no">1</span><span class="gh-rank-main"><a class="gh-rank-name" href="../draft/about/">ベストドラフトメーカー（試作）</a><span class="gh-rank-bar"><span style="width:100.0%"></span></span></span><span class="gh-rank-pv">5,442回</span></li>
+        <li class="gh-rank-row"><span class="gh-rank-no">2</span><span class="gh-rank-main"><a class="gh-rank-name" href="../game/about/">球団運営ゲーム（試作）</a><span class="gh-rank-bar"><span style="width:18.5%"></span></span></span><span class="gh-rank-pv">1,006回</span></li>
+        <li class="gh-rank-row"><span class="gh-rank-no">3</span><span class="gh-rank-main"><a class="gh-rank-name" href="../geneki-draft/">現役ドラフトメーカー（試作）</a><span class="gh-rank-bar"><span style="width:12.8%"></span></span></span><span class="gh-rank-pv">697回</span></li>
+        <li class="gh-rank-row"><span class="gh-rank-no">4</span><span class="gh-rank-main"><a class="gh-rank-name" href="../training/">育成しっぽルーレット（試作）</a><span class="gh-rank-bar"><span style="width:4.1%"></span></span></span><span class="gh-rank-pv">224回</span></li>
+        <li class="gh-rank-row"><span class="gh-rank-no">5</span><span class="gh-rank-main"><a class="gh-rank-name" href="../quiz/">野球クイズ「目指せ！野球知識最強投手」</a><span class="gh-rank-bar"><span style="width:1.6%"></span></span></span><span class="gh-rank-pv">87回</span></li>
+    </ol>
+    <p class="gh-rank-note">2026年12月18日〜24日の7日間に、各ゲームのページが表示された回数（Googleアナリティクス計測）の合計順です。育成しっぽルーレットは集計期間の途中からの公開、野球クイズはリニューアル前の数字のため、少なめに出ています。</p>
+    <h2 class="gh-sec-h">すべてのゲーム</h2>
     <div class="gh-grid">
-    <a class="gh-card" href="../training/">
-      <img class="gh-shot" src="img/training-roulette.jpg" alt="育成しっぽルーレットの画面" loading="lazy">
-      <span class="gh-badge">新作｜育成</span>
-      <span class="gh-name">育成しっぽルーレット（試作）</span>
-      <span class="gh-desc">最初の1人は無料、2人目からぱぐスタPを1回2P使ってルーレットを回し、選手を育てるゲーム。1人20回で完成し、先発6・中継ぎ2・抑え1・野手9の18人チーム、打順、先発ローテまで作れます。たまにイベントも起きます。</span>
-      <span class="gh-go">遊ぶ →</span>
-    </a>
-    <a class="gh-card" href="../game/about/">
-      <img class="gh-shot" src="img/team-game.jpg" alt="球団運営ゲームの画面" loading="lazy">
-      <span class="gh-badge">球団経営</span>
-      <span class="gh-name">球団運営ゲーム（試作）</span>
-      <span class="gh-desc">架空球団のオーナーになって143試合のシーズンを戦う経営ゲーム。自分のチームが現実の順位表なら何位に入れるか、比べられます。</span>
-      <span class="gh-go">遊ぶ →</span>
-    </a>
-    <a class="gh-card" href="../draft/about/">
-      <img class="gh-shot" src="img/draft-maker.jpg" alt="ベストドラフトメーカーの指名ボード画面" loading="lazy">
-      <span class="gh-badge">ドラフト</span>
-      <span class="gh-name">ベストドラフトメーカー（試作）</span>
-      <span class="gh-desc">2005年から2026年までのドラフトを、年度と球団を選んで自分でやり直すゲーム。1位は同時入札とくじ引きの抽選、2位以降も巡ごとに指名ボードが捲れます。「あの選手を先に取っておけば…」をやり直してみてください。</span>
-      <span class="gh-go">遊ぶ →</span>
-    </a>
-    <a class="gh-card" href="../geneki-draft/">
-      <img class="gh-shot" src="img/geneki-draft.jpg" alt="現役ドラフトメーカーの提出選手画面" loading="lazy">
-      <span class="gh-badge">新作｜現役ドラフト</span>
-      <span class="gh-name">現役ドラフトメーカー（試作）</span>
-      <span class="gh-desc">2022年から2026年までの現役ドラフトをやり直すゲーム。自チームから出す2名を自分で決め、他球団の提出選手からほしい選手を選んで1巡目・2巡目指名を体験できます。</span>
-      <span class="gh-go">遊ぶ →</span>
-    </a>
-    <a class="gh-card" href="../quiz/">
-      <span class="gh-badge">リニューアル｜クイズ</span>
-      <span class="gh-name">野球クイズ「目指せ！野球知識最強投手」</span>
-      <span class="gh-desc">選手・記録・ドラフト・甲子園・球団・指標の4択クイズ。ピッチャーになって打者を抑えるゲーム「目指せ！野球知識最強投手」で、速い正解はアウト、遅い正解はヒット、不正解はホームランです。結果の称号はシェアもできます。</span>
-      <span class="gh-go">遊ぶ →</span>
-    </a>
-    <div class="gh-card gh-card-soon" aria-disabled="true">
-      <img class="gh-shot" src="img/yakyu-ichinichi.jpg" alt="新作ゲーム「野球選手の一日」の開発中の画面" loading="lazy">
-      <span class="gh-badge">新作｜準備中</span>
-      <span class="gh-name">野球選手の一日（準備中）</span>
-      <span class="gh-desc">新作ゲームを準備中です。画面は開発中のものです。内容はまだひみつです。公開までもう少しお待ちください。</span>
-      <span class="gh-go gh-soon">準備中 ― 近日公開</span>
+    <a class="gh-card" href="../training/"><img class="gh-shot" src="img/training-roulette.jpg" alt="育成しっぽルーレットの画面" loading="lazy"><span class="gh-card-body"><span class="gh-badge">新作｜育成</span><span class="gh-name">育成しっぽルーレット（試作）</span><span class="gh-desc">最初の1人は無料、2人目からぱぐスタPを1回2P使ってルーレットを回し、選手を育てるゲーム。1人20回で完成し、先発6・中継ぎ2・抑え1・野手9の18人チーム、打順、先発ローテまで作れます。たまにイベントも起きます。</span><span class="gh-desc-short">ルーレットを回して選手を育て、18人のチームを作る育成ゲーム。</span><span class="gh-go">遊ぶ →</span></span></a>
+    <a class="gh-card" href="../game/about/"><img class="gh-shot" src="img/team-game.jpg" alt="球団運営ゲームの画面" loading="lazy"><span class="gh-card-body"><span class="gh-badge">球団経営</span><span class="gh-name">球団運営ゲーム（試作）</span><span class="gh-desc">架空球団のオーナーになって143試合のシーズンを戦う経営ゲーム。自分のチームが現実の順位表なら何位に入れるか、比べられます。</span><span class="gh-desc-short">架空球団のオーナーになって143試合のシーズンを戦う経営ゲーム。</span><span class="gh-go">遊ぶ →</span></span></a>
+    <a class="gh-card" href="../draft/about/"><img class="gh-shot" src="img/draft-maker.jpg" alt="ベストドラフトメーカーの指名ボード画面" loading="lazy"><span class="gh-card-body"><span class="gh-badge">ドラフト</span><span class="gh-name">ベストドラフトメーカー（試作）</span><span class="gh-desc">2005年から2026年までのドラフトを、年度と球団を選んで自分でやり直すゲーム。1位は同時入札とくじ引きの抽選、2位以降も巡ごとに指名ボードが捲れます。「あの選手を先に取っておけば…」をやり直してみてください。</span><span class="gh-desc-short">2005年から2026年までのドラフトを、年度と球団を選んでやり直すゲーム。</span><span class="gh-go">遊ぶ →</span></span></a>
+    <a class="gh-card" href="../geneki-draft/"><img class="gh-shot" src="img/geneki-draft.jpg" alt="現役ドラフトメーカーの提出選手画面" loading="lazy"><span class="gh-card-body"><span class="gh-badge">新作｜現役ドラフト</span><span class="gh-name">現役ドラフトメーカー（試作）</span><span class="gh-desc">2022年から2026年までの現役ドラフトをやり直すゲーム。自チームから出す2名を自分で決め、他球団の提出選手からほしい選手を選んで1巡目・2巡目指名を体験できます。</span><span class="gh-desc-short">自チームから出す2名を決めて、現役ドラフトの指名を体験するゲーム。</span><span class="gh-go">遊ぶ →</span></span></a>
+    <a class="gh-card" href="../quiz/"><span class="gh-shot gh-shot-quiz" aria-hidden="true">⚾ クイズ</span><span class="gh-card-body"><span class="gh-badge">リニューアル｜クイズ</span><span class="gh-name">野球クイズ「目指せ！野球知識最強投手」</span><span class="gh-desc">選手・記録・ドラフト・甲子園・球団・指標の4択クイズ。ピッチャーになって打者を抑えるゲーム「目指せ！野球知識最強投手」で、速い正解はアウト、遅い正解はヒット、不正解はホームランです。結果の称号はシェアもできます。</span><span class="gh-desc-short">4択クイズで打者を抑える「目指せ！野球知識最強投手」。</span><span class="gh-go">遊ぶ →</span></span></a>
+    <div class="gh-card gh-card-soon" aria-disabled="true"><img class="gh-shot" src="img/yakyu-ichinichi.jpg" alt="新作ゲーム「野球選手の一日」の開発中の画面" loading="lazy"><span class="gh-card-body"><span class="gh-badge">新作｜準備中</span><span class="gh-name">野球選手の一日（準備中）</span><span class="gh-desc">新作ゲームを準備中です。画面は開発中のものです。内容はまだひみつです。公開までもう少しお待ちください。</span><span class="gh-desc-short">新作ゲームを準備中です。内容はまだひみつです。</span><span class="gh-go gh-soon">準備中 ― 近日公開</span></span></div>
     </div>
+    <h2 class="gh-sec-h">感想・不具合はこちら</h2>
+    <div class="gh-boards">
+      <a class="gh-board" href="/game/board.html">
+        <span class="gh-board-icon" aria-hidden="true">💬</span>
+        <span class="gh-board-text">
+          <span class="gh-board-name">ゲーム感想掲示板</span>
+          <span class="gh-board-desc">遊んだ感想・結果自慢・「こんなゲームがほしい」をどうぞ。</span>
+        </span>
+        <span class="gh-board-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="gh-board" href="/boards/feedback.html">
+        <span class="gh-board-icon" aria-hidden="true">🛠</span>
+        <span class="gh-board-text">
+          <span class="gh-board-name">改善要望・不具合掲示板</span>
+          <span class="gh-board-desc">動かない・表示が変・直してほしいところはこちらへ。</span>
+        </span>
+        <span class="gh-board-arrow" aria-hidden="true">→</span>
+      </a>
     </div>
-    <p class="muted">遊んだあとは<a href="/game/board.html">ゲーム掲示板</a>で感想をどうぞ。改善要望・不具合は<a href="/boards/feedback.html">改善要望・不具合の掲示板</a>へ。最新のニュースは<a href="../news/">野球ニュースまとめ</a>から。</p>
+    <p class="muted">最新のニュースは<a href="../news/">野球ニュースまとめ</a>から。</p>
   </section>
     <section class="card" id="rights" style="margin-top:20px">
     <h2>⚖️ ゲームの権利と利用について</h2>
@@ -158,6 +227,92 @@ a.gh-card:hover{border-color:#f5c86b}
 </div>
 <!-- /pug-adsense-slot -->
 </div>
+<script>
+(function () {
+  var slider = document.getElementById('ghSlider');
+  if (!slider) return;
+  var slides = slider.children;
+  var dots = document.querySelectorAll('[data-gh-dot]');
+  var pauseBtn = document.getElementById('ghPause');
+  var idx = 0, timer = null, resumeTimer = null;
+  var userPaused = false, interacting = false, visible = true;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function slideLeft(i) {
+    var s = slides[i];
+    return s.offsetLeft - (slider.clientWidth - s.clientWidth) / 2;
+  }
+  function mark() {
+    for (var i = 0; i < dots.length; i++) {
+      dots[i].setAttribute('aria-current', i === idx ? 'true' : 'false');
+    }
+  }
+  function go(i, smooth) {
+    idx = (i + slides.length) % slides.length;
+    slider.scrollTo({ left: slideLeft(idx), behavior: smooth && !reduceMotion ? 'smooth' : 'auto' });
+    mark();
+  }
+  function canAuto() {
+    return !reduceMotion && !userPaused && !interacting && visible &&
+      !document.hidden && slider.offsetParent !== null;
+  }
+  function schedule() {
+    clearTimeout(timer);
+    if (!canAuto()) return;
+    timer = setTimeout(function () { go(idx + 1, true); schedule(); }, 3800);
+  }
+  function holdThenResume() {
+    interacting = true;
+    clearTimeout(timer);
+    clearTimeout(resumeTimer);
+    resumeTimer = setTimeout(function () { interacting = false; schedule(); }, 6000);
+  }
+  // 手で触っている間・直後は自動送りを止める（操作の邪魔をしない）
+  ['pointerdown', 'touchstart', 'wheel'].forEach(function (ev) {
+    slider.addEventListener(ev, holdThenResume, { passive: true });
+  });
+  slider.addEventListener('focusin', holdThenResume);
+  // 手動スクロールで現在位置をドットに反映
+  var scrollTick = null;
+  slider.addEventListener('scroll', function () {
+    if (scrollTick) return;
+    scrollTick = setTimeout(function () {
+      scrollTick = null;
+      var center = slider.scrollLeft + slider.clientWidth / 2, best = 0, bestDist = Infinity;
+      for (var i = 0; i < slides.length; i++) {
+        var c = slides[i].offsetLeft + slides[i].clientWidth / 2;
+        var d = Math.abs(c - center);
+        if (d < bestDist) { bestDist = d; best = i; }
+      }
+      idx = best;
+      mark();
+    }, 80);
+  }, { passive: true });
+  for (var i = 0; i < dots.length; i++) {
+    (function (n) {
+      dots[n].addEventListener('click', function () { go(n, true); holdThenResume(); });
+    })(i);
+  }
+  if (pauseBtn) {
+    if (reduceMotion) { pauseBtn.textContent = '自動送りオフ'; pauseBtn.disabled = true; }
+    pauseBtn.addEventListener('click', function () {
+      userPaused = !userPaused;
+      pauseBtn.textContent = userPaused ? '再生' : '一時停止';
+      pauseBtn.setAttribute('aria-pressed', userPaused ? 'true' : 'false');
+      schedule();
+    });
+  }
+  document.addEventListener('visibilitychange', schedule);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      visible = entries[0].isIntersecting;
+      schedule();
+    }, { threshold: 0.25 }).observe(slider);
+  }
+  mark();
+  schedule();
+})();
+</script>
 <p data-no-registration-notice="short" style="background:#fff8e6;color:#333;border:1px solid #e5cf9a;border-radius:10px;padding:12px 14px;margin:16px auto;max-width:760px;font-size:.92em;line-height:1.7;text-align:left">登録不要です。セーブデータはこの端末内に保存されるため、失われた場合の復旧はできません。大切なデータは引き継ぎコードを保管してください。</p></main>
 <footer class="site">
   <div class="inner">
