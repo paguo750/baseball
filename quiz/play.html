@@ -110,6 +110,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-play-hr { background:#fdecea; color:#b71c1c; border:2px solid #c0392b; animation:qgShake .45s ease both; }
 @keyframes qgShake { 0%{transform:translateX(0);} 25%{transform:translateX(-5px);} 55%{transform:translateX(5px);} 80%{transform:translateX(-3px);} 100%{transform:translateX(0);} }
 #qg-hint { display:inline-block; background:#fff8e1; color:#7a4a21; border:2px dashed #c9a227; border-radius:999px; padding:7px 16px; text-decoration:none; font-weight:700; }
+#qg-link { display:inline-block; background:#12283f; color:#fff; border:2px solid #c9a227; border-radius:999px; padding:9px 22px; text-decoration:none; font-weight:800; }
+#qg-link:hover { background:#1d4e6b; }
 #qg-explain { background:#fffdf8; color:#2b2126; border-left:5px solid #c9a227; border-radius:8px; padding:10px 14px; line-height:1.65; }
 .qg-diff-list { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 14px; }
 .qg-diff { display:inline-block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:999px; padding:10px 18px; text-decoration:none; font-weight:700; }
@@ -208,7 +210,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
       <li>途中でやめたいときは「中断して保存」ボタンでいつでも止められます。試合の途中状態が保存され、次に開いたときに続きから再開できます（そのまま閉じても保存されます）。</li>
-      <li>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みますが、調べて正解すればアウトを取りやすくなります。</li>
+      <li>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みますが、調べて正解すればアウトを取りやすくなります。答えた後の解説にある「もっと見る」からは、時間を気にせずじっくり見られます。</li>
       <li>走者はヒットで進み、ホームに帰ると失点になります。</li>
     </ul>
     <p><a href="index.html">野球クイズのトップへ →</a></p>
@@ -240,7 +242,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <p id="qg-play" class="qg-play"></p>
       <p id="qg-verdict"></p>
       <p id="qg-explain"></p>
-      <p><a id="qg-link" href="#"></a></p>
+      <p><a id="qg-link" href="#" target="_blank" rel="noopener">もっと見る →</a></p>
       <p><button type="button" class="quiz-next" id="qg-next">次の打者へ →</button></p>
       <p><button type="button" class="qg-quit" id="qg-quit2">中断して保存</button></p>
     </div>
@@ -586,7 +588,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       $('qg-play').className=restoreFb.playClass || ('qg-play ' + (restoreFb.play.indexOf('ホームラン')>=0 ? 'qg-play-hr' : (restoreFb.play.indexOf('打たれた')>=0 ? 'qg-play-hit' : 'qg-play-out')));
       var v=$('qg-verdict'); v.textContent=restoreFb.verdict; v.className=restoreFb.verdictClass;
       $('qg-explain').textContent=restoreFb.explain;
-      var link=$('qg-link'); link.href=restoreFb.link; link.textContent=restoreFb.linkLabel+' →';
+      var link=$('qg-link'); link.href=restoreFb.link; link.textContent='もっと見る：'+restoreFb.linkLabel+' →';
       $('qg-next').textContent=restoreFb.nextLabel;
       $('qg-feedback').hidden=false;
       renderBoard();
@@ -646,7 +648,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
                                                 : '❌ 残念… 正解は「'+q.choices[q.answer]+'」です');
     v.className = ok ? 'quiz-ok' : 'quiz-ng';
     $('qg-explain').textContent = q.explain;
-    var link=$('qg-link'); link.href=q.link; link.textContent=q.linkLabel+' →';
+    var link=$('qg-link'); link.href=q.link; link.textContent='もっと見る：'+q.linkLabel+' →';
     var knockedOut = runs>=RUN_LIMIT;
     var inningDone = outs>=3;
     if (inningDone && !knockedOut){
