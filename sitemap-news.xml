@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-seibu-iwaki-sora-rookie-closer-tomoshino.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:00:00+09:00</news:publication_date>
+      <news:title>西武・岩城颯空、笘篠賢治氏が評価したルーキー抑えの前半戦　平良海馬の先発転向で空いた一番後ろを18セーブで支えた</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-hanshin-wallner-strikeout-rate-sato-replacement.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:00:00+09:00</news:publication_date>
+      <news:title>阪神新助っ人ウォルナー、米メディアが懸念する三振率33.2％　2025年22本塁打のパワーで佐藤輝明の穴埋めなるか</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-nomi-atsushi-orix-coaches-b-class-junk-sports.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:00:00+09:00</news:publication_date>
+      <news:title>能見篤史氏、オリックス低迷期は「Bクラスが近づくとコーチの動きが活発に」　ジャンクSPORTSで明かした“頑張ってる感”の正体</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-rockies-nishida-riku-weight-gain-on-base.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:00:00+09:00</news:publication_date>
+      <news:title>ロッキーズ・西田陸浮、7キロ増量で72キロに　「いらない打数を減らす」出塁率.423の選球眼と俊足でメジャー2年目へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-toritani-takashi-giants-champion-prediction-sato-teruaki.html</loc>
     <news:news>
       <news:publication>
