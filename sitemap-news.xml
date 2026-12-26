@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-rakuten-hiraishi-yosuke-camp-slack-junk-sports.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T08:00:00+09:00</news:publication_date>
+      <news:title>元楽天監督・平石洋介氏、今季最下位の兆しは春季キャンプ第1クールから「ヌルかった」　ソフトバンクとのウォーミングアップの違いまで指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-wisdom-japan-us-korea-20-home-runs-first.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・ウィズダム、日米韓3リーグで史上初のシーズン20本塁打へ　MLB28本・韓国35本の実績、広島・デビッドソンは19本で「あと1本」に泣いた</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-koshikawa-kaito-c-team-to-regular-catcher.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T08:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ6・越川海翔、関大Cチームと東京ガス控えから正捕手へ　「心も折れました」を乗り越え都市対抗予選で決勝本塁打、背番号52でプロ入り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-softbank-umino-takashi-catcher-fielding-perfect-29years.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T08:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・海野隆司、捕手守備率10割はパ・リーグ29年ぶりの快挙　88試合・守備機会686で失策0、盗塁阻止率.467と山本祐大との正捕手争いへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-mlb-murakami-munetaka-okamoto-kazuma-first-year-review.html</loc>
     <news:news>
       <news:publication>
