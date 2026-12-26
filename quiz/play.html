@@ -102,7 +102,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-diff { display:inline-block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:999px; padding:10px 18px; text-decoration:none; font-weight:700; }
 .qg-diff:hover { border-color:#c0392b; }
 .qg-quit { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:999px; padding:8px 22px; cursor:pointer; font-size:.95rem; }
-.qg-season-table { border-collapse:collapse; margin:8px 0; }
+.qg-season-table-wrap { overflow-x:auto; }
+.qg-season-table { border-collapse:collapse; margin:8px 0; white-space:nowrap; }
 .qg-season-table th, .qg-season-table td { border:1px solid #e8ddd8; padding:6px 10px; text-align:center; }
 .qg-season-table th { background:#f3e9dc; color:#2b2126; }
 .qg-ceremony { text-align:center; padding:22px 10px; border-radius:16px; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#fff; margin:0 0 14px; overflow:hidden; position:relative; }
@@ -286,12 +287,15 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (r < 0.995) return 4;
     return 5;
   }
-  function emptyStats(){ return {games:0,wins:0,losses:0,draws:0,outs:0,runs:0,hits:0,homers:0,strikeouts:0,correct:0,batters:0}; }
+  function emptyStats(){ return {games:0,wins:0,losses:0,draws:0,outs:0,runs:0,hits:0,homers:0,strikeouts:0,correct:0,batters:0,walks:0}; }
+  function fillStats(stats){ var e=emptyStats(); for (var k in e) if (typeof stats[k] !== 'number') stats[k]=e[k]; return stats; }
   function ensureSeason(st){
     if (!st.season || typeof st.season !== 'object') st.season = {number:1, stats:emptyStats()};
     if (!st.season.stats) st.season.stats = emptyStats();
+    fillStats(st.season.stats);
     if (!st.career || typeof st.career !== 'object') st.career = {stats:emptyStats(), seasons:[]};
     if (!st.career.stats) st.career.stats = emptyStats();
+    fillStats(st.career.stats);
     if (!Array.isArray(st.career.seasons)) st.career.seasons = [];
     return st;
   }
@@ -299,13 +303,22 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (!stats.outs) return '-';
     return (stats.runs / (stats.outs/3) * 9).toFixed(2);
   }
+  function winPctText(stats){
+    var d = stats.wins + stats.losses;
+    if (!d) return '-';
+    return (stats.wins / d).toFixed(3).replace(/^0/, '');
+  }
+  function whipText(stats){
+    if (!stats.outs) return '-';
+    return ((stats.hits + (stats.walks || 0)) / (stats.outs/3)).toFixed(2);
+  }
   function inningsText(outs){
     var whole = Math.floor(outs/3), rem = outs%3;
     return whole + (rem ? '.'+rem : '') + '回';
   }
   function statsTable(label, stats){
-    return '<h3>'+label+'</h3><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>分</th><th>投球回</th><th>失点</th><th>防御率</th><th>奪三振</th></tr>'
-      + '<tr><td>'+stats.games+'</td><td>'+stats.wins+'</td><td>'+stats.losses+'</td><td>'+stats.draws+'</td><td>'+inningsText(stats.outs)+'</td><td>'+stats.runs+'</td><td>'+eraText(stats)+'</td><td>'+stats.strikeouts+'</td></tr></table>';
+    return '<h3>'+label+'</h3><div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>分</th><th>勝率</th><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>奪三振</th></tr>'
+      + '<tr><td>'+stats.games+'</td><td>'+stats.wins+'</td><td>'+stats.losses+'</td><td>'+stats.draws+'</td><td>'+winPctText(stats)+'</td><td>'+inningsText(stats.outs)+'</td><td>'+stats.runs+'</td><td>'+eraText(stats)+'</td><td>'+whipText(stats)+'</td><td>'+stats.strikeouts+'</td></tr></table></div>';
   }
   var params = new URLSearchParams(location.search);
   var mode = params.get('mode') || '';
@@ -397,7 +410,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     questions = shuffle(fresh(POOL));
   }
 
-  var idx=0, inning=1, outs=0, runs=0, allyRuns=0, hits=0, homers=0, correct=0, batters=0, strikeouts=0, totalOuts=0, quit=false;
+  var idx=0, inning=1, outs=0, runs=0, allyRuns=0, hits=0, homers=0, correct=0, batters=0, strikeouts=0, totalOuts=0, walks=0, quit=false;
   var gameId = Date.now().toString(36) + Math.random().toString(36).slice(2,8);
   var bases=[false,false,false]; // 1塁,2塁,3塁
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
@@ -406,7 +419,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   if (wantResume) {
     idx=ip.idx||0; inning=ip.inning||1; outs=ip.outs||0; runs=ip.runs||0; allyRuns=ip.allyRuns||0;
     hits=ip.hits||0; homers=ip.homers||0; correct=ip.correct||0; batters=ip.batters||0;
-    strikeouts=ip.strikeouts||0; totalOuts=ip.totalOuts||0;
+    strikeouts=ip.strikeouts||0; totalOuts=ip.totalOuts||0; walks=ip.walks||0;
     if (Array.isArray(ip.bases) && ip.bases.length===3) bases=ip.bases.map(Boolean);
     if (ip.gameId) gameId=ip.gameId;
     if (ip.startedDate) startedDate=ip.startedDate;
@@ -420,7 +433,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     st.inProgress = {v:1, gameId:gameId, mode:mode, cat:cat, diff:diff, modeId:modeId, modeLabel:modeLabel,
       startedDate:startedDate, seasonNumber:seasonPos.number, seasonGame:seasonPos.game,
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
-      correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, bases:bases.slice(),
+      correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
       questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
     save(st);
@@ -611,7 +624,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       // シーズン・通算成績へ積み上げる
       [st.season.stats, st.career.stats].forEach(function(stats){
         stats.games++; stats.outs+=totalOuts; stats.runs+=runs; stats.hits+=hits;
-        stats.homers+=homers; stats.strikeouts+=strikeouts; stats.correct+=correct; stats.batters+=batters;
+        stats.homers+=homers; stats.strikeouts+=strikeouts; stats.correct+=correct; stats.batters+=batters; stats.walks=(stats.walks||0)+walks;
         if (result==='win') stats.wins++; else if (result==='loss') stats.losses++; else stats.draws++;
       });
       seasonNote = '<p><strong>今シーズン（'+st.season.number+'シーズン目）</strong>：'
@@ -621,7 +634,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         var finished = st.season;
         st.career.seasons.push({number: finished.number, stats: finished.stats});
         seasonNote += '<p><strong>シーズン終了！</strong> ' + finished.number + 'シーズン目は'
-          + finished.stats.wins + '勝' + finished.stats.losses + '敗' + finished.stats.draws + '分、防御率' + eraText(finished.stats)
+          + finished.stats.wins + '勝' + finished.stats.losses + '敗' + finished.stats.draws + '分、勝率' + winPctText(finished.stats)
+          + '、防御率' + eraText(finished.stats) + '、WHIP' + whipText(finished.stats)
           + 'でした。次の試合から' + (finished.number+1) + 'シーズン目が始まります。</p>';
         st.season = {number: finished.number+1, stats: emptyStats()};
       }
