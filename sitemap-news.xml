@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-hanshin-kudo-taisei-163km-us-scout-attention.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:00:00+09:00</news:publication_date>
+      <news:title>阪神・工藤泰成、163キロ右腕に米スカウトが注目　石井大智の穴を埋めた57試合12セーブ・防御率1.05、才木浩人・石井大智のメジャー希望の先で</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-sato-teruaki-cubs-contract-experiment-us-media.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:00:00+09:00</news:publication_date>
+      <news:title>佐藤輝明、カブス6年約194億円契約は「一か八かの実験」と米報道　福留孝介の前例と譲渡金含む約227億円、三振率26.7％が懸念材料に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-giants-akahoshi-yuji-sugano-tomoyuki-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T11:00:00+09:00</news:publication_date>
+      <news:title>巨人・赤星優志、菅野智之の巨人復帰に「また一緒にできることが本当にうれしい」　42登板・防御率2.89の救援右腕が学んだエースの背中</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-dena-kondo-taiga-softball-daiwa-corporation.html</loc>
     <news:news>
       <news:publication>
