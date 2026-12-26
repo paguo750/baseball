@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-giants-akahoshi-yushi-sugano-tomoyuki-pitch-clock-pitchcom.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:00:00+09:00</news:publication_date>
+      <news:title>巨人・赤星優志、菅野智之の巨人復帰にピッチクロックとピッチコムの「菅野先生」を熱望　メジャー経験者の話を聞き新ルールへ備える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-fighters-komoda-haruki-sakura-nagashima-sun-name.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:00:00+09:00</news:publication_date>
+      <news:title>日本ハムドラ1・菰田陽生、佐倉市を表敬訪問し長嶋茂雄さんのような国民的ヒーローを誓う　名前は「太陽のように生きてほしい」から、1月5日に勇翔寮へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-yamamoto-yoshinobu-sugimoto-mune-fukuda-christmas-osaka.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・山本由伸、クリスマスイブの大阪で杉本裕太郎・宗佑磨・福田周平と「メリクリ忘年会」　オリックス日本一メンバー4人が再集結</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-kawakami-rii-kumamoto-golden-larks-chunichi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:00:00+09:00</news:publication_date>
+      <news:title>元中日・川上理偉、社会人・熊本ゴールデンラークスで現役続行　育成3年で支配下届かずも2年連続チーム最多四球、九州へ戻り再出発</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-funakoshi-hidetora-all-frontier-retire.html</loc>
     <news:news>
       <news:publication>
