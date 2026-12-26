@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-ishikawa-masanori-nishikawa-haruki-encounter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:00:00+09:00</news:publication_date>
+      <news:title>石川雅規氏、日本ハム西川遥輝とばったり遭遇しツーショット公開　ヤクルトで2024・25年に同僚、引退後は球団アドバイザーへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-sugano-tomoyuki-giants-return-kobayashi-seiji-battery.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T23:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰で小林誠司の出番は増えるか　2024年は全24先発でバッテリー、今季先発マスクはわずか3試合</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-seibu-iwaki-sora-rookie-closer-tomoshino.html</loc>
     <news:news>
       <news:publication>
