@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-chunichi-marriage-birth-certificate-doala-1122yen.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T16:00:00+09:00</news:publication_date>
+      <news:title>中日、ドアラが祝福する婚姻届と出生届を2027年1月1日発売　役所に提出できる3枚セットで価格は「いい夫婦」の1122円</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-npb-junior-inaba-hayatake-hayate-takeuchi-afternoon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T16:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニア初日午後、稲葉遙篤が父・篤紀氏と同じ41番で王者阪神撃破に貢献　ハヤテ静岡は12球団から初勝利、武内瑛汰は父の応援歌で打席へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-26-fighters-asama-daiki-fukuda-suguru-farewell-hanshin.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T16:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・淺間大基、阪神へ移籍した福田俊との別れを惜しむ　「親友兼ダーリン兼運転手兼婚活仲間」同学年30歳同士、最後は笑顔の2ショット</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-26-hanshin-koshikawa-kaisho-yamashita-kenshin-kansai-university-training.html</loc>
     <news:news>
       <news:publication>
