@@ -158,7 +158,13 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-feedback-actions .qg-quit { flex:0 0 auto; }
 .qg-feedback-actions .quiz-next { flex:0 0 auto; border:0; cursor:pointer; font-size:1rem; }
 @keyframes qgResultCutin { 0%{transform:translateX(46%) rotate(1.5deg);opacity:0;} 100%{transform:translateX(0) rotate(0);opacity:1;} }
-@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-feedback-panel{animation:none;} }
+/* 強打者登場カットイン（Ikeda 2026-12-27） */
+#qg-slugger { position:fixed; inset:0; z-index:55; display:flex; align-items:center; justify-content:center; pointer-events:none; }
+#qg-slugger[hidden] { display:none; }
+.qg-slugger-band { width:120%; padding:18px 10px; text-align:center; background:linear-gradient(90deg,#7f1d1d,#dc2626 30%,#f59e0b 50%,#dc2626 70%,#7f1d1d); color:#fff; font-size:clamp(1.7rem,7vw,2.8rem); font-weight:900; letter-spacing:.14em; text-shadow:0 3px 0 rgba(0,0,0,.35); box-shadow:0 14px 40px rgba(0,0,0,.45); transform:rotate(-4deg); animation:qgSlugger .5s ease both; }
+.qg-slugger-band small { display:block; font-size:clamp(.85rem,3.4vw,1.05rem); letter-spacing:.2em; margin-top:4px; }
+@keyframes qgSlugger { 0%{transform:translateX(-70%) rotate(-4deg);opacity:0;} 55%{transform:translateX(3%) rotate(-4deg);opacity:1;} 100%{transform:translateX(0) rotate(-4deg);opacity:1;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-feedback-panel,.qg-slugger-band{animation:none;} }
 .qg-resume { border:2px solid #c9a227; background:#fff8e1; color:#2b2126; border-radius:14px; padding:14px 16px; margin:0 0 14px; }
 .qg-resume p { margin:0 0 10px; color:#2b2126; font-weight:700; }
 .qg-resume .qg-resume-btn { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:11px 26px; border-radius:999px; text-decoration:none; margin-right:10px; }
@@ -254,6 +260,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     </div>
     <p class="qg-pitcher-stats" id="qg-pitcher-stats" aria-label="投手成績"></p>
     <div class="qg-timebar-row"><div class="qg-timebar-wrap"><div class="qg-timebar" id="qg-timebar"></div></div><button type="button" class="qg-quit" id="qg-quit">中断して保存</button></div>
+    <div id="qg-slugger" hidden aria-live="polite"><div class="qg-slugger-band">🔥 強打者登場！<small>この打者は手強いぞ</small></div></div>
     <p class="quiz-progress-label"><span class="qg-pitch-ball" id="qg-pitch-ball">⚾</span> <span id="qg-cat"></span></p>
     <h2 class="quiz-q" id="qg-q"></h2>
     <div class="quiz-choices" id="qg-choices"></div>
@@ -494,6 +501,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
   var inningRuns=0, inningHits=0, inningBatters=0;
   var consecutiveWrong=0, knockedOutFlag=false;
+  var sluggerNow=false, lastSluggerBatter=-99;
   var finished=false, lastFb=null, startedDate=todayKey();
   var seasonPos={number:st0.season.number, game:st0.season.stats.games+1};
   if (wantResume) {
@@ -507,6 +515,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (ip.phase==='feedback' && ip.feedback) lastFb=ip.feedback;
     inningRuns=ip.inningRuns||0; inningHits=ip.inningHits||0; inningBatters=ip.inningBatters||0;
     consecutiveWrong=ip.consecutiveWrong||0; knockedOutFlag=!!ip.knockedOut;
+    sluggerNow=!!ip.slugger; lastSluggerBatter=(typeof ip.lastSluggerBatter==='number'?ip.lastSluggerBatter:-99);
     $('qg-lead').textContent = '続きから再開します（' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
   }
   function saveProgress(phase, fb){
@@ -517,7 +526,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
       correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
       inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters,
-      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag,
+      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter,
       questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
     save(st);
@@ -595,9 +604,26 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   }
   function renderQuestion(restoreFb){
     answered=false; lastFb=null;
+    // 強打者登場（低頻度イベント、Ikeda 2026-12-27。出現率は公開面に出さない）
+    // その打者だけ高難易度問題に差し替える（出題順の中で入れ替えるので同じ問題の重複は起きない）。
+    if (!restoreFb) {
+      var resumedSlugger = sluggerNow && wantResume && ip && ip.phase==='question' && batters===ip.batters;
+      if (!resumedSlugger) {
+        sluggerNow = false;
+        if (batters>=3 && batters-lastSluggerBatter>=6 && Math.random()<0.08) {
+          var cur = idx % questions.length, swapAt = -1;
+          for (var si=cur+1; si<questions.length; si++) { if (questions[si].diff>=9) { swapAt=si; break; } }
+          if (swapAt<0) for (var sj=cur+1; sj<questions.length; sj++) { if (questions[sj].diff>=8) { swapAt=sj; break; } }
+          if (swapAt>0) {
+            var tmp=questions[cur]; questions[cur]=questions[swapAt]; questions[swapAt]=tmp;
+            sluggerNow = true; lastSluggerBatter = batters;
+          }
+        }
+      }
+    }
     var q = questions[idx % questions.length];
     renderBoard();
-    $('qg-cat').textContent = q.catTitle + '（難易度' + q.diff + '）の打者へ投球！';
+    $('qg-cat').textContent = (sluggerNow ? '🔥強打者！ ' : '') + q.catTitle + '（難易度' + q.diff + '）の打者へ投球！';
     $('qg-hint').href = q.link;
     var pb=$('qg-pitch-ball'); pb.classList.remove('qg-pitch-ball'); void pb.offsetWidth; pb.classList.add('qg-pitch-ball');
     $('qg-q').textContent = q.q;
@@ -629,7 +655,21 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       $('qg-next').textContent=restoreFb.nextLabel;
       $('qg-feedback').hidden=false;
       renderBoard();
+    } else if (sluggerNow) {
+      // 強打者カットインを見せてから計時開始（演出中は選択肢を止め、時間は進まない）
+      var slugEl=$('qg-slugger');
+      slugEl.hidden=false;
+      Array.prototype.forEach.call(box.querySelectorAll('.quiz-choice'), function(b){ b.disabled=true; });
+      saveProgress('question');
+      setTimeout(function(){
+        slugEl.hidden=true;
+        if (!answered) {
+          Array.prototype.forEach.call(box.querySelectorAll('.quiz-choice'), function(b){ b.disabled=false; });
+          startTimer();
+        }
+      }, 1500);
     } else {
+      $('qg-slugger').hidden=true;
       startTimer();
       saveProgress('question');
     }
