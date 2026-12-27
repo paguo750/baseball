@@ -241,7 +241,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <div class="hero">
     <span class="badge">野球クイズ</span>
     <h1>つづきからのデータ（投手成績）</h1>
-    <p>この端末に保存されている「目指せ！野球知識最強投手」の記録です。中断中の試合の途中状態、今シーズンの投手成績、通算成績を確認できます。記録はこの端末のブラウザの中だけにあり、運営側には送られません。</p>
+    <p>この端末に保存されている「目指せ！野球知識最強投手」の記録です。中断中の試合の途中状態、直近の試合・今シーズン・通算の投手成績を確認できます。記録はこの端末のブラウザの中だけにあり、運営側には送られません。</p>
     <div class="qg-entry">
       <div class="qg-entry-actions">
         <a class="qg-start-btn" href="play.html?mode=challenge&new=1">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
@@ -253,7 +253,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 
   <section class="card" id="qg-record-empty" hidden>
     <h2>まだ記録がありません</h2>
-    <p>この端末には、まだ投手成績や中断中の試合のデータが保存されていません。「ゲームを始める（はじめから）」で1試合投げると、ここにシーズン成績と通算成績が表示されます。途中で中断した試合も、ここで途中状態を確認できます。</p>
+    <p>この端末には、まだ投手成績や中断中の試合のデータが保存されていません。「ゲームを始める（はじめから）」で1試合投げると、ここに直近の試合・シーズン・通算の成績が表示されます。途中で中断した試合も、ここで途中状態を確認できます。</p>
   </section>
 
   <section class="card" id="qg-record-ip" hidden>
@@ -333,6 +333,17 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   }
   if (hasStats || season || career) {
     var html = '';
+    // 直近の試合／今シーズン／通算の3階層で出す（Ikeda 2026-12-27）
+    if (st.lastGame && typeof st.lastGame === 'object') {
+      var lg = fill(st.lastGame);
+      html += '<p><strong>直近の試合</strong>'
+        + (st.lastGame.seasonNumber ? '（' + num(st.lastGame.seasonNumber) + 'シーズン目 ' + num(st.lastGame.seasonGame) + '試合目）' : '')
+        + (typeof st.lastGame.allyRuns === 'number' ? '：味方 ' + num(st.lastGame.allyRuns) + ' - ' + lg.runs + ' 相手' : '')
+        + '</p>';
+      html += statsTable('直近の試合の投手成績', lg);
+    } else if (hasStats) {
+      html += '<p>直近の試合の成績は、次の試合を投げ終えるとここに表示されます。</p>';
+    }
     if (season) html += '<p><strong>今シーズン（' + num(season.number || 1) + 'シーズン目）</strong>：' + seasonStats.games + '試合登板／25試合</p>';
     html += statsTable('今シーズンの投手成績', seasonStats);
     html += statsTable('通算の投手成績', careerStats);
