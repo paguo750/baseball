@@ -347,6 +347,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     var st=load(), lv=ensureLevel(st); save(st);
     var seasonLevel=(st.season && st.season.level) || 'beginner';
     var seasonGames=(st.season && st.season.stats && st.season.stats.games) || 0;
+    var seasonNumber=(st.season && st.season.number) || 1;
+    var hasSeason=!!(st.season && (seasonGames>0 || seasonNumber>1));
     var html='<p class="qg-level-title">🎚 レベルを選ぶ</p><div class="qg-level-btns">';
     LEVELS.forEach(function(l){
       if (l.id==='super' && lv.unlocked.indexOf('super')<0) return; // 隠れステージは出現まで出さない
@@ -359,8 +361,12 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     var next='';
     if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級で好投を続けるか、シーズンを投げ切ると解放されます。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級で好投を続けるか、シーズンを投げ切ると解放されます。';
-    html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
-      +'／「はじめから」は新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。'
+    html+='<p class="qg-level-status">'
+      +(hasSeason && seasonGames>0
+        ? '今シーズンは'+LABEL[seasonLevel]+'・'+seasonNumber+'シーズン目で進行中です。レベルが解放されても、今のシーズンは'+LABEL[seasonLevel]+'のまま続けられます。選択中：'+LABEL[lv.selected]+'（次のシーズン／新しい選手から反映されます）。'
+        : hasSeason
+          ? '次のシーズンは'+LABEL[seasonLevel]+'・'+seasonNumber+'シーズン目です。レベルを選ぶと、まだ登板していない次のシーズンに反映されます。選択中：'+LABEL[lv.selected]+'。'
+          : '選択中：'+LABEL[lv.selected]+'／「はじめから」は新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。')
       +(next?' '+next:'')+'</p>';
     Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
@@ -368,6 +374,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
         var st2=load(), lv2=ensureLevel(st2), id=b.getAttribute('data-level');
         if (lv2.unlocked.indexOf(id)<0) return;
         lv2.selected=id;
+        // 登板済みシーズンのレベルは変えない。選択は次のシーズン／新しい選手用（Ikeda 2026-12-28）
         if (st2.season && !(st2.season.stats && st2.season.stats.games)) st2.season.level=id;
         save(st2); render();
       });
@@ -380,6 +387,28 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
         a.setAttribute('href', u.pathname.split('/').pop()+u.search);
       } catch(e){}
     });
+    // シーズン継続（Ikeda 2026-12-28）：解放で今のシーズンは終わらない。
+    // 中断中の試合がなくても、進行中シーズンの次の試合へ進める導線を出す。
+    var ipNow=(st.inProgress && typeof st.inProgress.inning==='number'
+      && Array.isArray(st.inProgress.questionKeys) && st.inProgress.questionKeys.length) ? st.inProgress : null;
+    if (!ipNow && hasSeason) {
+      var seasonDetail=LABEL[seasonLevel]+'・'+seasonNumber+'シーズン目'
+        +(seasonGames?'・'+seasonGames+'試合登板済み':'・これから開幕');
+      Array.prototype.forEach.call(document.querySelectorAll('.qg-continue-btn'), function(a){
+        a.classList.remove('is-disabled');
+        a.setAttribute('href', (st.injuryOut||0)>0 ? 'play.html'
+          : 'play.html?new=1&mode=challenge&level='+seasonLevel);
+        a.setAttribute('aria-disabled','false');
+        a.removeAttribute('tabindex');
+        a.innerHTML=((st.injuryOut||0)>0 ? '▶ ゲーム画面で休養する' : '▶ シーズンをつづける')
+          +'<small class="qg-continue-note">'+seasonDetail+'。次の試合へ</small>';
+      });
+      if (!((st.injuryOut||0)>0)) {
+        Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
+          p.textContent='今のシーズン（'+seasonDetail+'）が進行中です。「シーズンをつづける」で次の試合へ進めます。レベルが解放されても、今のシーズンは'+LABEL[seasonLevel]+'のまま続けられます。「はじめから」を選ぶと、新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。';
+        });
+      }
+    }
   }
   if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', render);
   else render();
