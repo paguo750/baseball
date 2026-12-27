@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-oshiro-takumi-oita-baseball-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・大城卓三、大分市で小学生約200人を指導　長野久義氏・小野淳平氏と野球教室、正捕手復活の10年目へ「一日一日頑張って」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-hanshin-aiba-kanta-marriage-dormitory.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T07:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ4・相羽寛太、結婚を公表し新婚でも虎風荘へ入寮　ドラフト前にプロポーズ、妻の「野球に集中してほしい」で1年目レギュラー奪取へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-gunji-yuya-trade-3years-1485-plate-appearances.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T07:00:00+09:00</news:publication_date>
+      <news:title>郡司裕也、中日で140打席から日本ハムで1485打席へ　2023年の2対2トレードから3年半、宇佐見真吾・齋藤綱記・山本拓実の現在地</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-gurriel-dominican-winter-league-oblique-injury.html</loc>
     <news:news>
       <news:publication>
