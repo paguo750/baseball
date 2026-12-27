@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-matsubara-seiya-first-child-giants-academy-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:00:00+09:00</news:publication_date>
+      <news:title>元巨人・松原聖弥、第1子誕生でパパに「頑張ってくれた妻にも感謝です」　ジャイアンツアカデミーコーチの年末報告に祝福の声</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-ueda-tsuyoshi-uchikawa-softbank-depth-japan-series-2015.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:00:00+09:00</news:publication_date>
+      <news:title>上田剛史氏、内川聖一の骨折で「これは勝った」も代わりが大活躍した2015年日本シリーズ　内川氏はソフトバンクの強さに「レギュラーが安泰じゃない」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-giants-junior-tigers-junior-comeback-nagayama-number6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:00:00+09:00</news:publication_date>
+      <news:title>ジャイアンツジュニアがタイガースジュニアに5-3逆転勝ちで2連勝　坂本勇人の背番号6を背負う長山晴和が同点ソロ、角田和汰郎は一発と適時二塁打</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-dena-maki-shugo-mlb-challenge-posting-sato-teruaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:00:00+09:00</news:publication_date>
+      <news:title>DeNA・牧秀悟、メジャー挑戦へ「最短で行ければ一番いい」　佐藤輝明のカブス移籍に刺激、球団とポスティングを話し合いもまずはリーグ優勝</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-tigers-umeno-ryutaro-talk-show-14th-season.html</loc>
     <news:news>
       <news:publication>
