@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-mlb-offseason-contract-ranking-suzuki-seiya-imanaga-shota.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:00:00+09:00</news:publication_date>
+      <news:title>MLB今オフ高額契約ランキング、鈴木誠也は5年176億円で6位・今永昇太は3年81億6000万円で12位　初契約から評価を上げた2人</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-dragons-salary-ranking-2027-ohno-yanagi-takahashi-hosokawa-matsuyama.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:00:00+09:00</news:publication_date>
+      <news:title>中日2027年年俸ランキング、大野雄大が2億1000万円でトップ　柳裕也2億円、高橋宏斗と細川成也が1億9000万円で3位タイ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-carp-salary-ranking-2027-tokoda-kuribayashi-kikuchi-moriura-ohsera.html</loc>
     <news:news>
       <news:publication>
