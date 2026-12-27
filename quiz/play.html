@@ -350,7 +350,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var KEY = 'pagusta-quiz-game-v1';
   var INNINGS = 9, SEASON_GAMES = 25, CAREER_SEASONS = 20;
   // 内部の時間区分（公開面には出さない）
-  var T_DOUBLEPLAY = 2000, T_STRIKEOUT = 3000, T_SURE_OUT = 5000, T_MID = 8000, T_LATE = 16000, T_XLATE = 24000, T_LIMIT = 42000;
+  var T_DOUBLEPLAY = 2000, T_STRIKEOUT = 3000, T_SURE_OUT = 5000, T_MID = 10000, T_LATE = 16000, T_XLATE = 24000, T_LIMIT = 42000;
   function $(id){ return document.getElementById(id); }
   function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
   function save(st){ try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e){} }
