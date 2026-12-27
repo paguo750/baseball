@@ -337,6 +337,14 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     html += statsTable('今シーズンの投手成績', seasonStats);
     html += statsTable('通算の投手成績', careerStats);
     if (st.bestRuns && typeof st.bestRuns.challenge === 'number') html += '<p>最少失点：' + st.bestRuns.challenge + '失点</p>';
+    var titleCounts = {};
+    function countTitles(list){ (list || []).forEach(function(sn){ (sn.awards || []).forEach(function(a){ titleCounts[a] = (titleCounts[a] || 0) + 1; }); }); }
+    if (career) countTitles(career.seasons);
+    (st.retiredCareers || []).forEach(function(rc){ countTitles(rc.seasonList); });
+    var titleNames = Object.keys(titleCounts);
+    html += '<h3>獲得タイトル</h3>' + (titleNames.length
+      ? '<p>🏆 ' + titleNames.map(function(a){ return '「' + a + '」' + (titleCounts[a] > 1 ? '×' + titleCounts[a] : ''); }).join('　') + '</p>'
+      : '<p>まだタイトル獲得はありません。シーズンを投げ切ると、最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞のタイトル発表があります。成績が良いほど取りやすくなります。</p>');
     $('qg-record-stats-body').innerHTML = html;
     $('qg-record-stats').hidden = false;
   }
