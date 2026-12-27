@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-ohtani-lockout-dh-first-salary-cap-veteran-plan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T11:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平はロックアウト下で「開幕当面は打者専念」案も　サラリーキャップのベテラン救済プランまで、ドジャースを取り巻く制度の議論</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-softbank-akihiro-yuto-number-168-restart.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・秋広優人、背番号168で育成から再出発　巨人で松井秀喜の55番を背負った男が語る環境の違い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-murakami-munetaka-162-game-pace-44-home-runs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T11:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆、162試合換算では44.6本塁打で本塁打王級　127試合35本の裏で三振も250換算、メジャー2年目はコンタクト向上が鍵</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-abe-shota-tsg-hawks-contract-details-housing.html</loc>
     <news:news>
       <news:publication>
