@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-rakuten-fujihira-shoma-samurai-japan-continue.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:00:00+09:00</news:publication_date>
+      <news:title>楽天・藤平尚真、侍ジャパン継続に意欲　WBCで同学年・山本由伸らから受けた刺激を糧に、30セーブの守護神が直球2キロ増と世界一へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-murakami-keita-athlabi-social-baseball.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆の弟・日大の村上慶太、来春発足の社会人チームATHLABi入り　プロ志望届を出さずALSOK東京で働きながら都市対抗を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-redsox-yoshida-masataka-trade-or-release-lockout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚、ロックアウト解除後にレッドソックス放出の可能性と米専門サイト　トレード不成立なら自由契約、残年俸1800万ドルとDH・外野の席埋まりが背景</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-oshiro-takumi-oita-baseball-school.html</loc>
     <news:news>
       <news:publication>
