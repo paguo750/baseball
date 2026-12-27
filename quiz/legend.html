@@ -7,12 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
 <title>レジェンドピッチャー｜野球クイズ「目指せ！野球知識最強投手」（試作） | ぱぐスタ</title>
-<meta name="description" content="野球クイズ「目指せ！野球知識最強投手」のレジェンドピッチャーです。殿堂入りした投手の記録を表彰する場所で、記録を残す仕組みは準備中です。">
+<meta name="description" content="野球クイズ「目指せ！野球知識最強投手」のレジェンドピッチャーです。殿堂入りした投手の記録を表彰する場所です。">
 <link rel="canonical" href="https://baseball.pug-o.jp/quiz/legend.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="レジェンドピッチャー｜野球クイズ「目指せ！野球知識最強投手」（試作） | ぱぐスタ">
-<meta property="og:description" content="野球クイズ「目指せ！野球知識最強投手」のレジェンドピッチャーです。殿堂入りした投手の記録を表彰する場所で、記録を残す仕組みは準備中です。">
+<meta property="og:description" content="野球クイズ「目指せ！野球知識最強投手」のレジェンドピッチャーです。殿堂入りした投手の記録を表彰する場所です。">
 <meta property="og:url" content="https://baseball.pug-o.jp/quiz/legend.html">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="レジェンドピッチャー｜野球クイズ「目指せ！野球知識最強投手」（試作） | ぱぐスタ">
-<meta name="twitter:description" content="野球クイズ「目指せ！野球知識最強投手」のレジェンドピッチャーです。殿堂入りした投手の記録を表彰する場所で、記録を残す仕組みは準備中です。">
+<meta name="twitter:description" content="野球クイズ「目指せ！野球知識最強投手」のレジェンドピッチャーです。殿堂入りした投手の記録を表彰する場所です。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta name="twitter:image:alt" content="レジェンドピッチャー｜野球クイズ「目指せ！野球知識最強投手」（試作） | ぱぐスタ">
 <link rel="stylesheet" href="../style.css?v=20261223a">
@@ -136,6 +136,14 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 .qg-legend a { display:inline-block; background:#c9a227; color:#12283f; font-weight:900; border-radius:999px; padding:10px 22px; text-decoration:none; }
 .qg-legend a:hover { filter:brightness(1.08); }
 .qg-legend-empty { background:#fff8e1; color:#2b2126; border:2px dashed #c9a227; border-radius:14px; padding:22px 16px; text-align:center; font-weight:800; }
+.qg-legend-code { background:#12283f; color:#fdf3d7; border:3px solid #c9a227; border-radius:14px; padding:16px; text-align:center; }
+.qg-legend-code p { color:#fdf3d7; }
+.qg-legend-code input[type="text"] { width:100%; box-sizing:border-box; font-size:.95rem; padding:10px; border-radius:8px; border:2px solid #c9a227; background:#fff8e1; color:#2b2126; text-align:center; word-break:break-all; }
+.qg-legend-form input[type="text"] { font-size:1rem; padding:10px 12px; border-radius:8px; border:2px solid #c9a227; background:#fff; color:#2b2126; max-width:100%; box-sizing:border-box; }
+.qg-legend-form button, .qg-legend-code button { background:#c9a227; color:#12283f; font-weight:900; border:none; border-radius:999px; padding:10px 22px; cursor:pointer; margin:6px 4px 0; }
+.qg-legend-form button:disabled { background:#bdbdbd; color:#555; cursor:not-allowed; }
+.qg-legend-entry { background:#fff8e1; color:#2b2126; border:2px solid #c9a227; border-radius:14px; padding:16px; margin:12px 0; }
+.qg-legend-entry h3 { margin-top:0; color:#7a5c00; }
 .hero .qg-entry-status { color:#eaf2f8; }
 @media (max-width:640px){
   .qg-entry-actions { grid-template-columns:1fr; gap:10px; }
@@ -284,13 +292,13 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
   <div class="hero">
     <span class="badge">野球クイズ・試作</span>
     <h1>🏆 レジェンドピッチャー</h1>
-    <p><strong>要点：</strong>野球クイズ「目指せ！野球知識最強投手」で殿堂入りした投手の記録を表彰する場所です。記録を残す仕組みは準備中で、現在はまだ登録できません。</p>
+    <p><strong>要点：</strong>野球クイズ「目指せ！野球知識最強投手」で殿堂入りした投手の記録を表彰する場所です。</p>
   </div>
 
   <section class="card">
     <h2>殿堂入り投手</h2>
     <div class="qg-legend-empty">殿堂入り投手は、まだいません。<br>最初のレジェンドの登場をお待ちください。</div>
-    <p>殿堂入りした投手の記録は、ここに名前と通算成績が残ります。仕組みの準備が整い次第、このページでお知らせします。</p>
+    <p>殿堂入りした投手の記録は、ここに名前と通算成績が残ります。</p>
     <p><a href="index.html">← 野球クイズのトップへ戻る</a>／<a href="record.html">つづきからのデータ（投手成績）を見る</a>／<a href="/games/">ゲーム一覧</a></p>
   </section>
 <!-- pug-adsense-slot-bottom -->
