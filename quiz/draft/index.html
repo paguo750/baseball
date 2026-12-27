@@ -81,6 +81,12 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .quiz-retry { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:12px 30px; border-radius:999px; text-decoration:none; }
 .set-cards { display:grid; gap:14px; }
 .qg-modes { display:grid; gap:12px; grid-template-columns:1fr 1fr; }
+.qg-start-btn { display:block; text-align:center; background:linear-gradient(135deg,#c0392b,#922b21); color:#fff; font-size:1.35rem; font-weight:900; letter-spacing:.04em; padding:18px 16px; border-radius:16px; text-decoration:none; box-shadow:0 10px 24px rgba(192,57,43,.35); margin:14px 0 10px; }
+.qg-start-btn:hover { filter:brightness(1.08); }
+.qg-start-btn small { display:block; font-size:.88rem; font-weight:700; opacity:.92; margin-top:4px; letter-spacing:0; }
+.qg-sub-btn { display:block; text-align:center; background:#fffdf8; color:#12283f; border:2px solid #12283f; font-weight:800; padding:12px 16px; border-radius:999px; text-decoration:none; margin:0 0 12px; }
+.qg-sub-btn:hover { background:#f3e9dc; }
+.hero .qg-start-btn { max-width:520px; }
 .qg-mode { display:block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:14px; padding:16px; text-decoration:none; }
 .qg-mode:hover { border-color:#c0392b; }
 .qg-mode b { display:block; font-size:1.15rem; margin-bottom:6px; }
@@ -101,6 +107,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-mound { position:absolute; bottom:8px; left:0; right:0; text-align:center; font-size:1.1rem; }
 .qg-board-info p { margin:2px 0; font-weight:700; }
 .qg-inning { font-size:1.15rem; }
+.qg-pitcher-stats { margin:0 0 6px; padding:7px 12px; background:#fff8e1; color:#2b2126; border:2px solid #c9a227; border-radius:10px; font-weight:800; font-size:.94rem; line-height:1.45; text-align:center; }
 .qg-timebar-wrap { background:#f3e9dc; border-radius:999px; height:14px; overflow:hidden; margin:6px 0 10px; }
 .qg-timebar { background:linear-gradient(90deg,#43a047,#2e7d32); height:14px; width:100%; transition:width .1s linear; }
 .qg-timebar.warn { background:#e67e22; }
@@ -131,18 +138,23 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 @keyframes qgFall { from { transform:translateY(0) rotate(0);} to { transform:translateY(190px) rotate(300deg); opacity:.15;} }
 .qg-pitch-ball { display:inline-block; animation:qgPitch .55s ease both; }
 @keyframes qgPitch { from { transform:translateX(-46px) scale(.6); opacity:0;} to { transform:none; opacity:1;} }
-.qg-cutin { position:fixed; inset:0; z-index:60; display:flex; align-items:center; justify-content:center; visibility:hidden; pointer-events:none; }
-.qg-cutin.show { visibility:visible; pointer-events:auto; cursor:pointer; }
-.qg-cutin-band { width:124%; margin-left:-12%; transform:rotate(-4deg); background:linear-gradient(90deg,transparent,#12283f 16%,#1d4e6b 84%,transparent); color:#fff; text-align:center; padding:26px 16px 20px; box-shadow:0 10px 34px rgba(18,40,63,.45); opacity:0; }
-.qg-cutin.shutout .qg-cutin-band { background:linear-gradient(90deg,transparent,#c9a227 14%,#f3d27a 50%,#c9a227 86%,transparent); color:#12283f; }
-.qg-cutin.show .qg-cutin-band { animation:qgCutin 1.75s ease both; }
-.qg-cutin.scored.show .qg-cutin-band { animation-duration:1.5s; }
-.qg-cutin-big { font-size:clamp(1.9rem,7vw,3.1rem); font-weight:900; letter-spacing:.08em; line-height:1.25; max-width:min(92vw,920px); margin:0 auto; }
-.qg-cutin-sub { max-width:min(92vw,920px); margin-left:auto; margin-right:auto; }
-.qg-cutin-sub { margin-top:6px; font-weight:800; font-size:clamp(.95rem,3.6vw,1.15rem); }
-.qg-cutin-skip { margin-top:8px; font-size:.78rem; font-weight:700; opacity:.75; }
-@keyframes qgCutin { 0%{transform:translateX(-62%) rotate(-4deg);opacity:0;} 16%{transform:translateX(0) rotate(-4deg);opacity:1;} 80%{transform:translateX(0) rotate(-4deg);opacity:1;} 100%{transform:translateX(48%) rotate(-4deg);opacity:0;} }
-@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-cutin.show .qg-cutin-band{animation:none;} .qg-cutin.show .qg-cutin-band{opacity:1;} }
+/* 打者ごとの結果カットイン：結果・解説・もっと見るを1枚にまとめ、下部左に中断・右に次へを固定 */
+#qg-feedback { position:fixed; inset:0; z-index:60; display:flex; align-items:center; justify-content:center; padding:12px; background:rgba(18,40,63,.48); }
+#qg-feedback[hidden] { display:none; }
+.qg-feedback-panel { width:min(680px,100%); max-height:calc(100dvh - 24px); overflow-y:auto; overscroll-behavior:contain; background:#fffdf8; color:#2b2126; border:3px solid #12283f; border-radius:18px; box-shadow:0 18px 48px rgba(18,40,63,.5); padding:14px 18px 0; animation:qgResultCutin .45s ease both; }
+.qg-feedback-panel p { color:#2b2126; }
+.qg-feedback-panel .qg-play { margin:0 -6px 10px; font-size:clamp(1.45rem,5.4vw,2.15rem); letter-spacing:.04em; transform:rotate(-1.2deg); box-shadow:0 8px 22px rgba(18,40,63,.22); }
+.qg-feedback-panel #qg-verdict { margin:8px 0; }
+.qg-feedback-panel #qg-explain { margin:8px 0; }
+.qg-feedback-panel .qg-motto-wrap { margin:12px 0 14px; }
+.qg-inning-note { margin:10px 0; padding:10px 14px; border-radius:12px; font-weight:900; text-align:center; line-height:1.55; }
+.qg-inning-note.shutout { background:linear-gradient(90deg,#c9a227,#f3d27a,#c9a227); color:#12283f; }
+.qg-inning-note.scored { background:linear-gradient(90deg,#12283f,#1d4e6b); color:#fff; }
+.qg-feedback-actions { position:sticky; bottom:0; display:flex; align-items:center; justify-content:space-between; gap:12px; margin:0 -18px; padding:12px 18px calc(12px + env(safe-area-inset-bottom)); background:#fffdf8; border-top:2px solid #e8ddd8; }
+.qg-feedback-actions .qg-quit { flex:0 0 auto; }
+.qg-feedback-actions .quiz-next { flex:0 0 auto; border:0; cursor:pointer; font-size:1rem; }
+@keyframes qgResultCutin { 0%{transform:translateX(46%) rotate(1.5deg);opacity:0;} 100%{transform:translateX(0) rotate(0);opacity:1;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-feedback-panel{animation:none;} }
 .qg-resume { border:2px solid #c9a227; background:#fff8e1; color:#2b2126; border-radius:14px; padding:14px 16px; margin:0 0 14px; }
 .qg-resume p { margin:0 0 10px; color:#2b2126; font-weight:700; }
 .qg-resume .qg-resume-btn { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:11px 26px; border-radius:999px; text-decoration:none; margin-right:10px; }
@@ -165,12 +177,19 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   body.qg-playing .qg-board-info{ display:grid; grid-template-columns:auto auto; gap:1px 14px; align-content:center; }
   body.qg-playing .qg-board-info p{ margin:0; font-size:.92rem; line-height:1.45; }
   body.qg-playing .qg-inning{ font-size:1.05rem; }
-  body.qg-playing .qg-timebar-row{ margin:4px 0 6px; }
+  body.qg-playing .qg-pitcher-stats{ margin:0 0 4px; padding:4px 8px; font-size:.8rem; line-height:1.35; border-width:1px; }
+  body.qg-playing .qg-timebar-row{ margin:3px 0 5px; }
   body.qg-playing .qg-quit{ padding:6px 16px; font-size:.9rem; white-space:nowrap; }
+  #qg-feedback{ padding:8px; }
+  .qg-feedback-panel{ max-height:calc(100dvh - 16px); padding:10px 14px 0; border-radius:14px; }
+  .qg-feedback-panel .qg-play{ margin:0 -4px 8px; }
+  .qg-feedback-actions{ margin:0 -14px; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); gap:8px; }
+  .qg-feedback-actions .qg-quit{ padding:8px 14px; font-size:.9rem; white-space:nowrap; }
+  .qg-feedback-actions .quiz-next{ padding:10px 18px; font-size:.95rem; white-space:nowrap; }
   body.qg-playing .quiz-progress-label{ margin:0 0 4px; font-size:.85rem; }
-  body.qg-playing .quiz-q{ font-size:1.08rem; line-height:1.5; margin:2px 0 10px; }
-  body.qg-playing .quiz-choices{ gap:8px; margin:0 0 6px; }
-  body.qg-playing .quiz-choice{ padding:10px 36px 10px 46px; font-size:.98rem; line-height:1.4; border-radius:10px; }
+  body.qg-playing .quiz-q{ font-size:1.05rem; line-height:1.45; margin:2px 0 8px; }
+  body.qg-playing .quiz-choices{ gap:7px; margin:0 0 5px; }
+  body.qg-playing .quiz-choice{ padding:8px 36px 8px 46px; font-size:.96rem; line-height:1.35; border-radius:10px; }
   body.qg-playing .quiz-choice::before{ left:10px; width:23px; height:23px; }
   body.qg-playing .qg-play{ font-size:1.15rem; padding:9px 8px; margin:8px 0 4px; }
   body.qg-playing #qg-hint-wrap{ margin:4px 0 0; font-size:.92rem; }
@@ -217,7 +236,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>2025年の現役ドラフトで、ソフトバンクが獲得した投手は誰？</li>
     </ol>
     <div class="quiz-actions">
-      <a class="quiz-retry" href="../play.html?cat=draft">ピッチャーゲームで挑戦する →</a>
+      <a class="quiz-retry" href="../play.html?mode=challenge">ピッチャーゲームで挑戦する →</a>
       <a class="quiz-retry" href="q1.html" id="quiz-start">1問ずつ解く（1問目から） →</a>
     </div>
     <p>「始める」を押すと、このセットのスコアはリセットされます。</p>
