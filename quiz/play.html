@@ -416,8 +416,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     return whole + (rem ? '.'+rem : '') + '回';
   }
   function statsTable(label, stats){
-    return '<h3>'+label+'</h3><div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>分</th><th>勝率</th><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>与四球</th><th>奪三振</th></tr>'
-      + '<tr><td>'+stats.games+'</td><td>'+stats.wins+'</td><td>'+stats.losses+'</td><td>'+stats.draws+'</td><td>'+winPctText(stats)+'</td><td>'+inningsText(stats.outs)+'</td><td>'+stats.runs+'</td><td>'+eraText(stats)+'</td><td>'+whipText(stats)+'</td><td>'+(stats.walks||0)+'</td><td>'+stats.strikeouts+'</td></tr></table></div>';
+    return '<h3>'+label+'</h3><div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>勝敗なし</th><th>勝率</th><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>与四球</th><th>奪三振</th></tr>'
+      + '<tr><td>'+stats.games+'</td><td>'+stats.wins+'</td><td>'+stats.losses+'</td><td>'+Math.max(0,stats.games-stats.wins-stats.losses)+'</td><td>'+winPctText(stats)+'</td><td>'+inningsText(stats.outs)+'</td><td>'+stats.runs+'</td><td>'+eraText(stats)+'</td><td>'+whipText(stats)+'</td><td>'+(stats.walks||0)+'</td><td>'+stats.strikeouts+'</td></tr></table></div>';
   }
   var params = new URLSearchParams(location.search);
   var mode = params.get('mode') || '';
@@ -857,18 +857,70 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     idx++; renderQuestion();
     window.scrollTo({top:0, behavior:'smooth'});
   });
+  // 勝敗判定（Ikeda 2026-12-27）：投手成績に「分け」は作らず、勝ち／負け／勝敗なしで判定する。
+  // 降板後は残りイニングを継投・味方打線で進め、降板時点のスコアと投球回、リードの維持／逆転で決める。
+  function decideResult(){
+    var exitAlly = allyRuns, exitRuns = runs, exitInning = inning, exitOuts = outs;
+    var finalAlly = allyRuns, finalRuns = runs;
+    var leadLost = false, comeback = false, goAheadInExitBottom = false;
+    if (knockedOutFlag && !quit){
+      // 降板した回の残り（継投）→ その裏の味方 → 以降の回を順に進める
+      var rest = (Math.random() < (3-exitOuts)/3) ? allyInningRuns() : 0;
+      finalRuns += rest;
+      if ((exitAlly>exitRuns || goAheadInExitBottom) && finalAlly - finalRuns <= 0) leadLost = true;
+      if (finalAlly - finalRuns >= 0) comeback = true;
+      var ar0 = allyInningRuns(); finalAlly += ar0;
+      if (exitAlly === exitRuns && finalAlly > finalRuns) goAheadInExitBottom = true;
+      if ((exitAlly>exitRuns || goAheadInExitBottom) && finalAlly - finalRuns <= 0) leadLost = true;
+      if (finalAlly - finalRuns >= 0) comeback = true;
+      for (var j=exitInning+1; j<=INNINGS; j++){
+        finalRuns += allyInningRuns();
+        if ((exitAlly>exitRuns || goAheadInExitBottom) && finalAlly - finalRuns <= 0) leadLost = true;
+        if (finalAlly - finalRuns >= 0) comeback = true;
+        if (j>=INNINGS && finalAlly > finalRuns) break; // 9回裏なし
+        finalAlly += allyInningRuns();
+        if ((exitAlly>exitRuns || goAheadInExitBottom) && finalAlly - finalRuns <= 0) leadLost = true;
+        if (finalAlly - finalRuns >= 0) comeback = true;
+      }
+    }
+    var team = finalAlly>finalRuns ? 'win' : (finalAlly<finalRuns ? 'loss' : 'draw');
+    var decision = 'none', reason = '';
+    if (!knockedOutFlag){
+      // 投げ切った場合：最終スコアどおり（引き分けは勝敗なし）
+      if (team==='win'){ decision='win'; reason='最後まで投げ切ってチームが勝ったため、勝ち投手です。'; }
+      else if (team==='loss'){ decision='loss'; reason='最後まで投げ切ってチームが負けたため、負け投手です。'; }
+      else reason='試合は引き分けのため、勝敗なしです。';
+    } else if (team==='win'){
+      if (exitAlly>exitRuns && totalOuts>=15 && !leadLost){ decision='win'; reason='リードしたまま降板し、そのままチームが勝ったため、勝ち投手です。'; }
+      else if (exitAlly===exitRuns && goAheadInExitBottom && totalOuts>=15 && !leadLost){ decision='win'; reason='降板した回の裏に味方が勝ち越し、そのまま勝ったため、勝ち投手です。'; }
+      else if (exitAlly>exitRuns && totalOuts<15) reason='リードで降板しましたが、投球回が勝ち投手の条件に届かず、勝敗なしです。';
+      else if (leadLost) reason='降板後に同点・逆転を許したため、勝敗なしです（チームは勝ちました）。';
+      else reason='降板後に味方が逆転して勝ったため、勝敗なしです。';
+    } else if (team==='loss'){
+      if (exitRuns>exitAlly && !comeback){ decision='loss'; reason='ビハインドのまま降板し、そのままチームが負けたため、負け投手です。'; }
+      else if (exitRuns>exitAlly && comeback) reason='降板後に味方が追いついたため、勝敗なしです（チームは負けました）。';
+      else reason='降板後に逆転を許して負けたため、勝敗なしです。';
+    } else {
+      reason='試合は引き分けのため、勝敗なしです。';
+    }
+    return {decision:decision, team:team, reason:reason,
+      exitAlly:exitAlly, exitRuns:exitRuns, finalAlly:finalAlly, finalRuns:finalRuns};
+  }
   function finish(){
     if (finished) return; finished=true;
     clearInterval(timer);
     document.body.classList.remove('qg-playing');
     $('qg-game').hidden=true;
     $('qg-result').hidden=false;
-    var result = allyRuns>runs ? 'win' : (allyRuns<runs ? 'loss' : 'draw');
-    var resultLabel = result==='win' ? '勝利投手' : (result==='loss' ? '敗戦投手' : '引き分け');
-    var title = titleFor(runs, hits, result, knockedOutFlag);
+    var dec = decideResult();
+    var result = dec.decision; // 'win' | 'loss' | 'none'（投手成績に分けは作らない）
+    var resultLabel = result==='win' ? '勝利投手' : (result==='loss' ? '敗戦投手' : '勝敗なし');
+    var title = titleFor(runs, hits, dec.team, knockedOutFlag);
     $('qg-title').textContent = quit ? '途中降板（辞めました）' : ('称号：' + title + '／' + resultLabel);
-    $('qg-result-score').textContent = '味方 ' + allyRuns + ' - ' + runs + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）';
-    var note = '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・与四球' + walks + '・奪三振' + strikeouts + '。';
+    $('qg-result-score').textContent = knockedOutFlag && !quit
+      ? '降板時 味方 ' + dec.exitAlly + ' - ' + dec.exitRuns + ' 相手 → 最終 味方 ' + dec.finalAlly + ' - ' + dec.finalRuns + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）'
+      : '味方 ' + dec.finalAlly + ' - ' + dec.finalRuns + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）';
+    var note = (quit ? '' : dec.reason) + '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・与四球' + walks + '・奪三振' + strikeouts + '。';
     var st = ensureSeason(load());
     delete st.inProgress;
     st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-120);
@@ -876,7 +928,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var seasonNote = ''; var seasonEnded = false; var seasonSummary = ''; var seasonAwards = []; var shareStats = null; var shareSeasonNumber = 0; var retired = false; var careerSnapshot = null;
     var finishedSeasonStats = null; var finishedSeasonNumber = 0;
     // この試合の成績（試合／シーズン／通算の3階層表示用。Ikeda 2026-12-27）
-    var gameStats = {games:1, wins:result==='win'?1:0, losses:result==='loss'?1:0, draws:result==='draw'?1:0,
+    var gameStats = {games:1, wins:result==='win'?1:0, losses:result==='loss'?1:0, draws:0,
       outs:totalOuts, runs:runs, hits:hits, homers:homers, strikeouts:strikeouts,
       correct:correct, batters:batters, walks:walks};
     if (quit) {
@@ -902,7 +954,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       [st.season.stats, st.career.stats].forEach(function(stats){
         stats.games++; stats.outs+=totalOuts; stats.runs+=runs; stats.hits+=hits;
         stats.homers+=homers; stats.strikeouts+=strikeouts; stats.correct+=correct; stats.batters+=batters; stats.walks=(stats.walks||0)+walks;
-        if (result==='win') stats.wins++; else if (result==='loss') stats.losses++; else stats.draws++;
+        if (result==='win') stats.wins++; else if (result==='loss') stats.losses++; // 勝敗なしは分けに数えない
       });
       seasonNote = '<p><strong>今シーズン（'+st.season.number+'シーズン目）</strong>：'
         + st.season.stats.games + '試合登板／' + SEASON_GAMES + '試合</p>';
@@ -936,7 +988,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         // 20シーズンで引退（Ikeda 2026-12-27）。既に超えているデータも次のシーズン終了で引退し、破綻しない。
         retired = finished.number >= CAREER_SEASONS;
         seasonNote += '<p><strong>シーズン終了！</strong> ' + finished.number + 'シーズン目は'
-          + finished.stats.wins + '勝' + finished.stats.losses + '敗' + finished.stats.draws + '分、勝率' + winPctText(finished.stats)
+          + finished.stats.wins + '勝' + finished.stats.losses + '敗' + Math.max(0,finished.stats.games-finished.stats.wins-finished.stats.losses) + '勝敗なし、勝率' + winPctText(finished.stats)
           + '、防御率' + eraText(finished.stats) + '、WHIP' + whipText(finished.stats)
           + 'でした。' + (retired ? '' : '次の試合から' + (finished.number+1) + 'シーズン目が始まります。') + '</p>'
           + '<p style="background:#fff8e1;border:2px solid #c9a227;border-radius:12px;padding:12px 16px;text-align:center;color:#2b2126;">🏆 <strong>タイトル発表</strong><br>'
@@ -949,7 +1001,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
           seasonNote += '<p style="background:#12283f;border:3px solid #c9a227;border-radius:14px;padding:16px;text-align:center;color:#fff;">'
             + '⚾ <strong style="font-size:1.3em;">引退</strong><br>'
             + finished.number + 'シーズン、お疲れさまでした。<br>'
-            + '通算 ' + careerSnapshot.wins + '勝' + careerSnapshot.losses + '敗' + careerSnapshot.draws + '分'
+            + '通算 ' + careerSnapshot.wins + '勝' + careerSnapshot.losses + '敗' + Math.max(0,careerSnapshot.games-careerSnapshot.wins-careerSnapshot.losses) + '勝敗なし'
             + '・勝率' + winPctText(careerSnapshot) + '・防御率' + eraText(careerSnapshot)
             + '・WHIP' + whipText(careerSnapshot) + '・奪三振' + careerSnapshot.strikeouts + '<br>'
             + '次の試合からは、新しい投手として1シーズン目から始まります。</p>';
@@ -975,7 +1027,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       st.lastGame = {games:gameStats.games, wins:gameStats.wins, losses:gameStats.losses, draws:gameStats.draws,
         outs:gameStats.outs, runs:gameStats.runs, hits:gameStats.hits, homers:gameStats.homers,
         strikeouts:gameStats.strikeouts, correct:gameStats.correct, batters:gameStats.batters, walks:gameStats.walks,
-        allyRuns:allyRuns, date:todayKey(), seasonNumber:seasonPos.number, seasonGame:seasonPos.game};
+        allyRuns:dec.finalAlly, date:todayKey(), seasonNumber:seasonPos.number, seasonGame:seasonPos.game};
       if (ptsParts.length) note += 'ぱぐスタPを獲得しました（' + ptsParts.join('・') + '）。';
       else if (result==='win' || qs || hqs) note += 'ぱぐスタPの付与条件を満たしました。';
       save(st);
@@ -1021,14 +1073,14 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       + seasonTable + careerTable
       + (retired ? '<p style="text-align:center;">新しい投手の1シーズン目が、次の試合から始まります。</p>' : '');
     if (!shareStats) { shareStats = st.season.stats; shareSeasonNumber = st.season.number; }
-    var text = '野球クイズ「'+modeLabel+'」で味方'+allyRuns+'-'+runs+'相手、'+resultLabel+'・称号は「'+title+'」でした！ #野球クイズ #プロ野球';
+    var text = '野球クイズ「'+modeLabel+'」で味方'+dec.finalAlly+'-'+dec.finalRuns+'相手、'+resultLabel+'・称号は「'+title+'」でした！ #野球クイズ #プロ野球';
     if (retired) {
       text = '野球クイズ「'+modeLabel+'」で' + shareSeasonNumber + 'シーズン投げて引退しました！通算'
-        + shareStats.wins + '勝' + shareStats.losses + '敗' + shareStats.draws + '分・防御率' + eraText(shareStats)
+        + shareStats.wins + '勝' + shareStats.losses + '敗' + Math.max(0,shareStats.games-shareStats.wins-shareStats.losses) + '勝敗なし・防御率' + eraText(shareStats)
         + '・WHIP' + whipText(shareStats) + '・奪三振' + shareStats.strikeouts + 'でした！ #野球クイズ #プロ野球';
     } else if (seasonEnded) {
       text = '野球クイズ「'+modeLabel+'」' + shareSeasonNumber + 'シーズン終了！'
-        + shareStats.wins + '勝' + shareStats.losses + '敗' + shareStats.draws + '分・防御率' + eraText(shareStats)
+        + shareStats.wins + '勝' + shareStats.losses + '敗' + Math.max(0,shareStats.games-shareStats.wins-shareStats.losses) + '勝敗なし・防御率' + eraText(shareStats)
         + '・WHIP' + whipText(shareStats) + '・奪三振' + shareStats.strikeouts
         + (seasonAwards.length
             ? '、獲得タイトルは' + seasonAwards.map(function(a){ return '「'+a+'」'; }).join('') + 'でした！'
@@ -1059,7 +1111,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         ctx.font = 'bold 44px sans-serif';
         ctx.fillText(retired ? shareSeasonNumber + 'シーズン・引退投手の通算成績' : shareSeasonNumber + 'シーズン目の成績', 600, 200);
         ctx.font = '40px sans-serif';
-        ctx.fillText(shareStats.wins + '勝 ' + shareStats.losses + '敗 ' + shareStats.draws + '分　勝率 ' + winPctText(shareStats), 600, 290);
+        ctx.fillText(shareStats.wins + '勝 ' + shareStats.losses + '敗 ' + Math.max(0,shareStats.games-shareStats.wins-shareStats.losses) + '勝敗なし　勝率 ' + winPctText(shareStats), 600, 290);
         ctx.fillText('防御率 ' + eraText(shareStats) + '　WHIP ' + whipText(shareStats) + '　奪三振 ' + shareStats.strikeouts, 600, 360);
         ctx.fillText('投球回 ' + inningsText(shareStats.outs) + '　失点 ' + shareStats.runs, 600, 430);
         if (seasonAwards.length) {
