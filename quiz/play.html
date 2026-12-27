@@ -257,7 +257,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
     <div id="qg-season"></div>
     <ul>
-      <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解するとゲッツーで一気に2アウト取れます。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなりやすくなります。</li>
+      <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解すると、ゲッツーで一気に2アウト取れることもあります。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなりやすくなります。</li>
       <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。</li>
       <li>打者一人ごとに、結果と解説がカットインで出ます。下部の左で中断、右で次へ進めます。時間バーの上には今季の投手成績が出て、1問ごとに更新されます。</li>
       <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
@@ -345,7 +345,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var KEY = 'pagusta-quiz-game-v1';
   var INNINGS = 9, SEASON_GAMES = 25, CAREER_SEASONS = 20;
   // 内部の時間区分（公開面には出さない）
-  var T_DOUBLEPLAY = 3000, T_STRIKEOUT = 5000, T_SURE_OUT = 8000, T_MID = 16000, T_LATE = 24000, T_LIMIT = 42000;
+  var T_DOUBLEPLAY = 2000, T_STRIKEOUT = 3000, T_SURE_OUT = 8000, T_MID = 16000, T_LATE = 24000, T_LIMIT = 42000;
   function $(id){ return document.getElementById(id); }
   function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
   function save(st){ try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e){} }
@@ -742,9 +742,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (ok){
       correct++;
       // 正解時の回答時間判定（内部設定、Ikeda 2026-12-27。秒数・確率は公開面に出さない）
-      // 速答のゲッツー・三振条件は従来どおり維持する。
-      if (ms<=T_DOUBLEPLAY && bases[0] && outs<2){
-        // 一塁走者あり・2アウト未満で特に速い正解はゲッツー（2アウト、一塁走者消去、奪三振には数えない）
+      // 速答は三振。一塁走者あり・2アウト未満で特に速いときだけ、抽選でゲッツーになることもある。
+      if (ms<=T_DOUBLEPLAY && bases[0] && outs<2 && Math.random()<0.3){
+        // ゲッツー（2アウト、一塁走者消去、奪三振には数えない）
         outs+=2; totalOuts+=2; bases[0]=false; isOut=true; play='ゲッツー！ダブルプレー！';
       }
       else if (ms<=T_STRIKEOUT){ outs++; totalOuts++; strikeouts++; isOut=true; play=STRIKEOUT_PLAYS[Math.floor(Math.random()*STRIKEOUT_PLAYS.length)]; }
