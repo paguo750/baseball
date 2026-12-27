@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-seibu-genda-sosuke-shortstop-uzr-tonogen-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:00:00+09:00</news:publication_date>
+      <news:title>西武・源田壮亮、遊撃UZR11.5で12球団断トツも打率.218と悔しい1年　瞬発力と盗塁を取り戻し、外崎修汰との「トノゲン」復活へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-giants-taisei-sugano-tomoyuki-return-giants-burden.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:00:00+09:00</news:publication_date>
+      <news:title>巨人・大勢、菅野智之の巨人復帰に感激「ジャイアンツを背負える選手にならないといけない」　入団1年目から受けた熱い言葉と、年の瀬の自主トレ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-ohtani-lockout-dh-first-salary-cap-veteran-plan.html</loc>
     <news:news>
       <news:publication>
