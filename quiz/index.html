@@ -98,6 +98,13 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-continue-btn.is-disabled small { opacity:.85; }
 .qg-entry-status { margin:10px 2px 0; font-weight:700; color:#2b2126; }
 .hero .qg-entry { max-width:760px; }
+.qg-entry-record { margin:10px 2px 0; text-align:right; }
+.qg-entry-record a { display:inline-block; font-weight:800; color:#12283f; background:#fff8e1; border:2px solid #c9a227; border-radius:999px; padding:8px 18px; text-decoration:none; }
+.qg-entry-record a:hover { background:#f3e9dc; }
+.qg-record-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:10px 0; }
+.qg-record-item { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:12px; padding:10px 12px; }
+.qg-record-item b { display:block; font-size:1.25rem; color:#12283f; }
+.qg-record-item span { font-size:.88rem; font-weight:700; color:#6b6259; }
 .hero .qg-entry-status { color:#eaf2f8; }
 @media (max-width:640px){
   .qg-entry-actions { grid-template-columns:1fr; gap:10px; }
@@ -252,6 +259,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         <a class="qg-start-btn" href="play.html?mode=challenge&new=1">⚾ ゲームを始める（はじめから）<small>登録不要・この端末に記録が保存されます</small></a>
         <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
       </div>
+      <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
       <p class="qg-entry-status">中断中の試合はありません。はじめから投げられます。</p>
     </div>
   </div>
