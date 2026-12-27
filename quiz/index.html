@@ -101,6 +101,20 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-entry-record { margin:10px 2px 0; text-align:right; }
 .qg-entry-record a { display:inline-block; font-weight:800; color:#12283f; background:#fff8e1; border:2px solid #c9a227; border-radius:999px; padding:8px 18px; text-decoration:none; }
 .qg-entry-record a:hover { background:#f3e9dc; }
+/* レベル選択（初級・中級・上級＋隠れステージ超級。Ikeda 2026-12-27） */
+.qg-level { background:#fffdf8; color:#2b2126; border:2px solid #c9a227; border-radius:14px; padding:12px 14px; margin:14px 0 10px; max-width:760px; }
+.qg-level-title { margin:0 0 8px; font-weight:900; color:#12283f; }
+.qg-level-btns { display:grid; grid-template-columns:repeat(auto-fit,minmax(118px,1fr)); gap:10px; }
+.qg-level-btn { border:2px solid #12283f; background:#fffdf8; color:#12283f; border-radius:12px; padding:10px 8px; cursor:pointer; font-size:1.08rem; font-weight:900; line-height:1.35; }
+.qg-level-btn small { display:block; font-size:.76rem; font-weight:700; opacity:.85; margin-top:2px; }
+.qg-level-btn:hover:not(:disabled) { background:#f3e9dc; }
+.qg-level-btn.is-selected { background:linear-gradient(135deg,#c0392b,#922b21); border-color:#922b21; color:#fff; box-shadow:0 8px 18px rgba(192,57,43,.32); }
+.qg-level-btn.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
+.qg-level-btn.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
+.qg-level-btn.is-super.is-selected { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-level-status { margin:9px 2px 0; font-weight:700; color:#2b2126; font-size:.94rem; line-height:1.55; }
+body .hero .qg-level p.qg-level-title { color:#12283f; }
+body .hero .qg-level p.qg-level-status { color:#2b2126; }
 .qg-record-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:10px 0; }
 .qg-record-item { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:12px; padding:10px 12px; }
 .qg-record-item b { display:block; font-size:1.25rem; color:#12283f; }
@@ -234,7 +248,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   body.qg-playing .quiz-next{ padding:10px 28px; }
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "「目指せ！野球知識最強投手」はどんなゲームですか？", "acceptedAnswer": {"@type": "Answer", "text": "あなたがピッチャーになって、クイズの打者を抑えるゲームです。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。1シーズン25試合を投げて、シーズン成績と通算成績を積み上げます。問題は全カテゴリからランダムな打順で出ます。"}}, {"@type": "Question", "name": "失点や記録はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。"}}, {"@type": "Question", "name": "途中でやめた試合は続きから再開できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。試合の途中状態がこの端末に保存されるので、次に開いたときにイニング・アウト・走者・スコアの続きから再開できます。最初からやり直すこともできます。"}}, {"@type": "Question", "name": "ぱぐスタPはもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "勝ち投手になると1P、QS達成で1P、HQS達成で1PのぱぐスタPが付きます。そのほかぱぐスタPミッションの各項目でも受け取れます。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "「目指せ！野球知識最強投手」はどんなゲームですか？", "acceptedAnswer": {"@type": "Answer", "text": "あなたがピッチャーになって、クイズの打者を抑えるゲームです。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。1シーズン25試合を投げて、シーズン成績と通算成績を積み上げます。問題は全カテゴリからランダムな打順で出ます。"}}, {"@type": "Question", "name": "失点や記録はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。"}}, {"@type": "Question", "name": "途中でやめた試合は続きから再開できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。試合の途中状態がこの端末に保存されるので、次に開いたときにイニング・アウト・走者・スコアの続きから再開できます。最初からやり直すこともできます。"}}, {"@type": "Question", "name": "レベルはどうやって上がりますか？", "acceptedAnswer": {"@type": "Answer", "text": "最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増え、成績にはレベルが残ります。"}}, {"@type": "Question", "name": "ぱぐスタPはもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "勝ち投手になると1P、QS達成で1P、HQS達成で1PのぱぐスタPが付きます。そのほかぱぐスタPミッションの各項目でも受け取れます。"}}]}</script>
 </head>
 <body>
 <header class="hb hb--navy">
@@ -255,6 +269,75 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <span class="badge">野球クイズ・試作</span>
     <h1>野球クイズ（試作）</h1>
     <p><strong>要点：</strong>選手名鑑・記録・ドラフト・甲子園・キャンプ・順位表・指標解説など、ニュース記事以外のサイト内情報をもとにした4択クイズのゲームです。各問題の解説から根拠ページへ進めます。ピッチャーになって打者を抑えるゲーム「目指せ！野球知識最強投手」（試作）です。試作のため、仕様は予告なく変更される場合があります。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。シーズンを通して投げ続け、最強投手を目指します。</p>
+    <div class="qg-level" data-qg-level></div>
+<script>
+(function(){
+  var LEVELS=[
+    {id:'beginner',label:'初級',note:'易しい問題が中心',lockedNote:'易しい問題が中心'},
+    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級を3シーズン完走で解放'},
+    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級を3シーズン完走で解放'},
+    {id:'super',label:'超級',note:'全ての難易度から出題',lockedNote:'隠れステージ'}];
+  var LABEL={}; LEVELS.forEach(function(l){ LABEL[l.id]=l.label; });
+  function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
+  function save(st){ try { localStorage.setItem('pagusta-quiz-game-v1', JSON.stringify(st)); } catch(e){} }
+  function ensureLevel(st){
+    if (!st.level || typeof st.level !== 'object') {
+      // 既存プレイヤーの引き継ぎ：これまでの完走シーズンは初級完走として数える
+      var done=0;
+      if (st.career && Array.isArray(st.career.seasons)) done+=st.career.seasons.length;
+      (st.retiredCareers||[]).forEach(function(rc){ if (Array.isArray(rc.seasonList)) done+=rc.seasonList.length; });
+      st.level={selected:'beginner',completed:{beginner:done,intermediate:0,advanced:0,super:0},advancedFeat:false,superUnlocked:false};
+    }
+    var lv=st.level; lv.completed=lv.completed||{};
+    ['beginner','intermediate','advanced','super'].forEach(function(k){ if (typeof lv.completed[k]!=='number') lv.completed[k]=0; });
+    lv.unlocked=['beginner'];
+    if (lv.completed.beginner>=3) lv.unlocked.push('intermediate');
+    if (lv.completed.intermediate>=3) lv.unlocked.push('advanced');
+    if (lv.superUnlocked) lv.unlocked.push('super');
+    if (lv.unlocked.indexOf(lv.selected)<0) lv.selected='beginner';
+    return lv;
+  }
+  function render(){
+    var st=load(), lv=ensureLevel(st); save(st);
+    var seasonLevel=(st.season && st.season.level) || 'beginner';
+    var seasonGames=(st.season && st.season.stats && st.season.stats.games) || 0;
+    var html='<p class="qg-level-title">🎚 レベルを選ぶ</p><div class="qg-level-btns">';
+    LEVELS.forEach(function(l){
+      if (l.id==='super' && lv.unlocked.indexOf('super')<0) return; // 隠れステージは出現まで出さない
+      var locked=lv.unlocked.indexOf(l.id)<0;
+      html+='<button type="button" class="qg-level-btn'+(l.id==='super'?' is-super':'')+(lv.selected===l.id?' is-selected':'')+(locked?' is-locked':'')+'"'
+        +' data-level="'+l.id+'"'+(locked?' disabled aria-disabled="true"':'')+'>'+l.label
+        +'<small>'+(locked?l.lockedNote:l.note)+'</small></button>';
+    });
+    html+='</div>';
+    var next='';
+    if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走。';
+    else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走。';
+    html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
+      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。選んだレベルは次のシーズンから反映されます。':'始まります。')
+      +(next?' '+next:'')+'</p>';
+    Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
+    Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
+      b.addEventListener('click', function(){
+        var st2=load(), lv2=ensureLevel(st2), id=b.getAttribute('data-level');
+        if (lv2.unlocked.indexOf(id)<0) return;
+        lv2.selected=id;
+        if (st2.season && !(st2.season.stats && st2.season.stats.games)) st2.season.level=id;
+        save(st2); render();
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('a.qg-start-btn'), function(a){
+      try {
+        var u=new URL(a.getAttribute('href'), location.href);
+        u.searchParams.set('level', lv.selected);
+        a.setAttribute('href', u.pathname.split('/').pop()+u.search);
+      } catch(e){}
+    });
+  }
+  if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', render);
+  else render();
+})();
+</script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
         <a class="qg-start-btn" href="play.html?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>登録不要・この端末に記録が保存されます</small></a>
@@ -275,6 +358,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>不正解と時間切れは長打（二塁打・三塁打・ホームランのいずれか）。走者はヒットで進み、ホームに帰ると失点になります。たまに強打者が登場し、その打者だけ手強い問題が出ます。不正解が積み重なると怪我をしやすくなり、怪我をすると数試合離脱します。</li>
       <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。また、失点でもピッチャー交代で、1〜5回の区間で累計5失点以上、6・7回の区間で累計2失点以上、8・9回の区間で累計1失点以上すると交代です。味方打線も点を取ってくれるので、勝敗が決まります。結果の称号はXでシェアしたり、文章をコピーしたりできます。シーズンを投げ切るとタイトル発表があり、最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞の獲得が決まります。成績が良いほどタイトルを取りやすくなります。シーズン成績を画像で保存もできます。20シーズン投げると引退し、その後は新しい投手として始められます。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が積み上がります。途中で中断しても、次に開いたときに続きから再開できます。</li>
+      <li>レベルは初級・中級・上級の3段階で、最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増えます。</li>
       <li><strong>ぱぐスタPがもらえます。</strong>勝ち投手になると1ポイント、QS（クオリティ・スタート）達成で1ポイント、HQS（ハイクオリティ・スタート）達成で1ポイントが付きます。</li>
       <li>各問題の解説から、記録・名鑑・甲子園などの関連ページへ復習に進めます。</li>
     </ul>
@@ -298,6 +382,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <p>この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。</p>
     <h3>途中でやめた試合は続きから再開できますか？</h3>
     <p>はい。試合の途中状態がこの端末に保存されるので、次に開いたときにイニング・アウト・走者・スコアの続きから再開できます。最初からやり直すこともできます。</p>
+    <h3>レベルはどうやって上がりますか？</h3>
+    <p>最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増え、成績にはレベルが残ります。</p>
     <h3>ぱぐスタPはもらえますか？</h3>
     <p>勝ち投手になると1P、QS達成で1P、HQS達成で1PのぱぐスタPが付きます。そのほか<a href="/points/missions/">ぱぐスタPミッション</a>の各項目でも受け取れます。</p>
   </section>
@@ -316,7 +402,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     }
     var ip = st.inProgress;
     if (ip && typeof ip.inning === 'number' && Array.isArray(ip.questionKeys) && ip.questionKeys.length) {
-      var detail = ip.inning + '回表・味方 ' + ip.allyRuns + ' - ' + ip.runs + ' 相手'
+      var LVL={beginner:'初級',intermediate:'中級',advanced:'上級',super:'超級'};
+      var detail = (ip.level && LVL[ip.level] ? LVL[ip.level]+'・' : '') + ip.inning + '回表・味方 ' + ip.allyRuns + ' - ' + ip.runs + ' 相手'
         + (ip.seasonNumber ? '・' + ip.seasonNumber + 'シーズン目' + ip.seasonGame + '試合目' : '');
       document.querySelectorAll('.qg-continue-btn').forEach(function(a){
         a.classList.remove('is-disabled');
