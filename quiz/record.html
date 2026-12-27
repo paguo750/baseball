@@ -290,6 +290,11 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   }
   function item(label, value){ return '<div class="qg-record-item"><span>'+label+'</span><b>'+value+'</b></div>'; }
   var st = load();
+  if ((st.injuryOut || 0) > 0) {
+    Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
+      p.textContent = '🏥 怪我で離脱中です（あと' + st.injuryOut + '試合）。ゲーム画面で休養して復帰できます。';
+    });
+  }
   var ip = (st.inProgress && typeof st.inProgress.inning === 'number'
     && Array.isArray(st.inProgress.questionKeys) && st.inProgress.questionKeys.length) ? st.inProgress : null;
   var season = (st.season && typeof st.season === 'object') ? st.season : null;
