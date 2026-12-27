@@ -355,7 +355,9 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     var st=load(), lv=ensureLevel(st); save(st);
     var seasonLevel=(st.season && st.season.level) || 'beginner';
     var seasonGames=(st.season && st.season.stats && st.season.stats.games) || 0;
+    var hasSeason=!!(st.season && (seasonGames>0 || (st.season.number||1)>1));
     var status='新しい選手で、1シーズン目から始まります。今の選手の記録は残りますが、進行中の試合・シーズンは終わります。レベルを選んでください。';
+    if (hasSeason) status+=' 今のシーズン（'+LABEL[seasonLevel]+'・'+(st.season.number||1)+'シーズン目）は、レベルが解放されても終わりません。続けたい場合は下の「シーズンをつづける」からどうぞ。';
     document.getElementById('qg-level-page-status').textContent=status;
     var html='';
     LEVELS.forEach(function(l){
@@ -373,7 +375,15 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級で好投を続けるか、シーズンを投げ切ると解放されます。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級で好投を続けるか、シーズンを投げ切ると解放されます。';
     document.getElementById('qg-level-page-note').textContent=next;
-    if (st.inProgress) document.getElementById('qg-level-continue').hidden=false;
+    var cont=document.getElementById('qg-level-continue');
+    if (st.inProgress) cont.hidden=false;
+    else if (hasSeason) {
+      var ca=cont.querySelector('a');
+      if ((st.injuryOut||0)>0) { ca.href='play.html'; ca.textContent='▶ ゲーム画面で休養する（今のシーズンはそのまま残ります）'; }
+      else { ca.href='play.html?new=1&mode=challenge&level='+seasonLevel;
+        ca.textContent='▶ シーズンをつづける（'+LABEL[seasonLevel]+'・'+(st.season.number||1)+'シーズン目、次の試合へ）'; }
+      cont.hidden=false;
+    }
   }
   if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', render);
   else render();
