@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-gurriel-dominican-winter-league-oblique-injury.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:00:00+09:00</news:publication_date>
+      <news:title>元DeNA契約のグリエル、ドミニカ冬季リーグで打率.484と好調も腹斜筋を痛めて残り全休　メジャー復帰へのアピールが負傷で中断</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-dena-inoue-ayato-overseas-challenge-free-agent.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:00:00+09:00</news:publication_date>
+      <news:title>DeNA戦力外・井上絢登、台湾・メキシコ含む海外挑戦も視野に1月めどで新天地決定へ　1軍3試合の3年目から「可能性がある限り挑戦」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-hanshin-tateishi-masahiro-6kg-gain-third-base.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・立石正広、オフに6キロ増量で三塁レギュラー奪取へ「食べるのも練習」　38試合・打率.192の1年目から、メジャー89発ウィズダムとの競争に挑む</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-agekke-kikuchi-ryuga-10-players-leave-156km.html</loc>
     <news:news>
       <news:publication>
