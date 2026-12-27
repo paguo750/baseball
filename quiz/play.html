@@ -1119,12 +1119,11 @@ window.QGLegend = (function(){
       else if (ms<=T_STRIKEOUT){ outs++; totalOuts++; strikeouts++; isOut=true; play=STRIKEOUT_PLAYS[Math.floor(Math.random()*STRIKEOUT_PLAYS.length)]; }
       else if (ms<T_SURE_OUT){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
       else if (ms<T_MID){
-        // 少し時間がかかっても、たいていはアウト。四球・ヒットもたまに出る
-        // （バランス緩和 Ikeda 2026-12-27：正解時の出塁判定を緩めた。確率は公開面に出さない）
+        // 少し時間がかかった正解の判定（Ikeda 2026-12-27。全レベル共通の割合で、
+        // レベル別の上乗せはしない。確率は公開面に出さない）
         var roll1 = Math.random();
-        var out1 = Math.min(0.97, 0.9 + tune.outAdd);
-        if (roll1<out1){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
-        else if (roll1<out1+0.05){ walks++; isWalk=true; scored=advanceWalk(); play='フォアボール…'; }
+        if (roll1<0.50){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+        else if (roll1<0.70){ walks++; isWalk=true; scored=advanceWalk(); play='フォアボール…'; }
         else { hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
       }
       else if (ms<T_LATE){
