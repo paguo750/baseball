@@ -159,7 +159,13 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-feedback-actions .qg-quit { flex:0 0 auto; }
 .qg-feedback-actions .quiz-next { flex:0 0 auto; border:0; cursor:pointer; font-size:1rem; }
 @keyframes qgResultCutin { 0%{transform:translateX(46%) rotate(1.5deg);opacity:0;} 100%{transform:translateX(0) rotate(0);opacity:1;} }
-@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-feedback-panel{animation:none;} }
+/* 強打者登場カットイン（Ikeda 2026-12-27） */
+#qg-slugger { position:fixed; inset:0; z-index:55; display:flex; align-items:center; justify-content:center; pointer-events:none; }
+#qg-slugger[hidden] { display:none; }
+.qg-slugger-band { width:120%; padding:18px 10px; text-align:center; background:linear-gradient(90deg,#7f1d1d,#dc2626 30%,#f59e0b 50%,#dc2626 70%,#7f1d1d); color:#fff; font-size:clamp(1.7rem,7vw,2.8rem); font-weight:900; letter-spacing:.14em; text-shadow:0 3px 0 rgba(0,0,0,.35); box-shadow:0 14px 40px rgba(0,0,0,.45); transform:rotate(-4deg); animation:qgSlugger .5s ease both; }
+.qg-slugger-band small { display:block; font-size:clamp(.85rem,3.4vw,1.05rem); letter-spacing:.2em; margin-top:4px; }
+@keyframes qgSlugger { 0%{transform:translateX(-70%) rotate(-4deg);opacity:0;} 55%{transform:translateX(3%) rotate(-4deg);opacity:1;} 100%{transform:translateX(0) rotate(-4deg);opacity:1;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-feedback-panel,.qg-slugger-band{animation:none;} }
 .qg-resume { border:2px solid #c9a227; background:#fff8e1; color:#2b2126; border-radius:14px; padding:14px 16px; margin:0 0 14px; }
 .qg-resume p { margin:0 0 10px; color:#2b2126; font-weight:700; }
 .qg-resume .qg-resume-btn { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:11px 26px; border-radius:999px; text-decoration:none; margin-right:10px; }
@@ -236,7 +242,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <div id="qg-season"></div>
     <ul>
       <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解するとゲッツーで一気に2アウト取れます。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなりやすくなります。残り時間はバーで分かります。</li>
-      <li>不正解と時間切れは長打（二塁打・三塁打・ホームランのいずれか）。走者はヒットで進み、ホームに帰ると失点になります。</li>
+      <li>不正解と時間切れは長打（二塁打・三塁打・ホームランのいずれか）。走者はヒットで進み、ホームに帰ると失点になります。たまに強打者が登場し、その打者だけ手強い問題が出ます。</li>
       <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。味方打線も点を取ってくれるので、勝敗が決まります。結果の称号はXでシェアしたり、文章をコピーしたりできます。シーズンを投げ切ると表彰があり、シーズン成績を画像で保存もできます。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が積み上がります。途中で中断しても、次に開いたときに続きから再開できます。</li>
       <li><strong>ぱぐスタPがもらえます。</strong>勝ち投手になると1ポイント、QS（クオリティ・スタート）達成で1ポイント、HQS（ハイクオリティ・スタート）達成で1ポイントが付きます。</li>
