@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-giants-oda-shoki-development-posting-seven-years.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T23:00:00+09:00</news:publication_date>
+      <news:title>巨人ドラ1・織田翔希の育て方とメジャー移籍時期　村田真一氏は「焦らせる必要はない」、小林至氏はポスティング本命「7年後のオフ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-makihara-matsui-nagashima-common-cs-hanshin-softbank.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T23:00:00+09:00</news:publication_date>
+      <news:title>槙原寛己氏、巨人・松井秀喜新監督は「高橋由伸だと思っていた」　長嶋茂雄さんとの共通点とCS存続論「阪神はDeNAに勝ってもソフトバンクに負けてますよ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-emoto-takenori-mlb-dekasegi-murakami-okamoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T23:00:00+09:00</news:publication_date>
+      <news:title>江本孟紀氏、村上宗隆と岡本和真のMLB好成績に「メジャーのレベルが低い」　NPBからの移籍は「単なる出稼ぎ」、大谷翔平と山本由伸が投打No.1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-chikamoto-murakami-awaji-talkshow.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T23:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司と村上頌樹、故郷・淡路島で約800人のファンと交流　近本はアラエスのバットで初スイング本塁打、村上はハワイでクジラ4〜5回</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-rakuten-tatsumi-ryosuke-30th-birthday-golden-glove.html</loc>
     <news:news>
       <news:publication>
