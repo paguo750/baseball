@@ -112,6 +112,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-level-btn.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
 .qg-level-btn.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
 .qg-level-btn.is-super.is-selected { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-level-cards { display:grid; gap:12px; margin:14px 0; max-width:760px; }
+.qg-level-card { display:block; border:2px solid #12283f; background:#fffdf8; color:#12283f; border-radius:16px; padding:16px 18px; text-decoration:none; }
+.qg-level-card:hover { background:#f3e9dc; }
+.qg-level-card .qg-lc-name { font-size:1.5rem; font-weight:900; }
+.qg-level-card small { display:block; font-weight:700; margin-top:4px; color:#2b2126; }
+.qg-level-card.is-selected { border-color:#922b21; box-shadow:0 8px 18px rgba(192,57,43,.28); }
+.qg-level-card.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
+.qg-level-card.is-locked small { color:#6b6259; }
+.qg-level-card.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
+.qg-level-card.is-super small { color:#ffe9a8; }
 .qg-level-status { margin:9px 2px 0; font-weight:700; color:#2b2126; font-size:.94rem; line-height:1.55; }
 body .hero .qg-level p.qg-level-title { color:#12283f; }
 body .hero .qg-level p.qg-level-status { color:#2b2126; }
@@ -314,7 +324,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
-      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。選んだレベルは次のシーズンから反映されます。':'始まります。')
+      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。「はじめから」の難易度選択で選んだレベルは、その試合から反映されます。':'始まります。')
       +(next?' '+next:'')+'</p>';
     Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
@@ -329,6 +339,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     Array.prototype.forEach.call(document.querySelectorAll('a.qg-start-btn'), function(a){
       try {
         var u=new URL(a.getAttribute('href'), location.href);
+        if (u.pathname.indexOf('play.html')<0) return;
         u.searchParams.set('level', lv.selected);
         a.setAttribute('href', u.pathname.split('/').pop()+u.search);
       } catch(e){}
@@ -340,7 +351,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 </script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="play.html?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>登録不要・この端末に記録が保存されます</small></a>
+        <a class="qg-start-btn" href="level.html" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>登録不要・この端末に記録が保存されます</small></a>
         <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
@@ -358,7 +369,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       <li>不正解と時間切れは長打（二塁打・三塁打・ホームランのいずれか）。走者はヒットで進み、ホームに帰ると失点になります。たまに強打者が登場し、その打者だけ手強い問題が出ます。不正解が積み重なると怪我をしやすくなり、怪我をすると数試合離脱します。</li>
       <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。また、失点でもピッチャー交代で、1〜5回の区間で累計5失点以上、6・7回の区間で累計2失点以上、8・9回の区間で累計1失点以上すると交代です。味方打線も点を取ってくれるので、勝敗が決まります。結果の称号はXでシェアしたり、文章をコピーしたりできます。シーズンを投げ切るとタイトル発表があり、最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞の獲得が決まります。成績が良いほどタイトルを取りやすくなります。シーズン成績を画像で保存もできます。20シーズン投げると引退し、その後は新しい投手として始められます。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が積み上がります。途中で中断しても、次に開いたときに続きから再開できます。</li>
-      <li>レベルは初級・中級・上級の3段階で、最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増えます。</li>
+      <li>レベルは初級・中級・上級の3段階で、最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、レベルを選んで始められます。</li>
       <li><strong>ぱぐスタPがもらえます。</strong>勝ち投手になると1ポイント、QS（クオリティ・スタート）達成で1ポイント、HQS（ハイクオリティ・スタート）達成で1ポイントが付きます。</li>
       <li>各問題の解説から、記録・名鑑・甲子園などの関連ページへ復習に進めます。</li>
     </ul>
