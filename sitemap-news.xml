@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-npb-junior-tournament-u12-kumooka-minato-three-home-runs.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニアトーナメント初日にU-12代表組が3本塁打　広島ジュニア雲岡湊は桑田真澄監督の「マン振り」で同点ソロ、阪神ジュニア徳永或飛・高橋琥尚も一発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-lotte-sawada-keisuke-sakakura-fa-compensation-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・澤田圭佑、坂倉将吾FA人的補償の候補に浮上　移籍後最多42試合・11ホールドも、32歳と救援層の厚さがプロテクト判断材料に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-dodgers-rotation-ohtani-health-sasaki-roki-skubal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平の健康と佐々木朗希の安定が鍵　スクバル流出のドジャース先発陣、米紙は「内部の成長が上限を決める」と分析</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-chunichi-kudo-kimiyasu-gum-beard-dialogue-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督、ガムとヒゲは「決まりがなければ選手と話し合い」　ソフトバンク時代は柳田悠岐らの要望で“くちゃくちゃ禁止”条件に解禁</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-rakuten-hiraishi-yosuke-camp-slack-junk-sports.html</loc>
     <news:news>
       <news:publication>
