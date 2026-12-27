@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-abe-shota-tsg-hawks-contract-details-housing.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:00:00+09:00</news:publication_date>
+      <news:title>元オリックス・阿部翔太、台鋼ホークスとの正式契約内容を明かす　住居はマンション用意、年俸は「日本で支配下でやっているくらい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-meikyukai-posting-return-rule-toritan-sato-teruaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:00:00+09:00</news:publication_date>
+      <news:title>ポスティング移籍後に他球団でNPB復帰する現行ルールへ名球会が警鐘　鳥谷敬氏は「選択肢は増えたけどルールは増えていない」、佐藤輝明は速球対応が鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-uehara-koji-sugano-tomoyuki-giants-return-matsui-lineup.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、上原浩治氏は背番号18の空きで「あるかな」と予感　松井秀喜新監督の巨人は投手陣に期待も「打線はもうちょっとほしい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-npb-junior-tournament-u12-kumooka-minato-three-home-runs.html</loc>
     <news:news>
       <news:publication>
