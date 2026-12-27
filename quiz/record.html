@@ -111,6 +111,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-level-btn.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
 .qg-level-btn.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
 .qg-level-btn.is-super.is-selected { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-level-cards { display:grid; gap:12px; margin:14px 0; max-width:760px; }
+.qg-level-card { display:block; border:2px solid #12283f; background:#fffdf8; color:#12283f; border-radius:16px; padding:16px 18px; text-decoration:none; }
+.qg-level-card:hover { background:#f3e9dc; }
+.qg-level-card .qg-lc-name { font-size:1.5rem; font-weight:900; }
+.qg-level-card small { display:block; font-weight:700; margin-top:4px; color:#2b2126; }
+.qg-level-card.is-selected { border-color:#922b21; box-shadow:0 8px 18px rgba(192,57,43,.28); }
+.qg-level-card.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
+.qg-level-card.is-locked small { color:#6b6259; }
+.qg-level-card.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
+.qg-level-card.is-super small { color:#ffe9a8; }
 .qg-level-status { margin:9px 2px 0; font-weight:700; color:#2b2126; font-size:.94rem; line-height:1.55; }
 body .hero .qg-level p.qg-level-title { color:#12283f; }
 body .hero .qg-level p.qg-level-status { color:#2b2126; }
@@ -302,7 +312,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
-      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。選んだレベルは次のシーズンから反映されます。':'始まります。')
+      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。「はじめから」の難易度選択で選んだレベルは、その試合から反映されます。':'始まります。')
       +(next?' '+next:'')+'</p>';
     Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
@@ -317,6 +327,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     Array.prototype.forEach.call(document.querySelectorAll('a.qg-start-btn'), function(a){
       try {
         var u=new URL(a.getAttribute('href'), location.href);
+        if (u.pathname.indexOf('play.html')<0) return;
         u.searchParams.set('level', lv.selected);
         a.setAttribute('href', u.pathname.split('/').pop()+u.search);
       } catch(e){}
@@ -328,7 +339,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 </script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="play.html?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
+        <a class="qg-start-btn" href="level.html" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
         <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
       </div>
       <p class="qg-entry-status">中断中の試合はありません。はじめから投げられます。</p>
