@@ -100,6 +100,20 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-entry-record { margin:10px 2px 0; text-align:right; }
 .qg-entry-record a { display:inline-block; font-weight:800; color:#12283f; background:#fff8e1; border:2px solid #c9a227; border-radius:999px; padding:8px 18px; text-decoration:none; }
 .qg-entry-record a:hover { background:#f3e9dc; }
+/* レベル選択（初級・中級・上級＋隠れステージ超級。Ikeda 2026-12-27） */
+.qg-level { background:#fffdf8; color:#2b2126; border:2px solid #c9a227; border-radius:14px; padding:12px 14px; margin:14px 0 10px; max-width:760px; }
+.qg-level-title { margin:0 0 8px; font-weight:900; color:#12283f; }
+.qg-level-btns { display:grid; grid-template-columns:repeat(auto-fit,minmax(118px,1fr)); gap:10px; }
+.qg-level-btn { border:2px solid #12283f; background:#fffdf8; color:#12283f; border-radius:12px; padding:10px 8px; cursor:pointer; font-size:1.08rem; font-weight:900; line-height:1.35; }
+.qg-level-btn small { display:block; font-size:.76rem; font-weight:700; opacity:.85; margin-top:2px; }
+.qg-level-btn:hover:not(:disabled) { background:#f3e9dc; }
+.qg-level-btn.is-selected { background:linear-gradient(135deg,#c0392b,#922b21); border-color:#922b21; color:#fff; box-shadow:0 8px 18px rgba(192,57,43,.32); }
+.qg-level-btn.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
+.qg-level-btn.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
+.qg-level-btn.is-super.is-selected { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-level-status { margin:9px 2px 0; font-weight:700; color:#2b2126; font-size:.94rem; line-height:1.55; }
+body .hero .qg-level p.qg-level-title { color:#12283f; }
+body .hero .qg-level p.qg-level-status { color:#2b2126; }
 .qg-record-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:10px 0; }
 .qg-record-item { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:12px; padding:10px 12px; }
 .qg-record-item b { display:block; font-size:1.25rem; color:#12283f; }
@@ -247,6 +261,75 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 
   <section class="card" id="qg-start">
     <h2>目指せ！野球知識最強投手（試作）</h2>
+    <div class="qg-level" data-qg-level></div>
+<script>
+(function(){
+  var LEVELS=[
+    {id:'beginner',label:'初級',note:'易しい問題が中心',lockedNote:'易しい問題が中心'},
+    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級を3シーズン完走で解放'},
+    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級を3シーズン完走で解放'},
+    {id:'super',label:'超級',note:'全ての難易度から出題',lockedNote:'隠れステージ'}];
+  var LABEL={}; LEVELS.forEach(function(l){ LABEL[l.id]=l.label; });
+  function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
+  function save(st){ try { localStorage.setItem('pagusta-quiz-game-v1', JSON.stringify(st)); } catch(e){} }
+  function ensureLevel(st){
+    if (!st.level || typeof st.level !== 'object') {
+      // 既存プレイヤーの引き継ぎ：これまでの完走シーズンは初級完走として数える
+      var done=0;
+      if (st.career && Array.isArray(st.career.seasons)) done+=st.career.seasons.length;
+      (st.retiredCareers||[]).forEach(function(rc){ if (Array.isArray(rc.seasonList)) done+=rc.seasonList.length; });
+      st.level={selected:'beginner',completed:{beginner:done,intermediate:0,advanced:0,super:0},advancedFeat:false,superUnlocked:false};
+    }
+    var lv=st.level; lv.completed=lv.completed||{};
+    ['beginner','intermediate','advanced','super'].forEach(function(k){ if (typeof lv.completed[k]!=='number') lv.completed[k]=0; });
+    lv.unlocked=['beginner'];
+    if (lv.completed.beginner>=3) lv.unlocked.push('intermediate');
+    if (lv.completed.intermediate>=3) lv.unlocked.push('advanced');
+    if (lv.superUnlocked) lv.unlocked.push('super');
+    if (lv.unlocked.indexOf(lv.selected)<0) lv.selected='beginner';
+    return lv;
+  }
+  function render(){
+    var st=load(), lv=ensureLevel(st); save(st);
+    var seasonLevel=(st.season && st.season.level) || 'beginner';
+    var seasonGames=(st.season && st.season.stats && st.season.stats.games) || 0;
+    var html='<p class="qg-level-title">🎚 レベルを選ぶ</p><div class="qg-level-btns">';
+    LEVELS.forEach(function(l){
+      if (l.id==='super' && lv.unlocked.indexOf('super')<0) return; // 隠れステージは出現まで出さない
+      var locked=lv.unlocked.indexOf(l.id)<0;
+      html+='<button type="button" class="qg-level-btn'+(l.id==='super'?' is-super':'')+(lv.selected===l.id?' is-selected':'')+(locked?' is-locked':'')+'"'
+        +' data-level="'+l.id+'"'+(locked?' disabled aria-disabled="true"':'')+'>'+l.label
+        +'<small>'+(locked?l.lockedNote:l.note)+'</small></button>';
+    });
+    html+='</div>';
+    var next='';
+    if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走。';
+    else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走。';
+    html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
+      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。選んだレベルは次のシーズンから反映されます。':'始まります。')
+      +(next?' '+next:'')+'</p>';
+    Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
+    Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
+      b.addEventListener('click', function(){
+        var st2=load(), lv2=ensureLevel(st2), id=b.getAttribute('data-level');
+        if (lv2.unlocked.indexOf(id)<0) return;
+        lv2.selected=id;
+        if (st2.season && !(st2.season.stats && st2.season.stats.games)) st2.season.level=id;
+        save(st2); render();
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('a.qg-start-btn'), function(a){
+      try {
+        var u=new URL(a.getAttribute('href'), location.href);
+        u.searchParams.set('level', lv.selected);
+        a.setAttribute('href', u.pathname.split('/').pop()+u.search);
+      } catch(e){}
+    });
+  }
+  if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', render);
+  else render();
+})();
+</script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
         <a class="qg-start-btn" href="?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>全カテゴリからランダムな打順で投げます</small></a>
@@ -268,6 +351,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。また、失点でもピッチャー交代で、1〜5回の区間で累計5失点以上、6・7回の区間で累計2失点以上、8・9回の区間で累計1失点以上すると交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
+      <li>レベルは初級・中級・上級の3段階で、最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増えます。</li>
       <li>シーズン終了時にはタイトル発表があります。最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞は、成績が良いほど取りやすくなります。獲得したタイトルは「つづきからのデータ（投手成績）」ページに残ります。</li>
       <li>途中でやめたいときは「中断して保存」ボタンでいつでも止められます。試合の途中状態が保存され、次に開いたときに続きから再開できます（そのまま閉じても保存されます）。</li>
       <li>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みますが、調べて正解すれば長打を避けやすくなります。答えた後の解説にある「もっと見る」からは、時間を気にせずじっくり見られます。</li>
@@ -392,8 +476,29 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   }
   function emptyStats(){ return {games:0,wins:0,losses:0,draws:0,outs:0,runs:0,hits:0,homers:0,strikeouts:0,correct:0,batters:0,walks:0}; }
   function fillStats(stats){ var e=emptyStats(); for (var k in e) if (typeof stats[k] !== 'number') stats[k]=e[k]; return stats; }
+  var LEVEL_LABEL = {beginner:'初級', intermediate:'中級', advanced:'上級', super:'超級'};
+  function levelLabel(id){ return LEVEL_LABEL[id] || '初級'; }
+  function ensureLevel(st){
+    if (!st.level || typeof st.level !== 'object') {
+      // 既存プレイヤーの引き継ぎ：これまでの完走シーズンは初級完走として数える
+      var done=0;
+      if (st.career && Array.isArray(st.career.seasons)) done+=st.career.seasons.length;
+      (st.retiredCareers||[]).forEach(function(rc){ if (Array.isArray(rc.seasonList)) done+=rc.seasonList.length; });
+      st.level={selected:'beginner',completed:{beginner:done,intermediate:0,advanced:0,super:0},advancedFeat:false,superUnlocked:false};
+    }
+    var lv=st.level; lv.completed=lv.completed||{};
+    ['beginner','intermediate','advanced','super'].forEach(function(k){ if (typeof lv.completed[k]!=='number') lv.completed[k]=0; });
+    lv.unlocked=['beginner'];
+    if (lv.completed.beginner>=3) lv.unlocked.push('intermediate');
+    if (lv.completed.intermediate>=3) lv.unlocked.push('advanced');
+    if (lv.superUnlocked) lv.unlocked.push('super');
+    if (lv.unlocked.indexOf(lv.selected)<0) lv.selected='beginner';
+    return lv;
+  }
   function ensureSeason(st){
-    if (!st.season || typeof st.season !== 'object') st.season = {number:1, stats:emptyStats()};
+    ensureLevel(st);
+    if (!st.season || typeof st.season !== 'object') st.season = {number:1, level:st.level.selected, stats:emptyStats()};
+    if (!st.season.level) st.season.level = (st.season.stats && st.season.stats.games) ? 'beginner' : st.level.selected;
     if (!st.season.stats) st.season.stats = emptyStats();
     fillStats(st.season.stats);
     if (!st.career || typeof st.career !== 'object') st.career = {stats:emptyStats(), seasons:[]};
@@ -438,16 +543,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   if (st0.bestRuns && typeof st0.bestRuns.challenge==='number') parts.push('最少失点 '+st0.bestRuns.challenge+'失点');
   if (parts.length) $('qg-record').textContent = parts.join('／');
   ensureSeason(st0);
-  $('qg-season').innerHTML = '<p><strong>今シーズン（'+st0.season.number+'シーズン目）</strong>：'
+  $('qg-season').innerHTML = '<p><strong>今シーズン（'+levelLabel(st0.season.level)+'・'+st0.season.number+'シーズン目）</strong>：'
     + st0.season.stats.games + '試合登板／' + SEASON_GAMES + '試合（あと' + (SEASON_GAMES-st0.season.stats.games) + '試合で次のシーズンへ）</p>'
-    + statsTable('今シーズンの成績', st0.season.stats)
+    + statsTable('今シーズンの成績（'+levelLabel(st0.season.level)+'）', st0.season.stats)
     + statsTable('通算成績', st0.career.stats);
 
   var ip = (st0.inProgress && typeof st0.inProgress.inning === 'number'
     && Array.isArray(st0.inProgress.questionKeys) && st0.inProgress.questionKeys.length) ? st0.inProgress : null;
   if (params.get('new') === '1' && ip) { var stN = load(); delete stN.inProgress; save(stN); ip = null; }
   if (ip) {
-    var detail = ip.inning + '回表・アウト' + ip.outs + '・味方 ' + ip.allyRuns + ' - ' + ip.runs + ' 相手'
+    var detail = (ip.level ? levelLabel(ip.level)+'・' : '') + ip.inning + '回表・アウト' + ip.outs + '・味方 ' + ip.allyRuns + ' - ' + ip.runs + ' 相手'
       + (ip.seasonNumber ? '・' + ip.seasonNumber + 'シーズン目' + ip.seasonGame + '試合目' : '');
     Array.prototype.forEach.call(document.querySelectorAll('.qg-continue-btn'), function(a){
       a.classList.remove('is-disabled');
@@ -508,10 +613,26 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     mode = ip.mode || ''; cat = ip.cat || ''; diff = ip.diff || 0;
     catTitle = ''; CATS.forEach(function(c){ if (c.id === cat) catTitle = c.title; });
   }
+  // レベル判定：再開時は中断試合のレベル、新規はURL指定（解放済みのみ）→選択中レベル。
+  // シーズン途中のレベルは固定し、シーズン開始前（登板0）だけ選び直せる。
+  var gameLevel = 'beginner';
+  (function(){
+    var stL = ensureSeason(load());
+    if (wantResume) {
+      gameLevel = (ip.level && LEVEL_LABEL[ip.level]) ? ip.level : (stL.season.level || 'beginner');
+    } else {
+      var wantLevel = params.get('level') || '';
+      if (wantLevel && stL.level.unlocked.indexOf(wantLevel)>=0) stL.level.selected = wantLevel;
+      if (!stL.season.stats.games) stL.season.level = stL.level.selected;
+      gameLevel = stL.season.level || stL.level.selected;
+      save(stL);
+      st0 = stL;
+    }
+  })();
   var modeLabel = '目指せ！野球知識最強投手';
   var modeId = diff ? 'diff-'+diff : (cat ? 'cat-'+cat : mode);
   $('qg-h1').textContent = '野球クイズ｜' + modeLabel;
-  $('qg-lead').textContent = modeLabel + 'の打者を相手に投げます。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）です。';
+  $('qg-lead').textContent = levelLabel(gameLevel) + 'で、' + modeLabel + 'の打者を相手に投げます。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）です。';
   $('qg-start').hidden = true;
   $('qg-game').hidden = false;
   document.body.classList.add('qg-playing');
@@ -521,33 +642,58 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var f = poolIn.filter(function(q){ return recentIds.indexOf(q.id || q.q) < 0; });
     return f.length >= 30 ? f : poolIn;
   }
-  // 出題の偏り調整：自力で解ける易しい問題を定期的に混ぜ、難しい問題が続かない打順にする（内部設定、Ikeda 2026-12-27）
-  function arrange(poolIn, seed){
-    var easy=[], low=[], mid=[], high=[];
-    poolIn.forEach(function(q){
-      if (q.diff<=3) easy.push(q);
-      else if (q.diff<=5) low.push(q);
-      else if (q.diff<=7) mid.push(q);
-      else high.push(q);
-    });
-    if (seed) { easy=seededShuffle(easy,seed); low=seededShuffle(low,seed+3); mid=seededShuffle(mid,seed+7); high=seededShuffle(high,seed+13); }
-    else { easy=shuffle(easy); low=shuffle(low); mid=shuffle(mid); high=shuffle(high); }
-    // 序盤は自力で解ける易しい問題を中心に、進むほど少し難しくする（終盤はヒントが要る問題も混ざる。Ikeda 2026-12-27）
-    var patterns=[
-      ['easy','low','easy','easy','low','easy','low','easy','low','mid'],
-      ['easy','low','mid','easy','low','low','mid','easy','low','high'],
-      ['low','mid','easy','low','high','mid','low','easy','mid','low'],
-      ['mid','low','high','mid','easy','low','mid','high','low','mid']
-    ];
-    var bags={easy:easy,low:low,mid:mid,high:high}, order=['easy','low','mid','high'], out=[], pi=0;
-    while (bags.easy.length || bags.low.length || bags.mid.length || bags.high.length){
+  // レベルごとの出題範囲（Ikeda 2026-12-27）：初級は難易度1〜3、中級は3〜5、上級は5〜7、超級は全難易度。
+  var LEVEL_DIFF_RANGE = {beginner:[1,3], intermediate:[3,5], advanced:[5,7], super:[1,10]};
+  function levelPool(poolIn, level){
+    var r = LEVEL_DIFF_RANGE[level] || LEVEL_DIFF_RANGE.beginner;
+    return poolIn.filter(function(q){ return q.diff>=r[0] && q.diff<=r[1]; });
+  }
+  function arrange(poolIn, seed, level){
+    // 範囲内の難易度バランス（内部設定、公開面には出さない）。
+    // 序盤は範囲の下側中心、イニングが進むほど範囲の上側が増える。
+    var PATTERNS={
+      beginner:[
+        [2,2,1,2,2,2,1,2,2,3],
+        [2,2,3,2,1,2,3,2,2,3],
+        [2,3,2,3,2,2,3,2,3,2],
+        [3,2,3,2,3,3,2,3,2,3]],
+      intermediate:[
+        [4,3,4,4,4,3,4,4,5,4],
+        [4,4,5,4,3,4,5,4,4,5],
+        [4,5,4,5,4,4,5,3,5,4],
+        [5,4,5,4,5,5,4,5,4,5]],
+      advanced:[
+        [5,6,5,5,6,5,6,5,5,6],
+        [5,6,6,5,7,6,5,6,5,6],
+        [6,5,7,6,5,6,7,6,5,6],
+        [6,7,6,5,7,6,6,7,5,6]],
+      super:[
+        [1,4,3,5,4,6,3,4,5,2],
+        [4,6,5,7,4,8,5,6,1,7],
+        [6,8,5,9,7,6,8,4,9,7],
+        [8,9,7,10,8,6,9,8,7,9]]
+    };
+    var patterns=PATTERNS[level] || PATTERNS.beginner;
+    var bags={};
+    for (var d=1; d<=10; d++) bags[d]=[];
+    poolIn.forEach(function(q){ bags[Math.max(1,Math.min(10,q.diff))].push(q); });
+    for (var d2=1; d2<=10; d2++) bags[d2]= seed ? seededShuffle(bags[d2], seed+d2*7) : shuffle(bags[d2]);
+    function remaining(){ var n=0; for (var d=1; d<=10; d++) n+=bags[d].length; return n; }
+    var out=[], pi=0;
+    while (remaining()>0){
       var phase = out.length<9 ? 0 : (out.length<18 ? 1 : (out.length<27 ? 2 : 3));
       var pattern=patterns[phase];
       var want=pattern[pi % pattern.length]; pi++;
-      // 難しい問題は続けて出さない
-      if (want==='high' && out.length && out[out.length-1].diff>=8) want='low';
+      // 手強い問題は続けて出さない（超級は制限なし）
+      if (level!=='super' && want>=8 && out.length && out[out.length-1].diff>=8) want=6;
       if (!bags[want].length){
-        for (var oi=0; oi<order.length; oi++){ if (bags[order[oi]].length){ want=order[oi]; break; } }
+        // 近い難易度から探す（範囲内を優先し、なければ全体）
+        var found=-1;
+        for (var dist=1; dist<=9 && found<0; dist++){
+          if (want+dist<=10 && bags[want+dist].length) found=want+dist;
+          else if (want-dist>=1 && bags[want-dist].length) found=want-dist;
+        }
+        want=found;
       }
       out.push(bags[want].shift());
     }
@@ -563,15 +709,15 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     questions = shuffle(fresh(POOL.filter(function(q){ return q.diff===diff; })));
     while (questions.length < 40) questions = questions.concat(shuffle(POOL.filter(function(q){ return q.diff===diff; })));
   } else if (cat) {
-    questions = arrange(fresh(POOL.filter(function(q){ return q.cat===cat; })));
+    questions = arrange(levelPool(fresh(POOL.filter(function(q){ return q.cat===cat; })), gameLevel), 0, gameLevel);
     // カテゴリの問題数で足りない分は繰り返し（順番は変える）
-    while (questions.length < 40) questions = questions.concat(arrange(POOL.filter(function(q){ return q.cat===cat; })));
+    while (questions.length < 40) questions = questions.concat(arrange(levelPool(POOL.filter(function(q){ return q.cat===cat; }), gameLevel), 0, gameLevel));
   } else if (mode==='daily') {
     var seed = 0, tk = todayKey();
     for (var i=0;i<tk.length;i++) seed = (seed*31 + tk.charCodeAt(i)) >>> 0;
-    questions = arrange(POOL, seed);
+    questions = arrange(levelPool(POOL, gameLevel), seed, gameLevel);
   } else {
-    questions = arrange(fresh(POOL));
+    questions = arrange(levelPool(fresh(POOL), gameLevel), 0, gameLevel);
   }
 
   var idx=0, inning=1, outs=0, runs=0, allyRuns=0, hits=0, homers=0, correct=0, batters=0, strikeouts=0, totalOuts=0, walks=0, quit=false;
@@ -603,13 +749,13 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     injuredFlag=!!ip.injured; injuryGames=ip.injuryGames||0;
     sluggerNow=!!ip.slugger; lastSluggerBatter=(typeof ip.lastSluggerBatter==='number'?ip.lastSluggerBatter:-99);
     hintUsed=!!ip.hintUsed;
-    $('qg-lead').textContent = '続きから再開します（' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
+    $('qg-lead').textContent = '続きから再開します（' + levelLabel(gameLevel) + '・' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
   }
   function saveProgress(phase, fb){
     if (finished) return;
     var st = ensureSeason(load());
     st.inProgress = {v:1, gameId:gameId, mode:mode, cat:cat, diff:diff, modeId:modeId, modeLabel:modeLabel,
-      startedDate:startedDate, seasonNumber:seasonPos.number, seasonGame:seasonPos.game,
+      startedDate:startedDate, seasonNumber:seasonPos.number, seasonGame:seasonPos.game, level:gameLevel,
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
       correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
       inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters, segRuns:segRuns.slice(),
@@ -637,7 +783,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var ss = st0.season.stats;
     var liveStats = {wins:ss.wins, losses:ss.losses, outs:ss.outs+totalOuts, runs:ss.runs+runs,
       hits:ss.hits+hits, walks:(ss.walks||0)+walks, strikeouts:ss.strikeouts+strikeouts};
-    $('qg-pitcher-stats').textContent = '今季成績（この試合含む） ' + liveStats.wins + '勝' + liveStats.losses + '敗'
+    $('qg-pitcher-stats').textContent = levelLabel(gameLevel) + '・今季成績（この試合含む） ' + liveStats.wins + '勝' + liveStats.losses + '敗'
       + '・防御率 ' + eraText(liveStats) + '・WHIP ' + whipText(liveStats)
       + '・' + inningsText(liveStats.outs) + '・' + liveStats.runs + '失点・奪三振 ' + liveStats.strikeouts;
   }
@@ -701,8 +847,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         sluggerNow = false;
         if (batters>=3 && batters-lastSluggerBatter>=6 && Math.random()<0.08) {
           var cur = idx % questions.length, swapAt = -1;
-          for (var si=cur+1; si<questions.length; si++) { if (questions[si].diff>=9) { swapAt=si; break; } }
-          if (swapAt<0) for (var sj=cur+1; sj<questions.length; sj++) { if (questions[sj].diff>=8) { swapAt=sj; break; } }
+          var slugDiff = gameLevel==='beginner' ? 3 : (gameLevel==='intermediate' ? 5 : (gameLevel==='advanced' ? 7 : 9));
+          for (var si=cur+1; si<questions.length; si++) { if (questions[si].diff>=slugDiff) { swapAt=si; break; } }
+          if (swapAt<0) for (var sj=cur+1; sj<questions.length; sj++) { if (questions[sj].diff>=slugDiff-1) { swapAt=sj; break; } }
           if (swapAt>0) {
             var tmp=questions[cur]; questions[cur]=questions[swapAt]; questions[swapAt]=tmp;
             sluggerNow = true; lastSluggerBatter = batters;
@@ -1012,7 +1159,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-120);
     if (quit) save(st);
     var seasonNote = ''; var seasonEnded = false; var seasonSummary = ''; var seasonAwards = []; var shareStats = null; var shareSeasonNumber = 0; var retired = false; var careerSnapshot = null;
-    var finishedSeasonStats = null; var finishedSeasonNumber = 0;
+    var finishedSeasonStats = null; var finishedSeasonNumber = 0; var finishedSeasonLevel = gameLevel; var newlyUnlocked = [];
     // この試合の成績（試合／シーズン／通算の3階層表示用。Ikeda 2026-12-27）
     var gameStats = {games:1, wins:result==='win'?1:0, losses:result==='loss'?1:0, draws:0,
       outs:totalOuts, runs:runs, hits:hits, homers:homers, strikeouts:strikeouts,
@@ -1042,7 +1189,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         stats.homers+=homers; stats.strikeouts+=strikeouts; stats.correct+=correct; stats.batters+=batters; stats.walks=(stats.walks||0)+walks;
         if (result==='win') stats.wins++; else if (result==='loss') stats.losses++; // 勝敗なしは分けに数えない
       });
-      seasonNote = '<p><strong>今シーズン（'+st.season.number+'シーズン目）</strong>：'
+      seasonNote = '<p><strong>今シーズン（'+levelLabel(st.season.level || gameLevel)+'・'+st.season.number+'シーズン目）</strong>：'
         + st.season.stats.games + '試合登板／' + SEASON_GAMES + '試合</p>';
       if (st.season.stats.games >= SEASON_GAMES) {
         seasonEnded = true;
@@ -1070,10 +1217,21 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
           if (awards.length >= 2 && fs.outs >= 510 && draw(logi(sawamuraZ))) awards.push('沢村賞');
         })();
         seasonAwards = awards; shareStats = fs; shareSeasonNumber = finished.number;
-        st.career.seasons.push({number: finished.number, stats: finished.stats, awards: awards});
+        finishedSeasonLevel = finished.level || gameLevel;
+        // レベル完走と解放（Ikeda 2026-12-27）：初級3シーズン完走で中級、中級3シーズン完走で上級。
+        // 上級を5年以上プレイし、沢村賞取得または投手四冠で隠れステージ「超級」が出現する（条件は公開面に出さない）。
+        var lvB = ensureLevel(st);
+        var prevUnlocked = lvB.unlocked.slice();
+        lvB.completed[finishedSeasonLevel] = (lvB.completed[finishedSeasonLevel] || 0) + 1;
+        var fourCrowns = ['最多勝','最優秀防御率','最多勝率','奪三振王'].every(function(a){ return awards.indexOf(a)>=0; });
+        if (finishedSeasonLevel==='advanced' && (awards.indexOf('沢村賞')>=0 || fourCrowns)) lvB.advancedFeat = true;
+        if (!lvB.superUnlocked && lvB.completed.advanced>=5 && lvB.advancedFeat) lvB.superUnlocked = true;
+        ensureLevel(st);
+        newlyUnlocked = lvB.unlocked.filter(function(id){ return prevUnlocked.indexOf(id)<0; });
+        st.career.seasons.push({number: finished.number, level: finishedSeasonLevel, stats: finished.stats, awards: awards});
         // 20シーズンで引退（Ikeda 2026-12-27）。既に超えているデータも次のシーズン終了で引退し、破綻しない。
         retired = finished.number >= CAREER_SEASONS;
-        seasonNote += '<p><strong>シーズン終了！</strong> ' + finished.number + 'シーズン目は'
+        seasonNote += '<p><strong>シーズン終了！</strong> ' + levelLabel(finishedSeasonLevel) + '・' + finished.number + 'シーズン目は'
           + finished.stats.wins + '勝' + finished.stats.losses + '敗' + Math.max(0,finished.stats.games-finished.stats.wins-finished.stats.losses) + '勝敗なし、勝率' + winPctText(finished.stats)
           + '、防御率' + eraText(finished.stats) + '、WHIP' + whipText(finished.stats)
           + 'でした。' + (retired ? '' : '次の試合から' + (finished.number+1) + 'シーズン目が始まります。') + '</p>'
@@ -1081,7 +1239,12 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
           + (awards.length
               ? awards.map(function(a){ return '「' + a + '」'; }).join('　') + '<br>タイトル獲得おめでとうございます！'
               : '今シーズンはタイトル獲得なしでした。来シーズンも投げ続けましょう。')
-          + '</p>';
+          + '</p>'
+          + newlyUnlocked.map(function(id){
+              return id==='super'
+                ? '<p style="background:linear-gradient(135deg,#12283f,#1d4e6b);border:3px solid #c9a227;border-radius:14px;padding:16px;text-align:center;color:#ffd54f;">🌟 <strong style="font-size:1.3em;">隠れステージ「超級」が出現しました！</strong><br>レベル選択から「超級」を選べます。全ての難易度から問題が出ます。</p>'
+                : '<p style="background:#e8f5e9;border:2px solid #2e7d32;border-radius:12px;padding:12px 16px;text-align:center;color:#1b5e20;">🎉 <strong>レベル「'+levelLabel(id)+'」が解放されました！</strong><br>次のシーズンから、レベル選択で「'+levelLabel(id)+'」を選べます。</p>';
+            }).join('');
         if (retired) {
           careerSnapshot = st.career.stats;
           seasonNote += '<p style="background:#12283f;border:3px solid #c9a227;border-radius:14px;padding:16px;text-align:center;color:#fff;">'
@@ -1095,10 +1258,10 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
           if (!Array.isArray(st.retiredCareers)) st.retiredCareers = [];
           st.retiredCareers.push({seasons: finished.number, stats: st.career.stats, seasonList: st.career.seasons, retiredAt: todayKey()});
           st.career = {stats: emptyStats(), seasons: []};
-          st.season = {number: 1, stats: emptyStats()};
+          st.season = {number: 1, level: ensureLevel(st).selected, stats: emptyStats()};
           shareStats = careerSnapshot;
         } else {
-          st.season = {number: finished.number+1, stats: emptyStats()};
+          st.season = {number: finished.number+1, level: ensureLevel(st).selected, stats: emptyStats()};
         }
       }
       // ぱぐスタP：勝ち投手1P・QS1P・HQS1P（試合IDで重複付与防止）
@@ -1113,7 +1276,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       st.lastGame = {games:gameStats.games, wins:gameStats.wins, losses:gameStats.losses, draws:gameStats.draws,
         outs:gameStats.outs, runs:gameStats.runs, hits:gameStats.hits, homers:gameStats.homers,
         strikeouts:gameStats.strikeouts, correct:gameStats.correct, batters:gameStats.batters, walks:gameStats.walks,
-        allyRuns:dec.finalAlly, date:todayKey(), seasonNumber:seasonPos.number, seasonGame:seasonPos.game};
+        allyRuns:dec.finalAlly, date:todayKey(), seasonNumber:seasonPos.number, seasonGame:seasonPos.game, level:gameLevel};
       if (ptsParts.length) note += 'ぱぐスタPを獲得しました（' + ptsParts.join('・') + '）。';
       else if (result==='win' || qs || hqs) note += 'ぱぐスタPの付与条件を満たしました。';
       if (injuredFlag) { st.injuryOut = injuryGames; st.wrongStrain = 0; }
@@ -1129,9 +1292,10 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     } else if (seasonEnded) {
       cer.classList.add('season');
       $('qg-ceremony-big').textContent = 'シーズン終了！';
-      $('qg-ceremony-sub').textContent = seasonAwards.length
+      $('qg-ceremony-sub').textContent = (seasonAwards.length
         ? 'タイトル発表：' + seasonAwards.join('・') + ' 獲得！'
-        : 'タイトル発表：今シーズンはタイトル獲得なしでした。';
+        : 'タイトル発表：今シーズンはタイトル獲得なしでした。')
+        + (newlyUnlocked.length ? '／' + newlyUnlocked.map(function(id){ return id==='super' ? '🌟隠れステージ「超級」出現！' : 'レベル「'+levelLabel(id)+'」解放！'; }).join('・') : '');
     } else if (injuredFlag && !quit) {
       $('qg-ceremony-big').textContent = '🏥 怪我で離脱';
       $('qg-ceremony-sub').textContent = injuryGames + '試合の離脱です。休養して復帰しましょう。';
@@ -1154,23 +1318,23 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     // 試合／シーズン／通算の3階層で成績を出す（Ikeda 2026-12-27）。
     // シーズン終了時は終了したシーズンの成績、引退時は引退投手の通算を出す。
     var seasonTable = seasonEnded
-      ? statsTable('終了したシーズンの成績（' + finishedSeasonNumber + 'シーズン目）', finishedSeasonStats)
-      : statsTable('今シーズンの成績（' + st.season.number + 'シーズン目）', st.season.stats);
+      ? statsTable('終了したシーズンの成績（' + levelLabel(finishedSeasonLevel) + '・' + finishedSeasonNumber + 'シーズン目）', finishedSeasonStats)
+      : statsTable('今シーズンの成績（' + levelLabel(st.season.level || gameLevel) + '・' + st.season.number + 'シーズン目）', st.season.stats);
     var careerTable = retired
       ? statsTable('引退投手の通算成績', careerSnapshot)
       : statsTable('通算成績', st.career.stats);
     $('qg-result-season').innerHTML = seasonNote
-      + statsTable(quit ? 'この試合の成績（途中降板・シーズン成績には数えません）' : 'この試合の成績', gameStats)
+      + statsTable((quit ? 'この試合の成績（途中降板・シーズン成績には数えません）' : 'この試合の成績') + '（' + levelLabel(gameLevel) + '）', gameStats)
       + seasonTable + careerTable
       + (retired ? '<p style="text-align:center;">新しい投手の1シーズン目が、次の試合から始まります。</p>' : '');
     if (!shareStats) { shareStats = st.season.stats; shareSeasonNumber = st.season.number; }
-    var text = '野球クイズ「'+modeLabel+'」で味方'+dec.finalAlly+'-'+dec.finalRuns+'相手、'+resultLabel+'・称号は「'+title+'」でした！ #野球クイズ #プロ野球';
+    var text = '野球クイズ「'+modeLabel+'」'+levelLabel(gameLevel)+'で味方'+dec.finalAlly+'-'+dec.finalRuns+'相手、'+resultLabel+'・称号は「'+title+'」でした！ #野球クイズ #プロ野球';
     if (retired) {
       text = '野球クイズ「'+modeLabel+'」で' + shareSeasonNumber + 'シーズン投げて引退しました！通算'
         + shareStats.wins + '勝' + shareStats.losses + '敗' + Math.max(0,shareStats.games-shareStats.wins-shareStats.losses) + '勝敗なし・防御率' + eraText(shareStats)
         + '・WHIP' + whipText(shareStats) + '・奪三振' + shareStats.strikeouts + 'でした！ #野球クイズ #プロ野球';
     } else if (seasonEnded) {
-      text = '野球クイズ「'+modeLabel+'」' + shareSeasonNumber + 'シーズン終了！'
+      text = '野球クイズ「'+modeLabel+'」'+levelLabel(finishedSeasonLevel)+'・' + shareSeasonNumber + 'シーズン終了！'
         + shareStats.wins + '勝' + shareStats.losses + '敗' + Math.max(0,shareStats.games-shareStats.wins-shareStats.losses) + '勝敗なし・防御率' + eraText(shareStats)
         + '・WHIP' + whipText(shareStats) + '・奪三振' + shareStats.strikeouts
         + (seasonAwards.length
@@ -1200,7 +1364,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         ctx.font = 'bold 54px sans-serif';
         ctx.fillText('目指せ！野球知識最強投手', 600, 110);
         ctx.font = 'bold 44px sans-serif';
-        ctx.fillText(retired ? shareSeasonNumber + 'シーズン・引退投手の通算成績' : shareSeasonNumber + 'シーズン目の成績', 600, 200);
+        ctx.fillText(retired ? shareSeasonNumber + 'シーズン・引退投手の通算成績' : levelLabel(finishedSeasonLevel) + '・' + shareSeasonNumber + 'シーズン目の成績', 600, 200);
         ctx.font = '40px sans-serif';
         ctx.fillText(shareStats.wins + '勝 ' + shareStats.losses + '敗 ' + Math.max(0,shareStats.games-shareStats.wins-shareStats.losses) + '勝敗なし　勝率 ' + winPctText(shareStats), 600, 290);
         ctx.fillText('防御率 ' + eraText(shareStats) + '　WHIP ' + whipText(shareStats) + '　奪三振 ' + shareStats.strikeouts, 600, 360);
@@ -1226,7 +1390,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         gaEv('quiz_game_share',{mode:modeId,method:'image',runs:runs});
       } catch(e) {}
     });
-    $('qg-retry').href = 'play.html?new=1&mode=challenge';
+    $('qg-retry').href = 'play.html?new=1&mode=challenge&level=' + encodeURIComponent(ensureLevel(load()).selected);
     $('qg-retry').textContent = quit ? 'もう一度投げる' : '次の試合へ';
     gaEv('quiz_game_complete', {mode: modeId, runs: runs, ally_runs: allyRuns, result: result, quit: quit, correct: correct, hits: hits, homers: homers});
     window.scrollTo({top:0, behavior:'smooth'});
@@ -1237,7 +1401,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     saveProgress(answered && lastFb ? 'feedback' : 'question', lastFb);
     document.body.classList.remove('qg-playing');
     $('qg-game').hidden=true;
-    $('qg-pause-note').textContent = '途中状態を保存しました（' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・'
+    $('qg-pause-note').textContent = '途中状態を保存しました（' + levelLabel(gameLevel) + '・' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・'
       + inning + '回表・アウト' + outs + '・味方 ' + allyRuns + ' - ' + runs + ' 相手）。次に開いたときに続きから再開できます。';
     $('qg-pause').hidden=false;
     gaEv('quiz_game_pause', {mode: modeId, inning: inning});
