@@ -272,7 +272,6 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
   body.qg-playing .quiz-next{ padding:10px 28px; }
 }
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="hb hb--navy">
@@ -328,7 +327,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級をやり込むと解放されます。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級をやり込むと解放されます。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
-      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。「はじめから」の難易度選択で選んだレベルは、その試合から反映されます。':'始まります。')
+      +'／「はじめから」は新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。'
       +(next?' '+next:'')+'</p>';
     Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
@@ -355,7 +354,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 </script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="level.html" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
+        <a class="qg-start-btn" href="level.html" onclick="return confirm('新しい選手ではじめから遊びますか？
+今の選手の記録は残りますが、進行中の試合・シーズンは終わり、新しい選手で1シーズン目から始まります。')">⚾ ゲームを始める（はじめから）<small>新しい選手で1シーズン目から始まります</small></a>
         <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
       </div>
       <p class="qg-entry-status">中断中の試合はありません。はじめから投げられます。</p>
@@ -433,7 +433,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       if (note) note.textContent = detail;
     });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
-      p.textContent = '中断中の試合があります（' + detail + '）。「つづきから」で再開できます。「はじめから」を選ぶと中断中の試合は破棄されます。';
+      p.textContent = '中断中の試合があります（' + detail + '）。「つづきから」で再開できます。「はじめから」を選ぶと、新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。';
     });
     var bases = Array.isArray(ip.bases) ? ip.bases : [];
     var runners = [];
@@ -504,8 +504,10 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     if (rows.length > 3) history += '<details class="list-more"><summary>もっと見る（残り' + (rows.length-3) + '件）</summary><ul>' + rows.slice(3).join('') + '</ul></details>';
   }
   if (Array.isArray(st.retiredCareers) && st.retiredCareers.length) {
-    history += '<h3>引退した投手の通算成績</h3>' + st.retiredCareers.map(function(rc){
-      return statsTable(num(rc.seasons) + 'シーズン投げ切った投手' + (rc.retiredAt ? '（' + rc.retiredAt + '引退）' : ''), fill(rc.stats));
+    history += '<h3>これまでの投手の通算成績</h3>' + st.retiredCareers.map(function(rc){
+      return statsTable(rc.restarted
+        ? num(rc.seasons) + 'シーズン目まで投げた投手' + (rc.retiredAt ? '（' + rc.retiredAt + 'に新しい選手へ交代）' : '')
+        : num(rc.seasons) + 'シーズン投げ切った投手' + (rc.retiredAt ? '（' + rc.retiredAt + '引退）' : ''), fill(rc.stats));
     }).join('');
   }
   if (history) { $('qg-record-history-body').innerHTML = history; $('qg-record-history').hidden = false; }
@@ -530,7 +532,7 @@ window.QGLegend = (function(){
   }
   function qualifies(rc){
     // 超級で1選手を引退までプレイした記録だけが対象（条件は公開面に出さない）
-    if (!rc || !Array.isArray(rc.seasonList) || rc.seasonList.length < 20) return false;
+    if (!rc || rc.restarted || !Array.isArray(rc.seasonList) || rc.seasonList.length < 20) return false;
     return rc.seasonList.every(function(sn){ return sn && sn.level === 'super'; });
   }
   function issue(rc){
