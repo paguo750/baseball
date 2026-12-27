@@ -111,6 +111,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-level-btn.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
 .qg-level-btn.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
 .qg-level-btn.is-super.is-selected { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-level-cards { display:grid; gap:12px; margin:14px 0; max-width:760px; }
+.qg-level-card { display:block; border:2px solid #12283f; background:#fffdf8; color:#12283f; border-radius:16px; padding:16px 18px; text-decoration:none; }
+.qg-level-card:hover { background:#f3e9dc; }
+.qg-level-card .qg-lc-name { font-size:1.5rem; font-weight:900; }
+.qg-level-card small { display:block; font-weight:700; margin-top:4px; color:#2b2126; }
+.qg-level-card.is-selected { border-color:#922b21; box-shadow:0 8px 18px rgba(192,57,43,.28); }
+.qg-level-card.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
+.qg-level-card.is-locked small { color:#6b6259; }
+.qg-level-card.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
+.qg-level-card.is-super small { color:#ffe9a8; }
 .qg-level-status { margin:9px 2px 0; font-weight:700; color:#2b2126; font-size:.94rem; line-height:1.55; }
 body .hero .qg-level p.qg-level-title { color:#12283f; }
 body .hero .qg-level p.qg-level-status { color:#2b2126; }
@@ -306,7 +316,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
-      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。選んだレベルは次のシーズンから反映されます。':'始まります。')
+      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。「はじめから」の難易度選択で選んだレベルは、その試合から反映されます。':'始まります。')
       +(next?' '+next:'')+'</p>';
     Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
@@ -321,6 +331,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     Array.prototype.forEach.call(document.querySelectorAll('a.qg-start-btn'), function(a){
       try {
         var u=new URL(a.getAttribute('href'), location.href);
+        if (u.pathname.indexOf('play.html')<0) return;
         u.searchParams.set('level', lv.selected);
         a.setAttribute('href', u.pathname.split('/').pop()+u.search);
       } catch(e){}
@@ -332,7 +343,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 </script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>全カテゴリからランダムな打順で投げます</small></a>
+        <a class="qg-start-btn" href="level.html" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>全カテゴリからランダムな打順で投げます</small></a>
         <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
@@ -351,7 +362,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。また、失点でもピッチャー交代で、1〜5回の区間で累計5失点以上、6・7回の区間で累計2失点以上、8・9回の区間で累計1失点以上すると交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
-      <li>レベルは初級・中級・上級の3段階で、最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増えます。</li>
+      <li>レベルは初級・中級・上級の3段階で、最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、レベルを選んで始められます。</li>
       <li>シーズン終了時にはタイトル発表があります。最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞は、成績が良いほど取りやすくなります。獲得したタイトルは「つづきからのデータ（投手成績）」ページに残ります。</li>
       <li>途中でやめたいときは「中断して保存」ボタンでいつでも止められます。試合の途中状態が保存され、次に開いたときに続きから再開できます（そのまま閉じても保存されます）。</li>
       <li>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みますが、調べて正解すれば長打を避けやすくなります。答えた後の解説にある「もっと見る」からは、時間を気にせずじっくり見られます。</li>
@@ -404,7 +415,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     <p id="qg-pause-note">途中状態を保存しました。次に開いたときに続きから再開できます。</p>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="play.html?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
+        <a class="qg-start-btn" href="level.html" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
         <a class="qg-continue-btn" href="play.html?resume=1">▶ つづきから<small>中断した試合を再開します</small></a>
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
@@ -613,8 +624,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     mode = ip.mode || ''; cat = ip.cat || ''; diff = ip.diff || 0;
     catTitle = ''; CATS.forEach(function(c){ if (c.id === cat) catTitle = c.title; });
   }
-  // レベル判定：再開時は中断試合のレベル、新規はURL指定（解放済みのみ）→選択中レベル。
-  // シーズン途中のレベルは固定し、シーズン開始前（登板0）だけ選び直せる。
+  // レベル判定：再開時は中断試合のレベル固定。新規は難易度選択ページの指定
+  // （解放済みのみ）をその試合から反映し、指定がなければシーズンのレベル。
   var gameLevel = 'beginner';
   (function(){
     var stL = ensureSeason(load());
@@ -622,9 +633,15 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       gameLevel = (ip.level && LEVEL_LABEL[ip.level]) ? ip.level : (stL.season.level || 'beginner');
     } else {
       var wantLevel = params.get('level') || '';
-      if (wantLevel && stL.level.unlocked.indexOf(wantLevel)>=0) stL.level.selected = wantLevel;
-      if (!stL.season.stats.games) stL.season.level = stL.level.selected;
-      gameLevel = stL.season.level || stL.level.selected;
+      if (wantLevel && stL.level.unlocked.indexOf(wantLevel)>=0) {
+        // 難易度選択ページで選んだレベルはその試合から反映する（Ikeda 2026-12-27）
+        stL.level.selected = wantLevel;
+        gameLevel = wantLevel;
+        if (!stL.season.stats.games) stL.season.level = wantLevel;
+      } else {
+        if (!stL.season.stats.games) stL.season.level = stL.level.selected;
+        gameLevel = stL.season.level || stL.level.selected;
+      }
       save(stL);
       st0 = stL;
     }
