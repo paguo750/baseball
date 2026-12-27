@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-carp-salary-ranking-2027-tokoda-kuribayashi-kikuchi-moriura-ohsera.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:00:00+09:00</news:publication_date>
+      <news:title>広島2027年年俸ランキング、床田寛樹が2億5000万円でトップ　栗林良吏2億円、菊池涼介1億7000万円、上位5人のうち4人が投手</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-rakuten-yoshii-mccusker-urena-marte-foreign-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:00:00+09:00</news:publication_date>
+      <news:title>楽天・吉井理人監督、2年目助っ人マッカスカー・ウレーニャ・マルテに期待　24本塁打の主砲は「伸びしろたくさん」、テレーズとソトも加入へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-miura-mizuki-wedding-fukuoka-ishikawa-nomura-social-baseball.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:00:00+09:00</news:publication_date>
+      <news:title>元中日・三浦瑞樹、福岡で結婚式を報告　石川柊太・野村勇ら元同僚も参列、2度の戦力外を経て社会人野球で現役続行へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-fighters-rookie-training-gaora-live-komoda-mure-sueyoshi.html</loc>
     <news:news>
       <news:publication>
