@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-dena-maki-shugo-baseball-clinic-destasha-home-run-kids.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:00:00+09:00</news:publication_date>
+      <news:title>DeNA・牧秀悟、野球教室で子ども約100人と「デスターシャ」　応援歌の合唱に応えて5球目に柵越え、鈴木尚典コーチと指導し「野球を好きになって」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-oda-shoki-norimoto-takahiro-greeting-facility-tour.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:00:00+09:00</news:publication_date>
+      <news:title>巨人ドラ1・織田翔希の施設見学で則本昂大が自ら歩み寄って挨拶　通算123勝のベテランの対応に「好感しかない」、楽天時代から後輩の面倒見の良さも話題に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-toritani-takashi-predicts-giants-championship-tigers-sato-teruaki.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:00:00+09:00</news:publication_date>
+      <news:title>鳥谷敬氏、来季セ・リーグ優勝予想は「ジャイアンツ」　阪神の3連覇は佐藤輝明が抜けて「難しいんじゃないですか」、松井秀喜監督と高橋由伸ヘッドの布陣に注目</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-mlb-offseason-contract-ranking-suzuki-seiya-imanaga-shota.html</loc>
     <news:news>
       <news:publication>
