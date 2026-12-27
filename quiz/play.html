@@ -852,6 +852,11 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-120);
     if (quit) save(st);
     var seasonNote = ''; var seasonEnded = false; var seasonSummary = ''; var seasonAwards = []; var shareStats = null; var shareSeasonNumber = 0; var retired = false; var careerSnapshot = null;
+    var finishedSeasonStats = null; var finishedSeasonNumber = 0;
+    // この試合の成績（試合／シーズン／通算の3階層表示用。Ikeda 2026-12-27）
+    var gameStats = {games:1, wins:result==='win'?1:0, losses:result==='loss'?1:0, draws:result==='draw'?1:0,
+      outs:totalOuts, runs:runs, hits:hits, homers:homers, strikeouts:strikeouts,
+      correct:correct, batters:batters, walks:walks};
     if (quit) {
       note += '途中で辞めたため、この試合はシーズン成績に数えません。';
     } else {
@@ -882,6 +887,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       if (st.season.stats.games >= SEASON_GAMES) {
         seasonEnded = true;
         var finished = st.season;
+        finishedSeasonStats = finished.stats; finishedSeasonNumber = finished.number;
         // シーズンタイトル発表（Ikeda 2026-12-27）：最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞。
         // 数字ごとに基準を置き、基準を超えるほど確率が上がる抽選。基準・確率は公開面に出さない。
         var fs = finished.stats, awards = [];
@@ -924,8 +930,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
             + '通算 ' + careerSnapshot.wins + '勝' + careerSnapshot.losses + '敗' + careerSnapshot.draws + '分'
             + '・勝率' + winPctText(careerSnapshot) + '・防御率' + eraText(careerSnapshot)
             + '・WHIP' + whipText(careerSnapshot) + '・奪三振' + careerSnapshot.strikeouts + '<br>'
-            + '次の試合からは、新しい投手として1シーズン目から始まります。</p>'
-            + statsTable('引退投手の通算成績', careerSnapshot);
+            + '次の試合からは、新しい投手として1シーズン目から始まります。</p>';
           // 引退した投手の記録は保存に残し、新しい投手として最初から始める（既存データは壊さない）
           if (!Array.isArray(st.retiredCareers)) st.retiredCareers = [];
           st.retiredCareers.push({seasons: finished.number, stats: st.career.stats, seasonList: st.career.seasons, retiredAt: todayKey()});
@@ -945,6 +950,10 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         if (qs && window.PagustaP.awardOnce('quiz-qs-'+gameId, 1).added) ptsParts.push('QS達成1P');
         if (hqs && window.PagustaP.awardOnce('quiz-hqs-'+gameId, 1).added) ptsParts.push('HQS達成1P');
       }
+      st.lastGame = {games:gameStats.games, wins:gameStats.wins, losses:gameStats.losses, draws:gameStats.draws,
+        outs:gameStats.outs, runs:gameStats.runs, hits:gameStats.hits, homers:gameStats.homers,
+        strikeouts:gameStats.strikeouts, correct:gameStats.correct, batters:gameStats.batters, walks:gameStats.walks,
+        allyRuns:allyRuns, date:todayKey(), seasonNumber:seasonPos.number, seasonGame:seasonPos.game};
       if (ptsParts.length) note += 'ぱぐスタPを獲得しました（' + ptsParts.join('・') + '）。';
       else if (result==='win' || qs || hqs) note += 'ぱぐスタPの付与条件を満たしました。';
       save(st);
@@ -977,9 +986,18 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       }
     }
     $('qg-result-note').textContent = note;
-    $('qg-result-season').innerHTML = seasonNote + (retired
-      ? '<p style="text-align:center;">新しい投手の1シーズン目が、次の試合から始まります。</p>'
-      : statsTable('今シーズンの成績', st.season.stats) + statsTable('通算成績', st.career.stats));
+    // 試合／シーズン／通算の3階層で成績を出す（Ikeda 2026-12-27）。
+    // シーズン終了時は終了したシーズンの成績、引退時は引退投手の通算を出す。
+    var seasonTable = seasonEnded
+      ? statsTable('終了したシーズンの成績（' + finishedSeasonNumber + 'シーズン目）', finishedSeasonStats)
+      : statsTable('今シーズンの成績（' + st.season.number + 'シーズン目）', st.season.stats);
+    var careerTable = retired
+      ? statsTable('引退投手の通算成績', careerSnapshot)
+      : statsTable('通算成績', st.career.stats);
+    $('qg-result-season').innerHTML = seasonNote
+      + statsTable(quit ? 'この試合の成績（途中降板・シーズン成績には数えません）' : 'この試合の成績', gameStats)
+      + seasonTable + careerTable
+      + (retired ? '<p style="text-align:center;">新しい投手の1シーズン目が、次の試合から始まります。</p>' : '');
     if (!shareStats) { shareStats = st.season.stats; shareSeasonNumber = st.season.number; }
     var text = '野球クイズ「'+modeLabel+'」で味方'+allyRuns+'-'+runs+'相手、'+resultLabel+'・称号は「'+title+'」でした！ #野球クイズ #プロ野球';
     if (retired) {
