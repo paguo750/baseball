@@ -331,7 +331,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級をやり込むと解放されます。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級をやり込むと解放されます。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
-      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。「はじめから」の難易度選択で選んだレベルは、その試合から反映されます。':'始まります。')
+      +'／「はじめから」は新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。'
       +(next?' '+next:'')+'</p>';
     Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
@@ -358,7 +358,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 </script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="level.html" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>全カテゴリからランダムな打順で投げます</small></a>
+        <a class="qg-start-btn" href="level.html" onclick="return confirm('新しい選手ではじめから遊びますか？
+今の選手の記録は残りますが、進行中の試合・シーズンは終わり、新しい選手で1シーズン目から始まります。')">⚾ ゲームを始める（はじめから）<small>全カテゴリからランダムな打順で投げます</small></a>
         <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
@@ -377,7 +378,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       <li>3アウトでイニング終了。9イニング制で、間違いが続いたり、失点が重なったりするとピッチャー交代になります。終盤ほど交代の判断は早くなります。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>シーズンを通して登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
-      <li>レベルは初級・中級・上級があり、最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、レベルを選んで始められます。</li>
+      <li>レベルは初級・中級・上級があり、最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、新しい選手で1シーズン目から始められます（今の選手の記録は残ります）。</li>
       <li>シーズン終了時にはタイトル発表があります。最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞は、成績が良いほど取りやすくなります。獲得したタイトルは「つづきからのデータ（投手成績）」ページに残ります。</li>
       <li>途中でやめたいときは「中断して保存」ボタンでいつでも止められます。試合の途中状態が保存され、次に開いたときに続きから再開できます（そのまま閉じても保存されます）。</li>
       <li>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みますが、調べて正解すれば長打を避けやすくなります。答えた後の解説にある「もっと見る」からは、時間を気にせずじっくり見られます。</li>
@@ -430,7 +431,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     <p id="qg-pause-note">途中状態を保存しました。次に開いたときに続きから再開できます。</p>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="level.html" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
+        <a class="qg-start-btn" href="level.html" onclick="return confirm('新しい選手ではじめから遊びますか？
+今の選手の記録は残りますが、進行中の試合・シーズンは終わり、新しい選手で1シーズン目から始まります。')">⚾ ゲームを始める（はじめから）<small>新しい選手で1シーズン目から始まります</small></a>
         <a class="qg-continue-btn" href="play.html?resume=1">▶ つづきから<small>中断した試合を再開します</small></a>
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
@@ -472,7 +474,7 @@ window.QGLegend = (function(){
   }
   function qualifies(rc){
     // 超級で1選手を引退までプレイした記録だけが対象（条件は公開面に出さない）
-    if (!rc || !Array.isArray(rc.seasonList) || rc.seasonList.length < 20) return false;
+    if (!rc || rc.restarted || !Array.isArray(rc.seasonList) || rc.seasonList.length < 20) return false;
     return rc.seasonList.every(function(sn){ return sn && sn.level === 'super'; });
   }
   function issue(rc){
@@ -657,6 +659,27 @@ window.QGLegend = (function(){
   if (st0.bestRuns && typeof st0.bestRuns.challenge==='number') parts.push('最少失点 '+st0.bestRuns.challenge+'失点');
   if (parts.length) $('qg-record').textContent = parts.join('／');
   ensureSeason(st0);
+  // 「はじめから遊ぶ」は新しい1選手で1シーズン目から始める（Ikeda 2026-12-27）。
+  // 前の選手の通算成績・タイトルは記録として残し、レベル解放は残す。
+  // 進行中の試合・シーズン・怪我離脱・不正解の累積は新しい選手では引き継がない。
+  if (params.get('newplayer') === '1') {
+    var stNP = ensureSeason(load());
+    var hasCareer = stNP.career.stats.games > 0 || stNP.career.seasons.length > 0 || stNP.season.stats.games > 0;
+    if (hasCareer) {
+      if (!Array.isArray(stNP.retiredCareers)) stNP.retiredCareers = [];
+      var prevSeasonList = stNP.career.seasons.slice();
+      if (stNP.season.stats.games > 0) prevSeasonList.push({number: stNP.season.number, level: stNP.season.level || 'beginner', stats: stNP.season.stats, awards: []});
+      stNP.retiredCareers.push({seasons: stNP.season.number, stats: stNP.career.stats, seasonList: prevSeasonList, retiredAt: todayKey(), restarted: true});
+    }
+    stNP.career = {stats: emptyStats(), seasons: []};
+    stNP.season = {number: 1, level: stNP.level.selected, stats: emptyStats()};
+    delete stNP.inProgress;
+    delete stNP.lastGame;
+    stNP.injuryOut = 0; stNP.wrongStrain = 0; stNP.wrongEma = 0.2;
+    save(stNP); st0 = stNP;
+    // 再読み込みで再び新しい選手にならないよう、URLから印を外す
+    try { var uNP = new URL(location.href); uNP.searchParams.delete('newplayer'); history.replaceState(null, '', uNP); } catch(e) {}
+  }
   $('qg-season').innerHTML = '<p><strong>今シーズン（'+levelLabel(st0.season.level)+'・'+st0.season.number+'シーズン目）</strong>：'
     + st0.season.stats.games + '試合登板</p>'
     + statsTable('今シーズンの成績（'+levelLabel(st0.season.level)+'）', st0.season.stats)
@@ -677,7 +700,7 @@ window.QGLegend = (function(){
       if (note) note.textContent = detail;
     });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
-      p.textContent = '中断中の試合があります（' + detail + '）。「つづきから」で再開できます。「はじめから」を選ぶと中断中の試合は破棄されます。';
+      p.textContent = '中断中の試合があります（' + detail + '）。「つづきから」で再開できます。「はじめから」を選ぶと、新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。';
     });
   }
   // 怪我離脱中は試合を始められない。休養ボタンで1試合ずつ消化し、終わると復帰する（Ikeda 2026-12-27）
@@ -771,27 +794,29 @@ window.QGLegend = (function(){
   function arrange(poolIn, seed, level){
     // 範囲内の難易度バランス（内部設定、公開面には出さない）。
     // 序盤は範囲の下側中心、イニングが進むほど範囲の上側が増える。
+    // レベル間の崖を緩めるため、初級は範囲の上側を少し増やし中級は下側を少し増やす。
+    // 超級は序盤の易しい問題を減らして上級との差をはっきりさせる（Ikeda 2026-12-27）。
     var PATTERNS={
       beginner:[
-        [2,2,1,2,2,2,1,2,2,3],
-        [2,2,3,2,1,2,3,2,2,3],
-        [2,3,2,3,2,2,3,2,3,2],
-        [3,2,3,2,3,3,2,3,2,3]],
+        [2,3,2,2,3,2,2,3,2,2],
+        [2,3,3,2,3,2,3,2,3,2],
+        [3,2,3,3,2,3,3,2,3,3],
+        [3,3,2,3,3,3,2,3,3,3]],
       intermediate:[
-        [4,3,4,4,4,3,4,4,5,4],
-        [4,4,5,4,3,4,5,4,4,5],
-        [4,5,4,5,4,4,5,3,5,4],
-        [5,4,5,4,5,5,4,5,4,5]],
+        [4,3,4,3,4,3,4,5,3,4],
+        [4,4,3,5,4,3,4,4,5,3],
+        [4,5,4,3,4,5,4,3,5,4],
+        [5,4,4,5,3,4,5,4,5,4]],
       advanced:[
         [5,6,5,5,6,5,6,5,5,6],
         [5,6,6,5,7,6,5,6,5,6],
         [6,5,7,6,5,6,7,6,5,6],
         [6,7,6,5,7,6,6,7,5,6]],
       super:[
-        [1,4,3,5,4,6,3,4,5,2],
-        [4,6,5,7,4,8,5,6,1,7],
-        [6,8,5,9,7,6,8,4,9,7],
-        [8,9,7,10,8,6,9,8,7,9]]
+        [4,6,5,7,5,6,4,7,5,6],
+        [6,7,5,8,6,7,5,8,6,7],
+        [7,8,6,9,7,8,6,9,7,8],
+        [8,9,7,10,8,9,7,10,8,9]]
     };
     var patterns=PATTERNS[level] || PATTERNS.beginner;
     var bags={};
@@ -1329,6 +1354,7 @@ window.QGLegend = (function(){
         // シーズンタイトル発表（Ikeda 2026-12-27）：最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞。
         // 数字ごとに基準を置き、基準を超えるほど確率が上がる抽選。基準・確率は公開面に出さない。
         var fs = finished.stats, awards = [];
+        finishedSeasonLevel = finished.level || gameLevel;
         (function(){
           function logi(z){ return 1 / (1 + Math.exp(-z)); }
           function clampP(p){ return Math.max(0.01, Math.min(0.95, p)); }
@@ -1338,17 +1364,22 @@ window.QGLegend = (function(){
           var wp = dec ? fs.wins / dec : 0;
           var outsFactor = fs.outs < 180 ? 0.3 : (fs.outs < 270 ? 0.7 : 1);
           var decFactor = dec < 10 ? 0.3 : (dec < 15 ? 0.7 : 1);
-          if (draw(logi((fs.wins - 13) / 2.2))) awards.push('最多勝');
-          if (draw(logi((3.00 - era) / 0.45) * outsFactor)) awards.push('最優秀防御率');
-          if (draw(logi((wp - 0.68) / 0.07) * decFactor)) awards.push('最多勝率');
-          if (draw(logi((fs.strikeouts - 130) / 25))) awards.push('奪三振王'); // 偏り是正で少し締めた（Ikeda 2026-12-27、基準は非公表）
-          var sawamuraZ = 0.9 * (fs.wins - 13) / 4 + 0.9 * (3.00 - era) / 1.2
-            + 0.6 * (wp - 0.68) / 0.12 + 0.6 * (fs.strikeouts - 90) / 40;
+          // レベル別タイトル基準（Ikeda 2026-12-27）：初級は成績が良くなりやすいため
+          // 基準を締め、上位レベルは成績が厳しくなる分だけ基準を緩める。基準は非公表。
+          // [最多勝の勝数, 最優秀防御率の防御率, 最多勝率の勝率, 奪三振王の奪三振, 沢村賞の奪三振基準]
+          var TITLE_BASE = {beginner:[16,1.20,0.75,210,170], intermediate:[12,2.20,0.64,155,125],
+                            advanced:[7,3.80,0.48,90,65], super:[6,4.40,0.42,75,55]};
+          var tb = TITLE_BASE[finishedSeasonLevel] || TITLE_BASE.beginner;
+          if (draw(logi((fs.wins - tb[0]) / 2.2))) awards.push('最多勝');
+          if (draw(logi((tb[1] - era) / 0.45) * outsFactor)) awards.push('最優秀防御率');
+          if (draw(logi((wp - tb[2]) / 0.07) * decFactor)) awards.push('最多勝率');
+          if (draw(logi((fs.strikeouts - tb[3]) / 25))) awards.push('奪三振王');
+          var sawamuraZ = 0.9 * (fs.wins - tb[0]) / 4 + 0.9 * (tb[1] - era) / 1.2
+            + 0.6 * (wp - tb[2]) / 0.12 + 0.6 * (fs.strikeouts - tb[4]) / 40;
           // 沢村賞の絶対条件（Ikeda 2026-12-27、条件は非公表）
           if (awards.length >= 2 && fs.outs >= 510 && draw(logi(sawamuraZ))) awards.push('沢村賞');
         })();
         seasonAwards = awards; shareStats = fs; shareSeasonNumber = finished.number;
-        finishedSeasonLevel = finished.level || gameLevel;
         // レベル完走と解放（Ikeda 2026-12-27）。
         // 上級を5年以上プレイし、沢村賞取得または投手四冠で隠れステージ「超級」が出現する（条件は公開面に出さない）。
         var lvB = ensureLevel(st);
