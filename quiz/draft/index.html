@@ -87,6 +87,68 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-sub-btn { display:block; text-align:center; background:#fffdf8; color:#12283f; border:2px solid #12283f; font-weight:800; padding:12px 16px; border-radius:999px; text-decoration:none; margin:0 0 12px; }
 .qg-sub-btn:hover { background:#f3e9dc; }
 .hero .qg-start-btn { max-width:520px; }
+/* 入口・開始画面の「はじめから／つづきから」常設2ボタン（Ikeda 2026-12-27） */
+.qg-entry { margin:14px 0 10px; }
+.qg-entry-actions { display:grid; grid-template-columns:1fr 1fr; gap:12px; align-items:stretch; }
+.qg-entry-actions .qg-start-btn { margin:0; max-width:none; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.qg-continue-btn { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:linear-gradient(135deg,#1d4e6b,#12283f); color:#fff; font-size:1.35rem; font-weight:900; letter-spacing:.04em; padding:18px 16px; border-radius:16px; text-decoration:none; box-shadow:0 10px 24px rgba(18,40,63,.35); }
+.qg-continue-btn:hover { filter:brightness(1.12); }
+.qg-continue-btn small { display:block; font-size:.88rem; font-weight:700; opacity:.92; margin-top:4px; letter-spacing:0; }
+.qg-continue-btn.is-disabled { background:#e5e0d8; color:#6b6259; box-shadow:none; cursor:not-allowed; filter:none; }
+.qg-continue-btn.is-disabled small { opacity:.85; }
+.qg-entry-status { margin:10px 2px 0; font-weight:700; color:#2b2126; }
+.hero .qg-entry { max-width:760px; }
+.qg-entry-record { margin:10px 2px 0; text-align:right; }
+.qg-entry-record a { display:inline-block; font-weight:800; color:#12283f; background:#fff8e1; border:2px solid #c9a227; border-radius:999px; padding:8px 18px; text-decoration:none; }
+.qg-entry-record a:hover { background:#f3e9dc; }
+/* レベル選択（初級・中級・上級＋隠れステージ超級。Ikeda 2026-12-27） */
+.qg-level { background:#fffdf8; color:#2b2126; border:2px solid #c9a227; border-radius:14px; padding:12px 14px; margin:14px 0 10px; max-width:760px; }
+.qg-level-title { margin:0 0 8px; font-weight:900; color:#12283f; }
+.qg-level-btns { display:grid; grid-template-columns:repeat(auto-fit,minmax(118px,1fr)); gap:10px; }
+.qg-level-btn { border:2px solid #12283f; background:#fffdf8; color:#12283f; border-radius:12px; padding:10px 8px; cursor:pointer; font-size:1.08rem; font-weight:900; line-height:1.35; }
+.qg-level-btn small { display:block; font-size:.76rem; font-weight:700; opacity:.85; margin-top:2px; }
+.qg-level-btn:hover:not(:disabled) { background:#f3e9dc; }
+.qg-level-btn.is-selected { background:linear-gradient(135deg,#c0392b,#922b21); border-color:#922b21; color:#fff; box-shadow:0 8px 18px rgba(192,57,43,.32); }
+.qg-level-btn.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
+.qg-level-btn.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
+.qg-level-btn.is-super.is-selected { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-level-cards { display:grid; gap:12px; margin:14px 0; max-width:760px; }
+.qg-level-card { display:block; border:2px solid #12283f; background:#fffdf8; color:#12283f; border-radius:16px; padding:16px 18px; text-decoration:none; }
+.qg-level-card:hover { background:#f3e9dc; }
+.qg-level-card .qg-lc-name { font-size:1.5rem; font-weight:900; }
+.qg-level-card small { display:block; font-weight:700; margin-top:4px; color:#2b2126; }
+.qg-level-card.is-selected { border-color:#922b21; box-shadow:0 8px 18px rgba(192,57,43,.28); }
+.qg-level-card.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
+.qg-level-card.is-locked small { color:#6b6259; }
+.qg-level-card.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
+.qg-level-card.is-super small { color:#ffe9a8; }
+.qg-level-status { margin:9px 2px 0; font-weight:700; color:#2b2126; font-size:.94rem; line-height:1.55; }
+body .hero .qg-level p.qg-level-title { color:#12283f; }
+body .hero .qg-level p.qg-level-status { color:#2b2126; }
+.qg-record-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:10px 0; }
+.qg-record-item { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:12px; padding:10px 12px; }
+.qg-record-item b { display:block; font-size:1.25rem; color:#12283f; }
+.qg-record-item span { font-size:.88rem; font-weight:700; color:#6b6259; }
+/* レジェンドピッチャー（殿堂入りの受け皿。Ikeda 2026-12-27） */
+.qg-legend { background:linear-gradient(135deg,#12283f,#1d4e6b); color:#fdf3d7; border:2px solid #c9a227; border-radius:16px; padding:18px; }
+.qg-legend h2 { color:#ffd54f; margin-top:0; }
+.qg-legend p { color:#fdf3d7; }
+.qg-legend a { display:inline-block; background:#c9a227; color:#12283f; font-weight:900; border-radius:999px; padding:10px 22px; text-decoration:none; }
+.qg-legend a:hover { filter:brightness(1.08); }
+.qg-legend-empty { background:#fff8e1; color:#2b2126; border:2px dashed #c9a227; border-radius:14px; padding:22px 16px; text-align:center; font-weight:800; }
+.qg-legend-code { background:#12283f; color:#fdf3d7; border:3px solid #c9a227; border-radius:14px; padding:16px; text-align:center; }
+.qg-legend-code p { color:#fdf3d7; }
+.qg-legend-code input[type="text"] { width:100%; box-sizing:border-box; font-size:.95rem; padding:10px; border-radius:8px; border:2px solid #c9a227; background:#fff8e1; color:#2b2126; text-align:center; word-break:break-all; }
+.qg-legend-form input[type="text"] { font-size:1rem; padding:10px 12px; border-radius:8px; border:2px solid #c9a227; background:#fff; color:#2b2126; max-width:100%; box-sizing:border-box; }
+.qg-legend-form button, .qg-legend-code button { background:#c9a227; color:#12283f; font-weight:900; border:none; border-radius:999px; padding:10px 22px; cursor:pointer; margin:6px 4px 0; }
+.qg-legend-form button:disabled { background:#bdbdbd; color:#555; cursor:not-allowed; }
+.qg-legend-entry { background:#fff8e1; color:#2b2126; border:2px solid #c9a227; border-radius:14px; padding:16px; margin:12px 0; }
+.qg-legend-entry h3 { margin-top:0; color:#7a5c00; }
+.hero .qg-entry-status { color:#eaf2f8; }
+@media (max-width:640px){
+  .qg-entry-actions { grid-template-columns:1fr; gap:10px; }
+  .qg-entry-actions .qg-start-btn, .qg-continue-btn { font-size:1.22rem; padding:16px 14px; }
+}
 .qg-mode { display:block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:14px; padding:16px; text-decoration:none; }
 .qg-mode:hover { border-color:#c0392b; }
 .qg-mode b { display:block; font-size:1.15rem; margin-bottom:6px; }
@@ -109,9 +171,15 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-inning { font-size:1.15rem; }
 .qg-pitcher-stats { margin:0 0 6px; padding:7px 12px; background:#fff8e1; color:#2b2126; border:2px solid #c9a227; border-radius:10px; font-weight:800; font-size:.94rem; line-height:1.45; text-align:center; }
 .qg-timebar-wrap { background:#f3e9dc; border-radius:999px; height:14px; overflow:hidden; margin:6px 0 10px; }
-.qg-timebar { background:linear-gradient(90deg,#43a047,#2e7d32); height:14px; width:100%; transition:width .1s linear; }
-.qg-timebar.warn { background:#e67e22; }
-.qg-timebar.danger { background:#c0392b; }
+.qg-timebar { background:linear-gradient(90deg,#22c55e,#15803d); height:14px; width:100%; transition:width .1s linear, background .2s linear; }
+/* 経過時間の段階で色を切り替える（判定帯の境目に対応、Ikeda 2026-12-27） */
+.qg-timebar.stage1 { background:linear-gradient(90deg,#22c55e,#15803d); }
+.qg-timebar.stage2 { background:linear-gradient(90deg,#a3e635,#65a30d); }
+.qg-timebar.stage3 { background:linear-gradient(90deg,#facc15,#eab308); }
+.qg-timebar.stage4 { background:linear-gradient(90deg,#fb923c,#ea580c); }
+.qg-timebar.stage5 { background:linear-gradient(90deg,#ef4444,#b91c1c); }
+.qg-timebar.stage6 { background:linear-gradient(90deg,#a855f7,#6d28d9); }
+.qg-timebar.stage7 { background:linear-gradient(90deg,#701a3d,#1f2937); }
 .qg-play { font-size:1.35rem; font-weight:900; text-align:center; border-radius:12px; padding:12px 10px; margin:10px 0 6px; animation:qgPop .45s ease both; }
 .qg-play-out { background:#e8f5e9; color:#1b5e20; border:2px solid #2e7d32; }
 .qg-play-hit { background:#fff8e1; color:#7a4a21; border:2px solid #c9a227; }
@@ -154,7 +222,13 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-feedback-actions .qg-quit { flex:0 0 auto; }
 .qg-feedback-actions .quiz-next { flex:0 0 auto; border:0; cursor:pointer; font-size:1rem; }
 @keyframes qgResultCutin { 0%{transform:translateX(46%) rotate(1.5deg);opacity:0;} 100%{transform:translateX(0) rotate(0);opacity:1;} }
-@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-feedback-panel{animation:none;} }
+/* 強打者登場カットイン（Ikeda 2026-12-27） */
+#qg-slugger { position:fixed; inset:0; z-index:55; display:flex; align-items:center; justify-content:center; pointer-events:none; }
+#qg-slugger[hidden] { display:none; }
+.qg-slugger-band { width:120%; padding:18px 10px; text-align:center; background:linear-gradient(90deg,#7f1d1d,#dc2626 30%,#f59e0b 50%,#dc2626 70%,#7f1d1d); color:#fff; font-size:clamp(1.7rem,7vw,2.8rem); font-weight:900; letter-spacing:.14em; text-shadow:0 3px 0 rgba(0,0,0,.35); box-shadow:0 14px 40px rgba(0,0,0,.45); transform:rotate(-4deg); animation:qgSlugger .5s ease both; }
+.qg-slugger-band small { display:block; font-size:clamp(.85rem,3.4vw,1.05rem); letter-spacing:.2em; margin-top:4px; }
+@keyframes qgSlugger { 0%{transform:translateX(-70%) rotate(-4deg);opacity:0;} 55%{transform:translateX(3%) rotate(-4deg);opacity:1;} 100%{transform:translateX(0) rotate(-4deg);opacity:1;} }
+@media (prefers-reduced-motion: reduce){ .qg-ceremony .qg-ceremony-big,.qg-ceremony .qg-ceremony-sub,.qg-ball-rain span,.qg-pitch-ball,.qg-play,.qg-feedback-panel,.qg-slugger-band{animation:none;} }
 .qg-resume { border:2px solid #c9a227; background:#fff8e1; color:#2b2126; border-radius:14px; padding:14px 16px; margin:0 0 14px; }
 .qg-resume p { margin:0 0 10px; color:#2b2126; font-weight:700; }
 .qg-resume .qg-resume-btn { display:inline-block; background:#7a4a21; color:#fff; font-weight:bold; padding:11px 26px; border-radius:999px; text-decoration:none; margin-right:10px; }
@@ -245,7 +319,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <section class="card">
     <h2>解き方のコツ</h2>
     <p>記録の問題は、「NPB通算の記録」なのか「球団ごとの記録」なのかを区別するのが分かれ目になります。同じ数字でも、通算・シーズン・球団記録で意味が変わります。解き終わったら、記録コーナーの球団別ページで前後の記録もあわせて見ると流れがつかめます。</p>
-    <p>全10問を解くと結果ページでスコアが分かります（全問正解で野球博士級、8割以上でかなりの野球通）。スコアはこの端末のブラウザに保存され、結果はXでシェアできます。</p>
+    <p>全10問を解くと結果ページでスコアが分かります（全問正解で野球博士級、高得点ほど称号も上がります）。スコアはこの端末のブラウザに保存され、結果はXでシェアできます。</p>
   </section>
   <section class="card">
     <h2>復習に使える関連ページ</h2>
