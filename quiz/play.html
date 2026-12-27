@@ -249,7 +249,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <h2>目指せ！野球知識最強投手（試作）</h2>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="?mode=challenge&new=1">⚾ ゲームを始める（はじめから）<small>全カテゴリからランダムな打順で投げます</small></a>
+        <a class="qg-start-btn" href="?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>全カテゴリからランダムな打順で投げます</small></a>
         <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
@@ -265,7 +265,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解すると、ゲッツーで一気に2アウト取れることもあります。時間がかかるほど、フォアボールやヒット、二塁打、三塁打と出塁されやすくなります。</li>
       <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。不正解が積み重なると怪我をしやすくなり、怪我をすると数試合離脱します。</li>
       <li>打者一人ごとに、結果と解説がカットインで出ます。下部の左で中断、右で次へ進めます。時間バーの上には今季の投手成績が出て、1問ごとに更新されます。</li>
-      <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
+      <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。また、1〜5回は1イニングで5失点以上、6・7回は1イニングで2失点以上、8・9回は1失点以上してもピッチャー交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
       <li>シーズン終了時にはタイトル発表があります。最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞は、成績が良いほど取りやすくなります。獲得したタイトルは「つづきからのデータ（投手成績）」ページに残ります。</li>
@@ -320,7 +320,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <p id="qg-pause-note">途中状態を保存しました。次に開いたときに続きから再開できます。</p>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="play.html?mode=challenge&new=1">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
+        <a class="qg-start-btn" href="play.html?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
         <a class="qg-continue-btn" href="play.html?resume=1">▶ つづきから<small>中断した試合を再開します</small></a>
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
@@ -847,8 +847,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       }
     }
     runs += scored;
-    // 降板判定（Ikeda 2026-12-27）：失点数では交代しない。連続間違い（不正解・時間切れ）で交代し、正解でリセット。
+    // 降板判定（Ikeda 2026-12-27）：連続間違い（不正解・時間切れ）で交代し、正解でリセット。
     // 1〜5回は3問連続、6〜7回は2問連続、8・9回は1問で交代。
+    // 加えて、そのイニングの失点でも即ピッチャー交代（Ikeda 2026-12-27）：1〜5回は5失点以上、6・7回は2失点以上、8・9回は1失点以上。連続間違い交代と両方判定する。
     if (ok) consecutiveWrong = 0; else consecutiveWrong++;
     var wrongLimit = inning<=5 ? 3 : (inning<=7 ? 2 : 1);
     if (!ok && consecutiveWrong>=wrongLimit) knockedOutFlag = true;
@@ -865,6 +866,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     }
     inningBatters++; inningRuns += scored;
     if (hits>hitsBefore) inningHits++;
+    var blowupLimit = inning>=8 ? 1 : (inning>=6 ? 2 : 5);
+    var blowup = inningRuns >= blowupLimit;
+    if (blowup) knockedOutFlag = true;
     if (scored>0) play += ' ' + scored + '失点';
     var playClass = isHomer ? 'qg-play qg-play-hr' : ((ok && isOut) ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
     $('qg-play').textContent = play; $('qg-play').className = playClass;
@@ -888,6 +892,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       }
     }
     if (injuredFlag && knockedOut) { play += '／🏥 怪我をしてしまった…ピッチャー交代'; $('qg-play').textContent = play; }
+    else if (blowup) { play += '／この回' + inningRuns + '失点でピッチャー交代…'; $('qg-play').textContent = play; }
     else if (knockedOut) { play += '／ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (!ok && wrongStrain >= 10) { play += '（肩に違和感が…）'; $('qg-play').textContent = play; }
     var inningNote = (inningDone && !knockedOut) ? inningEndNote() : null;
