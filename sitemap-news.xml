@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-yakult-yamano-taichi-tateishi-masahiro-takagawa-rival.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・山野太一、高川学園後輩の阪神・立石正広は「厄介」　12勝左腕が母校野球教室で来季初対戦へ「ストレートでまずは勝負したい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-seibu-sato-taiyo-bbq-party-fans-number38.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:00:00+09:00</news:publication_date>
+      <news:title>西武・佐藤太陽、エプロン姿のファンイベントで男性ファンの多さに驚き　背番号38のユニホーム姿に「地味にこつこつ」と自己分析、プロ3年目へ刺激</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-giants-asano-shogo-watanabe-kazuhiro-katsumata-rui-rival.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・浅野翔吾は高松商の同級生、ソフトバンクドラ3渡辺和大と「負けないように」　ロッテから加入の勝又琉偉も同学年・浅野を「自分たちの代のヒーロー」と追う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-aiba-kanta-yamaha-training-ginoza-camp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ4・相羽寛太、宜野座1軍キャンプへ体を一から鍛え直す　ヤマハ6年でつかんだプロの扉、直球を打ち返すマシン打撃で遊撃獲りへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-padres-matsui-yuki-slider-breakout-era183.html</loc>
     <news:news>
       <news:publication>
