@@ -296,8 +296,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 (function(){
   var LEVELS=[
     {id:'beginner',label:'初級',note:'易しい問題が中心です。まずはここから。',lockedNote:'易しい問題が中心です。'},
-    {id:'intermediate',label:'中級',note:'少し手強い問題が中心です。',lockedNote:'初級を3シーズン完走すると解放されます。'},
-    {id:'advanced',label:'上級',note:'手強い問題が中心です。',lockedNote:'中級を3シーズン完走すると解放されます。'},
+    {id:'intermediate',label:'中級',note:'少し手強い問題が中心です。',lockedNote:'初級をやり込むと解放されます。'},
+    {id:'advanced',label:'上級',note:'手強い問題が中心です。',lockedNote:'中級をやり込むと解放されます。'},
     {id:'super',label:'超級',note:'全ての難易度から問題が出ます。',lockedNote:'隠れステージ'}];
   var LABEL={}; LEVELS.forEach(function(l){ LABEL[l.id]=l.label; });
   function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
