@@ -217,7 +217,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
     <div id="qg-season"></div>
     <ul>
-      <li>速く正解するとアウト。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなります。</li>
+      <li>速く正解するとアウト。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解するとゲッツーで一気に2アウト取れます。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなります。</li>
       <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。</li>
       <li>打者一人ごとに、結果と解説がカットインで出ます。下部の左で中断、右で次へ進めます。時間バーの上には今季の投手成績が出て、1問ごとに更新されます。</li>
       <li>3アウトでイニング終了。9イニング制で、5失点すると降板です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
@@ -298,7 +298,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var KEY = 'pagusta-quiz-game-v1';
   var INNINGS = 9, RUN_LIMIT = 5, SEASON_GAMES = 25;
   // 内部の時間区分（公開面には出さない）
-  var T_OUT = 15000, T_SINGLE = 23000, T_DOUBLE = 31000, T_LIMIT = 42000;
+  var T_DOUBLEPLAY = 3000, T_STRIKEOUT = 5000, T_OUT = 15000, T_SINGLE = 23000, T_DOUBLE = 31000, T_LIMIT = 42000;
   function $(id){ return document.getElementById(id); }
   function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
   function save(st){ try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e){} }
@@ -500,7 +500,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
     save(st);
   }
-  var OUT_PLAYS=['三振！','ゴロアウト！','フライアウト！','見逃し三振！'];
+  var STRIKEOUT_PLAYS=['三振！','見逃し三振！'];
+  var OUT_PLAYS=['ゴロアウト！','フライアウト！'];
   gaEv('quiz_game_start', {mode: modeId});
 
   function renderBoard(){
@@ -637,7 +638,12 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var play='', scored=0, isHomer=false;
     if (ok){
       correct++;
-      if (ms<=T_OUT){ outs++; totalOuts++; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; if (play.indexOf('三振')>=0) strikeouts++; }
+      if (ms<=T_DOUBLEPLAY && bases[0] && outs<2){
+        // 一塁走者あり・2アウト未満で特に速い正解はゲッツー（2アウト、一塁走者消去、奪三振には数えない）
+        outs+=2; totalOuts+=2; bases[0]=false; play='ゲッツー！ダブルプレー！';
+      }
+      else if (ms<=T_STRIKEOUT){ outs++; totalOuts++; strikeouts++; play=STRIKEOUT_PLAYS[Math.floor(Math.random()*STRIKEOUT_PLAYS.length)]; }
+      else if (ms<=T_OUT){ outs++; totalOuts++; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
       else if (ms<=T_SINGLE){ hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
       else if (ms<=T_DOUBLE){ hits++; scored=advanceHit(2); play='二塁打を打たれた…'; }
       else { hits++; scored=advanceHit(3); play='三塁打を打たれた…'; }
