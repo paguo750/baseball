@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-fighters-rookie-training-gaora-live-komoda-mure-sueyoshi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T01:00:00+09:00</news:publication_date>
+      <news:title>日本ハム新人合同自主トレ、2027年1月9日にGAORA生中継　ドラ1二刀流・菰田陽生、牟禮翔、末吉良丞ら10人の第一歩</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-kurashiki-january-training-sano-yamamoto-ogoh-uminon.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T01:00:00+09:00</news:publication_date>
+      <news:title>倉敷で1月自主トレ2組、佐野恵太・山本祐大・小郷裕哉・高見澤郁魅と海野隆司・佐藤直樹　ソフトバンク正捕手争いの2人が同じ市で調整</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-npb-junior-prospi-award-hanshin-tigers-jr.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T01:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニアトーナメント、プロスピ賞は阪神タイガースJr.　ボール回し最速で調子くんメダルとゲームソフト2本、大会は29日まで</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-cc-sabathia-japan-trip-sensoji-matsui-hideki.html</loc>
     <news:news>
       <news:publication>
