@@ -291,8 +291,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 (function(){
   var LEVELS=[
     {id:'beginner',label:'初級',note:'易しい問題が中心',lockedNote:'易しい問題が中心'},
-    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級をやり込むと解放'},
-    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級をやり込むと解放'},
+    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級で好投を続けるか、シーズンを投げ切ると解放'},
+    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級で好投を続けるか、シーズンを投げ切ると解放'},
     {id:'super',label:'超級',note:'全ての難易度から出題',lockedNote:'隠れステージ'}];
   var LABEL={}; LEVELS.forEach(function(l){ LABEL[l.id]=l.label; });
   function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
@@ -307,9 +307,42 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     }
     var lv=st.level; lv.completed=lv.completed||{};
     ['beginner','intermediate','advanced','super'].forEach(function(k){ if (typeof lv.completed[k]!=='number') lv.completed[k]=0; });
+    // 解放条件（Ikeda 2026-12-28、数字は公開面に出さない）：中級は初級で直近の
+    // 数試合を好投で続けるか初級のシーズンを投げ切ると解放。上級も中級で同じ形。
+    // 既に解放済みのレベルは永続フラグで維持し、後退させない。
+    var prevUnlocked=Array.isArray(lv.unlocked)?lv.unlocked:[];
+    ['beginnerRecentRuns','intermediateRecentRuns'].forEach(function(k){
+      if (!Array.isArray(lv[k])) lv[k]=[];
+      lv[k]=lv[k].filter(function(n){ return typeof n==='number' && isFinite(n) && n>=0; }).slice(-3);
+    });
+    function recentLow(arr){ return arr.length>=3 && arr.slice(-3).reduce(function(a,b){ return a+b; },0)<=3; }
+    function seasonLow(levelId){
+      if (st.season && (st.season.level||'beginner')===levelId && st.season.stats
+          && st.season.stats.games>=3 && st.season.stats.runs<=3) return true;
+      var lists=[];
+      if (st.career && Array.isArray(st.career.seasons)) lists.push(st.career.seasons);
+      (st.retiredCareers||[]).forEach(function(rc){ if (Array.isArray(rc.seasonList)) lists.push(rc.seasonList); });
+      return lists.some(function(list){ return list.some(function(sn){
+        return sn && (sn.level||'beginner')===levelId && sn.stats && sn.stats.games>=3 && sn.stats.runs<=3;
+      }); });
+    }
+    if (lv.intermediateUnlocked || prevUnlocked.indexOf('intermediate')>=0
+        || prevUnlocked.indexOf('advanced')>=0 || prevUnlocked.indexOf('super')>=0
+        || lv.selected==='intermediate' || lv.selected==='advanced' || lv.selected==='super'
+        || lv.completed.beginner>=1 || lv.completed.intermediate>0 || lv.completed.advanced>0
+        || lv.superUnlocked || recentLow(lv.beginnerRecentRuns) || seasonLow('beginner')) {
+      lv.intermediateUnlocked=true;
+    }
+    if (lv.advancedUnlocked || prevUnlocked.indexOf('advanced')>=0 || prevUnlocked.indexOf('super')>=0
+        || lv.selected==='advanced' || lv.selected==='super'
+        || lv.completed.intermediate>=1 || lv.completed.advanced>0
+        || lv.superUnlocked || recentLow(lv.intermediateRecentRuns) || seasonLow('intermediate')) {
+      lv.advancedUnlocked=true;
+    }
+    if (!lv.superUnlocked && lv.advancedFeat && lv.completed.advanced>=1) lv.superUnlocked=true;
     lv.unlocked=['beginner'];
-    if (lv.completed.beginner>=3) lv.unlocked.push('intermediate');
-    if (lv.completed.intermediate>=3) lv.unlocked.push('advanced');
+    if (lv.intermediateUnlocked) lv.unlocked.push('intermediate');
+    if (lv.advancedUnlocked) lv.unlocked.push('advanced');
     if (lv.superUnlocked) lv.unlocked.push('super');
     if (lv.unlocked.indexOf(lv.selected)<0) lv.selected='beginner';
     return lv;
@@ -328,8 +361,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     });
     html+='</div>';
     var next='';
-    if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級をやり込むと解放されます。';
-    else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級をやり込むと解放されます。';
+    if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級で好投を続けるか、シーズンを投げ切ると解放されます。';
+    else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級で好投を続けるか、シーズンを投げ切ると解放されます。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
       +'／「はじめから」は新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。'
       +(next?' '+next:'')+'</p>';
@@ -604,9 +637,42 @@ window.QGLegend = (function(){
     }
     var lv=st.level; lv.completed=lv.completed||{};
     ['beginner','intermediate','advanced','super'].forEach(function(k){ if (typeof lv.completed[k]!=='number') lv.completed[k]=0; });
+    // 解放条件（Ikeda 2026-12-28、数字は公開面に出さない）：中級は初級で直近の
+    // 数試合を好投で続けるか初級のシーズンを投げ切ると解放。上級も中級で同じ形。
+    // 既に解放済みのレベルは永続フラグで維持し、後退させない。
+    var prevUnlocked=Array.isArray(lv.unlocked)?lv.unlocked:[];
+    ['beginnerRecentRuns','intermediateRecentRuns'].forEach(function(k){
+      if (!Array.isArray(lv[k])) lv[k]=[];
+      lv[k]=lv[k].filter(function(n){ return typeof n==='number' && isFinite(n) && n>=0; }).slice(-3);
+    });
+    function recentLow(arr){ return arr.length>=3 && arr.slice(-3).reduce(function(a,b){ return a+b; },0)<=3; }
+    function seasonLow(levelId){
+      if (st.season && (st.season.level||'beginner')===levelId && st.season.stats
+          && st.season.stats.games>=3 && st.season.stats.runs<=3) return true;
+      var lists=[];
+      if (st.career && Array.isArray(st.career.seasons)) lists.push(st.career.seasons);
+      (st.retiredCareers||[]).forEach(function(rc){ if (Array.isArray(rc.seasonList)) lists.push(rc.seasonList); });
+      return lists.some(function(list){ return list.some(function(sn){
+        return sn && (sn.level||'beginner')===levelId && sn.stats && sn.stats.games>=3 && sn.stats.runs<=3;
+      }); });
+    }
+    if (lv.intermediateUnlocked || prevUnlocked.indexOf('intermediate')>=0
+        || prevUnlocked.indexOf('advanced')>=0 || prevUnlocked.indexOf('super')>=0
+        || lv.selected==='intermediate' || lv.selected==='advanced' || lv.selected==='super'
+        || lv.completed.beginner>=1 || lv.completed.intermediate>0 || lv.completed.advanced>0
+        || lv.superUnlocked || recentLow(lv.beginnerRecentRuns) || seasonLow('beginner')) {
+      lv.intermediateUnlocked=true;
+    }
+    if (lv.advancedUnlocked || prevUnlocked.indexOf('advanced')>=0 || prevUnlocked.indexOf('super')>=0
+        || lv.selected==='advanced' || lv.selected==='super'
+        || lv.completed.intermediate>=1 || lv.completed.advanced>0
+        || lv.superUnlocked || recentLow(lv.intermediateRecentRuns) || seasonLow('intermediate')) {
+      lv.advancedUnlocked=true;
+    }
+    if (!lv.superUnlocked && lv.advancedFeat && lv.completed.advanced>=1) lv.superUnlocked=true;
     lv.unlocked=['beginner'];
-    if (lv.completed.beginner>=3) lv.unlocked.push('intermediate');
-    if (lv.completed.intermediate>=3) lv.unlocked.push('advanced');
+    if (lv.intermediateUnlocked) lv.unlocked.push('intermediate');
+    if (lv.advancedUnlocked) lv.unlocked.push('advanced');
     if (lv.superUnlocked) lv.unlocked.push('super');
     if (lv.unlocked.indexOf(lv.selected)<0) lv.selected='beginner';
     return lv;
@@ -1356,6 +1422,12 @@ window.QGLegend = (function(){
           note += '今日の記録は最初の挑戦（'+st.daily.runs+'失点）のままです。';
         }
       }
+      // レベル解放の判定用に、試合前の解放状態と直近失点を控える（Ikeda 2026-12-28）
+      var prevUnlockedAll = ensureLevel(st).unlocked.slice();
+      if (gameLevel==='beginner' || gameLevel==='intermediate') {
+        var recentKey = gameLevel==='beginner' ? 'beginnerRecentRuns' : 'intermediateRecentRuns';
+        st.level[recentKey] = (st.level[recentKey] || []).concat([runs]).slice(-3);
+      }
       // シーズン・通算成績へ積み上げる
       [st.season.stats, st.career.stats].forEach(function(stats){
         stats.games++; stats.outs+=totalOuts; stats.runs+=runs; stats.hits+=hits;
@@ -1398,13 +1470,13 @@ window.QGLegend = (function(){
         })();
         seasonAwards = awards; shareStats = fs; shareSeasonNumber = finished.number;
         // レベル完走と解放（Ikeda 2026-12-27）。
-        // 上級を5年以上プレイし、沢村賞取得または投手四冠で隠れステージ「超級」が出現する（条件は公開面に出さない）。
+        // 上級で実績を残すと隠れステージ「超級」が出現する（条件は公開面に出さない）。
         var lvB = ensureLevel(st);
-        var prevUnlocked = lvB.unlocked.slice();
+        var prevUnlocked = prevUnlockedAll.slice();
         lvB.completed[finishedSeasonLevel] = (lvB.completed[finishedSeasonLevel] || 0) + 1;
         var fourCrowns = ['最多勝','最優秀防御率','最多勝率','奪三振王'].every(function(a){ return awards.indexOf(a)>=0; });
         if (finishedSeasonLevel==='advanced' && (awards.indexOf('沢村賞')>=0 || fourCrowns)) lvB.advancedFeat = true;
-        if (!lvB.superUnlocked && lvB.completed.advanced>=5 && lvB.advancedFeat) lvB.superUnlocked = true;
+        if (!lvB.superUnlocked && lvB.completed.advanced>=1 && lvB.advancedFeat) lvB.superUnlocked = true;
         ensureLevel(st);
         newlyUnlocked = lvB.unlocked.filter(function(id){ return prevUnlocked.indexOf(id)<0; });
         st.career.seasons.push({number: finished.number, level: finishedSeasonLevel, stats: finished.stats, awards: awards});
@@ -1454,6 +1526,13 @@ window.QGLegend = (function(){
           st.season = {number: finished.number+1, level: ensureLevel(st).selected, stats: emptyStats()};
         }
       }
+      // シーズン途中で解放条件を満たした場合も、その場で知らせる（Ikeda 2026-12-28）
+      if (!seasonEnded) {
+        newlyUnlocked = ensureLevel(st).unlocked.filter(function(id){ return prevUnlockedAll.indexOf(id)<0; });
+        seasonNote += newlyUnlocked.map(function(id){
+          return '<p style="background:#e8f5e9;border:2px solid #2e7d32;border-radius:12px;padding:12px 16px;text-align:center;color:#1b5e20;">🎉 <strong>レベル「'+levelLabel(id)+'」が解放されました！</strong><br>次の試合から、レベル選択で「'+levelLabel(id)+'」を選べます。</p>';
+        }).join('');
+      }
       // ぱぐスタP：勝ち投手1P・QS1P・HQS1P（試合IDで重複付与防止）
       var qs = totalOuts>=18 && runs<=3;
       var hqs = totalOuts>=21 && runs<=2;
@@ -1495,7 +1574,8 @@ window.QGLegend = (function(){
       $('qg-ceremony-sub').textContent = 'また次の試合で投げましょう。';
     } else {
       $('qg-ceremony-big').textContent = '試合終了';
-      $('qg-ceremony-sub').textContent = resultLabel + '・' + title;
+      $('qg-ceremony-sub').textContent = resultLabel + '・' + title
+        + (newlyUnlocked.length ? '／' + newlyUnlocked.map(function(id){ return 'レベル「'+levelLabel(id)+'」解放！'; }).join('・') : '');
     }
     if (!quit && result==='win') {
       var rain=$('qg-ball-rain'); rain.innerHTML='';
