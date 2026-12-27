@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-ohtake-kotaro-kumamoto-baseball-class.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:00:00+09:00</news:publication_date>
+      <news:title>阪神・大竹耕太郎、雪の熊本・嘉島町で被災地の子ども約150人と野球教室　DeNA伊勢大夢・西武児玉亮涼・ソフトバンク渡辺陸らも参加</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-uchikawa-seiichi-oh-sadaharu-hawks-teaching.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:00:00+09:00</news:publication_date>
+      <news:title>内川聖一氏、ソフトバンク王貞治会長の教え「いい成績だからって同じことやっていたらダメ」　3連勝したら4連勝、上田剛史氏も「これが強さ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-chunichi-sobue-daisuke-debt-10-b-class.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:00:00+09:00</news:publication_date>
+      <news:title>元中日・祖父江大輔氏「借金10までは正気を保てる」　現役12年でBクラス11年、今季中日は17戦目で借金9と4月に優勝可能性が消えたと指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-softbank-imamiya-kenta-shortstop-kanji-kan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・今宮健太、遊撃手への思いを「貫」く決意　庄子雄大台頭で先発21試合も「もう1年挑戦」、18年目で初の打率3割を目標に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-kakunaka-katsuya-komatsu-baseball-class-ohtani.html</loc>
     <news:news>
       <news:publication>
