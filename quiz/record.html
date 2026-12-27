@@ -287,8 +287,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 (function(){
   var LEVELS=[
     {id:'beginner',label:'初級',note:'易しい問題が中心',lockedNote:'易しい問題が中心'},
-    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級を3シーズン完走で解放'},
-    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級を3シーズン完走で解放'},
+    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級をやり込むと解放'},
+    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級をやり込むと解放'},
     {id:'super',label:'超級',note:'全ての難易度から出題',lockedNote:'隠れステージ'}];
   var LABEL={}; LEVELS.forEach(function(l){ LABEL[l.id]=l.label; });
   function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
@@ -324,8 +324,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     });
     html+='</div>';
     var next='';
-    if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走。';
-    else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走。';
+    if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級をやり込むと解放されます。';
+    else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級をやり込むと解放されます。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
       +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。「はじめから」の難易度選択で選んだレベルは、その試合から反映されます。':'始まります。')
       +(next?' '+next:'')+'</p>';
@@ -467,7 +467,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     } else if (hasStats) {
       html += '<p>直近の試合の成績は、次の試合を投げ終えるとここに表示されます。</p>';
     }
-    if (season) html += '<p><strong>今シーズン（' + lvl(season.level) + '・' + num(season.number || 1) + 'シーズン目）</strong>：' + seasonStats.games + '試合登板／25試合</p>';
+    if (season) html += '<p><strong>今シーズン（' + lvl(season.level) + '・' + num(season.number || 1) + 'シーズン目）</strong>：' + seasonStats.games + '試合登板</p>';
     html += statsTable('今シーズンの投手成績（' + lvl(season ? season.level : null) + '）', seasonStats);
     html += statsTable('通算の投手成績', careerStats);
     if (st.bestRuns && typeof st.bestRuns.challenge === 'number') html += '<p>最少失点：' + st.bestRuns.challenge + '失点</p>';
