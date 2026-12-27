@@ -291,6 +291,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <div class="quiz-actions">
       <a class="quiz-share" href="#" id="qg-share" target="_blank" rel="noopener">結果をXでシェアする</a>
       <button type="button" class="quiz-retry" id="qg-copy">シェア文をコピーする</button>
+      <button type="button" class="quiz-retry" id="qg-image">成績画像を保存する</button>
       <a class="quiz-retry" href="#" id="qg-retry">もう一度投げる</a>
       <a href="index.html">野球クイズのトップへ →</a>
       <a href="/points/missions/">ぱぐスタPミッションを見る →</a>
@@ -332,13 +333,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   }
   // 味方打線のイニング得点（内部設定。公開面には出さない）
   function allyInningRuns(){
+    // 1試合平均3点・分散はかなり大きめ（無得点の回が多い代わりに、たまにビッグイニング。Ikeda 2026-12-27）
     var r = Math.random();
-    if (r < 0.74) return 0;
-    if (r < 0.88) return 1;
+    if (r < 0.86) return 0;
+    if (r < 0.915) return 1;
     if (r < 0.95) return 2;
-    if (r < 0.98) return 3;
-    if (r < 0.995) return 4;
-    return 5;
+    if (r < 0.972) return 3;
+    if (r < 0.985) return 4;
+    if (r < 0.992) return 5;
+    if (r < 0.996) return 6;
+    return 8;
   }
   function emptyStats(){ return {games:0,wins:0,losses:0,draws:0,outs:0,runs:0,hits:0,homers:0,strikeouts:0,correct:0,batters:0,walks:0}; }
   function fillStats(stats){ var e=emptyStats(); for (var k in e) if (typeof stats[k] !== 'number') stats[k]=e[k]; return stats; }
@@ -442,10 +446,20 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     });
     if (seed) { easy=seededShuffle(easy,seed); low=seededShuffle(low,seed+3); mid=seededShuffle(mid,seed+7); high=seededShuffle(high,seed+13); }
     else { easy=shuffle(easy); low=shuffle(low); mid=shuffle(mid); high=shuffle(high); }
-    var pattern=['easy','low','easy','low','mid','easy','low','low','mid','high'];
+    // 序盤は自力で解ける易しい問題を中心に、進むほど少し難しくする（終盤はヒントが要る問題も混ざる。Ikeda 2026-12-27）
+    var patterns=[
+      ['easy','low','easy','easy','low','easy','low','easy','low','mid'],
+      ['easy','low','mid','easy','low','low','mid','easy','low','high'],
+      ['low','mid','easy','low','high','mid','low','easy','mid','low'],
+      ['mid','low','high','mid','easy','low','mid','high','low','mid']
+    ];
     var bags={easy:easy,low:low,mid:mid,high:high}, order=['easy','low','mid','high'], out=[], pi=0;
     while (bags.easy.length || bags.low.length || bags.mid.length || bags.high.length){
+      var phase = out.length<9 ? 0 : (out.length<18 ? 1 : (out.length<27 ? 2 : 3));
+      var pattern=patterns[phase];
       var want=pattern[pi % pattern.length]; pi++;
+      // 難しい問題は続けて出さない
+      if (want==='high' && out.length && out[out.length-1].diff>=8) want='low';
       if (!bags[want].length){
         for (var oi=0; oi<order.length; oi++){ if (bags[order[oi]].length){ want=order[oi]; break; } }
       }
@@ -750,9 +764,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var note = '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・奪三振' + strikeouts + '。';
     var st = ensureSeason(load());
     delete st.inProgress;
-    st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-60);
+    st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-120);
     if (quit) save(st);
-    var seasonNote = ''; var seasonEnded = false; var seasonSummary = '';
+    var seasonNote = ''; var seasonEnded = false; var seasonSummary = ''; var seasonAwards = []; var shareStats = null; var shareSeasonNumber = 0;
     if (quit) {
       note += '途中で辞めたため、この試合はシーズン成績に数えません。';
     } else {
@@ -780,14 +794,25 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       });
       seasonNote = '<p><strong>今シーズン（'+st.season.number+'シーズン目）</strong>：'
         + st.season.stats.games + '試合登板／' + SEASON_GAMES + '試合</p>';
-      if (st.season.stats.games >= SEASON_GAMES) { 
+      if (st.season.stats.games >= SEASON_GAMES) {
         seasonEnded = true;
         var finished = st.season;
-        st.career.seasons.push({number: finished.number, stats: finished.stats});
+        // シーズン表彰（成績から判定。基準の数字は公開面に出さない。Ikeda 2026-12-27）
+        var fs = finished.stats, awards = [];
+        if (fs.wins >= 12) awards.push('最多勝');
+        if (fs.outs >= 270 && fs.runs / (fs.outs/3) * 9 <= 3.00) awards.push('最優秀防御率');
+        if (fs.strikeouts >= 100) awards.push('最多奪三振');
+        if (fs.wins + fs.losses >= 15 && fs.wins / (fs.wins + fs.losses) >= 0.700) awards.push('最高勝率');
+        if (fs.outs >= 270 && (fs.hits + (fs.walks||0)) / (fs.outs/3) <= 1.00) awards.push('最優秀WHIP');
+        if (!awards.length) awards.push('シーズン完走賞');
+        seasonAwards = awards; shareStats = fs; shareSeasonNumber = finished.number;
+        st.career.seasons.push({number: finished.number, stats: finished.stats, awards: awards});
         seasonNote += '<p><strong>シーズン終了！</strong> ' + finished.number + 'シーズン目は'
           + finished.stats.wins + '勝' + finished.stats.losses + '敗' + finished.stats.draws + '分、勝率' + winPctText(finished.stats)
           + '、防御率' + eraText(finished.stats) + '、WHIP' + whipText(finished.stats)
-          + 'でした。次の試合から' + (finished.number+1) + 'シーズン目が始まります。</p>';
+          + 'でした。次の試合から' + (finished.number+1) + 'シーズン目が始まります。</p>'
+          + '<p style="background:#fff8e1;border:2px solid #c9a227;border-radius:12px;padding:12px 16px;text-align:center;color:#2b2126;">🏆 <strong>シーズン表彰</strong><br>'
+          + awards.map(function(a){ return '「' + a + '」'; }).join('　') + '</p>';
         st.season = {number: finished.number+1, stats: emptyStats()};
       }
       // ぱぐスタP：勝ち投手1P・QS1P・HQS1P（試合IDで重複付与防止）
@@ -828,7 +853,14 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     $('qg-result-season').innerHTML = seasonNote
       + statsTable('今シーズンの成績', st.season.stats)
       + statsTable('通算成績', st.career.stats);
+    if (!shareStats) { shareStats = st.season.stats; shareSeasonNumber = st.season.number; }
     var text = '野球クイズ「'+modeLabel+'」で味方'+allyRuns+'-'+runs+'相手、'+resultLabel+'・称号は「'+title+'」でした！ #野球クイズ #プロ野球';
+    if (seasonEnded) {
+      text = '野球クイズ「'+modeLabel+'」' + shareSeasonNumber + 'シーズン終了！'
+        + shareStats.wins + '勝' + shareStats.losses + '敗' + shareStats.draws + '分・防御率' + eraText(shareStats)
+        + '・WHIP' + whipText(shareStats) + '・奪三振' + shareStats.strikeouts
+        + '、表彰は' + seasonAwards.map(function(a){ return '「'+a+'」'; }).join('') + 'でした！ #野球クイズ #プロ野球';
+    }
     $('qg-share').href = 'https://twitter.com/intent/tweet?text='+encodeURIComponent(text)
       + '&url=' + encodeURIComponent('https://baseball.pug-o.jp/quiz/');
     $('qg-share').addEventListener('click', function(){ gaEv('quiz_game_share',{mode:modeId,method:'x',runs:runs}); });
@@ -838,6 +870,45 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         navigator.clipboard.writeText(text+' https://baseball.pug-o.jp/quiz/').then(done, done);
       } else { done(); }
       gaEv('quiz_game_share',{mode:modeId,method:'copy',runs:runs});
+    });
+    // 成績画像（利用者の操作でのみ生成・保存する。外部送信はしない）
+    $('qg-image').addEventListener('click', function(){
+      try {
+        var cv = document.createElement('canvas'); cv.width = 1200; cv.height = 630;
+        var ctx = cv.getContext('2d');
+        var grad = ctx.createLinearGradient(0,0,1200,630);
+        grad.addColorStop(0,'#123a5c'); grad.addColorStop(1,'#0b2239');
+        ctx.fillStyle = grad; ctx.fillRect(0,0,1200,630);
+        ctx.fillStyle = '#c9a227'; ctx.fillRect(0,600,1200,30);
+        ctx.fillStyle = '#ffffff'; ctx.textAlign = 'center';
+        ctx.font = 'bold 54px sans-serif';
+        ctx.fillText('目指せ！野球知識最強投手', 600, 110);
+        ctx.font = 'bold 44px sans-serif';
+        ctx.fillText(shareSeasonNumber + 'シーズン目の成績', 600, 200);
+        ctx.font = '40px sans-serif';
+        ctx.fillText(shareStats.wins + '勝 ' + shareStats.losses + '敗 ' + shareStats.draws + '分　勝率 ' + winPctText(shareStats), 600, 290);
+        ctx.fillText('防御率 ' + eraText(shareStats) + '　WHIP ' + whipText(shareStats) + '　奪三振 ' + shareStats.strikeouts, 600, 360);
+        ctx.fillText('投球回 ' + inningsText(shareStats.outs) + '　失点 ' + shareStats.runs, 600, 430);
+        if (seasonAwards.length) {
+          ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 42px sans-serif';
+          ctx.fillText('🏆 ' + seasonAwards.join('　'), 600, 520);
+        }
+        ctx.fillStyle = '#cfe3f5'; ctx.font = '28px sans-serif';
+        ctx.fillText('baseball.pug-o.jp/quiz/', 600, 575);
+        var doneImg = function(){ $('qg-image').textContent = '画像を保存しました'; };
+        if (cv.toBlob) {
+          cv.toBlob(function(blob){
+            if (!blob) return;
+            var a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'pagusta-quiz-season.png';
+            document.body.appendChild(a); a.click(); a.remove();
+            setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+            doneImg();
+          }, 'image/png');
+        }
+        gaEv('quiz_game_share',{mode:modeId,method:'image',runs:runs});
+      } catch(e) {}
     });
     $('qg-retry').href = 'play.html?new=1&mode=challenge';
     $('qg-retry').textContent = quit ? 'もう一度投げる' : '次の試合へ';
