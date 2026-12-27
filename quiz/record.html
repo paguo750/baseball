@@ -128,6 +128,21 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 .qg-record-item { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:12px; padding:10px 12px; }
 .qg-record-item b { display:block; font-size:1.25rem; color:#12283f; }
 .qg-record-item span { font-size:.88rem; font-weight:700; color:#6b6259; }
+/* レジェンドピッチャー（殿堂入りの受け皿。Ikeda 2026-12-27） */
+.qg-legend { background:linear-gradient(135deg,#12283f,#1d4e6b); color:#fdf3d7; border:2px solid #c9a227; border-radius:16px; padding:18px; }
+.qg-legend h2 { color:#ffd54f; margin-top:0; }
+.qg-legend p { color:#fdf3d7; }
+.qg-legend a { display:inline-block; background:#c9a227; color:#12283f; font-weight:900; border-radius:999px; padding:10px 22px; text-decoration:none; }
+.qg-legend a:hover { filter:brightness(1.08); }
+.qg-legend-empty { background:#fff8e1; color:#2b2126; border:2px dashed #c9a227; border-radius:14px; padding:22px 16px; text-align:center; font-weight:800; }
+.qg-legend-code { background:#12283f; color:#fdf3d7; border:3px solid #c9a227; border-radius:14px; padding:16px; text-align:center; }
+.qg-legend-code p { color:#fdf3d7; }
+.qg-legend-code input[type="text"] { width:100%; box-sizing:border-box; font-size:.95rem; padding:10px; border-radius:8px; border:2px solid #c9a227; background:#fff8e1; color:#2b2126; text-align:center; word-break:break-all; }
+.qg-legend-form input[type="text"] { font-size:1rem; padding:10px 12px; border-radius:8px; border:2px solid #c9a227; background:#fff; color:#2b2126; max-width:100%; box-sizing:border-box; }
+.qg-legend-form button, .qg-legend-code button { background:#c9a227; color:#12283f; font-weight:900; border:none; border-radius:999px; padding:10px 22px; cursor:pointer; margin:6px 4px 0; }
+.qg-legend-form button:disabled { background:#bdbdbd; color:#555; cursor:not-allowed; }
+.qg-legend-entry { background:#fff8e1; color:#2b2126; border:2px solid #c9a227; border-radius:14px; padding:16px; margin:12px 0; }
+.qg-legend-entry h3 { margin-top:0; color:#7a5c00; }
 .hero .qg-entry-status { color:#eaf2f8; }
 @media (max-width:640px){
   .qg-entry-actions { grid-template-columns:1fr; gap:10px; }
@@ -367,6 +382,11 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     <div id="qg-record-history-body"></div>
   </section>
 
+  <section class="card" id="legend" hidden>
+    <h2>🏆 レジェンドピッチャー殿堂入り申告</h2>
+    <div id="qg-legend-body"></div>
+  </section>
+
   <p><a href="index.html">野球クイズのトップへ →</a>／<a href="/games/">ゲーム一覧</a>／<a href="/points/missions/">ぱぐスタPミッション</a></p>
 <script>
 (function(){
@@ -488,6 +508,226 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     }).join('');
   }
   if (history) { $('qg-record-history-body').innerHTML = history; $('qg-record-history').hidden = false; }
+})();
+</script>
+<script>
+window.QGLegend = (function(){
+  var SALT = 'pagusta-legend-v1';
+  var APPROVED_POINTS = {}; // codeHash -> 付与P（初回100／2回目以降50）
+  function fnv(str){
+    var h = 0x811c9dc5;
+    for (var i=0;i<str.length;i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+    return h.toString(36);
+  }
+  function b64uEncode(str){
+    return btoa(unescape(encodeURIComponent(str))).split('+').join('-').split('/').join('_').replace(/=+$/,'');
+  }
+  function b64uDecode(str){
+    str = str.split('-').join('+').split('_').join('/');
+    while (str.length % 4) str += '=';
+    return decodeURIComponent(escape(atob(str)));
+  }
+  function qualifies(rc){
+    // 超級で1選手を引退までプレイした記録だけが対象（条件は公開面に出さない）
+    if (!rc || !Array.isArray(rc.seasonList) || rc.seasonList.length < 20) return false;
+    return rc.seasonList.every(function(sn){ return sn && sn.level === 'super'; });
+  }
+  function issue(rc){
+    if (!qualifies(rc)) return null;
+    if (rc.legendCode) return rc.legendCode;
+    var titles = {};
+    rc.seasonList.forEach(function(sn){ (sn.awards||[]).forEach(function(a){ titles[a]=(titles[a]||0)+1; }); });
+    var st = rc.stats || {};
+    var payload = { v:1,
+      id: Date.now().toString(36) + Math.floor(Math.random()*1e9).toString(36),
+      seasons: rc.seasonList.length,
+      stats: { games:st.games||0, wins:st.wins||0, losses:st.losses||0, outs:st.outs||0,
+        runs:st.runs||0, hits:st.hits||0, homers:st.homers||0, walks:st.walks||0,
+        strikeouts:st.strikeouts||0, batters:st.batters||0, correct:st.correct||0 },
+      titles: titles, retiredAt: rc.retiredAt || '' };
+    var body = b64uEncode(JSON.stringify(payload));
+    rc.legendCode = 'PGL1.' + body + '.' + fnv(SALT + '.' + body);
+    rc.legendId = payload.id;
+    return rc.legendCode;
+  }
+  function decode(code){
+    try {
+      var parts = String(code||'').trim().split('.');
+      if (parts.length !== 3 || parts[0] !== 'PGL1') return null;
+      if (fnv(SALT + '.' + parts[1]) !== parts[2]) return null;
+      var p = JSON.parse(b64uDecode(parts[1]));
+      if (!p || p.v !== 1 || !p.id || !p.stats) return null;
+      return p;
+    } catch(e){ return null; }
+  }
+  function hashCode(code){ return fnv(SALT + '.claim.' + String(code||'').trim()); }
+  function approvedPoints(code){
+    var v = APPROVED_POINTS[hashCode(code)];
+    return (v === 100 || v === 50) ? v : null;
+  }
+  function isApproved(code){ return approvedPoints(code) !== null; }
+  function normalizeName(name){
+    var s = String(name||'').trim();
+    s = s.replace(/[！-～]/g, function(c){ return String.fromCharCode(c.charCodeAt(0)-0xFEE0); });
+    s = s.replace(/[ァ-ヶ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0)-0x60); });
+    return s.toLowerCase();
+  }
+  var BANNED = ['ぱぐお','ぱぐすた','管理人','運営','公式','スタッフ','admin','official','staff',
+    '死ね','殺す','ばか','あほ','くそ','ちんこ','まんこ','せっくす','えろ','淫','糞','屑',
+    '差別','きちがい','かたわ','めくら','つんぼ','おし','ぶす','でぶ','はげ','くさい'];
+  function validateName(name, playerNames){
+    var n = String(name||'').trim();
+    if (n.length < 2 || n.length > 10) return 'プレイヤー名は2〜10文字にしてください。';
+    if (!/^[ぁ-ゖァ-ヺー一-鿿々a-zA-Z0-9]+$/.test(n))
+      return 'プレイヤー名は、ひらがな・カタカナ・漢字・英数字だけが使えます（記号・絵文字・空白は使えません）。';
+    if (/http|www|\.com|\.jp|\.net/i.test(n)) return 'URLのような名前は使えません。';
+    var norm = normalizeName(n);
+    for (var i=0;i<BANNED.length;i++){
+      if (norm.indexOf(normalizeName(BANNED[i])) >= 0)
+        return 'その名前は使えません。別のプレイヤー名にしてください。';
+    }
+    if (playerNames && playerNames.indexOf(n) >= 0)
+      return '実在の選手と同じ名前は使えません。別のプレイヤー名にしてください。';
+    return '';
+  }
+  function needsReview(name){
+    // 怪しい名前は申告文に要確認マーカーを付け、承認時に目視確認する
+    return /[0-9]/.test(String(name||''));
+  }
+  return { qualifies:qualifies, issue:issue, decode:decode, hashCode:hashCode,
+    isApproved:isApproved, approvedPoints:approvedPoints, validateName:validateName, needsReview:needsReview };
+})();
+</script>
+<script>
+(function(){
+  // レジェンドピッチャー申告（コード保持者にだけ表示。Ikeda指示 2026-12-27 段階案）
+  // 申告は既存Walineへ送信し、掲載は承認制・手動。承認・掲載確定後に
+  // コード単位でぱぐスタP100Pを1回だけ受け取れる。
+  var PLAYER_NAMES = ["YG安田", "アドゥワ誠", "アブレウ", "アルメンタ", "アンダーソン・エスピノーザ", "イヒネイツア", "ウィットリー", "ウィンゲンター", "ウォルターズ", "ウレーニャ", "エドポロケイン", "エンカーナシオン", "オコエ瑠偉", "カスティーヨ", "カストロ", "カナリオ", "カリステ", "カーター・スチュワート・ジュニア", "ガルシア", "キハダ", "キャベッジ", "クリスチャン・ロドリゲス", "ケムナ誠", "コックス", "コントレラス", "ゴンザレス", "サイスニード", "サノー", "サンタナ", "シーモア", "ジェリー", "ジャクソン", "ジャンセン・ウィティ", "ジーター・ダウンズ", "セデーニョ", "セベリーノ", "ソト", "ターノック", "ダルビッシュ有", "ダルベック", "ダーウィンゾン・ヘルナンデス", "ティマ", "ディベイニー", "デュプランティエ", "ドリス", "ネビン", "ハワード", "ハーン", "バルドナード", "ヒュンメル", "ビシエド", "ビド", "ファビアン", "フランミル・レイエス", "ブライト健太", "ブランドン", "ペルドモ", "ホセ・オスナ", "ボイト", "ボスラー", "ボー・タカハシ", "ポランコ", "マタ", "マチャド", "マッカスカー", "マラー", "マルク", "マルセリーノ", "マルテ", "マルティネス", "メヒア", "モイセエフニキータ", "モレッタ", "モンテル", "モンテロ", "ライデル・マルティネス", "ラオ", "ラグズデール", "ラトリッジ", "リチャード", "リバン・モイネロ", "リランソ", "リン", "ルイス・ロドリゲス", "ルイーズ", "ルケーシー", "ルシアーノ", "ルーカス", "レイノルズ", "ロベルト・オスナ", "ロング", "ワイナンス", "ワォーターズ", "一二三慎太", "一岡竜司", "一條力真", "万波中正", "三ツ俣大樹", "三上朋也", "三塚琉生", "三好匠", "三好大倫", "三嶋一輝", "三木亮", "三森大貴", "三浦瑞樹", "三浦銀二", "上原健太", "上川畑大悟", "上本博紀", "上本崇司", "上林誠知", "上沢直之", "上田大河", "上田希由翔", "上田洸太朗", "上甲凌大", "上茶谷大河", "上野響平", "下川隼佑", "下村海翔", "並木秀尊", "中山礼都", "中山翔太", "中山誠吾", "中島卓也", "中島大輔", "中島宏之", "中川勇斗", "中川圭太", "中川拓真", "中川皓太", "中川虎大", "中川颯", "中村亮太", "中村健人", "中村優斗", "中村剛也", "中村勝", "中村奨吾", "中村奨成", "中村悠平", "中村晃", "中村祐太", "中村稔弥", "中村貴浩", "中森俊介", "中熊大智", "中田廉", "中田歩夢", "中田翔", "中神拓都", "中西佳虎", "中西聖輝", "中谷将大", "中込陽翔", "中野拓夢", "中﨑翔太", "丸佳浩", "丸山和郁", "丸山翔大", "久保修", "久保拓眞", "乙坂智", "九谷瑠", "九里亜蓮", "九鬼隆平", "二保旭", "二俣翔一", "二木康太", "五十嵐亮太", "五十幡亮汰", "井上広大", "井上広輝", "井上晴哉", "井上朋也", "井上温大", "井上絢登", "井口和朋", "井坪陽生", "井納翔一", "京山将弥", "京本眞", "京田陽太", "今井達也", "今宮健太", "今川優馬", "今朝丸裕喜", "今村信貴", "今村猛", "今永昇太", "今江敏晃", "今野龍太", "代木大和", "仲三優太", "仲井慎", "仲地礼亜", "仲田侑仁", "仲田慶介", "伊勢大夢", "伊原陵人", "伊藤優輔", "伊藤光", "伊藤大晟", "伊藤大海", "伊藤将司", "伊藤康祐", "伊藤樹", "伊藤櫂人", "伊藤琉偉", "伊藤茉央", "伊藤裕季也", "伏見寅威", "佐々木俊輔", "佐々木健", "佐々木千隼", "佐々木朗希", "佐々木泰", "佐々木麟太郎", "佐藤一磨", "佐藤優", "佐藤啓介", "佐藤太陽", "佐藤奨真", "佐藤柳之介", "佐藤爽", "佐藤由規", "佐藤直樹", "佐藤蓮", "佐藤輝明", "佐藤都志也", "佐藤隼輔", "佐藤龍世", "佐藤龍月", "佐野大陽", "佐野如一", "佐野恵太", "佐野泰雄", "佐野皓大", "倉本寿彦", "元山飛優", "元謙太", "児玉亮涼", "入山海斗", "入江大樹", "入江大生", "八木彬", "八百板卓丸", "公文克彦", "内山壮真", "内川聖一", "内星龍", "内海哲也", "内田和也", "内田湘大", "内田靖人", "内藤鵬", "内間拓馬", "冨士大和", "冨士隼斗", "則本昂大", "前佑囲斗", "前川右京", "前川誠太", "前田健太", "前田大和", "前田悠伍", "前田純", "前田銀治", "加治屋蓮", "加藤匠馬", "加藤竜馬", "加藤翔平", "加藤翼", "加藤豪将", "加藤貴之", "加藤響", "勝俣翔貴", "勝又温史", "勝田成", "勝野昌慶", "北山亘基", "北斗", "北村恵吾", "北村拓己", "北條史也", "北浦竜次", "十亀剣", "千賀滉大", "半田南十", "博志", "原口文仁", "原樹理", "又吉克樹", "又木鉄平", "及川雅貴", "友杉篤輝", "古川侑利", "古川裕大", "古川雄大", "古市尊", "古林睿煬", "古田島成龍", "古謝樹", "古谷拓郎", "古賀優大", "古賀康誠", "古賀悠斗", "古賀輝希", "吉川尚輝", "吉川悠斗", "吉川雄大", "吉村優聖歩", "吉村貢司郎", "吉永健太朗", "吉田凌", "吉田圭", "吉田大喜", "吉田大成", "吉田正尚", "吉田聖弥", "吉田裕太", "吉田賢吾", "吉田輝星", "吉納翼", "吉野光樹", "吉野創士", "名原典彦", "呉念庭", "周東佑京", "味谷大誠", "和田康士朗", "和田恋", "和田毅", "唐川侑己", "喜多隆介", "嘉弥真新也", "嘉手苅浩太", "国吉佑樹", "土居豪人", "土生翔太", "土生翔平", "土田龍空", "土肥星也", "坂井遼", "坂井陽翔", "坂倉将吾", "坂口智隆", "坂口真規", "坂口翔颯", "坂本光士郎", "坂本勇人", "坂本拓己", "坂本裕哉", "坂本誠志郎", "垣越建伸", "堀内謙伍", "堀岡隼人", "堀柊那", "堀瑞輝", "堀田賢慎", "堀越啓太", "堂上直倫", "堂林翔太", "塩見泰隆", "塩見貴洋", "塹江敦哉", "増井浩俊", "増居翔太", "増田大輝", "増田珠", "増田達至", "増田陸", "外崎修汰", "大下佑馬", "大下誠一郎", "大内誠弥", "大勢", "大城卓三", "大城滉二", "大塚瑠晏", "大山凌", "大山悠輔", "大島洋平", "大川慈英", "大曲錬", "大栄利哉", "大江竜聖", "大津亮介", "大瀬良大地", "大田泰示", "大盛穂", "大竹耕太郎", "大竹風雅", "大聖", "大西広樹", "大谷智久", "大谷翔平", "大谷輝龍", "大貫晋一", "大道温貴", "大里昂生", "大野奨太", "大野稼頭央", "大野雄大", "大関友久", "天谷宗一郎", "太田光", "太田椋", "太田賢吾", "太田龍", "奈良間大己", "奥川恭伸", "奥村光一", "奥村展征", "奥村政稔", "奥村頼人", "孫易磊", "宇佐見真吾", "宇田川優希", "宇草孔基", "宇都宮葵星", "宇野真仁朗", "守屋功輝", "安德駿", "安樂智大", "安田尚憲", "安西叶翔", "安達了一", "安部友裕", "宋家豪", "宗佑磨", "宗山塁", "宜保翔", "宮下朝陽", "宮内春輝", "宮原駿介", "宮台康平", "宮國凌空", "宮國椋丞", "宮城大弥", "宮城滝太", "宮崎一樹", "宮崎竜成", "宮川哲", "宮本丈", "宮本秀明", "宮森智志", "宮澤太成", "宮田輝星", "宮西尚生", "宮﨑敏郎", "宮﨑颯", "富山凌雅", "富田蓮", "寺原隼人", "寺地隆成", "寺岡寛治", "寺島成輝", "寺西成騎", "小園健太", "小園海斗", "小孫竜二", "小峯新陸", "小島和哉", "小島大河", "小川一平", "小川泰弘", "小川龍成", "小幡竜平", "小木田敦也", "小林慶祐", "小林樹斗", "小林珠維", "小林誠司", "小森航大郎", "小沼健太", "小深田大地", "小深田大翔", "小澤怜史", "小濱佑斗", "小田康一郎", "小田裕也", "小窪哲也", "小笠原慎之介", "小郷裕哉", "小野寺暖", "小野泰己", "小野郁", "尾仲祐哉", "尾崎匡哉", "尾形崇斗", "尾田剛樹", "山下幸輝", "山下斐紹", "山下舜平大", "山下輝", "山中稜真", "山口俊", "山口廉王", "山口翔", "山口航輝", "山城京平", "山城航太郎", "山岡泰輔", "山崎太陽", "山崎晃大朗", "山川穂高", "山本一輝", "山本大斗", "山本大貴", "山本恵大", "山本拓実", "山本泰寛", "山本由伸", "山本祐大", "山村崇嘉", "山浅龍之介", "山瀬慎之助", "山田修義", "山田哲人", "山田脩也", "山田遥楓", "山田陽翔", "山田龍聖", "山縣秀", "山足達也", "山野太一", "山野辺翔", "山﨑伊織", "山﨑剛", "山﨑康晃", "山﨑福也", "山﨑颯一郎", "岡城快生", "岡大海", "岡島豪郎", "岡本和真", "岡本駿", "岡村了樹", "岡林勇希", "岡田俊哉", "岡田悠希", "岡田明丈", "岡田雅利", "岡留英貴", "岡野祐一郎", "岩下大輝", "岩井俊介", "岩城颯空", "岩崎優", "岩崎峻典", "岩嵜翔", "岩田将貴", "岩田幸宏", "岩見政暉", "岩貞祐太", "岸孝之", "岸潤一郎", "岸田行倫", "岸里亮佑", "島内宏明", "島内颯太郎", "島本浩也", "島田海吏", "島田舜也", "島脇信也", "島袋洋奨", "嶋基宏", "嶋村麟士朗", "嶺井博希", "川上竜平", "川原田純平", "川原陸", "川口冬弥", "川島慶三", "川村友斗", "川瀬堅斗", "川瀬晃", "川田悠慎", "川端慎吾", "川越誠司", "川野涼多", "工藤泰己", "工藤泰成", "市川悠太", "常廣羽也斗", "常谷拓輝", "平井克典", "平内龍太", "平山功太", "平川蓮", "平沢大河", "平沼翔太", "平田真吾", "平田良介", "平良拳太郎", "平良海馬", "平良竜哉", "平野佳寿", "平野大和", "庄司陽斗", "庄子雄大", "床田寛樹", "度会隆輝", "廣岡大志", "廣池康志郎", "廣澤優", "廣瀨隆太", "廣畑敦也", "弓削隼人", "張奕", "張峻ウェイ", "徐若熙", "徳山壮磨", "德山一翔", "愛斗", "成瀬善久", "成瀬脩人", "成田晴風", "成田翔", "戸井零士", "戸川大輔", "戸柱恭孝", "戸根千明", "戸田懐生", "戸郷翔征", "才木浩人", "才木海翔", "拓也", "持丸泰輝", "攝津正", "斉藤優汰", "斎藤佑樹", "新保茉良", "日當直喜", "日髙暖己", "早坂響", "早川太貴", "早川隆久", "早瀬朔", "明瀬諒介", "明石健志", "星知弥", "星野ひので", "星野真生", "是澤涼輔", "曽根海成", "曽谷龍平", "會澤翼", "有原航平", "有吉優樹", "有薗直輝", "有馬惠叶", "望月大希", "木下拓哉", "木下里都", "木村優人", "木村光", "木村大成", "木村文紀", "木浪聖也", "木澤尚文", "末包昇大", "末吉良丞", "本前郁也", "本多雄一", "本田仁海", "本田圭佑", "杉山一樹", "杉山晃基", "杉山遙希", "杉本真滉", "杉本裕太郎", "杉浦稔大", "杉澤龍", "杉田健", "杉谷拳士", "村上宗隆", "村上泰斗", "村上頌樹", "村松開人", "村林一輝", "村田怜音", "村田賢一", "村西良太", "来田涼斗", "東克樹", "東妻勇輔", "東妻純平", "東山玲士", "東晃平", "東松快征", "東條大樹", "東浜巨", "松下歩叶", "松井友飛", "松井裕樹", "松井雅人", "松井颯", "松原聖弥", "松尾汐恩", "松山晋也", "松山竜平", "松岡洸希", "松川玲央", "松川虎生", "松木平優太", "松本健吾", "松本凌人", "松本剛", "松本友", "松本晴", "松本直樹", "松本竜也", "松本航", "松本裕樹", "松本隆之介", "松永昂大", "松浦慶斗", "松田啄磨", "松田宣浩", "松葉貴大", "板山祐太郎", "板東湧梧", "林優樹", "林冠臣", "林安可", "林晃汰", "林琢真", "柘植世那", "柳川大晟", "柳田悠岐", "柳町達", "柳裕也", "柴田大地", "柴田獅子", "柴田竜拓", "柿木蓮", "柿沼友哉", "栗原陵矢", "栗山巧", "栗林良吏", "根尾昂", "根本悠楓", "桂依央利", "桐敷拓馬", "桑原将志", "桜井俊貴", "梅林優貴", "梅津晃大", "梅野隆太郎", "梅野雄吾", "梶原昂希", "梶谷隆幸", "森下暢仁", "森下瑠大", "森下翔太", "森博人", "森原康平", "森友哉", "森唯斗", "森山暁生", "森岡良介", "森敬斗", "森木大智", "森浦大輔", "森田駿哉", "森翔平", "森脇亮介", "森遼大朗", "森陽樹", "森駿太", "椋木蓮", "植田将太", "植田海", "椎葉剛", "椎野新", "楠本泰史", "榮枝裕貴", "樋口正修", "権田琉成", "横尾俊建", "横山楓", "横山聖哉", "横山陸人", "横川凱", "横田蒼和", "橋本侑樹", "橋本星哉", "橋本良平", "橋本達弥", "櫻井ユウヤ", "櫻井周斗", "櫻井頼之介", "正木智也", "正隨優弥", "武内夏暉", "武岡龍世", "武田翔太", "武田陸玖", "武藤敦貴", "武隈祥太", "歳内宏明", "比嘉幹貴", "毛利海大", "水上桂", "水上由伸", "水谷瞬", "水野達稀", "江原雅裕", "江村直也", "江越大賀", "池田来翔", "池田陵真", "池田隆英", "池谷蒼大", "河内康介", "河村説人", "河野佳", "河野竜生", "沼田翔平", "泉口友汰", "泉圭輔", "泰勝利", "津森宥紀", "津田啓史", "津田淳哉", "津留﨑大成", "浅利太門", "浅村栄斗", "浅田将汰", "浅野翔吾", "浜地真澄", "浜屋将太", "浦田俊輔", "海田智行", "海野隆司", "涌井秀章", "深沢鳳介", "淺間大基", "清宮幸太郎", "清宮虎多朗", "清水優心", "清水叶人", "清水大暉", "清水昇", "清水達也", "渡辺勝", "渡辺翔太", "渡邉勇太朗", "渡邉大樹", "渡邉悠斗", "渡邉諒", "渡邉陸", "渡邉雄大", "渡邊佑樹", "渡邊佳明", "渡部健人", "渡部海", "渡部聖弥", "渡部遼人", "湯浅京己", "湯浅大", "源田壮亮", "溝脇隼人", "滝澤夏央", "滝田一希", "滝野要", "漆原大晟", "澤井廉", "澤村拓一", "澤柳亮太郎", "澤田圭佑", "濱将乃介", "濱田太貴", "濱田達郎", "濵口遥大", "瀧中瞭太", "炭谷銀仁朗", "熊代聖人", "熊谷敬宥", "片山楽生", "片山皓心", "片山雄哉", "片岡奨人", "牧原大成", "牧原巧汰", "牧秀悟", "牧野憲伸", "牧野翔矢", "狩生聖真", "玉井大翔", "玉村昇悟", "王柏融", "生海", "生田目翼", "田上奏大", "田中俊太", "田中健二朗", "田中千晴", "田中和基", "田中将大", "田中幹也", "田中広輔", "田中晴也", "田中正義", "田中法彦", "田中瑛斗", "田中諒", "田中豊樹", "田中貴也", "田中陽翔", "田中靖洋", "田内真翔", "田口麗斗", "田和廉", "田宮裕涼", "田島慎二", "田嶋大樹", "田村伊知郎", "田村俊介", "田村龍弘", "田浦文丸", "田部隼人", "甲斐拓也", "甲斐野央", "町田隼乙", "畔柳亨丞", "畠世周", "白濱裕太", "百﨑蒼生", "皆川岳飛", "益子京右", "益田武尚", "益田直也", "直江大輔", "相良雅斗", "真砂勇介", "矢澤宏太", "矢野泰二郎", "矢野雅哉", "知念大成", "知野直人", "石上泰輝", "石井一成", "石井大智", "石井巧", "石伊雄太", "石原勇輝", "石原彪", "石原貴規", "石垣元気", "石垣勝海", "石塚綜一郎", "石塚裕惺", "石山泰稚", "石岡諒太", "石川亮", "石川慎吾", "石川昂弥", "石川柊太", "石川歩", "石川直也", "石川達也", "石川雄洋", "石川雅規", "石森大誠", "石橋康太", "石橋良太", "石田健大", "石田充冴", "石田裕太郎", "石田隼都", "石見颯真", "石黒佑弥", "砂田毅樹", "磯村嘉孝", "祖父江大輔", "神宮僚介", "神里和毅", "福井優也", "福元悠真", "福山博之", "福島圭音", "福島章太", "福島蓮", "福敬登", "福永奨", "福永裕基", "福田俊", "福田光輝", "福田周平", "福田幸之介", "福田永将", "福田秀平", "福留孝介", "福谷浩司", "秋吉亮", "秋山俊", "秋山拓巳", "秋山正雲", "秋山翔吾", "秋広優人", "種市篤暉", "稲川竜汰", "窪田洋祐", "立岡宗一郎", "立松由宇", "立石正広", "立野和明", "竹丸和幸", "竹内和也", "竹安大知", "竹山日向", "竹田祐", "笠原祥太郎", "笠谷俊介", "笹原操希", "笹川吉康", "筒香嘉智", "筧裕次郎", "篠原響", "篠木健太郎", "篠﨑国忠", "粟飯原龍之介", "糸井嘉男", "糸原健斗", "糸川亮太", "紅林弘太郎", "細川凌平", "細川成也", "細野晴希", "緒方理貢", "繁永晟", "織田翔希", "美馬学", "羽月隆太郎", "羽田慎之介", "能戸輝夢", "能登嵩都", "能見篤史", "與座海人", "船迫大雅", "花田侑樹", "花田旭", "若月健矢", "若松尚輝", "若林晃弘", "若林楽人", "茂木栄五郎", "茨木秀俊", "茶谷健太", "茶野篤政", "草加勝", "荒巻悠", "荒木貴裕", "荘司宏太", "荘司康誠", "荻野貴司", "菅井信也", "菅野剛士", "菅野智之", "菊地ハルン", "菊地吏玖", "菊地大稀", "菊池俊夫", "菊池保則", "菊池涼介", "菊池雄星", "菊田拡和", "菰田陽生", "萩原哲", "萩尾匡也", "薮田和樹", "藤井健翔", "藤井皓哉", "藤井聖", "藤井黎來", "藤原大翔", "藤原恭大", "藤原聡大", "藤岡裕大", "藤嶋健人", "藤川敦也", "藤平尚真", "藤森海斗", "藤浪晋太郎", "藤田一也", "藤田健斗", "藤田悠太郎", "藤田琉生", "蛭間拓哉", "蝦名達夫", "西勇輝", "西口直人", "西垣雅矢", "西岡剛", "西川僚祐", "西川史礁", "西川愛也", "西川篤夢", "西川遥輝", "西川龍馬", "西巻賢二", "西村健太朗", "西村凌", "西村天裕", "西村瑠伊斗", "西浦直亨", "西田明央", "西純矢", "西舘勇陽", "西舘昂汰", "西野勇士", "西野真弘", "角中勝也", "谷元圭介", "谷内亮太", "谷川原健太", "谷川昌希", "谷渕瑛仁", "谷端将伍", "豆田泰志", "豊田寛", "赤上優人", "赤塚健利", "赤星優志", "赤木晴哉", "赤羽由紘", "辛島航", "辰己涼介", "辰見鴻之介", "辻内崇伸", "辻大雅", "辻本倫太郎", "近本光司", "近藤一樹", "近藤健介", "近藤大亮", "近藤廉", "近藤弘樹", "進藤勇也", "達孝太", "遠藤成", "遠藤淳志", "郡司裕也", "郡拓也", "都築克幸", "酒居知史", "重信慎之介", "野上士耀", "野口恭佑", "野口智哉", "野村佑希", "野村勇", "野村大樹", "野村祐輔", "野田海人", "野間口貴彦", "野間峻祥", "金丸夢斗", "金久保優斗", "金子京介", "金子侑司", "金子千尋", "金村尚真", "金田優太", "釜田佳直", "鈴木健矢", "鈴木勇斗", "鈴木叶", "鈴木大和", "鈴木大地", "鈴木将平", "鈴木康平", "鈴木昭汰", "鈴木翔天", "鈴木蓮吾", "鈴木裕太", "鈴木豪太", "銀次", "鍬原拓也", "鍵谷陽平", "鎌倉健", "長坂拳弥", "長岡秀樹", "長谷川信哉", "長谷川勇也", "長谷川威展", "長谷川宙輝", "長谷部銀次", "長野久義", "門別啓人", "門脇誠", "関根大気", "阪上翔也", "阪口樂", "阪口皓亮", "阿部寿樹", "阿部翔太", "陳睦衡", "陽川尚将", "陽柏翔", "隅田知一郎", "青山美夏人", "青木宣親", "青柳晃洋", "青野拓海", "韮澤雄也", "頓宮裕真", "風間球打", "飯田琉斗", "香月一也", "馬場皐輔", "駿太", "高木京介", "高木渉", "高梨裕稔", "高梨雄平", "高橋周平", "高橋大樹", "高橋奎二", "高橋幸佑", "高橋昂也", "高橋樹也", "高橋礼", "高田孝一", "高見澤郁魅", "高野脩汰", "髙城俊人", "髙太一", "髙寺望夢", "髙山俊", "髙島泰都", "髙木快大", "髙木翔斗", "髙松渡", "髙橋優貴", "髙橋光成", "髙橋宏斗", "髙橋快秀", "髙橋純平", "髙橋遥人", "髙橋隆慶", "髙濱祐仁", "髙田琢登", "髙田知季", "髙田萌生", "髙谷舟", "髙部瑛斗", "鵜久森淳志", "鵜飼航丞", "麦谷祐介", "黒原拓未", "黒川史陽", "黒木優太", "黒瀬健太", "黒田将矢", "齊藤汰直", "齊藤誠人", "齋藤友貴哉", "齋藤大翔", "齋藤綱記", "齋藤響介", "龍山暖", "Ａ．アキーノ", "Ａ．アルカンタラ", "Ａ．ウィルカーソン", "Ａ．ウォーカー", "Ａ．エチェバリア", "Ａ．ガルシア", "Ａ．ケイ", "Ａ．ザバラ", "Ａ．スアレス", "Ａ．スティーブンソン", "Ａ．ディカーソン", "Ａ．デスパイネ", "Ａ．ハンソン", "Ａ．ブセニッツ", "Ａ．ボス", "Ａ．ロドリゲス", "Ａ．Ｊ．コール", "Ｂ．オグレディ", "Ｂ．クリスキー", "Ｂ．サモンズ", "Ｂ．スミス", "Ｂ．バレラ", "Ｂ．レアード", "Ｂ．ロドリゲス", "Ｃ．ギッテンス", "Ｃ．トーマス", "Ｃ．バルガス", "Ｃ．ブルワー", "Ｃ．ホーキンス", "Ｃ．ポンセ", "Ｃ．メネズ", "Ｃ．モンテス", "Ｃ．レイ", "Ｃ．Ｃ．メルセデス", "Ｄ．アンダーソン", "Ｄ．エンス", "Ｄ．カイケル", "Ｄ．バーヘイゲン", "Ｄ．ピーターズ", "Ｄ．マキノン", "Ｅ．ウレーニャ", "Ｅ．エスコバー", "Ｅ．オリバレス", "Ｅ．ヘルナンデス", "Ｅ．ラミレス", "Ｅ．ロドリゲス", "Ｅ．ロメロ", "Ｆ．ガルビス", "Ｆ．グリフィン", "Ｆ．コルデロ", "Ｆ．シュウィンデル", "Ｆ．ロメロ", "Ｇ．ガルシア", "Ｇ．ハートウィグ", "Ｇ．フランスア", "Ｉ．クロール", "Ｊ．アギラー", "Ｊ．エスパーダ", "Ｊ．ガンケル", "Ｊ．ガント", "Ｊ．ゲラ", "Ｊ．コットン", "Ｊ．コルデロ", "Ｊ．シャイナー", "Ｊ．ティノコ", "Ｊ．ディアス", "Ｊ．ドミンゲス", "Ｊ．ニックス", "Ｊ．ビドル", "Ｊ．ビーズリー", "Ｊ．マッカーシー", "Ｊ．マルテ", "Ｊ．マルモレホス", "Ｊ．マーベル", "Ｊ．ミエセス", "Ｊ．ヤン", "Ｊ．ワゲスパック", "Ｊ．Ｂ．ウェンデルケン", "Ｊ．Ｄ．デービス", "Ｋ．ケラー", "Ｌ．カスティーヨ", "Ｌ．ブリンソン", "Ｌ．マーティン", "Ｌ．ワカマツ", "Ｍ．アンドリース", "Ｍ．シューメーカー", "Ｍ．チェイビス", "Ｍ．デビッドソン", "Ｍ．バウマン", "Ｍ．バニュエロス", "Ｍ．フェリス", "Ｍ．フォード", "Ｍ．フランコ", "Ｍ．フルプ", "Ｍ．ブロッソー", "Ｍ．ペイトン", "Ｍ．ヤフーレ", "Ｍ．ロハス・ジュニア", "Ｎ．ターリー", "Ｎ．ネルソン", "Ｐ．アビラ", "Ｐ．キブレハン", "Ｐ．マーフィー", "Ｐ．ランバート", "Ｐ．レビーラ", "Ｒ．アルカンタラ", "Ｒ．ウィック", "Ｒ．エスピナル", "Ｒ．ガゼルマン", "Ｒ．コルニエル", "Ｒ．デラロサ", "Ｒ．ヌニエス", "Ｒ．ヘルナンデス", "Ｒ．マクブルーム", "Ｒ．ラベロ", "Ｓ．アセベド", "Ｓ．ノイジー", "Ｓ．マクガフ", "Ｔ－岡田", "Ｔ．アンバギー", "Ｔ．オースティン", "Ｔ．ゲレーロ", "Ｔ．ハッチ", "Ｔ．バウアー", "Ｔ．ビエイラ", "Ｔ．ビーディ", "Ｗ．アストゥディーヨ", "Ｙ．グラシアル", "Ｙ．タバーレス", "Ｙ．ディアス", "Ｙ．メンデス", "Ｙ．ロドリゲス", "Ｙ．ロペス", "Ｚ．アルモンテ", "Ｚ．ウィーラー"];
+  function $(id){ return document.getElementById(id); }
+  function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
+  function save(st){ try { localStorage.setItem('pagusta-quiz-game-v1', JSON.stringify(st)); } catch(e){} }
+  function esc(t){ return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  var st = load();
+  var careers = Array.isArray(st.retiredCareers) ? st.retiredCareers : [];
+  var changed = false;
+  var targets = [];
+  careers.forEach(function(rc){
+    var before = rc.legendCode;
+    var code = window.QGLegend ? window.QGLegend.issue(rc) : null;
+    if (code && code !== before) changed = true;
+    if (code) targets.push(rc);
+  });
+  if (changed) save(st);
+  if (!targets.length) return;
+  $('legend').hidden = false;
+  function render(){
+    st = load();
+    var applied = st.legendApplied || {};
+    var claimed = st.legendClaimed || {};
+    var html = '<p>殿堂入りへの申告コードを持つ投手の記録です。プレイヤー名と一緒に申告すると、確認のうえで<a href="legend.html">レジェンドピッチャー</a>に名前と通算成績が残ります。</p>';
+    targets.forEach(function(rc, idx){
+      var code = rc.legendCode;
+      var payload = window.QGLegend.decode(code);
+      var id = payload ? payload.id : ('idx' + idx);
+      var stats = rc.stats || {};
+      html += '<div class="qg-legend-entry"><h3>🏆 ' + (rc.seasons || 20) + 'シーズン投げ切った投手'
+        + (rc.retiredAt ? '（' + esc(rc.retiredAt) + '引退）' : '') + '</h3>'
+        + '<p>通算 ' + (stats.wins||0) + '勝' + (stats.losses||0) + '敗・奪三振' + (stats.strikeouts||0) + '</p>'
+        + '<div class="qg-legend-code"><p>申告コード（大切に保管してください）</p>'
+        + '<input type="text" readonly id="qg-legend-code-' + idx + '" value="' + esc(code) + '">'
+        + '<br><button type="button" data-legend-copy="' + idx + '">コードをコピーする</button></div>';
+      if (claimed[id]) {
+        html += '<p>✅ 殿堂入り掲載済みです。ぱぐスタPも受け取り済みです。</p>';
+      } else if (window.QGLegend.isApproved(code)) {
+        var pts = window.QGLegend.approvedPoints(code) || 100;
+        if (Object.keys(claimed).length > 0 && pts > 50) pts = 50; // 2回目以降は50P
+        html += '<p>🎉 殿堂入りが確定しました！<a href="legend.html">レジェンドピッチャー</a>に掲載されています。</p>'
+          + '<div class="qg-legend-form"><button type="button" data-legend-claim="' + idx + '">ぱぐスタP' + pts + 'Pを受け取る</button>'
+          + '<p id="qg-legend-msg-' + idx + '"></p></div>';
+      } else if (applied[id]) {
+        html += '<p>📨 申告を受け付けました（プレイヤー名：' + esc(applied[id].name) + '）。確認後に掲載されます。掲載が確定すると、ここでぱぐスタPを受け取れます。</p>';
+      } else {
+        html += '<div class="qg-legend-form"><p><label>プレイヤー名（2〜10文字、ひらがな・カタカナ・漢字・英数字のみ）<br>'
+          + '<input type="text" id="qg-legend-name-' + idx + '" maxlength="10" autocomplete="off"></label></p>'
+          + '<button type="button" data-legend-apply="' + idx + '">この名前で申告する</button>'
+          + '<p id="qg-legend-msg-' + idx + '"></p></div>';
+      }
+      html += '</div>';
+    });
+    $('qg-legend-body').innerHTML = html;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-legend-copy]'), function(b){
+      b.addEventListener('click', function(){
+        var inp = $('qg-legend-code-' + b.getAttribute('data-legend-copy'));
+        if (inp) inp.select();
+        if (navigator.clipboard && inp) navigator.clipboard.writeText(inp.value).then(function(){ b.textContent='コピーしました'; }, function(){});
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-legend-apply]'), function(b){
+      b.addEventListener('click', function(){
+        var idx = Number(b.getAttribute('data-legend-apply'));
+        var rc = targets[idx];
+        var code = rc.legendCode;
+        var payload = window.QGLegend.decode(code);
+        var msg = $('qg-legend-msg-' + idx);
+        var name = ($('qg-legend-name-' + idx).value || '').trim();
+        var err = window.QGLegend.validateName(name, PLAYER_NAMES);
+        if (err) { msg.textContent = err; return; }
+        if (!payload) { msg.textContent = 'コードを確認できませんでした。'; return; }
+        if (!confirm('この名前で全プレイヤーに公表されます。名前は後から変更できません。\nプレイヤー名：' + name + '\n申告しますか？')) return;
+        b.disabled = true;
+        msg.textContent = '申告を送信しています…';
+        var review = window.QGLegend.needsReview(name) ? '【要確認】' : '';
+        var text = '【レジェンドピッチャー申告】' + review + '\nプレイヤー名：' + name + '\nコード：' + code;
+        fetch('https://paguo-waline.vercel.app/api/comment', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ comment: text, nick: name, mail: '', link: '',
+            url: '/quiz/legend-apply.html', ua: navigator.userAgent })
+        }).then(function(r){ return r.json(); }).then(function(res){
+          if (res && res.errno === 0) {
+            var st2 = load();
+            st2.legendApplied = st2.legendApplied || {};
+            st2.legendApplied[payload.id] = { name: name, at: new Date().toISOString() };
+            save(st2);
+            render();
+          } else {
+            b.disabled = false;
+            msg.textContent = '送信できませんでした。時間をおいて、もう一度お試しください。';
+          }
+        }).catch(function(){
+          b.disabled = false;
+          msg.textContent = '送信できませんでした。通信環境を確認して、もう一度お試しください。';
+        });
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-legend-claim]'), function(b){
+      b.addEventListener('click', function(){
+        var idx = Number(b.getAttribute('data-legend-claim'));
+        var rc = targets[idx];
+        var code = rc.legendCode;
+        var payload = window.QGLegend.decode(code);
+        var msg = $('qg-legend-msg-' + idx);
+        if (!payload || !window.QGLegend.isApproved(code)) { msg.textContent = 'まだ受け取れません。'; return; }
+        var st2 = load();
+        st2.legendClaimed = st2.legendClaimed || {};
+        if (st2.legendClaimed[payload.id]) { msg.textContent = '受け取り済みです。'; return; }
+        if (!window.PagustaP || !window.PagustaP.awardOnce) { msg.textContent = '少し待ってから、もう一度お試しください。'; return; }
+        var pts = window.QGLegend.approvedPoints(code) || 100;
+        if (Object.keys(st2.legendClaimed).length > 0 && pts > 50) pts = 50; // 2回目以降は50P
+        var res = window.PagustaP.awardOnce('quiz-legend-' + payload.id, pts);
+        if (res && res.added > 0) {
+          st2.legendClaimed[payload.id] = true;
+          save(st2);
+          render();
+        } else {
+          msg.textContent = '受け取り済みか、現在付与できませんでした。';
+        }
+      });
+    });
+  }
+  render();
+  if (location.hash === '#legend') $('legend').scrollIntoView();
 })();
 </script>
 </main>
