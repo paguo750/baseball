@@ -226,16 +226,39 @@ a.gh-board:hover{border-color:#c9a24d}
 <script>
 (function () {
   var slider = document.getElementById('ghSlider');
-  if (!slider) return;
-  var slides = slider.children;
+  if (!slider || !slider.children.length) return;
   var dots = document.querySelectorAll('[data-gh-dot]');
   var pauseBtn = document.getElementById('ghPause');
-  var idx = 0, timer = null, resumeTimer = null;
+  var realCount = slider.children.length;
+  var idx = 0, pos = 2, timer = null, resumeTimer = null;
   var userPaused = false, interacting = false, visible = true;
+  var touching = false, positioned = false;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function slideLeft(i) {
-    var s = slides[i];
+  // 無限ループ（Ikeda指示 2026-12-27）：先頭の前に最後の2枚、末尾の
+  // 後に最初の2枚の複製を置く（2枚置くことで、複製の上でも両隣の
+  // 見え方が本物と同じになり、移し替えの継ぎ目が見えない）。複製に
+  // 着いたら見た目が同じ本物の位置へ瞬時に移すので、自動送りでも
+  // 手動スワイプでも継ぎ目なく延々回り続ける。複製は読み上げ・
+  // タブ移動の対象外。
+  function makeClone(src) {
+    var c = src.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true');
+    c.setAttribute('data-gh-clone', '1');
+    if (c.tagName === 'A') c.setAttribute('tabindex', '-1');
+    var imgs = c.querySelectorAll('img');
+    for (var i = 0; i < imgs.length; i++) imgs[i].setAttribute('alt', '');
+    return c;
+  }
+  slider.insertBefore(makeClone(slider.children[realCount - 1]), slider.children[0]);
+  slider.insertBefore(makeClone(slider.children[realCount - 1]), slider.children[0]);
+  slider.appendChild(makeClone(slider.children[2]));
+  slider.appendChild(makeClone(slider.children[3]));
+  var slides = slider.children; // [複製×2, 本物×realCount, 複製×2]
+
+  function logicalOf(p) { return (p - 2 + realCount) % realCount; }
+  function slideLeft(p) {
+    var s = slides[p];
     return s.offsetLeft - (slider.clientWidth - s.clientWidth) / 2;
   }
   function mark() {
@@ -243,10 +266,51 @@ a.gh-board:hover{border-color:#c9a24d}
       dots[i].setAttribute('aria-current', i === idx ? 'true' : 'false');
     }
   }
-  function go(i, smooth) {
-    idx = (i + slides.length) % slides.length;
-    slider.scrollTo({ left: slideLeft(idx), behavior: smooth && !reduceMotion ? 'smooth' : 'auto' });
+  function jumpTo(p) {
+    pos = p;
+    idx = logicalOf(p);
+    slider.scrollTo({ left: slideLeft(p), behavior: 'auto' });
     mark();
+  }
+  function currentPos() {
+    var center = slider.scrollLeft + slider.clientWidth / 2, best = pos, bestDist = Infinity;
+    for (var i = 0; i < slides.length; i++) {
+      var d = Math.abs(slides[i].offsetLeft + slides[i].clientWidth / 2 - center);
+      if (d < bestDist) { bestDist = d; best = i; }
+    }
+    return best;
+  }
+  // 複製の上に止まっていたら、同じ見た目の本物へ瞬時に移す。
+  // まだ動いている最中（自動送り・慣性スクロール）は切らず、
+  // 止まったのを確認してから移す。
+  var teleportChecking = false;
+  function maybeTeleport() {
+    if (touching || teleportChecking) return;
+    var p = currentPos();
+    if (p >= 2 && p <= realCount + 1) return;
+    teleportChecking = true;
+    var leftAtCheck = slider.scrollLeft;
+    setTimeout(function () {
+      teleportChecking = false;
+      if (touching) return;
+      if (Math.abs(slider.scrollLeft - leftAtCheck) > 2) { maybeTeleport(); return; }
+      var q = currentPos();
+      if (q < 2) jumpTo(q + realCount);
+      else if (q > realCount + 1) jumpTo(q - realCount);
+    }, 120);
+  }
+  function goPos(p, smooth) {
+    pos = p;
+    idx = logicalOf(p);
+    slider.scrollTo({ left: slideLeft(p), behavior: smooth && !reduceMotion ? 'smooth' : 'auto' });
+    mark();
+    // 複製へ進んだ場合は、スクロールが止まった時点で本物へ移す
+    // （scrollイベント側の settle 判定で拾う）
+  }
+  function advance() {
+    if (pos > realCount + 1) jumpTo(pos - realCount);
+    // 最後の本物の次は最初の複製へ進む（巻き戻さず前に進み続ける）
+    goPos(pos + 1, true);
   }
   function canAuto() {
     return !reduceMotion && !userPaused && !interacting && visible &&
@@ -255,7 +319,7 @@ a.gh-board:hover{border-color:#c9a24d}
   function schedule() {
     clearTimeout(timer);
     if (!canAuto()) return;
-    timer = setTimeout(function () { go(idx + 1, true); schedule(); }, 3800);
+    timer = setTimeout(function () { advance(); schedule(); }, 3800);
   }
   function holdThenResume() {
     interacting = true;
@@ -268,25 +332,43 @@ a.gh-board:hover{border-color:#c9a24d}
     slider.addEventListener(ev, holdThenResume, { passive: true });
   });
   slider.addEventListener('focusin', holdThenResume);
-  // 手動スクロールで現在位置をドットに反映
-  var scrollTick = null;
+  // 指が離れてから複製→本物の移し替えをする（触っている最中は動かさない）
+  slider.addEventListener('pointerdown', function () { touching = true; }, { passive: true });
+  slider.addEventListener('touchstart', function () { touching = true; }, { passive: true });
+  ['pointerup', 'pointercancel', 'touchend', 'touchcancel'].forEach(function (ev) {
+    window.addEventListener(ev, function () {
+      if (!touching) return;
+      touching = false;
+      setTimeout(maybeTeleport, 250);
+    }, { passive: true });
+  });
+  // スクロールで現在位置をドットに反映し、止まったら複製を本物へ移す
+  var scrollTick = null, settleTick = null;
   slider.addEventListener('scroll', function () {
-    if (scrollTick) return;
-    scrollTick = setTimeout(function () {
-      scrollTick = null;
-      var center = slider.scrollLeft + slider.clientWidth / 2, best = 0, bestDist = Infinity;
-      for (var i = 0; i < slides.length; i++) {
-        var c = slides[i].offsetLeft + slides[i].clientWidth / 2;
-        var d = Math.abs(c - center);
-        if (d < bestDist) { bestDist = d; best = i; }
-      }
-      idx = best;
-      mark();
-    }, 80);
+    if (!scrollTick) {
+      scrollTick = setTimeout(function () {
+        scrollTick = null;
+        var center = slider.scrollLeft + slider.clientWidth / 2, best = pos, bestDist = Infinity;
+        for (var i = 0; i < slides.length; i++) {
+          var c = slides[i].offsetLeft + slides[i].clientWidth / 2;
+          var d = Math.abs(c - center);
+          if (d < bestDist) { bestDist = d; best = i; }
+        }
+        pos = best;
+        idx = logicalOf(best);
+        mark();
+      }, 80);
+    }
+    clearTimeout(settleTick);
+    settleTick = setTimeout(maybeTeleport, 160);
   }, { passive: true });
   for (var i = 0; i < dots.length; i++) {
     (function (n) {
-      dots[n].addEventListener('click', function () { go(n, true); holdThenResume(); });
+      dots[n].addEventListener('click', function () {
+        maybeTeleport();
+        goPos(n + 2, true);
+        holdThenResume();
+      });
     })(i);
   }
   if (pauseBtn) {
@@ -299,12 +381,35 @@ a.gh-board:hover{border-color:#c9a24d}
     });
   }
   document.addEventListener('visibilitychange', schedule);
+  // 表示されたタイミングで最初の本物に位置を合わせる
+  // （PCでは非表示のため、モバイル幅になった時点で合わせ直す）
+  function ensurePositioned() {
+    if (slider.offsetParent === null || !slider.clientWidth) return;
+    if (!positioned) {
+      positioned = true;
+      jumpTo(2);
+    }
+  }
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(function (entries) {
       visible = entries[0].isIntersecting;
+      if (visible) ensurePositioned();
       schedule();
     }, { threshold: 0.25 }).observe(slider);
   }
+  var resizeTick = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTick);
+    resizeTick = setTimeout(function () {
+      if (slider.offsetParent === null || !slider.clientWidth) {
+        positioned = false;
+        return;
+      }
+      positioned = true;
+      jumpTo(idx + 2);
+    }, 150);
+  });
+  ensurePositioned();
   mark();
   schedule();
 })();
