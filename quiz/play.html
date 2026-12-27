@@ -254,12 +254,16 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
       <p class="qg-entry-status">中断中の試合はありません。はじめから投げられます。</p>
+      <div id="qg-injury" hidden style="background:#fdf2f2;border:2px solid #c0392b;border-radius:12px;padding:14px 16px;margin-top:12px;color:#2b2126;">
+        <p id="qg-injury-text" style="margin:0 0 10px;font-weight:700;"></p>
+        <button type="button" id="qg-rest" class="quiz-retry">休養して1試合消化する</button>
+      </div>
     </div>
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
     <div id="qg-season"></div>
     <ul>
       <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解すると、ゲッツーで一気に2アウト取れることもあります。時間がかかるほど、フォアボールやヒット、二塁打、三塁打と出塁されやすくなります。</li>
-      <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。</li>
+      <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。不正解が積み重なると怪我をしやすくなり、怪我をすると数試合離脱します。</li>
       <li>打者一人ごとに、結果と解説がカットインで出ます。下部の左で中断、右で次へ進めます。時間バーの上には今季の投手成績が出て、1問ごとに更新されます。</li>
       <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
@@ -457,7 +461,44 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       p.textContent = '中断中の試合があります（' + detail + '）。「つづきから」で再開できます。「はじめから」を選ぶと中断中の試合は破棄されます。';
     });
   }
+  // 怪我離脱中は試合を始められない。休養ボタンで1試合ずつ消化し、終わると復帰する（Ikeda 2026-12-27）
+  function renderInjury(){
+    var stI = load(), out = stI.injuryOut || 0;
+    var box = $('qg-injury'); if (!box) return out;
+    if (out > 0) {
+      box.hidden = false;
+      $('qg-injury-text').textContent = '🏥 怪我で離脱中です（あと' + out + '試合）。休養して復帰しましょう。';
+      Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
+        p.textContent = '怪我で離脱中のため、試合は始められません。休養して復帰してください。';
+      });
+    } else box.hidden = true;
+    return out;
+  }
+  var restBtn = $('qg-rest');
+  if (restBtn) restBtn.addEventListener('click', function(){
+    var stI = load();
+    if ((stI.injuryOut || 0) > 0) {
+      stI.injuryOut -= 1;
+      if (stI.injuryOut <= 0) {
+        stI.injuryOut = 0;
+        save(stI);
+        $('qg-injury-text').textContent = '⚾ 復帰しました！またマウンドに立てます。「ゲームを始める」から投げましょう。';
+        restBtn.hidden = true;
+        Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
+          p.textContent = '復帰しました。はじめから投げられます。';
+        });
+        return;
+      }
+      save(stI);
+    }
+    renderInjury();
+  });
+  var injuryOutNow = renderInjury();
   var wantResume = params.get('resume') === '1' && !!ip;
+  if (injuryOutNow > 0 && !wantResume) {
+    $('qg-lead').textContent = '怪我で離脱中です。休養して復帰してから投げましょう。';
+    return;
+  }
   if (!wantResume && (!mode && !cat && !diff)) return;
   if (!wantResume && ip) {
     $('qg-lead').textContent = '中断中の試合があります。続きから再開するか、最初からやり直してください。';
@@ -539,6 +580,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
   var inningRuns=0, inningHits=0, inningBatters=0;
   var consecutiveWrong=0, knockedOutFlag=false;
+  var wrongStrain=(typeof st0.wrongStrain==='number'?st0.wrongStrain:0), injuredFlag=false, injuryGames=0;
   var sluggerNow=false, lastSluggerBatter=-99;
   var finished=false, lastFb=null, startedDate=todayKey();
   var seasonPos={number:st0.season.number, game:st0.season.stats.games+1};
@@ -553,6 +595,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (ip.phase==='feedback' && ip.feedback) lastFb=ip.feedback;
     inningRuns=ip.inningRuns||0; inningHits=ip.inningHits||0; inningBatters=ip.inningBatters||0;
     consecutiveWrong=ip.consecutiveWrong||0; knockedOutFlag=!!ip.knockedOut;
+    if (typeof ip.wrongStrain==='number') wrongStrain=ip.wrongStrain;
+    injuredFlag=!!ip.injured; injuryGames=ip.injuryGames||0;
     sluggerNow=!!ip.slugger; lastSluggerBatter=(typeof ip.lastSluggerBatter==='number'?ip.lastSluggerBatter:-99);
     $('qg-lead').textContent = '続きから再開します（' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
   }
@@ -564,7 +608,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
       correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
       inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters,
-      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter,
+      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, wrongStrain:wrongStrain, injured:injuredFlag, injuryGames:injuryGames, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter,
       questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
     save(st);
@@ -808,6 +852,17 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (ok) consecutiveWrong = 0; else consecutiveWrong++;
     var wrongLimit = inning<=5 ? 3 : (inning<=7 ? 2 : 1);
     if (!ok && consecutiveWrong>=wrongLimit) knockedOutFlag = true;
+    // 怪我（Ikeda 2026-12-27）：過去の不正解が蓄積するほど怪我しやすくなる。設定数字は公開面に出さない。
+    if (ok) wrongStrain = Math.max(0, wrongStrain - 0.5);
+    else {
+      wrongStrain += 1;
+      var injuryP = Math.min(0.12, Math.max(0, wrongStrain - 10) * 0.008);
+      if (!injuredFlag && injuryP > 0 && Math.random() < injuryP) {
+        injuredFlag = true;
+        injuryGames = 2 + Math.floor(Math.random() * 4); // 数試合離脱
+        knockedOutFlag = true;
+      }
+    }
     inningBatters++; inningRuns += scored;
     if (hits>hitsBefore) inningHits++;
     if (scored>0) play += ' ' + scored + '失点';
@@ -832,7 +887,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         $('qg-play').textContent = play;
       }
     }
-    if (knockedOut) { play += '／ピッチャー交代…'; $('qg-play').textContent = play; }
+    if (injuredFlag && knockedOut) { play += '／🏥 怪我をしてしまった…ピッチャー交代'; $('qg-play').textContent = play; }
+    else if (knockedOut) { play += '／ピッチャー交代…'; $('qg-play').textContent = play; }
+    else if (!ok && wrongStrain >= 10) { play += '（肩に違和感が…）'; $('qg-play').textContent = play; }
     var inningNote = (inningDone && !knockedOut) ? inningEndNote() : null;
     setInningNote(inningNote);
     var gameDone = knockedOut || (inningDone && inning>=INNINGS);
@@ -920,7 +977,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     $('qg-result-score').textContent = knockedOutFlag && !quit
       ? '降板時 味方 ' + dec.exitAlly + ' - ' + dec.exitRuns + ' 相手 → 最終 味方 ' + dec.finalAlly + ' - ' + dec.finalRuns + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）'
       : '味方 ' + dec.finalAlly + ' - ' + dec.finalRuns + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）';
-    var note = (quit ? '' : dec.reason) + '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・与四球' + walks + '・奪三振' + strikeouts + '。';
+    var note = (quit ? '' : dec.reason) + (injuredFlag && !quit ? '🏥 怪我のため、' + injuryGames + '試合離脱します。休養して復帰しましょう。' : '') + '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・与四球' + walks + '・奪三振' + strikeouts + '。';
     var st = ensureSeason(load());
     delete st.inProgress;
     st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-120);
@@ -1030,6 +1087,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
         allyRuns:dec.finalAlly, date:todayKey(), seasonNumber:seasonPos.number, seasonGame:seasonPos.game};
       if (ptsParts.length) note += 'ぱぐスタPを獲得しました（' + ptsParts.join('・') + '）。';
       else if (result==='win' || qs || hqs) note += 'ぱぐスタPの付与条件を満たしました。';
+      if (injuredFlag) { st.injuryOut = injuryGames; st.wrongStrain = 0; }
+      else st.wrongStrain = wrongStrain * 0.5;
       save(st);
     }
     // 試合終了・シーズン終了の演出
@@ -1044,6 +1103,9 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       $('qg-ceremony-sub').textContent = seasonAwards.length
         ? 'タイトル発表：' + seasonAwards.join('・') + ' 獲得！'
         : 'タイトル発表：今シーズンはタイトル獲得なしでした。';
+    } else if (injuredFlag && !quit) {
+      $('qg-ceremony-big').textContent = '🏥 怪我で離脱';
+      $('qg-ceremony-sub').textContent = injuryGames + '試合の離脱です。休養して復帰しましょう。';
     } else if (quit) {
       $('qg-ceremony-big').textContent = '途中降板';
       $('qg-ceremony-sub').textContent = 'また次の試合で投げましょう。';
