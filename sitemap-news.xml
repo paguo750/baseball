@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-kakunaka-katsuya-komatsu-baseball-class-ohtani.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:00:00+09:00</news:publication_date>
+      <news:title>元ロッテ・角中勝也氏、小松市の野球教室で「大谷翔平から2本ホームラン」の自慢話　石川ゆかりの12選手が約270人の子どもを指導</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-toritani-takashi-hanshin-coaches-resignation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:00:00+09:00</news:publication_date>
+      <news:title>鳥谷敬氏、阪神コーチ陣の相次ぐ退団に「何でなんでしょうね」　リーグ連覇の裏で藤本敦士・小谷野栄一ら4人が自ら辞めた異例のオフ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-ishikawa-takaya-kuribayashi-uchikomi-aisai-baseball-class.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:00:00+09:00</news:publication_date>
+      <news:title>中日・石川昂弥、広島・栗林良吏から「昂弥さま」と脱帽される　今季は打率4割・2本塁打、愛西市の野球教室で来季も栗林打ち継続を誓う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-abe-tomohiro-hiroshima-arai-family-discipline.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:00:00+09:00</news:publication_date>
+      <news:title>元広島・安部友裕氏、新井貴浩監督の「家族」に「しつけも必要」と苦言　辛口評論で「カープから仕事もなくなり、まあまあキレられてます」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-matsubara-seiya-first-child-giants-academy-coach.html</loc>
     <news:news>
       <news:publication>
