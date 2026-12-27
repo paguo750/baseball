@@ -426,17 +426,24 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var f = poolIn.filter(function(q){ return recentIds.indexOf(q.id || q.q) < 0; });
     return f.length >= 30 ? f : poolIn;
   }
-  // 出題の偏り調整：易しい問題を多めに混ぜ、難しい問題が続かない打順にする（内部設定）
+  // 出題の偏り調整：自力で解ける易しい問題を定期的に混ぜ、難しい問題が続かない打順にする（内部設定、Ikeda 2026-12-27）
   function arrange(poolIn, seed){
-    var low=[], mid=[], high=[];
-    poolIn.forEach(function(q){ if (q.diff<=4) low.push(q); else if (q.diff<=6) mid.push(q); else high.push(q); });
-    if (seed) { low=seededShuffle(low,seed); mid=seededShuffle(mid,seed+7); high=seededShuffle(high,seed+13); }
-    else { low=shuffle(low); mid=shuffle(mid); high=shuffle(high); }
-    var pattern=['low','mid','low','low','mid','low','high','mid','low','mid'];
-    var bags={low:low,mid:mid,high:high}, out=[], pi=0;
-    while (bags.low.length || bags.mid.length || bags.high.length){
+    var easy=[], low=[], mid=[], high=[];
+    poolIn.forEach(function(q){
+      if (q.diff<=3) easy.push(q);
+      else if (q.diff<=5) low.push(q);
+      else if (q.diff<=7) mid.push(q);
+      else high.push(q);
+    });
+    if (seed) { easy=seededShuffle(easy,seed); low=seededShuffle(low,seed+3); mid=seededShuffle(mid,seed+7); high=seededShuffle(high,seed+13); }
+    else { easy=shuffle(easy); low=shuffle(low); mid=shuffle(mid); high=shuffle(high); }
+    var pattern=['easy','low','easy','low','mid','easy','low','low','mid','high'];
+    var bags={easy:easy,low:low,mid:mid,high:high}, order=['easy','low','mid','high'], out=[], pi=0;
+    while (bags.easy.length || bags.low.length || bags.mid.length || bags.high.length){
       var want=pattern[pi % pattern.length]; pi++;
-      if (!bags[want].length) want = bags.low.length ? 'low' : (bags.mid.length ? 'mid' : 'high');
+      if (!bags[want].length){
+        for (var oi=0; oi<order.length; oi++){ if (bags[order[oi]].length){ want=order[oi]; break; } }
+      }
       out.push(bags[want].shift());
     }
     return out;
