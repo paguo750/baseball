@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-tryout-45-players-29-decided-abe-chino-ito.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T13:00:00+09:00</news:publication_date>
+      <news:title>合同トライアウト45人中29人の去就が決定　阿部翔太は台鋼ホークス、知野直人・伊藤翔は引退、現役続行18人・引退11人</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-ishii-koki-independent-league-12-players.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・石井康輝ら独立リーグ出身は12人に　ドラ7右腕は石井大智・工藤泰成を目標に、徳島出身5人の大所帯へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-orix-miyagi-hiroya-contract-talks-new-year-elbow-rehab.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・宮城大弥、契約交渉は越年へ　チーム唯一の未更改も左肘手術からのリハビリ優先、来年5月の競技復帰を見据える</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-seibu-genda-sosuke-shortstop-uzr-tonogen-comeback.html</loc>
     <news:news>
       <news:publication>
