@@ -296,8 +296,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 (function(){
   var LEVELS=[
     {id:'beginner',label:'初級',note:'易しい問題が中心です。まずはここから。',lockedNote:'易しい問題が中心です。'},
-    {id:'intermediate',label:'中級',note:'少し手強い問題が中心です。',lockedNote:'初級をやり込むと解放されます。'},
-    {id:'advanced',label:'上級',note:'手強い問題が中心です。',lockedNote:'中級をやり込むと解放されます。'},
+    {id:'intermediate',label:'中級',note:'少し手強い問題が中心です。',lockedNote:'初級で好投を続けるか、シーズンを投げ切ると解放されます。'},
+    {id:'advanced',label:'上級',note:'手強い問題が中心です。',lockedNote:'中級で好投を続けるか、シーズンを投げ切ると解放されます。'},
     {id:'super',label:'超級',note:'全ての難易度から問題が出ます。',lockedNote:'隠れステージ'}];
   var LABEL={}; LEVELS.forEach(function(l){ LABEL[l.id]=l.label; });
   function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
@@ -311,9 +311,42 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     }
     var lv=st.level; lv.completed=lv.completed||{};
     ['beginner','intermediate','advanced','super'].forEach(function(k){ if (typeof lv.completed[k]!=='number') lv.completed[k]=0; });
+    // 解放条件（Ikeda 2026-12-28、数字は公開面に出さない）：中級は初級で直近の
+    // 数試合を好投で続けるか初級のシーズンを投げ切ると解放。上級も中級で同じ形。
+    // 既に解放済みのレベルは永続フラグで維持し、後退させない。
+    var prevUnlocked=Array.isArray(lv.unlocked)?lv.unlocked:[];
+    ['beginnerRecentRuns','intermediateRecentRuns'].forEach(function(k){
+      if (!Array.isArray(lv[k])) lv[k]=[];
+      lv[k]=lv[k].filter(function(n){ return typeof n==='number' && isFinite(n) && n>=0; }).slice(-3);
+    });
+    function recentLow(arr){ return arr.length>=3 && arr.slice(-3).reduce(function(a,b){ return a+b; },0)<=3; }
+    function seasonLow(levelId){
+      if (st.season && (st.season.level||'beginner')===levelId && st.season.stats
+          && st.season.stats.games>=3 && st.season.stats.runs<=3) return true;
+      var lists=[];
+      if (st.career && Array.isArray(st.career.seasons)) lists.push(st.career.seasons);
+      (st.retiredCareers||[]).forEach(function(rc){ if (Array.isArray(rc.seasonList)) lists.push(rc.seasonList); });
+      return lists.some(function(list){ return list.some(function(sn){
+        return sn && (sn.level||'beginner')===levelId && sn.stats && sn.stats.games>=3 && sn.stats.runs<=3;
+      }); });
+    }
+    if (lv.intermediateUnlocked || prevUnlocked.indexOf('intermediate')>=0
+        || prevUnlocked.indexOf('advanced')>=0 || prevUnlocked.indexOf('super')>=0
+        || lv.selected==='intermediate' || lv.selected==='advanced' || lv.selected==='super'
+        || lv.completed.beginner>=1 || lv.completed.intermediate>0 || lv.completed.advanced>0
+        || lv.superUnlocked || recentLow(lv.beginnerRecentRuns) || seasonLow('beginner')) {
+      lv.intermediateUnlocked=true;
+    }
+    if (lv.advancedUnlocked || prevUnlocked.indexOf('advanced')>=0 || prevUnlocked.indexOf('super')>=0
+        || lv.selected==='advanced' || lv.selected==='super'
+        || lv.completed.intermediate>=1 || lv.completed.advanced>0
+        || lv.superUnlocked || recentLow(lv.intermediateRecentRuns) || seasonLow('intermediate')) {
+      lv.advancedUnlocked=true;
+    }
+    if (!lv.superUnlocked && lv.advancedFeat && lv.completed.advanced>=1) lv.superUnlocked=true;
     lv.unlocked=['beginner'];
-    if (lv.completed.beginner>=3) lv.unlocked.push('intermediate');
-    if (lv.completed.intermediate>=3) lv.unlocked.push('advanced');
+    if (lv.intermediateUnlocked) lv.unlocked.push('intermediate');
+    if (lv.advancedUnlocked) lv.unlocked.push('advanced');
     if (lv.superUnlocked) lv.unlocked.push('super');
     if (lv.unlocked.indexOf(lv.selected)<0) lv.selected='beginner';
     return lv;
@@ -337,8 +370,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     });
     document.getElementById('qg-level-cards').innerHTML=html;
     var next='';
-    if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走です。';
-    else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走です。';
+    if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級で好投を続けるか、シーズンを投げ切ると解放されます。';
+    else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級で好投を続けるか、シーズンを投げ切ると解放されます。';
     document.getElementById('qg-level-page-note').textContent=next;
     if (st.inProgress) document.getElementById('qg-level-continue').hidden=false;
   }
