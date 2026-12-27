@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-tigers-umeno-ryutaro-talk-show-14th-season.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:00:00+09:00</news:publication_date>
+      <news:title>阪神・梅野隆太郎、35歳で迎える14年目へ「やれるところまで、とことんやる」　今季は初の2軍スタートから3年ぶり本塁打で決勝点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-npb-junior-takeuchi-eita-kubota-soshi-fathers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニア2日目はOBの息子たちが躍動　ヤクルトJr武内瑛汰は4番で3安打1打点、オリックスJr久保田壮侍は父・智之氏の助言で初登板勝利</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-marines-sakai-haru-sakakura-compensation-candidate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・坂井遼、坂倉将吾FA人的補償の候補に浮上　高卒1年目に初ホールドも今季1軍登板なし、20歳右腕の将来性と制球課題が判断材料</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-dodgers-sasaki-roki-pressure-2027-starter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・佐々木朗希、年俸約1億3000万円でも来季は正念場　米メディアが「プレッシャー選手」3位に選出、前半防御率5.33から後半2.83への復調を出だしから</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-dodgers-yamamoto-yoshinobu-cy-young-curve.html</loc>
     <news:news>
       <news:publication>
