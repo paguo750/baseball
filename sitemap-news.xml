@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-padres-matsui-yuki-slider-breakout-era183.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:00:00+09:00</news:publication_date>
+      <news:title>パドレス・松井裕樹、防御率3.98から1.83へ覚醒の裏側　スライダー329球・被打率.145、Number密着が明かすメジャー3年目の転機</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-dena-ogata-takato-ace-candidate-trade-breakout.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:00:00+09:00</news:publication_date>
+      <news:title>DeNA・尾形崇斗は東克樹と並ぶエース候補へ　山本祐大との電撃トレード後に7勝3敗・奪三振率9.03、育成出身右腕の大ブレーク予感</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-npb-junior-day2-lotte-twins-hiroshima-first-win.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニア2日目はロッテJr石井ツインズと広島ジュニア初勝利　裕翔はタイブレーク3回無失点で決勝打、広島はオイシックスに6-3</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-softbank-hammond-hayate-shizuoka-new-team.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:00:00+09:00</news:publication_date>
+      <news:title>前ソフトバンク・田中怜利ハモンド、ハヤテ静岡入団をSNSで報告　育成5年で2軍登板なし、背番号48で12球団復帰を目指す再出発</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-tryout-45-players-29-decided-abe-chino-ito.html</loc>
     <news:news>
       <news:publication>
