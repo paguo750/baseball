@@ -139,6 +139,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-timebar.stage4 { background:linear-gradient(90deg,#fb923c,#ea580c); }
 .qg-timebar.stage5 { background:linear-gradient(90deg,#ef4444,#b91c1c); }
 .qg-timebar.stage6 { background:linear-gradient(90deg,#a855f7,#6d28d9); }
+.qg-timebar.stage7 { background:linear-gradient(90deg,#701a3d,#1f2937); }
 .qg-play { font-size:1.35rem; font-weight:900; text-align:center; border-radius:12px; padding:12px 10px; margin:10px 0 6px; animation:qgPop .45s ease both; }
 .qg-play-out { background:#e8f5e9; color:#1b5e20; border:2px solid #2e7d32; }
 .qg-play-hit { background:#fff8e1; color:#7a4a21; border:2px solid #c9a227; }
@@ -284,8 +285,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   function winPctText(st){ var d=st.wins+st.losses; return d ? (st.wins/d).toFixed(3).replace(/^0/,'') : '-'; }
   function fill(st){ st=st||{}; ['games','wins','losses','draws','outs','runs','hits','homers','strikeouts','correct','batters','walks'].forEach(function(k){ st[k]=num(st[k]); }); return st; }
   function statsTable(label, st){
-    return '<h3>'+label+'</h3><div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>分</th><th>勝率</th><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>被安打</th><th>被本塁打</th><th>奪三振</th><th>対戦打者</th></tr>'
-      + '<tr><td>'+st.games+'</td><td>'+st.wins+'</td><td>'+st.losses+'</td><td>'+st.draws+'</td><td>'+winPctText(st)+'</td><td>'+inningsText(st.outs)+'</td><td>'+st.runs+'</td><td>'+eraText(st)+'</td><td>'+whipText(st)+'</td><td>'+st.hits+'</td><td>'+st.homers+'</td><td>'+st.strikeouts+'</td><td>'+st.batters+'</td></tr></table></div>';
+    return '<h3>'+label+'</h3><div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>分</th><th>勝率</th><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>被安打</th><th>被本塁打</th><th>与四球</th><th>奪三振</th><th>対戦打者</th></tr>'
+      + '<tr><td>'+st.games+'</td><td>'+st.wins+'</td><td>'+st.losses+'</td><td>'+st.draws+'</td><td>'+winPctText(st)+'</td><td>'+inningsText(st.outs)+'</td><td>'+st.runs+'</td><td>'+eraText(st)+'</td><td>'+whipText(st)+'</td><td>'+st.hits+'</td><td>'+st.homers+'</td><td>'+(st.walks||0)+'</td><td>'+st.strikeouts+'</td><td>'+st.batters+'</td></tr></table></div>';
   }
   function item(label, value){ return '<div class="qg-record-item"><span>'+label+'</span><b>'+value+'</b></div>'; }
   var st = load();
