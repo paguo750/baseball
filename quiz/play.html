@@ -8,12 +8,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
 <title>目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ</title>
-<meta name="description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。問題は全カテゴリからランダムな打順で出ます。">
+<meta name="description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。問題は全カテゴリからランダムな打順で出ます。">
 <link rel="canonical" href="https://baseball.pug-o.jp/quiz/play.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ">
-<meta property="og:description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。問題は全カテゴリからランダムな打順で出ます。">
+<meta property="og:description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。問題は全カテゴリからランダムな打順で出ます。">
 <meta property="og:url" content="https://baseball.pug-o.jp/quiz/play.html">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ">
-<meta name="twitter:description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解はホームラン。問題は全カテゴリからランダムな打順で出ます。">
+<meta name="twitter:description" content="「目指せ！野球知識最強投手」は、ピッチャーになって打者を抑える野球クイズゲームです。速く正解すればアウト、遅れるほど打たれて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。問題は全カテゴリからランダムな打順で出ます。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta name="twitter:image:alt" content="目指せ！野球知識最強投手｜野球クイズ | ぱぐスタ">
 <link rel="stylesheet" href="../style.css?v=20261223a">
@@ -207,7 +207,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <div class="hero">
     <span class="badge">野球クイズ</span>
     <h1 id="qg-h1">目指せ！野球知識最強投手</h1>
-    <p id="qg-lead">あなたはピッチャー。クイズに速く正解すればアウト、時間がかかるほど打たれて、不正解はホームラン。失点を少なく抑えましょう。</p>
+    <p id="qg-lead">あなたはピッチャー。クイズに速く正解すればアウト、時間がかかるほど打たれて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。失点を少なく抑えましょう。</p>
   </div>
 
   <section class="card" id="qg-start">
@@ -218,7 +218,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <div id="qg-season"></div>
     <ul>
       <li>速く正解するとアウト。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなります。</li>
-      <li>不正解と時間切れはホームランです。残り時間はバーで分かります。</li>
+      <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。</li>
       <li>打者一人ごとに、結果と解説がカットインで出ます。下部の左で中断、右で次へ進めます。時間バーの上には今季の投手成績が出て、1問ごとに更新されます。</li>
       <li>3アウトでイニング終了。9イニング制で、5失点すると降板です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
@@ -416,7 +416,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var modeLabel = '目指せ！野球知識最強投手';
   var modeId = diff ? 'diff-'+diff : (cat ? 'cat-'+cat : mode);
   $('qg-h1').textContent = '野球クイズ｜' + modeLabel;
-  $('qg-lead').textContent = modeLabel + 'の打者を相手に投げます。速く正解すればアウト、遅れるほど打たれて、不正解はホームランです。';
+  $('qg-lead').textContent = modeLabel + 'の打者を相手に投げます。速く正解すればアウト、遅れるほど打たれて、不正解は長打（二塁打・三塁打・ホームランのいずれか）です。';
   $('qg-start').hidden = true;
   $('qg-game').hidden = false;
   document.body.classList.add('qg-playing');
@@ -634,7 +634,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       else if (b===btn) b.classList.add('wrong');
     });
     batters++;
-    var play='', scored=0;
+    var play='', scored=0, isHomer=false;
     if (ok){
       correct++;
       if (ms<=T_OUT){ outs++; totalOuts++; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; if (play.indexOf('三振')>=0) strikeouts++; }
@@ -642,16 +642,27 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       else if (ms<=T_DOUBLE){ hits++; scored=advanceHit(2); play='二塁打を打たれた…'; }
       else { hits++; scored=advanceHit(3); play='三塁打を打たれた…'; }
     } else {
-      hits++; homers++;
-      scored = bases.filter(Boolean).length + 1;
-      bases=[false,false,false];
-      play = timeout ? '時間切れでホームラン…' : 'ホームランを打たれた…';
+      // 不正解・時間切れは長打。二塁打・三塁打・ホームランを確率で決める（内部設定、Ikeda 2026-12-27）
+      hits++;
+      var roll = Math.random();
+      if (roll < 0.2){
+        isHomer=true; homers++;
+        scored = bases.filter(Boolean).length + 1;
+        bases=[false,false,false];
+        play = timeout ? '時間切れでホームラン…' : 'ホームランを打たれた…';
+      } else if (roll < 0.5){
+        scored=advanceHit(3);
+        play = timeout ? '時間切れで三塁打…' : '三塁打を打たれた…';
+      } else {
+        scored=advanceHit(2);
+        play = timeout ? '時間切れで二塁打…' : '二塁打を打たれた…';
+      }
     }
     runs += scored;
     inningBatters++; inningRuns += scored;
     if (!ok || ms>T_OUT) inningHits++;
     if (scored>0) play += ' ' + scored + '失点';
-    var playClass = !ok ? 'qg-play qg-play-hr' : (ms<=T_OUT ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
+    var playClass = isHomer ? 'qg-play qg-play-hr' : ((ok && ms<=T_OUT) ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
     $('qg-play').textContent = play; $('qg-play').className = playClass;
     var v=$('qg-verdict');
     v.textContent = ok ? '⭕ 正解！' : (timeout ? '⏰ 時間切れ… 正解は「'+q.choices[q.answer]+'」です'
