@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-npb-junior-day2-chunichi-kondo-perfect.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニア2日目、中日ジュニア近藤昇汰が5回パーフェクト＆7者連続三振　巨人ジュニアは阪神に逆転勝ちで2連勝、全8試合結果</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-yakult-ishikawa-masanori-maruyama-matsumoto-goals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・石川雅規氏、丸山和郁と松本健吾に「この2人が引っ張らないと」　丸山は打率3割＆ゴールデングラブ、松本は160イニング12勝を宣言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-softbank-masaki-tomoya-yamaguchi-koki-power.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・正木智也、ロッテ・山口航輝は「僕より全然飛びます」　28本塁打の日本シリーズMVPが38発主砲の打撃練習に脱帽</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-redsox-yoshida-masataka-no-japan-return-contract-final-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:00:00+09:00</news:publication_date>
+      <news:title>レッドソックス・吉田正尚、日本復帰は「今は考えてない」　5年契約最終年へ意地、侍ジャパン台湾遠征も「現実的には難しい」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-ohtake-kotaro-kumamoto-baseball-class.html</loc>
     <news:news>
       <news:publication>
