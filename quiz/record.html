@@ -100,6 +100,20 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-entry-record { margin:10px 2px 0; text-align:right; }
 .qg-entry-record a { display:inline-block; font-weight:800; color:#12283f; background:#fff8e1; border:2px solid #c9a227; border-radius:999px; padding:8px 18px; text-decoration:none; }
 .qg-entry-record a:hover { background:#f3e9dc; }
+/* レベル選択（初級・中級・上級＋隠れステージ超級。Ikeda 2026-12-27） */
+.qg-level { background:#fffdf8; color:#2b2126; border:2px solid #c9a227; border-radius:14px; padding:12px 14px; margin:14px 0 10px; max-width:760px; }
+.qg-level-title { margin:0 0 8px; font-weight:900; color:#12283f; }
+.qg-level-btns { display:grid; grid-template-columns:repeat(auto-fit,minmax(118px,1fr)); gap:10px; }
+.qg-level-btn { border:2px solid #12283f; background:#fffdf8; color:#12283f; border-radius:12px; padding:10px 8px; cursor:pointer; font-size:1.08rem; font-weight:900; line-height:1.35; }
+.qg-level-btn small { display:block; font-size:.76rem; font-weight:700; opacity:.85; margin-top:2px; }
+.qg-level-btn:hover:not(:disabled) { background:#f3e9dc; }
+.qg-level-btn.is-selected { background:linear-gradient(135deg,#c0392b,#922b21); border-color:#922b21; color:#fff; box-shadow:0 8px 18px rgba(192,57,43,.32); }
+.qg-level-btn.is-locked { background:#e5e0d8; border-color:#b8ae9f; color:#6b6259; cursor:not-allowed; }
+.qg-level-btn.is-super { border-color:#c9a227; background:linear-gradient(135deg,#12283f,#1d4e6b); color:#ffd54f; }
+.qg-level-btn.is-super.is-selected { background:linear-gradient(135deg,#7a4a21,#c9a227); color:#12283f; }
+.qg-level-status { margin:9px 2px 0; font-weight:700; color:#2b2126; font-size:.94rem; line-height:1.55; }
+body .hero .qg-level p.qg-level-title { color:#12283f; }
+body .hero .qg-level p.qg-level-status { color:#2b2126; }
 .qg-record-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:10px 0; }
 .qg-record-item { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:12px; padding:10px 12px; }
 .qg-record-item b { display:block; font-size:1.25rem; color:#12283f; }
@@ -243,6 +257,75 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <span class="badge">野球クイズ・試作</span>
     <h1>つづきからのデータ（投手成績）</h1>
     <p>この端末に保存されている「目指せ！野球知識最強投手」の記録です。中断中の試合の途中状態、直近の試合・今シーズン・通算の投手成績を確認できます。記録はこの端末のブラウザの中だけにあり、運営側には送られません。</p>
+    <div class="qg-level" data-qg-level></div>
+<script>
+(function(){
+  var LEVELS=[
+    {id:'beginner',label:'初級',note:'易しい問題が中心',lockedNote:'易しい問題が中心'},
+    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級を3シーズン完走で解放'},
+    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級を3シーズン完走で解放'},
+    {id:'super',label:'超級',note:'全ての難易度から出題',lockedNote:'隠れステージ'}];
+  var LABEL={}; LEVELS.forEach(function(l){ LABEL[l.id]=l.label; });
+  function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
+  function save(st){ try { localStorage.setItem('pagusta-quiz-game-v1', JSON.stringify(st)); } catch(e){} }
+  function ensureLevel(st){
+    if (!st.level || typeof st.level !== 'object') {
+      // 既存プレイヤーの引き継ぎ：これまでの完走シーズンは初級完走として数える
+      var done=0;
+      if (st.career && Array.isArray(st.career.seasons)) done+=st.career.seasons.length;
+      (st.retiredCareers||[]).forEach(function(rc){ if (Array.isArray(rc.seasonList)) done+=rc.seasonList.length; });
+      st.level={selected:'beginner',completed:{beginner:done,intermediate:0,advanced:0,super:0},advancedFeat:false,superUnlocked:false};
+    }
+    var lv=st.level; lv.completed=lv.completed||{};
+    ['beginner','intermediate','advanced','super'].forEach(function(k){ if (typeof lv.completed[k]!=='number') lv.completed[k]=0; });
+    lv.unlocked=['beginner'];
+    if (lv.completed.beginner>=3) lv.unlocked.push('intermediate');
+    if (lv.completed.intermediate>=3) lv.unlocked.push('advanced');
+    if (lv.superUnlocked) lv.unlocked.push('super');
+    if (lv.unlocked.indexOf(lv.selected)<0) lv.selected='beginner';
+    return lv;
+  }
+  function render(){
+    var st=load(), lv=ensureLevel(st); save(st);
+    var seasonLevel=(st.season && st.season.level) || 'beginner';
+    var seasonGames=(st.season && st.season.stats && st.season.stats.games) || 0;
+    var html='<p class="qg-level-title">🎚 レベルを選ぶ</p><div class="qg-level-btns">';
+    LEVELS.forEach(function(l){
+      if (l.id==='super' && lv.unlocked.indexOf('super')<0) return; // 隠れステージは出現まで出さない
+      var locked=lv.unlocked.indexOf(l.id)<0;
+      html+='<button type="button" class="qg-level-btn'+(l.id==='super'?' is-super':'')+(lv.selected===l.id?' is-selected':'')+(locked?' is-locked':'')+'"'
+        +' data-level="'+l.id+'"'+(locked?' disabled aria-disabled="true"':'')+'>'+l.label
+        +'<small>'+(locked?l.lockedNote:l.note)+'</small></button>';
+    });
+    html+='</div>';
+    var next='';
+    if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走。';
+    else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走。';
+    html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
+      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。選んだレベルは次のシーズンから反映されます。':'始まります。')
+      +(next?' '+next:'')+'</p>';
+    Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
+    Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
+      b.addEventListener('click', function(){
+        var st2=load(), lv2=ensureLevel(st2), id=b.getAttribute('data-level');
+        if (lv2.unlocked.indexOf(id)<0) return;
+        lv2.selected=id;
+        if (st2.season && !(st2.season.stats && st2.season.stats.games)) st2.season.level=id;
+        save(st2); render();
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('a.qg-start-btn'), function(a){
+      try {
+        var u=new URL(a.getAttribute('href'), location.href);
+        u.searchParams.set('level', lv.selected);
+        a.setAttribute('href', u.pathname.split('/').pop()+u.search);
+      } catch(e){}
+    });
+  }
+  if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', render);
+  else render();
+})();
+</script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
         <a class="qg-start-btn" href="play.html?mode=challenge&new=1" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
@@ -289,6 +372,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       + '<tr><td>'+st.games+'</td><td>'+st.wins+'</td><td>'+st.losses+'</td><td>'+Math.max(0,st.games-st.wins-st.losses)+'</td><td>'+winPctText(st)+'</td><td>'+inningsText(st.outs)+'</td><td>'+st.runs+'</td><td>'+eraText(st)+'</td><td>'+whipText(st)+'</td><td>'+st.hits+'</td><td>'+st.homers+'</td><td>'+(st.walks||0)+'</td><td>'+st.strikeouts+'</td><td>'+st.batters+'</td></tr></table></div>';
   }
   function item(label, value){ return '<div class="qg-record-item"><span>'+label+'</span><b>'+value+'</b></div>'; }
+  var LVL={beginner:'初級',intermediate:'中級',advanced:'上級',super:'超級'};
+  function lvl(id){ return LVL[id] || '初級'; }
   var st = load();
   if ((st.injuryOut || 0) > 0) {
     Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
@@ -305,7 +390,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     || (Array.isArray(st.retiredCareers) && st.retiredCareers.length > 0);
   if (!ip && !hasStats) { $('qg-record-empty').hidden = false; return; }
   if (ip) {
-    var detail = ip.inning + '回表・アウト' + num(ip.outs) + '・味方 ' + num(ip.allyRuns) + ' - ' + num(ip.runs) + ' 相手'
+    var detail = (ip.level ? lvl(ip.level)+'・' : '') + ip.inning + '回表・アウト' + num(ip.outs) + '・味方 ' + num(ip.allyRuns) + ' - ' + num(ip.runs) + ' 相手'
       + (ip.seasonNumber ? '・' + ip.seasonNumber + 'シーズン目' + ip.seasonGame + '試合目' : '');
     Array.prototype.forEach.call(document.querySelectorAll('.qg-continue-btn'), function(a){
       a.classList.remove('is-disabled');
@@ -325,6 +410,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (bases[2]) runners.push('三塁');
     $('qg-record-ip-body').innerHTML =
       '<div class="qg-record-list">'
+      + item('レベル', lvl(ip.level))
       + item('シーズン・試合', (ip.seasonNumber ? ip.seasonNumber + 'シーズン目 ' + ip.seasonGame + '試合目' : '-'))
       + item('イニング', ip.inning + '回表・アウト' + num(ip.outs))
       + item('スコア', '味方 ' + num(ip.allyRuns) + ' - ' + num(ip.runs) + ' 相手')
@@ -343,24 +429,34 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (st.lastGame && typeof st.lastGame === 'object') {
       var lg = fill(st.lastGame);
       html += '<p><strong>直近の試合</strong>'
-        + (st.lastGame.seasonNumber ? '（' + num(st.lastGame.seasonNumber) + 'シーズン目 ' + num(st.lastGame.seasonGame) + '試合目）' : '')
+        + (st.lastGame.seasonNumber ? '（' + lvl(st.lastGame.level) + '・' + num(st.lastGame.seasonNumber) + 'シーズン目 ' + num(st.lastGame.seasonGame) + '試合目）' : '')
         + (typeof st.lastGame.allyRuns === 'number' ? '：味方 ' + num(st.lastGame.allyRuns) + ' - ' + lg.runs + ' 相手' : '')
         + '</p>';
-      html += statsTable('直近の試合の投手成績', lg);
+      html += statsTable('直近の試合の投手成績（' + lvl(st.lastGame.level) + '）', lg);
     } else if (hasStats) {
       html += '<p>直近の試合の成績は、次の試合を投げ終えるとここに表示されます。</p>';
     }
-    if (season) html += '<p><strong>今シーズン（' + num(season.number || 1) + 'シーズン目）</strong>：' + seasonStats.games + '試合登板／25試合</p>';
-    html += statsTable('今シーズンの投手成績', seasonStats);
+    if (season) html += '<p><strong>今シーズン（' + lvl(season.level) + '・' + num(season.number || 1) + 'シーズン目）</strong>：' + seasonStats.games + '試合登板／25試合</p>';
+    html += statsTable('今シーズンの投手成績（' + lvl(season ? season.level : null) + '）', seasonStats);
     html += statsTable('通算の投手成績', careerStats);
     if (st.bestRuns && typeof st.bestRuns.challenge === 'number') html += '<p>最少失点：' + st.bestRuns.challenge + '失点</p>';
-    var titleCounts = {};
-    function countTitles(list){ (list || []).forEach(function(sn){ (sn.awards || []).forEach(function(a){ titleCounts[a] = (titleCounts[a] || 0) + 1; }); }); }
+    var titleCounts = {}, titleByLevel = {};
+    function countTitles(list){ (list || []).forEach(function(sn){ (sn.awards || []).forEach(function(a){
+      titleCounts[a] = (titleCounts[a] || 0) + 1;
+      var lk = sn.level || 'beginner';
+      titleByLevel[lk] = titleByLevel[lk] || {};
+      titleByLevel[lk][a] = (titleByLevel[lk][a] || 0) + 1;
+    }); }); }
     if (career) countTitles(career.seasons);
     (st.retiredCareers || []).forEach(function(rc){ countTitles(rc.seasonList); });
     var titleNames = Object.keys(titleCounts);
     html += '<h3>獲得タイトル</h3>' + (titleNames.length
       ? '<p>🏆 ' + titleNames.map(function(a){ return '「' + a + '」' + (titleCounts[a] > 1 ? '×' + titleCounts[a] : ''); }).join('　') + '</p>'
+        + ['beginner','intermediate','advanced','super'].filter(function(k){ return titleByLevel[k]; }).map(function(k){
+            return '<p>' + lvl(k) + 'で獲得：' + Object.keys(titleByLevel[k]).map(function(a){
+              return '「' + a + '」' + (titleByLevel[k][a] > 1 ? '×' + titleByLevel[k][a] : '');
+            }).join('　') + '</p>';
+          }).join('')
       : '<p>まだタイトル獲得はありません。シーズンを投げ切ると、最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞のタイトル発表があります。成績が良いほど取りやすくなります。</p>');
     $('qg-record-stats-body').innerHTML = html;
     $('qg-record-stats').hidden = false;
@@ -370,7 +466,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var rows = career.seasons.slice().reverse().map(function(sn){
       var s2 = fill(sn.stats);
       var awards = Array.isArray(sn.awards) && sn.awards.length ? '（' + sn.awards.join('・') + '）' : '';
-      return '<li>' + num(sn.number) + 'シーズン目：' + s2.wins + '勝' + s2.losses + '敗' + Math.max(0,s2.games-s2.wins-s2.losses) + '勝敗なし・防御率' + eraText(s2) + '・WHIP' + whipText(s2) + '・奪三振' + s2.strikeouts + awards + '</li>';
+      return '<li>' + lvl(sn.level) + '・' + num(sn.number) + 'シーズン目：' + s2.wins + '勝' + s2.losses + '敗' + Math.max(0,s2.games-s2.wins-s2.losses) + '勝敗なし・防御率' + eraText(s2) + '・WHIP' + whipText(s2) + '・奪三振' + s2.strikeouts + awards + '</li>';
     });
     history += '<h3>過去シーズン</h3><ul>' + rows.slice(0,3).join('') + '</ul>';
     if (rows.length > 3) history += '<details class="list-more"><summary>もっと見る（残り' + (rows.length-3) + '件）</summary><ul>' + rows.slice(3).join('') + '</ul></details>';
