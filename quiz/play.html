@@ -139,6 +139,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-timebar.stage4 { background:linear-gradient(90deg,#fb923c,#ea580c); }
 .qg-timebar.stage5 { background:linear-gradient(90deg,#ef4444,#b91c1c); }
 .qg-timebar.stage6 { background:linear-gradient(90deg,#a855f7,#6d28d9); }
+.qg-timebar.stage7 { background:linear-gradient(90deg,#701a3d,#1f2937); }
 .qg-play { font-size:1.35rem; font-weight:900; text-align:center; border-radius:12px; padding:12px 10px; margin:10px 0 6px; animation:qgPop .45s ease both; }
 .qg-play-out { background:#e8f5e9; color:#1b5e20; border:2px solid #2e7d32; }
 .qg-play-hit { background:#fff8e1; color:#7a4a21; border:2px solid #c9a227; }
@@ -257,7 +258,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
     <div id="qg-season"></div>
     <ul>
-      <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解すると、ゲッツーで一気に2アウト取れることもあります。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなりやすくなります。</li>
+      <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解すると、ゲッツーで一気に2アウト取れることもあります。時間がかかるほど、フォアボールやヒット、二塁打、三塁打と出塁されやすくなります。</li>
       <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。</li>
       <li>打者一人ごとに、結果と解説がカットインで出ます。下部の左で中断、右で次へ進めます。時間バーの上には今季の投手成績が出て、1問ごとに更新されます。</li>
       <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
@@ -345,7 +346,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var KEY = 'pagusta-quiz-game-v1';
   var INNINGS = 9, SEASON_GAMES = 25, CAREER_SEASONS = 20;
   // 内部の時間区分（公開面には出さない）
-  var T_DOUBLEPLAY = 2000, T_STRIKEOUT = 3000, T_SURE_OUT = 8000, T_MID = 16000, T_LATE = 24000, T_LIMIT = 42000;
+  var T_DOUBLEPLAY = 2000, T_STRIKEOUT = 3000, T_SURE_OUT = 5000, T_MID = 8000, T_LATE = 16000, T_XLATE = 24000, T_LIMIT = 42000;
   function $(id){ return document.getElementById(id); }
   function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
   function save(st){ try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e){} }
@@ -415,8 +416,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     return whole + (rem ? '.'+rem : '') + '回';
   }
   function statsTable(label, stats){
-    return '<h3>'+label+'</h3><div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>分</th><th>勝率</th><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>奪三振</th></tr>'
-      + '<tr><td>'+stats.games+'</td><td>'+stats.wins+'</td><td>'+stats.losses+'</td><td>'+stats.draws+'</td><td>'+winPctText(stats)+'</td><td>'+inningsText(stats.outs)+'</td><td>'+stats.runs+'</td><td>'+eraText(stats)+'</td><td>'+whipText(stats)+'</td><td>'+stats.strikeouts+'</td></tr></table></div>';
+    return '<h3>'+label+'</h3><div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>分</th><th>勝率</th><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>与四球</th><th>奪三振</th></tr>'
+      + '<tr><td>'+stats.games+'</td><td>'+stats.wins+'</td><td>'+stats.losses+'</td><td>'+stats.draws+'</td><td>'+winPctText(stats)+'</td><td>'+inningsText(stats.outs)+'</td><td>'+stats.runs+'</td><td>'+eraText(stats)+'</td><td>'+whipText(stats)+'</td><td>'+(stats.walks||0)+'</td><td>'+stats.strikeouts+'</td></tr></table></div>';
   }
   var params = new URLSearchParams(location.search);
   var mode = params.get('mode') || '';
@@ -634,7 +635,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       bar.style.width = (left/T_LIMIT*100) + '%';
       // 色は経過時間の段階（判定帯の境目）で切り替える
       var stage = msNow<=T_DOUBLEPLAY ? 1 : (msNow<=T_STRIKEOUT ? 2 : (msNow<T_SURE_OUT ? 3
-        : (msNow<T_MID ? 4 : (msNow<T_LATE ? 5 : 6))));
+        : (msNow<T_MID ? 4 : (msNow<T_LATE ? 5 : (msNow<T_XLATE ? 6 : 7)))));
       bar.className = 'qg-timebar stage' + stage;
       if (left<=0) answer(null, -1, true);
     }, 100);
@@ -725,6 +726,15 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     bases=nb;
     return scored;
   }
+  function advanceWalk(){
+    // 四球：打者は一塁へ。押し出される走者だけ進塁し、満塁なら押し出しで失点
+    var scored=0;
+    if (bases[0] && bases[1] && bases[2]) scored=1;
+    else if (bases[0] && bases[1]) bases[2]=true;
+    else if (bases[0]) bases[1]=true;
+    bases[0]=true;
+    return scored;
+  }
   function answer(btn, orig, timeout){
     if (answered) return; answered=true;
     clearInterval(timer);
@@ -738,7 +748,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       else if (b===btn) b.classList.add('wrong');
     });
     batters++;
-    var play='', scored=0, isHomer=false, isOut=false;
+    var play='', scored=0, isHomer=false, isOut=false, isWalk=false, hitsBefore=hits;
     if (ok){
       correct++;
       // 正解時の回答時間判定（内部設定、Ikeda 2026-12-27。秒数・確率は公開面に出さない）
@@ -750,16 +760,28 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       else if (ms<=T_STRIKEOUT){ outs++; totalOuts++; strikeouts++; isOut=true; play=STRIKEOUT_PLAYS[Math.floor(Math.random()*STRIKEOUT_PLAYS.length)]; }
       else if (ms<T_SURE_OUT){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
       else if (ms<T_MID){
-        if (Math.random()<0.3){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+        // 少し時間がかかると、アウトが多めで四球・ヒットも出る
+        var roll1 = Math.random();
+        if (roll1<0.6){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+        else if (roll1<0.8){ walks++; isWalk=true; scored=advanceWalk(); play='フォアボール…'; }
         else { hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
       }
       else if (ms<T_LATE){
+        // さらに時間がかかるとヒット・四球が多めで、遅いほどヒットが増える
+        var t = (ms-T_MID)/(T_LATE-T_MID);
+        var outRate = 0.30 - 0.20*t, walkRate = 0.35 - 0.05*t;
+        var roll2 = Math.random();
+        if (roll2<outRate){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+        else if (roll2<outRate+walkRate){ walks++; isWalk=true; scored=advanceWalk(); play='フォアボール…'; }
+        else { hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
+      }
+      else if (ms<T_XLATE){
         if (Math.random()<0.5){ hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
         else { hits++; scored=advanceHit(2); play='二塁打を打たれた…'; }
       }
       else {
         // 経過するほど三塁打の割合が少しずつ増え、上限で頭打ちにする
-        var tripleRate = Math.min(1, 0.5 + (ms-T_LATE)/100000);
+        var tripleRate = Math.min(1, 0.5 + (ms-T_XLATE)/100000);
         if (Math.random()<tripleRate){ hits++; scored=advanceHit(3); play='三塁打を打たれた…'; }
         else { hits++; scored=advanceHit(2); play='二塁打を打たれた…'; }
       }
@@ -787,7 +809,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var wrongLimit = inning<=5 ? 3 : (inning<=7 ? 2 : 1);
     if (!ok && consecutiveWrong>=wrongLimit) knockedOutFlag = true;
     inningBatters++; inningRuns += scored;
-    if (!ok || !isOut) inningHits++;
+    if (hits>hitsBefore) inningHits++;
     if (scored>0) play += ' ' + scored + '失点';
     var playClass = isHomer ? 'qg-play qg-play-hr' : ((ok && isOut) ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
     $('qg-play').textContent = play; $('qg-play').className = playClass;
@@ -846,7 +868,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     var title = titleFor(runs, hits, result, knockedOutFlag);
     $('qg-title').textContent = quit ? '途中降板（辞めました）' : ('称号：' + title + '／' + resultLabel);
     $('qg-result-score').textContent = '味方 ' + allyRuns + ' - ' + runs + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）';
-    var note = '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・奪三振' + strikeouts + '。';
+    var note = '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・与四球' + walks + '・奪三振' + strikeouts + '。';
     var st = ensureSeason(load());
     delete st.inProgress;
     st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-120);
