@@ -86,6 +86,22 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-sub-btn { display:block; text-align:center; background:#fffdf8; color:#12283f; border:2px solid #12283f; font-weight:800; padding:12px 16px; border-radius:999px; text-decoration:none; margin:0 0 12px; }
 .qg-sub-btn:hover { background:#f3e9dc; }
 .hero .qg-start-btn { max-width:520px; }
+/* 入口・開始画面の「はじめから／つづきから」常設2ボタン（Ikeda 2026-12-27） */
+.qg-entry { margin:14px 0 10px; }
+.qg-entry-actions { display:grid; grid-template-columns:1fr 1fr; gap:12px; align-items:stretch; }
+.qg-entry-actions .qg-start-btn { margin:0; max-width:none; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.qg-continue-btn { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:linear-gradient(135deg,#1d4e6b,#12283f); color:#fff; font-size:1.35rem; font-weight:900; letter-spacing:.04em; padding:18px 16px; border-radius:16px; text-decoration:none; box-shadow:0 10px 24px rgba(18,40,63,.35); }
+.qg-continue-btn:hover { filter:brightness(1.12); }
+.qg-continue-btn small { display:block; font-size:.88rem; font-weight:700; opacity:.92; margin-top:4px; letter-spacing:0; }
+.qg-continue-btn.is-disabled { background:#e5e0d8; color:#6b6259; box-shadow:none; cursor:not-allowed; filter:none; }
+.qg-continue-btn.is-disabled small { opacity:.85; }
+.qg-entry-status { margin:10px 2px 0; font-weight:700; color:#2b2126; }
+.hero .qg-entry { max-width:760px; }
+.hero .qg-entry-status { color:#eaf2f8; }
+@media (max-width:640px){
+  .qg-entry-actions { grid-template-columns:1fr; gap:10px; }
+  .qg-entry-actions .qg-start-btn, .qg-continue-btn { font-size:1.22rem; padding:16px 14px; }
+}
 .qg-mode { display:block; border:2px solid #e8ddd8; background:#fffdf8; color:#2b2126; border-radius:14px; padding:16px; text-decoration:none; }
 .qg-mode:hover { border-color:#c0392b; }
 .qg-mode b { display:block; font-size:1.15rem; margin-bottom:6px; }
@@ -222,9 +238,14 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   </div>
 
   <section class="card" id="qg-start">
-    <div id="qg-resume"></div>
     <h2>目指せ！野球知識最強投手</h2>
-    <a class="qg-start-btn" href="?mode=challenge">⚾ ゲームを始める<small>全カテゴリからランダムな打順で投げます</small></a>
+    <div class="qg-entry">
+      <div class="qg-entry-actions">
+        <a class="qg-start-btn" href="?mode=challenge&new=1">⚾ ゲームを始める（はじめから）<small>全カテゴリからランダムな打順で投げます</small></a>
+        <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
+      </div>
+      <p class="qg-entry-status">中断中の試合はありません。はじめから投げられます。</p>
+    </div>
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
     <div id="qg-season"></div>
     <ul>
@@ -283,9 +304,12 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <section class="card" id="qg-pause" hidden>
     <h2>試合を中断しました</h2>
     <p id="qg-pause-note">途中状態を保存しました。次に開いたときに続きから再開できます。</p>
-    <div class="quiz-actions">
-      <a class="quiz-retry" href="play.html?resume=1">続きから再開する →</a>
-      <a href="index.html">野球クイズのトップへ →</a>
+    <div class="qg-entry">
+      <div class="qg-entry-actions">
+        <a class="qg-start-btn" href="play.html?mode=challenge&new=1">⚾ ゲームを始める（はじめから）<small>中断中の試合は破棄されます</small></a>
+        <a class="qg-continue-btn" href="play.html?resume=1">▶ つづきから<small>中断した試合を再開します</small></a>
+      </div>
+      <p class="qg-entry-status"><a href="index.html">野球クイズのトップへ →</a></p>
     </div>
   </section>
 
@@ -408,15 +432,18 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     && Array.isArray(st0.inProgress.questionKeys) && st0.inProgress.questionKeys.length) ? st0.inProgress : null;
   if (params.get('new') === '1' && ip) { var stN = load(); delete stN.inProgress; save(stN); ip = null; }
   if (ip) {
-    var restartHref = 'play.html?new=1&mode=challenge';
-    var rv = $('qg-resume'); rv.className = 'qg-resume';
-    rv.innerHTML = '<p>中断中の試合があります（目指せ！野球知識最強投手・' + ip.inning + '回表・アウト' + ip.outs + '・味方 ' + ip.allyRuns + ' - ' + ip.runs + ' 相手'
-      + (ip.seasonNumber ? '・' + ip.seasonNumber + 'シーズン目' + ip.seasonGame + '試合目' : '') + '）。続きから再開できます。</p>'
-      + '<a class="qg-resume-btn" href="play.html?resume=1">続きから再開する →</a>'
-      + '<a class="qg-restart-btn" href="' + restartHref + '">最初からやり直す</a>';
-    // 中断中は開始ボタンを新規開始として扱う
-    Array.prototype.forEach.call(document.querySelectorAll('#qg-start a.qg-start-btn'), function(a){
-      a.href = a.getAttribute('href') + '&new=1';
+    var detail = ip.inning + '回表・アウト' + ip.outs + '・味方 ' + ip.allyRuns + ' - ' + ip.runs + ' 相手'
+      + (ip.seasonNumber ? '・' + ip.seasonNumber + 'シーズン目' + ip.seasonGame + '試合目' : '');
+    Array.prototype.forEach.call(document.querySelectorAll('.qg-continue-btn'), function(a){
+      a.classList.remove('is-disabled');
+      a.setAttribute('href', 'play.html?resume=1');
+      a.setAttribute('aria-disabled', 'false');
+      a.removeAttribute('tabindex');
+      var note = a.querySelector('.qg-continue-note');
+      if (note) note.textContent = detail;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
+      p.textContent = '中断中の試合があります（' + detail + '）。「つづきから」で再開できます。「はじめから」を選ぶと中断中の試合は破棄されます。';
     });
   }
   var wantResume = params.get('resume') === '1' && !!ip;
