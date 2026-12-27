@@ -847,7 +847,8 @@ window.QGLegend = (function(){
   var inningRuns=0, inningHits=0, inningBatters=0;
   var segRuns=[0,0,0]; // 区間ごとの累計失点（1〜5回／6〜7回／8〜9回）
   var consecutiveWrong=0, knockedOutFlag=false;
-  var wrongStrain=(typeof st0.wrongStrain==='number'?st0.wrongStrain:0), injuredFlag=false, injuryGames=0;
+  var wrongStrain=(typeof st0.wrongStrain==='number'?st0.wrongStrain:0), injuredFlag=false, injuryGames=0, injurySeverity='';
+  var wrongEma=(typeof st0.wrongEma==='number'?st0.wrongEma:0.2); // 直近の不正解率の目安（シーズンをまたいで保持）
   var sluggerNow=false, lastSluggerBatter=-99;
   var hintUsed=false; // この打者でヒントページを開いたか（判定に少しだけ反映する）
   var finished=false, lastFb=null, startedDate=todayKey();
@@ -866,7 +867,8 @@ window.QGLegend = (function(){
     else segRuns=[inning<=5?runs:0, (inning>=6&&inning<=7)?inningRuns:0, inning>=8?inningRuns:0]; // 旧保存データ互換
     consecutiveWrong=ip.consecutiveWrong||0; knockedOutFlag=!!ip.knockedOut;
     if (typeof ip.wrongStrain==='number') wrongStrain=ip.wrongStrain;
-    injuredFlag=!!ip.injured; injuryGames=ip.injuryGames||0;
+    if (typeof ip.wrongEma==='number') wrongEma=ip.wrongEma;
+    injuredFlag=!!ip.injured; injuryGames=ip.injuryGames||0; injurySeverity=ip.injurySeverity||'';
     sluggerNow=!!ip.slugger; lastSluggerBatter=(typeof ip.lastSluggerBatter==='number'?ip.lastSluggerBatter:-99);
     hintUsed=!!ip.hintUsed;
     $('qg-lead').textContent = '続きから再開します（' + levelLabel(gameLevel) + '・' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
@@ -879,7 +881,7 @@ window.QGLegend = (function(){
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
       correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
       inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters, segRuns:segRuns.slice(),
-      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, wrongStrain:wrongStrain, injured:injuredFlag, injuryGames:injuryGames, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter, hintUsed:hintUsed,
+      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, wrongStrain:wrongStrain, wrongEma:wrongEma, injured:injuredFlag, injuryGames:injuryGames, injurySeverity:injurySeverity, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter, hintUsed:hintUsed,
       questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
     save(st);
@@ -1141,14 +1143,23 @@ window.QGLegend = (function(){
     if (ok) consecutiveWrong = 0; else consecutiveWrong++;
     var wrongLimit = inning<=5 ? 3 : (inning<=7 ? 2 : 1);
     if (!ok && consecutiveWrong>=wrongLimit) knockedOutFlag = true;
-    // 怪我（Ikeda 2026-12-27）：過去の不正解が蓄積するほど怪我しやすくなる。設定数字は公開面に出さない。
-    if (ok) wrongStrain = Math.max(0, wrongStrain - 0.5);
+    // 怪我（Ikeda 2026-12-27）：過去シーズンからの不正解の累積で発生確率が変わる。
+    // シーズンをまたいで蓄積し、正解で少しだけ回復する。平均的な遊び方で数シーズンに一度程度。
+    // 基本は軽い怪我（数試合離脱）。不正解率があまりにも高い場合に限り、
+    // シーズンを棒に振る重い怪我や、その場で引退になる怪我もごく稀に起きる。設定数字は公開面に出さない。
+    wrongEma += ((ok ? 0 : 1) - wrongEma) * 0.02;
+    if (ok) wrongStrain = Math.max(0, wrongStrain - 0.1);
     else {
       wrongStrain += 1;
-      var injuryP = Math.min(0.12, Math.max(0, wrongStrain - 10) * 0.008);
+      var injuryP = Math.min(0.01, Math.max(0, wrongStrain - 150) * 0.00002);
       if (!injuredFlag && injuryP > 0 && Math.random() < injuryP) {
         injuredFlag = true;
-        injuryGames = 2 + Math.floor(Math.random() * 4); // 数試合離脱
+        var sevRoll = Math.random();
+        if (wrongEma >= 0.55 && sevRoll < 0.10) injurySeverity = 'retire';
+        else if (wrongEma >= 0.45 && sevRoll < 0.35) injurySeverity = 'heavy';
+        else injurySeverity = 'light';
+        injuryGames = injurySeverity==='light' ? 2 + Math.floor(Math.random() * 4)
+          : Math.max(0, SEASON_GAMES - seasonPos.game); // 重い怪我は今シーズンの残り全部
         knockedOutFlag = true;
       }
     }
@@ -1184,7 +1195,7 @@ window.QGLegend = (function(){
     if (injuredFlag && knockedOut) { play += '／🏥 怪我をしてしまった…ピッチャー交代'; $('qg-play').textContent = play; }
     else if (blowup) { play += '／' + (inning<=5?'1〜5回':(inning<=7?'6・7回':'8・9回')) + 'で累計' + segRuns[segIdx] + '失点、ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (knockedOut) { play += '／ピッチャー交代…'; $('qg-play').textContent = play; }
-    else if (!ok && wrongStrain >= 10) { play += '（肩に違和感が…）'; $('qg-play').textContent = play; }
+    else if (!ok && wrongStrain >= 120) { play += '（肩に違和感が…）'; $('qg-play').textContent = play; }
     var inningNote = (inningDone && !knockedOut) ? inningEndNote() : null;
     setInningNote(inningNote);
     var gameDone = knockedOut || (inningDone && inning>=INNINGS);
@@ -1273,11 +1284,11 @@ window.QGLegend = (function(){
     $('qg-result-score').textContent = knockedOutFlag && !quit
       ? '降板時 味方 ' + dec.exitAlly + ' - ' + dec.exitRuns + ' 相手 → 最終 味方 ' + dec.finalAlly + ' - ' + dec.finalRuns + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）'
       : '味方 ' + dec.finalAlly + ' - ' + dec.finalRuns + ' 相手（' + inningsText(totalOuts) + ' ' + runs + '失点）';
-    var note = (quit ? '' : dec.reason) + (injuredFlag && !quit ? '🏥 怪我のため、' + injuryGames + '試合離脱します。休養して復帰しましょう。' : '') + '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・与四球' + walks + '・奪三振' + strikeouts + '。';
+    var note = (quit ? '' : dec.reason) + (injuredFlag && !quit ? (injurySeverity==='retire' ? '🏥 大きな怪我のため、この試合で引退することになりました。' : (injurySeverity==='heavy' ? '🏥 重い怪我のため、今シーズンはここで終了です。' : '🏥 怪我のため、' + injuryGames + '試合離脱します。休養して復帰しましょう。')) : '') + '打者' + batters + '人・正解' + correct + '問・被安打' + hits + '・被本塁打' + homers + '・与四球' + walks + '・奪三振' + strikeouts + '。';
     var st = ensureSeason(load());
     delete st.inProgress;
     st.recent = (st.recent || []).concat(questions.slice(0, batters).map(function(q){ return q.id || q.q; })).slice(-120);
-    if (quit) save(st);
+    if (quit) { st.wrongStrain = wrongStrain; st.wrongEma = wrongEma; save(st); }
     var seasonNote = ''; var seasonEnded = false; var seasonSummary = ''; var seasonAwards = []; var shareStats = null; var shareSeasonNumber = 0; var retired = false; var careerSnapshot = null;
     var finishedSeasonStats = null; var finishedSeasonNumber = 0; var finishedSeasonLevel = gameLevel; var newlyUnlocked = [];
     // この試合の成績（試合／シーズン／通算の3階層表示用。Ikeda 2026-12-27）
@@ -1311,7 +1322,7 @@ window.QGLegend = (function(){
       });
       seasonNote = '<p><strong>今シーズン（'+levelLabel(st.season.level || gameLevel)+'・'+st.season.number+'シーズン目）</strong>：'
         + st.season.stats.games + '試合登板／' + SEASON_GAMES + '試合</p>';
-      if (st.season.stats.games >= SEASON_GAMES) {
+      if (st.season.stats.games >= SEASON_GAMES || injurySeverity==='heavy' || injurySeverity==='retire') {
         seasonEnded = true;
         var finished = st.season;
         finishedSeasonStats = finished.stats; finishedSeasonNumber = finished.number;
@@ -1330,7 +1341,7 @@ window.QGLegend = (function(){
           if (draw(logi((fs.wins - 13) / 2.2))) awards.push('最多勝');
           if (draw(logi((3.00 - era) / 0.45) * outsFactor)) awards.push('最優秀防御率');
           if (draw(logi((wp - 0.68) / 0.07) * decFactor)) awards.push('最多勝率');
-          if (draw(logi((fs.strikeouts - 90) / 18))) awards.push('奪三振王');
+          if (draw(logi((fs.strikeouts - 130) / 25))) awards.push('奪三振王'); // 偏り是正で少し締めた（Ikeda 2026-12-27、基準は非公表）
           var sawamuraZ = 0.9 * (fs.wins - 13) / 4 + 0.9 * (3.00 - era) / 1.2
             + 0.6 * (wp - 0.68) / 0.12 + 0.6 * (fs.strikeouts - 90) / 40;
           // 沢村賞の絶対条件（Ikeda 2026-12-27、条件は非公表）
@@ -1350,11 +1361,11 @@ window.QGLegend = (function(){
         newlyUnlocked = lvB.unlocked.filter(function(id){ return prevUnlocked.indexOf(id)<0; });
         st.career.seasons.push({number: finished.number, level: finishedSeasonLevel, stats: finished.stats, awards: awards});
         // 一定シーズンで引退（Ikeda 2026-12-27）。既に超えているデータも次のシーズン終了で引退し、破綻しない。
-        retired = finished.number >= CAREER_SEASONS;
+        retired = finished.number >= CAREER_SEASONS || injurySeverity==='retire';
         seasonNote += '<p><strong>シーズン終了！</strong> ' + levelLabel(finishedSeasonLevel) + '・' + finished.number + 'シーズン目は'
           + finished.stats.wins + '勝' + finished.stats.losses + '敗' + Math.max(0,finished.stats.games-finished.stats.wins-finished.stats.losses) + '勝敗なし、勝率' + winPctText(finished.stats)
           + '、防御率' + eraText(finished.stats) + '、WHIP' + whipText(finished.stats)
-          + 'でした。' + (retired ? '' : '次の試合から' + (finished.number+1) + 'シーズン目が始まります。') + '</p>'
+          + 'でした。' + (retired ? '' : '次の試合から' + (finished.number+1) + 'シーズン目が始まります。') + (injurySeverity==='heavy' ? '重い怪我のため、今シーズンはここまでです。' : '') + '</p>'
           + '<p style="background:#fff8e1;border:2px solid #c9a227;border-radius:12px;padding:12px 16px;text-align:center;color:#2b2126;">🏆 <strong>タイトル発表</strong><br>'
           + (awards.length
               ? awards.map(function(a){ return '「' + a + '」'; }).join('　') + '<br>タイトル獲得おめでとうございます！'
@@ -1369,7 +1380,7 @@ window.QGLegend = (function(){
           careerSnapshot = st.career.stats;
           seasonNote += '<p style="background:#12283f;border:3px solid #c9a227;border-radius:14px;padding:16px;text-align:center;color:#fff;">'
             + '⚾ <strong style="font-size:1.3em;">引退</strong><br>'
-            + finished.number + 'シーズン、お疲れさまでした。<br>'
+            + (injurySeverity==='retire' ? '大きな怪我のため、' : '') + finished.number + 'シーズン、お疲れさまでした。<br>'
             + '通算 ' + careerSnapshot.wins + '勝' + careerSnapshot.losses + '敗' + Math.max(0,careerSnapshot.games-careerSnapshot.wins-careerSnapshot.losses) + '勝敗なし'
             + '・勝率' + winPctText(careerSnapshot) + '・防御率' + eraText(careerSnapshot)
             + '・WHIP' + whipText(careerSnapshot) + '・奪三振' + careerSnapshot.strikeouts + '<br>'
@@ -1410,8 +1421,9 @@ window.QGLegend = (function(){
         allyRuns:dec.finalAlly, date:todayKey(), seasonNumber:seasonPos.number, seasonGame:seasonPos.game, level:gameLevel};
       if (ptsParts.length) note += 'ぱぐスタPを獲得しました（' + ptsParts.join('・') + '）。';
       else if (result==='win' || qs || hqs) note += 'ぱぐスタPの付与条件を満たしました。';
-      if (injuredFlag) { st.injuryOut = injuryGames; st.wrongStrain = 0; }
-      else st.wrongStrain = wrongStrain * 0.5;
+      if (injuredFlag) { st.injuryOut = injurySeverity==='light' ? injuryGames : 0; st.wrongStrain = 0; }
+      else st.wrongStrain = wrongStrain; // 過去シーズンからの累積はそのまま持ち越す
+      st.wrongEma = wrongEma;
       save(st);
     }
     // 試合終了・シーズン終了の演出
@@ -1419,7 +1431,7 @@ window.QGLegend = (function(){
     if (retired) {
       cer.classList.add('season');
       $('qg-ceremony-big').textContent = '⚾ 引退 ⚾';
-      $('qg-ceremony-sub').textContent = '長いシーズン、お疲れさまでした。通算成績は下にあります。';
+      $('qg-ceremony-sub').textContent = injurySeverity==='retire' ? '大きな怪我のため、現役を終えることになりました。通算成績は下にあります。' : '長いシーズン、お疲れさまでした。通算成績は下にあります。';
     } else if (seasonEnded) {
       cer.classList.add('season');
       $('qg-ceremony-big').textContent = 'シーズン終了！';
