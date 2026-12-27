@@ -291,8 +291,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 (function(){
   var LEVELS=[
     {id:'beginner',label:'初級',note:'易しい問題が中心',lockedNote:'易しい問題が中心'},
-    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級を3シーズン完走で解放'},
-    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級を3シーズン完走で解放'},
+    {id:'intermediate',label:'中級',note:'少し手強い問題が中心',lockedNote:'初級をやり込むと解放'},
+    {id:'advanced',label:'上級',note:'手強い問題が中心',lockedNote:'中級をやり込むと解放'},
     {id:'super',label:'超級',note:'全ての難易度から出題',lockedNote:'隠れステージ'}];
   var LABEL={}; LEVELS.forEach(function(l){ LABEL[l.id]=l.label; });
   function load(){ try { return JSON.parse(localStorage.getItem('pagusta-quiz-game-v1')) || {}; } catch(e){ return {}; } }
@@ -328,8 +328,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     });
     html+='</div>';
     var next='';
-    if (lv.unlocked.indexOf('intermediate')<0) next='中級解放まで、初級をあと'+(3-lv.completed.beginner)+'シーズン完走。';
-    else if (lv.unlocked.indexOf('advanced')<0) next='上級解放まで、中級をあと'+(3-lv.completed.intermediate)+'シーズン完走。';
+    if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級をやり込むと解放されます。';
+    else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級をやり込むと解放されます。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
       +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。「はじめから」の難易度選択で選んだレベルは、その試合から反映されます。':'始まります。')
       +(next?' '+next:'')+'</p>';
@@ -374,10 +374,10 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解すると、ゲッツーで一気に2アウト取れることもあります。時間がかかるほど、フォアボールやヒット、二塁打、三塁打と出塁されやすくなります。</li>
       <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。不正解が積み重なると怪我をしやすくなり、怪我をすると数試合離脱します。</li>
       <li>打者一人ごとに、結果と解説がカットインで出ます。下部の左で中断、右で次へ進めます。時間バーの上には今季の投手成績が出て、1問ごとに更新されます。</li>
-      <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。また、失点でもピッチャー交代で、1〜5回の区間で累計5失点以上、6・7回の区間で累計2失点以上、8・9回の区間で累計1失点以上すると交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
+      <li>3アウトでイニング終了。9イニング制で、間違いが続いたり、失点が重なったりするとピッチャー交代になります。終盤ほど交代の判断は早くなります。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
-      <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
-      <li>レベルは初級・中級・上級の3段階で、最初は初級だけ選べます。初級を3シーズン完走すると中級が、中級を3シーズン完走すると上級が開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、レベルを選んで始められます。</li>
+      <li>シーズンを通して登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
+      <li>レベルは初級・中級・上級があり、最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、レベルを選んで始められます。</li>
       <li>シーズン終了時にはタイトル発表があります。最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞は、成績が良いほど取りやすくなります。獲得したタイトルは「つづきからのデータ（投手成績）」ページに残ります。</li>
       <li>途中でやめたいときは「中断して保存」ボタンでいつでも止められます。試合の途中状態が保存され、次に開いたときに続きから再開できます（そのまま閉じても保存されます）。</li>
       <li>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みますが、調べて正解すれば長打を避けやすくなります。答えた後の解説にある「もっと見る」からは、時間を気にせずじっくり見られます。</li>
@@ -577,7 +577,7 @@ window.QGLegend = (function(){
   }
   // 味方打線のイニング得点（内部設定。公開面には出さない）
   function allyInningRuns(){
-    // 1試合平均3点・分散はかなり大きめ（無得点の回が多い代わりに、たまにビッグイニング。Ikeda 2026-12-27）
+    // 味方打線の得点（Ikeda 2026-12-27）
     var r = Math.random();
     if (r < 0.86) return 0;
     if (r < 0.915) return 1;
@@ -658,7 +658,7 @@ window.QGLegend = (function(){
   if (parts.length) $('qg-record').textContent = parts.join('／');
   ensureSeason(st0);
   $('qg-season').innerHTML = '<p><strong>今シーズン（'+levelLabel(st0.season.level)+'・'+st0.season.number+'シーズン目）</strong>：'
-    + st0.season.stats.games + '試合登板／' + SEASON_GAMES + '試合（あと' + (SEASON_GAMES-st0.season.stats.games) + '試合で次のシーズンへ）</p>'
+    + st0.season.stats.games + '試合登板</p>'
     + statsTable('今シーズンの成績（'+levelLabel(st0.season.level)+'）', st0.season.stats)
     + statsTable('通算成績', st0.career.stats);
 
@@ -1136,8 +1136,8 @@ window.QGLegend = (function(){
     }
     runs += scored;
     // 降板判定（Ikeda 2026-12-27）：連続間違い（不正解・時間切れ）で交代し、正解でリセット。
-    // 1〜5回は3問連続、6〜7回は2問連続、8・9回は1問で交代。
-    // 加えて、区間ごとの累計失点でも即ピッチャー交代（Ikeda 2026-12-27）：1〜5回の区間で累計5失点以上、6・7回の区間で累計2失点以上、8・9回の区間で累計1失点以上。連続間違い交代と両方判定する。
+    // 連続間違いによる交代（終盤ほど早い）。
+    // 加えて、区間ごとの累計失点でも即ピッチャー交代（Ikeda 2026-12-27）。連続間違い交代と両方判定する。
     if (ok) consecutiveWrong = 0; else consecutiveWrong++;
     var wrongLimit = inning<=5 ? 3 : (inning<=7 ? 2 : 1);
     if (!ok && consecutiveWrong>=wrongLimit) knockedOutFlag = true;
@@ -1333,12 +1333,12 @@ window.QGLegend = (function(){
           if (draw(logi((fs.strikeouts - 90) / 18))) awards.push('奪三振王');
           var sawamuraZ = 0.9 * (fs.wins - 13) / 4 + 0.9 * (3.00 - era) / 1.2
             + 0.6 * (wp - 0.68) / 0.12 + 0.6 * (fs.strikeouts - 90) / 40;
-          // 沢村賞の絶対条件（Ikeda 2026-12-27）：他タイトル2つ以上＋170イニング以上（数字は非公表）
+          // 沢村賞の絶対条件（Ikeda 2026-12-27、条件は非公表）
           if (awards.length >= 2 && fs.outs >= 510 && draw(logi(sawamuraZ))) awards.push('沢村賞');
         })();
         seasonAwards = awards; shareStats = fs; shareSeasonNumber = finished.number;
         finishedSeasonLevel = finished.level || gameLevel;
-        // レベル完走と解放（Ikeda 2026-12-27）：初級3シーズン完走で中級、中級3シーズン完走で上級。
+        // レベル完走と解放（Ikeda 2026-12-27）。
         // 上級を5年以上プレイし、沢村賞取得または投手四冠で隠れステージ「超級」が出現する（条件は公開面に出さない）。
         var lvB = ensureLevel(st);
         var prevUnlocked = lvB.unlocked.slice();
@@ -1349,7 +1349,7 @@ window.QGLegend = (function(){
         ensureLevel(st);
         newlyUnlocked = lvB.unlocked.filter(function(id){ return prevUnlocked.indexOf(id)<0; });
         st.career.seasons.push({number: finished.number, level: finishedSeasonLevel, stats: finished.stats, awards: awards});
-        // 20シーズンで引退（Ikeda 2026-12-27）。既に超えているデータも次のシーズン終了で引退し、破綻しない。
+        // 一定シーズンで引退（Ikeda 2026-12-27）。既に超えているデータも次のシーズン終了で引退し、破綻しない。
         retired = finished.number >= CAREER_SEASONS;
         seasonNote += '<p><strong>シーズン終了！</strong> ' + levelLabel(finishedSeasonLevel) + '・' + finished.number + 'シーズン目は'
           + finished.stats.wins + '勝' + finished.stats.losses + '敗' + Math.max(0,finished.stats.games-finished.stats.wins-finished.stats.losses) + '勝敗なし、勝率' + winPctText(finished.stats)
