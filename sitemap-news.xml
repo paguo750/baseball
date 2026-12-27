@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-rakuten-tatsumi-ryosuke-30th-birthday-golden-glove.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T22:00:00+09:00</news:publication_date>
+      <news:title>楽天・辰己涼介、30歳の誕生日を妻セリーナさんが「私のひまわり」と祝福　今季137試合・15本塁打、ゴールデングラブ6年連続から30代へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-kakefu-morishita-second-batter-lineup-tateishi-keyman.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T22:00:00+09:00</news:publication_date>
+      <news:title>阪神・掛布雅之氏、佐藤輝明不在の新打線に「2番・森下翔太」を推奨　1番中野拓夢・3番近本光司・4番大山悠輔、キーマンは立石正広</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-giants-abe-shinnosuke-tv-confession-executive-director-return.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T22:00:00+09:00</news:publication_date>
+      <news:title>阿部慎之助氏、巨人監督辞任から7カ月でテレビ初告白　「後悔はたくさんあった」、1月1日から編成本部エグゼクティブディレクターで球団復帰</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-npb-junior-day2-chunichi-kondo-perfect.html</loc>
     <news:news>
       <news:publication>
