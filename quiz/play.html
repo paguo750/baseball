@@ -351,6 +351,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     var st=load(), lv=ensureLevel(st); save(st);
     var seasonLevel=(st.season && st.season.level) || 'beginner';
     var seasonGames=(st.season && st.season.stats && st.season.stats.games) || 0;
+    var seasonNumber=(st.season && st.season.number) || 1;
+    var hasSeason=!!(st.season && (seasonGames>0 || seasonNumber>1));
     var html='<p class="qg-level-title">🎚 レベルを選ぶ</p><div class="qg-level-btns">';
     LEVELS.forEach(function(l){
       if (l.id==='super' && lv.unlocked.indexOf('super')<0) return; // 隠れステージは出現まで出さない
@@ -363,8 +365,12 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     var next='';
     if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級で好投を続けるか、シーズンを投げ切ると解放されます。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級で好投を続けるか、シーズンを投げ切ると解放されます。';
-    html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
-      +'／「はじめから」は新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。'
+    html+='<p class="qg-level-status">'
+      +(hasSeason && seasonGames>0
+        ? '今シーズンは'+LABEL[seasonLevel]+'・'+seasonNumber+'シーズン目で進行中です。レベルが解放されても、今のシーズンは'+LABEL[seasonLevel]+'のまま続けられます。選択中：'+LABEL[lv.selected]+'（次のシーズン／新しい選手から反映されます）。'
+        : hasSeason
+          ? '次のシーズンは'+LABEL[seasonLevel]+'・'+seasonNumber+'シーズン目です。レベルを選ぶと、まだ登板していない次のシーズンに反映されます。選択中：'+LABEL[lv.selected]+'。'
+          : '選択中：'+LABEL[lv.selected]+'／「はじめから」は新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。')
       +(next?' '+next:'')+'</p>';
     Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
@@ -372,6 +378,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
         var st2=load(), lv2=ensureLevel(st2), id=b.getAttribute('data-level');
         if (lv2.unlocked.indexOf(id)<0) return;
         lv2.selected=id;
+        // 登板済みシーズンのレベルは変えない。選択は次のシーズン／新しい選手用（Ikeda 2026-12-28）
         if (st2.season && !(st2.season.stats && st2.season.stats.games)) st2.season.level=id;
         save(st2); render();
       });
@@ -384,6 +391,28 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
         a.setAttribute('href', u.pathname.split('/').pop()+u.search);
       } catch(e){}
     });
+    // シーズン継続（Ikeda 2026-12-28）：解放で今のシーズンは終わらない。
+    // 中断中の試合がなくても、進行中シーズンの次の試合へ進める導線を出す。
+    var ipNow=(st.inProgress && typeof st.inProgress.inning==='number'
+      && Array.isArray(st.inProgress.questionKeys) && st.inProgress.questionKeys.length) ? st.inProgress : null;
+    if (!ipNow && hasSeason) {
+      var seasonDetail=LABEL[seasonLevel]+'・'+seasonNumber+'シーズン目'
+        +(seasonGames?'・'+seasonGames+'試合登板済み':'・これから開幕');
+      Array.prototype.forEach.call(document.querySelectorAll('.qg-continue-btn'), function(a){
+        a.classList.remove('is-disabled');
+        a.setAttribute('href', (st.injuryOut||0)>0 ? 'play.html'
+          : 'play.html?new=1&mode=challenge&level='+seasonLevel);
+        a.setAttribute('aria-disabled','false');
+        a.removeAttribute('tabindex');
+        a.innerHTML=((st.injuryOut||0)>0 ? '▶ ゲーム画面で休養する' : '▶ シーズンをつづける')
+          +'<small class="qg-continue-note">'+seasonDetail+'。次の試合へ</small>';
+      });
+      if (!((st.injuryOut||0)>0)) {
+        Array.prototype.forEach.call(document.querySelectorAll('.qg-entry-status'), function(p){
+          p.textContent='今のシーズン（'+seasonDetail+'）が進行中です。「シーズンをつづける」で次の試合へ進めます。レベルが解放されても、今のシーズンは'+LABEL[seasonLevel]+'のまま続けられます。「はじめから」を選ぶと、新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。';
+        });
+      }
+    }
   }
   if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', render);
   else render();
@@ -411,7 +440,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       <li>3アウトでイニング終了。9イニング制で、間違いが続いたり、失点が重なったりするとピッチャー交代になります。終盤ほど交代の判断は早くなります。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>シーズンを通して登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
-      <li>レベルは初級・中級・上級があり、最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、新しい選手で1シーズン目から始められます（今の選手の記録は残ります）。</li>
+      <li>レベルは初級・中級・上級があり、最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増えます。シーズンの途中でレベルが解放されても、今のシーズンはそのレベルのまま続けられ、解放されたレベルは次のシーズンから選べます。「はじめから」を押すと難易度選択ページへ進み、新しい選手で1シーズン目から始められます（今の選手の記録は残ります）。</li>
       <li>シーズン終了時にはタイトル発表があります。最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞は、成績が良いほど取りやすくなります。獲得したタイトルは「つづきからのデータ（投手成績）」ページに残ります。</li>
       <li>途中でやめたいときは「中断して保存」ボタンでいつでも止められます。試合の途中状態が保存され、次に開いたときに続きから再開できます（そのまま閉じても保存されます）。</li>
       <li>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みますが、調べて正解すれば長打を避けやすくなります。答えた後の解説にある「もっと見る」からは、時間を気にせずじっくり見られます。</li>
@@ -816,13 +845,19 @@ window.QGLegend = (function(){
     mode = ip.mode || ''; cat = ip.cat || ''; diff = ip.diff || 0;
     catTitle = ''; CATS.forEach(function(c){ if (c.id === cat) catTitle = c.title; });
   }
-  // レベル判定：再開時は中断試合のレベル固定。新規は難易度選択ページの指定
-  // （解放済みのみ）をその試合から反映し、指定がなければシーズンのレベル。
+  // レベル判定：再開時は中断試合のレベル固定。登板済みの進行中シーズンも
+  // シーズンのレベル固定で、解放・選択変更・URL指定で勝手に変わらない
+  // （Ikeda 2026-12-28）。まだ登板していないシーズン／新しい選手では、
+  // 難易度選択ページの指定（解放済みのみ）を反映する。
   var gameLevel = 'beginner';
   (function(){
     var stL = ensureSeason(load());
     if (wantResume) {
       gameLevel = (ip.level && LEVEL_LABEL[ip.level]) ? ip.level : (stL.season.level || 'beginner');
+    } else if (stL.season.stats.games > 0) {
+      gameLevel = stL.season.level || 'beginner';
+      save(stL);
+      st0 = stL;
     } else {
       var wantLevel = params.get('level') || '';
       if (wantLevel && stL.level.unlocked.indexOf(wantLevel)>=0) {
@@ -1493,7 +1528,7 @@ window.QGLegend = (function(){
           + '</p>'
           + newlyUnlocked.map(function(id){
               return id==='super'
-                ? '<p style="background:linear-gradient(135deg,#12283f,#1d4e6b);border:3px solid #c9a227;border-radius:14px;padding:16px;text-align:center;color:#ffd54f;">🌟 <strong style="font-size:1.3em;">隠れステージ「超級」が出現しました！</strong><br>レベル選択から「超級」を選べます。全ての難易度から問題が出ます。</p>'
+                ? '<p style="background:linear-gradient(135deg,#12283f,#1d4e6b);border:3px solid #c9a227;border-radius:14px;padding:16px;text-align:center;color:#ffd54f;">🌟 <strong style="font-size:1.3em;">隠れステージ「超級」が出現しました！</strong><br>次のシーズンから、レベル選択で「超級」を選べます。全ての難易度から問題が出ます。</p>'
                 : '<p style="background:#e8f5e9;border:2px solid #2e7d32;border-radius:12px;padding:12px 16px;text-align:center;color:#1b5e20;">🎉 <strong>レベル「'+levelLabel(id)+'」が解放されました！</strong><br>次のシーズンから、レベル選択で「'+levelLabel(id)+'」を選べます。</p>';
             }).join('');
         if (retired) {
@@ -1530,7 +1565,7 @@ window.QGLegend = (function(){
       if (!seasonEnded) {
         newlyUnlocked = ensureLevel(st).unlocked.filter(function(id){ return prevUnlockedAll.indexOf(id)<0; });
         seasonNote += newlyUnlocked.map(function(id){
-          return '<p style="background:#e8f5e9;border:2px solid #2e7d32;border-radius:12px;padding:12px 16px;text-align:center;color:#1b5e20;">🎉 <strong>レベル「'+levelLabel(id)+'」が解放されました！</strong><br>次の試合から、レベル選択で「'+levelLabel(id)+'」を選べます。</p>';
+          return '<p style="background:#e8f5e9;border:2px solid #2e7d32;border-radius:12px;padding:12px 16px;text-align:center;color:#1b5e20;">🎉 <strong>レベル「'+levelLabel(id)+'」が解放されました！</strong><br>今のシーズンは'+levelLabel(st.season.level || gameLevel)+'のまま続けられます。解放された「'+levelLabel(id)+'」は、次のシーズンからレベル選択で選べます。</p>';
         }).join('');
       }
       // ぱぐスタP：勝ち投手1P・QS1P・HQS1P（試合IDで重複付与防止）
@@ -1667,7 +1702,8 @@ window.QGLegend = (function(){
         gaEv('quiz_game_share',{mode:modeId,method:'image',runs:runs});
       } catch(e) {}
     });
-    $('qg-retry').href = 'play.html?new=1&mode=challenge&level=' + encodeURIComponent(ensureLevel(load()).selected);
+    // 次の試合は今の（または次の）シーズンのレベルで続ける。解放・選択で勝手に変えない
+    $('qg-retry').href = 'play.html?new=1&mode=challenge&level=' + encodeURIComponent((st.season && st.season.level) || gameLevel);
     $('qg-retry').textContent = quit ? 'もう一度投げる' : '次の試合へ';
     gaEv('quiz_game_complete', {mode: modeId, runs: runs, ally_runs: allyRuns, result: result, quit: quit, correct: correct, hits: hits, homers: homers});
     window.scrollTo({top:0, behavior:'smooth'});
