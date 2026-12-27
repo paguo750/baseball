@@ -579,15 +579,15 @@ window.QGLegend = (function(){
   }
   // 味方打線のイニング得点（内部設定。公開面には出さない）
   function allyInningRuns(){
-    // 味方打線の得点（Ikeda 2026-12-27）
+    // 味方打線の得点（Ikeda 2026-12-28：平均を引き上げ、分散は大きめのまま）
     var r = Math.random();
-    if (r < 0.86) return 0;
-    if (r < 0.915) return 1;
-    if (r < 0.95) return 2;
-    if (r < 0.972) return 3;
-    if (r < 0.985) return 4;
-    if (r < 0.992) return 5;
-    if (r < 0.996) return 6;
+    if (r < 0.837) return 0;
+    if (r < 0.901) return 1;
+    if (r < 0.9418) return 2;
+    if (r < 0.9674) return 3;
+    if (r < 0.9825) return 4;
+    if (r < 0.9907) return 5;
+    if (r < 0.9953) return 6;
     return 8;
   }
   function emptyStats(){ return {games:0,wins:0,losses:0,draws:0,outs:0,runs:0,hits:0,homers:0,strikeouts:0,correct:0,batters:0,walks:0}; }
