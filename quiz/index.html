@@ -7,12 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#12283f">
 <title>野球クイズ｜目指せ！野球知識最強投手 | ぱぐスタ</title>
-<meta name="description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全1248問。ピッチャーになって打者を抑えるゲーム形式で、速い正解はアウト、遅い正解はヒット、不正解は長打（二塁打・三塁打・ホームランのいずれか）。称号とシェアつきの「目指せ！野球知識最強投手」です。">
+<meta name="description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全1248問。ピッチャーになって打者を抑えるゲーム形式で、速い正解ほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすい形、不正解は長打（二塁打・三塁打・ホームランのいずれか）。称号とシェアつきの「目指せ！野球知識最強投手」です。">
 <link rel="canonical" href="https://baseball.pug-o.jp/quiz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐスタ">
 <meta property="og:title" content="野球クイズ｜目指せ！野球知識最強投手 | ぱぐスタ">
-<meta property="og:description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全1248問。ピッチャーになって打者を抑えるゲーム形式で、速い正解はアウト、遅い正解はヒット、不正解は長打（二塁打・三塁打・ホームランのいずれか）。称号とシェアつきの「目指せ！野球知識最強投手」です。">
+<meta property="og:description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全1248問。ピッチャーになって打者を抑えるゲーム形式で、速い正解ほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすい形、不正解は長打（二塁打・三塁打・ホームランのいずれか）。称号とシェアつきの「目指せ！野球知識最強投手」です。">
 <meta property="og:url" content="https://baseball.pug-o.jp/quiz/">
 <meta property="og:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="野球クイズ｜目指せ！野球知識最強投手 | ぱぐスタ">
-<meta name="twitter:description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全1248問。ピッチャーになって打者を抑えるゲーム形式で、速い正解はアウト、遅い正解はヒット、不正解は長打（二塁打・三塁打・ホームランのいずれか）。称号とシェアつきの「目指せ！野球知識最強投手」です。">
+<meta name="twitter:description" content="選手・記録・ドラフト・甲子園・球団・指標の4択クイズ全1248問。ピッチャーになって打者を抑えるゲーム形式で、速い正解ほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすい形、不正解は長打（二塁打・三塁打・ホームランのいずれか）。称号とシェアつきの「目指せ！野球知識最強投手」です。">
 <meta name="twitter:image" content="https://baseball.pug-o.jp/images/ogp-sec-quiz.png">
 <meta name="twitter:image:alt" content="野球クイズ｜目指せ！野球知識最強投手 | ぱぐスタ">
 <link rel="stylesheet" href="../style.css?v=20261223a">
@@ -109,9 +109,14 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-inning { font-size:1.15rem; }
 .qg-pitcher-stats { margin:0 0 6px; padding:7px 12px; background:#fff8e1; color:#2b2126; border:2px solid #c9a227; border-radius:10px; font-weight:800; font-size:.94rem; line-height:1.45; text-align:center; }
 .qg-timebar-wrap { background:#f3e9dc; border-radius:999px; height:14px; overflow:hidden; margin:6px 0 10px; }
-.qg-timebar { background:linear-gradient(90deg,#43a047,#2e7d32); height:14px; width:100%; transition:width .1s linear; }
-.qg-timebar.warn { background:#e67e22; }
-.qg-timebar.danger { background:#c0392b; }
+.qg-timebar { background:linear-gradient(90deg,#22c55e,#15803d); height:14px; width:100%; transition:width .1s linear, background .2s linear; }
+/* 経過時間の段階で色を切り替える（判定帯の境目に対応、Ikeda 2026-12-27） */
+.qg-timebar.stage1 { background:linear-gradient(90deg,#22c55e,#15803d); }
+.qg-timebar.stage2 { background:linear-gradient(90deg,#a3e635,#65a30d); }
+.qg-timebar.stage3 { background:linear-gradient(90deg,#facc15,#eab308); }
+.qg-timebar.stage4 { background:linear-gradient(90deg,#fb923c,#ea580c); }
+.qg-timebar.stage5 { background:linear-gradient(90deg,#ef4444,#b91c1c); }
+.qg-timebar.stage6 { background:linear-gradient(90deg,#a855f7,#6d28d9); }
 .qg-play { font-size:1.35rem; font-weight:900; text-align:center; border-radius:12px; padding:12px 10px; margin:10px 0 6px; animation:qgPop .45s ease both; }
 .qg-play-out { background:#e8f5e9; color:#1b5e20; border:2px solid #2e7d32; }
 .qg-play-hit { background:#fff8e1; color:#7a4a21; border:2px solid #c9a227; }
@@ -199,7 +204,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   body.qg-playing .quiz-next{ padding:10px 28px; }
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "「目指せ！野球知識最強投手」はどんなゲームですか？", "acceptedAnswer": {"@type": "Answer", "text": "あなたがピッチャーになって、クイズの打者を抑えるゲームです。速く正解すればアウト、遅れるほど打たれて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。1シーズン25試合を投げて、シーズン成績と通算成績を積み上げます。問題は全カテゴリからランダムな打順で出ます。"}}, {"@type": "Question", "name": "失点や記録はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。"}}, {"@type": "Question", "name": "途中でやめた試合は続きから再開できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。試合の途中状態がこの端末に保存されるので、次に開いたときにイニング・アウト・走者・スコアの続きから再開できます。最初からやり直すこともできます。"}}, {"@type": "Question", "name": "ぱぐスタPはもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "勝ち投手になると1P、QS達成で1P、HQS達成で1PのぱぐスタPが付きます。そのほかぱぐスタPミッションの各項目でも受け取れます。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "「目指せ！野球知識最強投手」はどんなゲームですか？", "acceptedAnswer": {"@type": "Answer", "text": "あなたがピッチャーになって、クイズの打者を抑えるゲームです。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。1シーズン25試合を投げて、シーズン成績と通算成績を積み上げます。問題は全カテゴリからランダムな打順で出ます。"}}, {"@type": "Question", "name": "失点や記録はどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。"}}, {"@type": "Question", "name": "途中でやめた試合は続きから再開できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。試合の途中状態がこの端末に保存されるので、次に開いたときにイニング・アウト・走者・スコアの続きから再開できます。最初からやり直すこともできます。"}}, {"@type": "Question", "name": "ぱぐスタPはもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "勝ち投手になると1P、QS達成で1P、HQS達成で1PのぱぐスタPが付きます。そのほかぱぐスタPミッションの各項目でも受け取れます。"}}]}</script>
 </head>
 <body>
 <header class="hb hb--navy">
@@ -219,7 +224,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <div class="hero">
     <span class="badge">野球クイズ</span>
     <h1>野球クイズ</h1>
-    <p><strong>要点：</strong>選手名鑑・記録・ドラフト・甲子園・キャンプ・順位表・指標解説など、ニュース記事以外のサイト内情報をもとにした4択クイズのゲームです。各問題の解説から根拠ページへ進めます。ピッチャーになって打者を抑えるゲーム「目指せ！野球知識最強投手」です。速く正解すればアウト、遅れるほど打たれて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。シーズンを通して投げ続け、最強投手を目指します。</p>
+    <p><strong>要点：</strong>選手名鑑・記録・ドラフト・甲子園・キャンプ・順位表・指標解説など、ニュース記事以外のサイト内情報をもとにした4択クイズのゲームです。各問題の解説から根拠ページへ進めます。ピッチャーになって打者を抑えるゲーム「目指せ！野球知識最強投手」です。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。シーズンを通して投げ続け、最強投手を目指します。</p>
     <a class="qg-start-btn" href="play.html?mode=challenge">⚾ ゲームを始める<small>登録不要・この端末に記録が保存されます</small></a>
   </div>
 
@@ -230,7 +235,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     <p id="qg-record">記録はこの端末（ブラウザ）に保存されます。</p>
     <div id="qg-season"></div>
     <ul>
-      <li>速く正解するとアウト。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解するとゲッツーで一気に2アウト取れます。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなります。残り時間はバーで分かります。</li>
+      <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解するとゲッツーで一気に2アウト取れます。時間がかかるほど、ヒット、二塁打、三塁打と打たれ方が大きくなりやすくなります。残り時間はバーで分かります。</li>
       <li>不正解と時間切れは長打（二塁打・三塁打・ホームランのいずれか）。走者はヒットで進み、ホームに帰ると失点になります。</li>
       <li>3アウトでイニング終了。9イニング制で、5失点すると降板です。味方打線も点を取ってくれるので、勝敗が決まります。結果の称号はXでシェアしたり、文章をコピーしたりできます。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が積み上がります。途中で中断しても、次に開いたときに続きから再開できます。</li>
@@ -252,7 +257,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   <section class="card">
     <h2>よくある質問</h2>
     <h3>「目指せ！野球知識最強投手」はどんなゲームですか？</h3>
-    <p>あなたがピッチャーになって、クイズの打者を抑えるゲームです。速く正解すればアウト、遅れるほど打たれて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。1シーズン25試合を投げて、シーズン成績と通算成績を積み上げます。問題は全カテゴリからランダムな打順で出ます。</p>
+    <p>あなたがピッチャーになって、クイズの打者を抑えるゲームです。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。1シーズン25試合を投げて、シーズン成績と通算成績を積み上げます。問題は全カテゴリからランダムな打順で出ます。</p>
     <h3>失点や記録はどこに保存されますか？</h3>
     <p>この端末のブラウザに保存されます。登録は不要で、運営側に記録は送られません。</p>
     <h3>途中でやめた試合は続きから再開できますか？</h3>
