@@ -340,7 +340,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     if (lv.unlocked.indexOf('intermediate')<0) next='中級は、初級をやり込むと解放されます。';
     else if (lv.unlocked.indexOf('advanced')<0) next='上級は、中級をやり込むと解放されます。';
     html+='<p class="qg-level-status">選択中：'+LABEL[lv.selected]
-      +'／今シーズンは'+LABEL[seasonLevel]+'で'+(seasonGames>0?'進行中です。「はじめから」の難易度選択で選んだレベルは、その試合から反映されます。':'始まります。')
+      +'／「はじめから」は新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。'
       +(next?' '+next:'')+'</p>';
     Array.prototype.forEach.call(document.querySelectorAll('[data-qg-level]'), function(box){ box.innerHTML=html; });
     Array.prototype.forEach.call(document.querySelectorAll('.qg-level-btn'), function(b){
@@ -367,7 +367,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
 </script>
     <div class="qg-entry">
       <div class="qg-entry-actions">
-        <a class="qg-start-btn" href="level.html" onclick="return confirm('本当にはじめからスタートしていいですか？')">⚾ ゲームを始める（はじめから）<small>登録不要・この端末に記録が保存されます</small></a>
+        <a class="qg-start-btn" href="level.html" onclick="return confirm('新しい選手ではじめから遊びますか？
+今の選手の記録は残りますが、進行中の試合・シーズンは終わり、新しい選手で1シーズン目から始まります。')">⚾ ゲームを始める（はじめから）<small>登録不要・この端末に記録が保存されます</small></a>
         <a class="qg-continue-btn is-disabled" aria-disabled="true" tabindex="-1">▶ つづきから<small class="qg-continue-note">中断中の試合はありません</small></a>
       </div>
       <p class="qg-entry-record"><a href="record.html">📊 つづきからのデータ（投手成績）を見る →</a></p>
@@ -390,7 +391,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       <li>不正解と時間切れは長打（二塁打・三塁打・ホームランのいずれか）。走者はヒットで進み、ホームに帰ると失点になります。たまに強打者が登場し、その打者だけ手強い問題が出ます。不正解が積み重なると怪我をしやすくなり、怪我をすると数試合離脱します。</li>
       <li>3アウトでイニング終了。9イニング制で、間違いが続いたり、失点が重なったりするとピッチャー交代になります。終盤ほど交代の判断は早くなります。味方打線も点を取ってくれるので、勝敗が決まります。結果の称号はXでシェアしたり、文章をコピーしたりできます。シーズンを投げ切るとタイトル発表があり、最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞の獲得が決まります。成績が良いほどタイトルを取りやすくなります。シーズン成績を画像で保存もできます。長く投げ続けると引退し、その後は新しい投手として始められます。</li>
       <li>シーズンを通して登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が積み上がります。途中で中断しても、次に開いたときに続きから再開できます。</li>
-      <li>レベルは初級・中級・上級があり、最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、レベルを選んで始められます。</li>
+      <li>レベルは初級・中級・上級があり、最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増えます。「はじめから」を押すと難易度選択ページへ進み、新しい選手で1シーズン目から始められます（今の選手の記録は残ります）。</li>
       <li><strong>ぱぐスタPがもらえます。</strong>勝ち投手になると1ポイント、QS（クオリティ・スタート）達成で1ポイント、HQS（ハイクオリティ・スタート）達成で1ポイントが付きます。</li>
       <li>各問題の解説から、記録・名鑑・甲子園などの関連ページへ復習に進めます。</li>
     </ul>
@@ -447,7 +448,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
         if (note) note.textContent = detail;
       });
       document.querySelectorAll('.qg-entry-status').forEach(function(p){
-        p.textContent = '中断中の試合があります（' + detail + '）。「つづきから」で再開できます。「はじめから」を選ぶと中断中の試合は破棄されます。';
+        p.textContent = '中断中の試合があります（' + detail + '）。「つづきから」で再開できます。「はじめから」を選ぶと、新しい選手で1シーズン目から始まります（今の選手の記録は残ります）。';
       });
     }
   } catch(e){}
