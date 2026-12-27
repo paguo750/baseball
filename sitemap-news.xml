@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-dodgers-yamamoto-yoshinobu-cy-young-curve.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・山本由伸、サイ・ヤング賞4位からアジア人初受賞へ　武田一浩氏は「全部が一番上のランク」もカーブの魔球化を提言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hanshin-baba-takumi-saga-snow-training.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラ2・馬場拓海、雪の佐賀で自主トレ公開　トルネード投法の150キロ超右腕が「まずはプロで通用する体作り」と入寮へ準備</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-hiroshima-nabara-norihiko-triples-king-muramatsu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:00:00+09:00</news:publication_date>
+      <news:title>広島・名原典彦、来季は三塁打王へ同学年の中日・村松開人に挑戦状　今季4本はリーグ2位タイ、71.3打席に1本のペースはトップを上回る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-27-seibu-yokota-sowa-yoshida-masataka-disciple-okinawa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:00:00+09:00</news:publication_date>
+      <news:title>西武・横田蒼和、吉田正尚に1月弟子入りでプロ初安打と1軍定着へ　ファーム首位打者の19歳が沖縄で約3週間、三振の少なさを学ぶ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-27-yakult-yamano-taichi-tateishi-masahiro-takagawa-rival.html</loc>
     <news:news>
       <news:publication>
