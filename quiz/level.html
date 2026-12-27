@@ -272,7 +272,6 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
   body.qg-playing .quiz-next{ padding:10px 28px; }
 }
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="hb hb--navy">
@@ -323,10 +322,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     var st=load(), lv=ensureLevel(st); save(st);
     var seasonLevel=(st.season && st.season.level) || 'beginner';
     var seasonGames=(st.season && st.season.stats && st.season.stats.games) || 0;
-    var status='今シーズンは'+LABEL[seasonLevel]+'で'
-      +(seasonGames>0 ? seasonGames+'試合登板して進行中です。ここで選んだレベルは、その試合から反映されます。'
-                      : '始まります。');
-    if ((st.injuryOut||0)>0) status+=' 怪我で離脱中です（あと'+st.injuryOut+'試合）。ゲーム画面で休養して復帰できます。';
+    var status='新しい選手で、1シーズン目から始まります。今の選手の記録は残りますが、進行中の試合・シーズンは終わります。レベルを選んでください。';
     document.getElementById('qg-level-page-status').textContent=status;
     var html='';
     LEVELS.forEach(function(l){
@@ -337,7 +333,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
         +(locked ? '🔒 '+l.lockedNote : l.note+(lv.selected===l.id?'（前回選択）':''))+'</small>';
       html+= locked
         ? '<div class="'+cls+'" aria-disabled="true">'+inner+'</div>'
-        : '<a class="'+cls+'" href="play.html?mode=challenge&new=1&level='+l.id+'">'+inner+'</a>';
+        : '<a class="'+cls+'" href="play.html?mode=challenge&newplayer=1&level='+l.id+'">'+inner+'</a>';
     });
     document.getElementById('qg-level-cards').innerHTML=html;
     var next='';
