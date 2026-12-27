@@ -265,7 +265,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       <li>速く正解するほどアウトにしやすくなります。特にすばやく正解すると三振が取れて、一塁に走者がいるときにさらに速く正解すると、ゲッツーで一気に2アウト取れることもあります。時間がかかるほど、フォアボールやヒット、二塁打、三塁打と出塁されやすくなります。</li>
       <li>不正解と時間切れは長打です（二塁打・三塁打・ホームランのいずれかになります）。残り時間はバーで分かります。不正解が積み重なると怪我をしやすくなり、怪我をすると数試合離脱します。</li>
       <li>打者一人ごとに、結果と解説がカットインで出ます。下部の左で中断、右で次へ進めます。時間バーの上には今季の投手成績が出て、1問ごとに更新されます。</li>
-      <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。また、1〜5回は1イニングで5失点以上、6・7回は1イニングで2失点以上、8・9回は1失点以上してもピッチャー交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
+      <li>3アウトでイニング終了。9イニング制で、1〜5回は3問連続で間違えるとピッチャー交代、6〜7回は2問連続、8・9回は1問間違えると交代です。また、失点でもピッチャー交代で、1〜5回の区間で累計5失点以上、6・7回の区間で累計2失点以上、8・9回の区間で累計1失点以上すると交代です。イニングを抑えると、カットインの中にねぎらいの帯も出ます。</li>
       <li>味方打線もイニングごとに点を取ってくれるので、最終的に勝敗が決まります。</li>
       <li>1シーズン25試合登板し、シーズンが終わると次のシーズンへ進みます。シーズン成績と通算成績が残ります。</li>
       <li>シーズン終了時にはタイトル発表があります。最多勝・最優秀防御率・最多勝率・奪三振王・沢村賞は、成績が良いほど取りやすくなります。獲得したタイトルは「つづきからのデータ（投手成績）」ページに残ります。</li>
@@ -579,9 +579,11 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   var bases=[false,false,false]; // 1塁,2塁,3塁
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
   var inningRuns=0, inningHits=0, inningBatters=0;
+  var segRuns=[0,0,0]; // 区間ごとの累計失点（1〜5回／6〜7回／8〜9回）
   var consecutiveWrong=0, knockedOutFlag=false;
   var wrongStrain=(typeof st0.wrongStrain==='number'?st0.wrongStrain:0), injuredFlag=false, injuryGames=0;
   var sluggerNow=false, lastSluggerBatter=-99;
+  var hintUsed=false; // この打者でヒントページを開いたか（判定に少しだけ反映する）
   var finished=false, lastFb=null, startedDate=todayKey();
   var seasonPos={number:st0.season.number, game:st0.season.stats.games+1};
   if (wantResume) {
@@ -594,10 +596,13 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     if (ip.seasonNumber) seasonPos={number:ip.seasonNumber, game:ip.seasonGame||seasonPos.game};
     if (ip.phase==='feedback' && ip.feedback) lastFb=ip.feedback;
     inningRuns=ip.inningRuns||0; inningHits=ip.inningHits||0; inningBatters=ip.inningBatters||0;
+    if (Array.isArray(ip.segRuns) && ip.segRuns.length===3) segRuns=ip.segRuns.map(function(n){ return Number(n)||0; });
+    else segRuns=[inning<=5?runs:0, (inning>=6&&inning<=7)?inningRuns:0, inning>=8?inningRuns:0]; // 旧保存データ互換
     consecutiveWrong=ip.consecutiveWrong||0; knockedOutFlag=!!ip.knockedOut;
     if (typeof ip.wrongStrain==='number') wrongStrain=ip.wrongStrain;
     injuredFlag=!!ip.injured; injuryGames=ip.injuryGames||0;
     sluggerNow=!!ip.slugger; lastSluggerBatter=(typeof ip.lastSluggerBatter==='number'?ip.lastSluggerBatter:-99);
+    hintUsed=!!ip.hintUsed;
     $('qg-lead').textContent = '続きから再開します（' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
   }
   function saveProgress(phase, fb){
@@ -607,8 +612,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       startedDate:startedDate, seasonNumber:seasonPos.number, seasonGame:seasonPos.game,
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
       correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
-      inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters,
-      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, wrongStrain:wrongStrain, injured:injuredFlag, injuryGames:injuryGames, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter,
+      inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters, segRuns:segRuns.slice(),
+      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, wrongStrain:wrongStrain, injured:injuredFlag, injuryGames:injuryGames, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter, hintUsed:hintUsed,
       questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
     save(st);
@@ -686,6 +691,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
   }
   function renderQuestion(restoreFb){
     answered=false; lastFb=null;
+    var resumedQuestion = wantResume && ip && ip.phase==='question' && batters===ip.batters;
+    if (!restoreFb && !resumedQuestion) hintUsed=false;
     // 強打者登場（低頻度イベント、Ikeda 2026-12-27。出現率は公開面に出さない）
     // その打者だけ高難易度問題に差し替える（出題順の中で入れ替えるので同じ問題の重複は起きない）。
     if (!restoreFb) {
@@ -804,28 +811,42 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       else if (ms<=T_STRIKEOUT){ outs++; totalOuts++; strikeouts++; isOut=true; play=STRIKEOUT_PLAYS[Math.floor(Math.random()*STRIKEOUT_PLAYS.length)]; }
       else if (ms<T_SURE_OUT){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
       else if (ms<T_MID){
-        // 少し時間がかかると、アウトが多めで四球・ヒットも出る
+        // 少し時間がかかっても、たいていはアウト。四球・ヒットもたまに出る
+        // （バランス緩和 Ikeda 2026-12-27：正解時の出塁判定を緩めた。確率は公開面に出さない）
         var roll1 = Math.random();
-        if (roll1<0.6){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
-        else if (roll1<0.8){ walks++; isWalk=true; scored=advanceWalk(); play='フォアボール…'; }
+        if (roll1<0.9){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+        else if (roll1<0.95){ walks++; isWalk=true; scored=advanceWalk(); play='フォアボール…'; }
         else { hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
       }
       else if (ms<T_LATE){
-        // さらに時間がかかるとヒット・四球が多めで、遅いほどヒットが増える
+        // さらに時間がかかると出塁が増え、遅いほどヒットが増える
         var t = (ms-T_MID)/(T_LATE-T_MID);
-        var outRate = 0.30 - 0.20*t, walkRate = 0.35 - 0.05*t;
+        var outRate = 0.75 - 0.20*t, walkRate = 0.15;
         var roll2 = Math.random();
         if (roll2<outRate){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
         else if (roll2<outRate+walkRate){ walks++; isWalk=true; scored=advanceWalk(); play='フォアボール…'; }
         else { hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
       }
       else if (ms<T_XLATE){
-        if (Math.random()<0.5){ hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
+        // かなり時間がかかると打たれやすくなるが、アウトにできることもある
+        // ヒントを見て正解した時は、長打の確率を少しだけ減らす（Ikeda 2026-12-27。確率は公開面に出さない）
+        var roll3 = Math.random();
+        var out3 = hintUsed ? 0.45 : 0.35, hit3 = hintUsed ? 0.9 : 0.8;
+        if (roll3<out3){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+        else if (roll3<hit3){ hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
         else { hits++; scored=advanceHit(2); play='二塁打を打たれた…'; }
+      }
+      else if (hintUsed){
+        // ヒントを見て正解した時は、単打が混ざって長打が少し減る
+        var tripleRateH = Math.min(1, 0.2 + (ms-T_XLATE)/100000) / 2;
+        var roll4 = Math.random(); hits++;
+        if (roll4<0.3){ scored=advanceHit(1); play='ヒットを打たれた…'; }
+        else if (roll4<0.3+tripleRateH){ scored=advanceHit(3); play='三塁打を打たれた…'; }
+        else { scored=advanceHit(2); play='二塁打を打たれた…'; }
       }
       else {
         // 経過するほど三塁打の割合が少しずつ増え、上限で頭打ちにする
-        var tripleRate = Math.min(1, 0.5 + (ms-T_XLATE)/100000);
+        var tripleRate = Math.min(1, 0.2 + (ms-T_XLATE)/100000);
         if (Math.random()<tripleRate){ hits++; scored=advanceHit(3); play='三塁打を打たれた…'; }
         else { hits++; scored=advanceHit(2); play='二塁打を打たれた…'; }
       }
@@ -849,7 +870,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     runs += scored;
     // 降板判定（Ikeda 2026-12-27）：連続間違い（不正解・時間切れ）で交代し、正解でリセット。
     // 1〜5回は3問連続、6〜7回は2問連続、8・9回は1問で交代。
-    // 加えて、そのイニングの失点でも即ピッチャー交代（Ikeda 2026-12-27）：1〜5回は5失点以上、6・7回は2失点以上、8・9回は1失点以上。連続間違い交代と両方判定する。
+    // 加えて、区間ごとの累計失点でも即ピッチャー交代（Ikeda 2026-12-27）：1〜5回の区間で累計5失点以上、6・7回の区間で累計2失点以上、8・9回の区間で累計1失点以上。連続間違い交代と両方判定する。
     if (ok) consecutiveWrong = 0; else consecutiveWrong++;
     var wrongLimit = inning<=5 ? 3 : (inning<=7 ? 2 : 1);
     if (!ok && consecutiveWrong>=wrongLimit) knockedOutFlag = true;
@@ -865,9 +886,11 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       }
     }
     inningBatters++; inningRuns += scored;
+    var segIdx = inning<=5 ? 0 : (inning<=7 ? 1 : 2);
+    segRuns[segIdx] += scored;
     if (hits>hitsBefore) inningHits++;
     var blowupLimit = inning>=8 ? 1 : (inning>=6 ? 2 : 5);
-    var blowup = inningRuns >= blowupLimit;
+    var blowup = segRuns[segIdx] >= blowupLimit;
     if (blowup) knockedOutFlag = true;
     if (scored>0) play += ' ' + scored + '失点';
     var playClass = isHomer ? 'qg-play qg-play-hr' : ((ok && isOut) ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
@@ -892,7 +915,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
       }
     }
     if (injuredFlag && knockedOut) { play += '／🏥 怪我をしてしまった…ピッチャー交代'; $('qg-play').textContent = play; }
-    else if (blowup) { play += '／この回' + inningRuns + '失点でピッチャー交代…'; $('qg-play').textContent = play; }
+    else if (blowup) { play += '／' + (inning<=5?'1〜5回':(inning<=7?'6・7回':'8・9回')) + 'で累計' + segRuns[segIdx] + '失点、ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (knockedOut) { play += '／ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (!ok && wrongStrain >= 10) { play += '（肩に違和感が…）'; $('qg-play').textContent = play; }
     var inningNote = (inningDone && !knockedOut) ? inningEndNote() : null;
@@ -909,6 +932,7 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
     try { $('qg-next').focus({preventScroll:true}); } catch(e) {}
     gaEv('quiz_game_answer', {mode: modeId, inning: inning, result: ok?'correct':'incorrect', play: play});
   }
+  $('qg-hint').addEventListener('click', function(){ hintUsed=true; saveProgress('question'); });
   $('qg-next').addEventListener('click', function(){
     if (knockedOutFlag){ finish(); return; }
     if (outs>=3){
