@@ -723,3 +723,26 @@
     enabled: POINTS_ENABLED
   };
 })();
+
+/* ゲーム別プレイ人数の計測（Ikeda 2026-12-28「累計プレイ人数を今後も取れるように」）
+   プレイ画面を開いたら game_play_<game> を1セッション1回だけ送る。
+   GA4のイベント別ユーザー数がそのまま累計プレイ人数になる。 */
+(function () {
+  try {
+    var map = {
+      '/draft/maker.html': 'draft',
+      '/game/play.html': 'team',
+      '/geneki-draft/play.html': 'geneki',
+      '/training/play.html': 'training',
+      '/quiz/play.html': 'quiz'
+    };
+    var g = map[location.pathname];
+    if (!g) return;
+    var key = 'pagusta-game-play-' + g;
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, '1');
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'game_play_' + g, { site: location.hostname, page_path: location.pathname });
+    }
+  } catch (e) {}
+})();
