@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-bluejays-okamoto-kazuma-sixth-taira-kaima-rotation-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ・岡本和真、米誌の開幕予想オーダーで6番　平良海馬は先発ローテーション入り、チザム加入で打線はゲレロ・カーク・チザムの後に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-tigers-okada-akinobu-2027-sato-teruaki-absence-dh.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:00:00+09:00</news:publication_date>
+      <news:title>阪神・岡田彰布顧問、佐藤輝明が抜ける来季は「心配してもしょうがない」　大みそか特番で2026年総括とDH制導入の2027年を分析</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-nakata-sho-saito-yuki-koshien-2006-humiliation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:00:00+09:00</news:publication_date>
+      <news:title>中田翔氏、甲子園で斎藤佑樹氏に4打数無安打3三振の屈辱を告白　勝者コメントに「早稲田が泊まってるホテルどこじゃ！」と当時聞き回った秘話</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-carp-higashihama-nao-okinawa-training-kudo-ondo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:00:00+09:00</news:publication_date>
+      <news:title>広島・東浜巨、新天地でも地元沖縄から始動し1月中にブルペンへ　中日・工藤公康監督には移籍を直接報告「丸裸だと思うけど」恩返し誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-rookie-training-camp-2027-january-oda-shoki.html</loc>
     <news:news>
       <news:publication>
