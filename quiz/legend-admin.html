@@ -318,8 +318,21 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
           }
           return '<div style="border:1px solid #ccc;border-radius:10px;padding:12px;margin:10px 0">'
             + '<strong>' + esc(it.name) + '</strong>（' + esc(it.at) + '）<br>' + detail
-            + '<br><code style="word-break:break-all;font-size:11px">' + esc(it.code) + '</code></div>';
+            + '<br><code style="word-break:break-all;font-size:11px">' + esc(it.code) + '</code>'
+            + '<br><button type="button" data-la-del="' + esc(it.id) + '" style="margin-top:8px;padding:6px 14px">この申告を削除する</button></div>';
         }).join('');
+        Array.prototype.forEach.call(list.querySelectorAll('[data-la-del]'), function(btn){
+          btn.addEventListener('click', function(){
+            if (!confirm('この申告を削除しますか？')) return;
+            fetch('https://pagusta-legend.pagusta.workers.dev/delete', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
+              body: JSON.stringify({ id: btn.getAttribute('data-la-del') })
+            }).then(function(r){ return r.json(); }).then(function(res){
+              msg.textContent = (res && res.ok) ? '削除しました。もう一度「申告一覧を表示する」を押してください。' : '削除できませんでした。';
+            }).catch(function(){ msg.textContent = '通信できませんでした。'; });
+          });
+        });
       })
       .catch(function(){ msg.textContent = '通信できませんでした。'; });
   });
