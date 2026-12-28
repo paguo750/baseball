@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-matsuzaka-daisuke-noto-visit-support-sports.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:00:00+09:00</news:publication_date>
+      <news:title>松坂大輔氏、能登訪問で「震災から2年以上経ってまだこんな状態」　山下智茂さんの案内で被災地を見て、スポーツの場を増やす支援を構想</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-owner-yamaguchi-work-closing-matsui-sugano.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:00:00+09:00</news:publication_date>
+      <news:title>巨人、仕事納めで山口寿一オーナーが松井秀喜監督1年目へ結束を呼びかけ　「かなり大事な年」菅野智之復帰・織田翔希入団でリーグ優勝と15年ぶり日本一へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-hanshin-sakamoto-seishiro-donation-yabu-2116000.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:00:00+09:00</news:publication_date>
+      <news:title>阪神・坂本誠志郎、故郷・養父市に211万6000円を寄付　若林忠志賞の活動資金100万円も含め、学校の体育・部活動と少年野球大会を支援</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-dena-nakagawa-hayate-retirement-batter-conversion-declined.html</loc>
     <news:news>
       <news:publication>
