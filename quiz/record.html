@@ -789,14 +789,13 @@ window.QGLegend = (function(){
         b.disabled = true;
         msg.textContent = '申告を送信しています…';
         var review = window.QGLegend.needsReview(name) ? '【要確認】' : '';
-        var text = '【レジェンドピッチャー申告】' + review + '\nプレイヤー名：' + name + '\nコード：' + code;
-        fetch('https://paguo-waline.vercel.app/api/comment', {
+        // 申告先は専用の受け付け窓口（Ikeda 2026-12-28：掲示板・メール不使用、個人情報なし）
+        fetch('https://pagusta-legend.pagusta.workers.dev/apply', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ comment: text, nick: name, mail: '', link: '',
-            url: '/quiz/legend-apply.html', ua: navigator.userAgent })
+          body: JSON.stringify({ name: review + name, code: code })
         }).then(function(r){ return r.json(); }).then(function(res){
-          if (res && res.errno === 0) {
+          if (res && res.ok) {
             try { if (typeof window.gtag === 'function') window.gtag('event', 'quiz_legend_apply', {site: location.hostname, page_path: location.pathname}); } catch(e) {}
             var st2 = load();
             st2.legendApplied = st2.legendApplied || {};
