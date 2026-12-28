@@ -994,7 +994,7 @@ window.QGLegend = (function(){
   var gameId = Date.now().toString(36) + Math.random().toString(36).slice(2,8);
   var bases=[false,false,false]; // 1塁,2塁,3塁
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
-  var inningRuns=0, inningHits=0, inningBatters=0;
+  var inningRuns=0, inningHits=0, inningBatters=0, inningRunners=0, lead9=null; // lead9=9回頭の点差（勝っている時だけ使う、Ikeda 2026-12-28）
   var segRuns=[0,0,0]; // 区間ごとの累計失点（1〜4回／5〜7回／8〜9回、Ikeda 2026-12-28）
   var consecutiveWrong=0, knockedOutFlag=false;
   var wrongStrain=(typeof st0.wrongStrain==='number'?st0.wrongStrain:0), injuredFlag=false, injuryGames=0, injurySeverity='';
@@ -1013,6 +1013,7 @@ window.QGLegend = (function(){
     if (ip.seasonNumber) seasonPos={number:ip.seasonNumber, game:ip.seasonGame||seasonPos.game};
     if (ip.phase==='feedback' && ip.feedback) lastFb=ip.feedback;
     inningRuns=ip.inningRuns||0; inningHits=ip.inningHits||0; inningBatters=ip.inningBatters||0;
+    inningRunners=ip.inningRunners||0; lead9=(typeof ip.lead9==='number'?ip.lead9:null);
     if (Array.isArray(ip.segRuns) && ip.segRuns.length===3) segRuns=ip.segRuns.map(function(n){ return Number(n)||0; });
     else segRuns=[inning<=4?runs:0, (inning>=5&&inning<=7)?inningRuns:0, inning>=8?inningRuns:0]; // 旧保存データ互換
     consecutiveWrong=ip.consecutiveWrong||0; knockedOutFlag=!!ip.knockedOut;
@@ -1030,7 +1031,7 @@ window.QGLegend = (function(){
       startedDate:startedDate, seasonNumber:seasonPos.number, seasonGame:seasonPos.game, level:gameLevel,
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
       correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
-      inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters, segRuns:segRuns.slice(),
+      inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters, inningRunners:inningRunners, lead9:lead9, segRuns:segRuns.slice(),
       consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, wrongStrain:wrongStrain, wrongEma:wrongEma, injured:injuredFlag, injuryGames:injuryGames, injurySeverity:injurySeverity, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter, hintUsed:hintUsed,
       questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
@@ -1109,6 +1110,7 @@ window.QGLegend = (function(){
   }
   function renderQuestion(restoreFb){
     answered=false; lastFb=null;
+    if (inning>=INNINGS && lead9===null) lead9 = allyRuns - runs; // 9回頭の点差を固定
     var resumedQuestion = wantResume && ip && ip.phase==='question' && batters===ip.batters;
     if (!restoreFb && !resumedQuestion) hintUsed=false;
     // 強打者登場（低頻度イベント、Ikeda 2026-12-27。出現率は公開面に出さない）
@@ -1219,7 +1221,7 @@ window.QGLegend = (function(){
       else if (b===btn) b.classList.add('wrong');
     });
     batters++;
-    var play='', scored=0, isHomer=false, isOut=false, isWalk=false, hitsBefore=hits;
+    var play='', scored=0, isHomer=false, isOut=false, isWalk=false, hitsBefore=hits, runnersBefore=hits+walks;
     if (ok){
       correct++;
       // 正解時の回答時間判定（内部設定、Ikeda 2026-12-27。秒数・確率は公開面に出さない）
@@ -1328,6 +1330,7 @@ window.QGLegend = (function(){
     var segIdx = inning<=4 ? 0 : (inning<=7 ? 1 : 2);
     segRuns[segIdx] += scored;
     if (hits>hitsBefore) inningHits++;
+    inningRunners += (hits+walks) - runnersBefore;
     var blowupLimit = tune.blow[segIdx];
     var blowup = segRuns[segIdx] >= blowupLimit;
     if (blowup) knockedOutFlag = true;
@@ -1335,6 +1338,10 @@ window.QGLegend = (function(){
     // 累計の出塁（被安打＋与四球）が一定数に達していたら、回の頭に入る前に降板。
     var runnerLimitOut = outs>=3 && inning>=7 && inning<INNINGS && (hits+walks)>=10;
     if (runnerLimitOut) knockedOutFlag = true;
+    // 9回の点差降板（Ikeda 2026-12-28）：勝っている9回は、9回頭の点差と同じ数だけ
+    // その回に走者を出したら交代（例：1点差なら走者1人で交代）。
+    var leadLimitOut = inning>=INNINGS && lead9!==null && lead9>0 && inningRunners>=lead9;
+    if (leadLimitOut) knockedOutFlag = true;
     if (scored>0) play += ' ' + scored + '失点';
     var playClass = isHomer ? 'qg-play qg-play-hr' : ((ok && isOut) ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
     $('qg-play').textContent = play; $('qg-play').className = playClass;
@@ -1360,6 +1367,7 @@ window.QGLegend = (function(){
     if (injuredFlag && knockedOut) { play += '／🏥 怪我をしてしまった…ピッチャー交代'; $('qg-play').textContent = play; }
     else if (blowup) { play += '／' + (inning<=4?'1〜4回':(inning<=7?'5〜7回':'8・9回')) + 'で累計' + segRuns[segIdx] + '失点、ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (runnerLimitOut) { play += '／ここまで走者を多く出しているため、' + (inning+1) + '回に入る前にピッチャー交代…'; $('qg-play').textContent = play; }
+    else if (leadLimitOut) { play += '／リードを守るため、ここでピッチャー交代…'; $('qg-play').textContent = play; }
     else if (knockedOut) { play += '／ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (!ok && wrongStrain >= 120) { play += '（肩に違和感が…）'; $('qg-play').textContent = play; }
     var inningNote = (inningDone && !knockedOut) ? inningEndNote() : null;
@@ -1382,7 +1390,8 @@ window.QGLegend = (function(){
     if (outs>=3){
       if (inning>=INNINGS){ finish(); return; }
       inning++; outs=0; bases=[false,false,false];
-      inningRuns=0; inningHits=0; inningBatters=0;
+      inningRuns=0; inningHits=0; inningBatters=0; inningRunners=0;
+      if (inning>=INNINGS) lead9 = allyRuns - runs;
     }
     idx++; renderQuestion();
     window.scrollTo({top:0, behavior:'smooth'});
