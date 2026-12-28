@@ -1331,6 +1331,10 @@ window.QGLegend = (function(){
     var blowupLimit = tune.blow[segIdx];
     var blowup = segRuns[segIdx] >= blowupLimit;
     if (blowup) knockedOutFlag = true;
+    // 終盤の走者数降板（Ikeda 2026-12-28）：8回・9回は、その前の回までに
+    // 累計の出塁（被安打＋与四球）が一定数に達していたら、回の頭に入る前に降板。
+    var runnerLimitOut = outs>=3 && inning>=7 && inning<INNINGS && (hits+walks)>=10;
+    if (runnerLimitOut) knockedOutFlag = true;
     if (scored>0) play += ' ' + scored + '失点';
     var playClass = isHomer ? 'qg-play qg-play-hr' : ((ok && isOut) ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
     $('qg-play').textContent = play; $('qg-play').className = playClass;
@@ -1355,6 +1359,7 @@ window.QGLegend = (function(){
     }
     if (injuredFlag && knockedOut) { play += '／🏥 怪我をしてしまった…ピッチャー交代'; $('qg-play').textContent = play; }
     else if (blowup) { play += '／' + (inning<=4?'1〜4回':(inning<=7?'5〜7回':'8・9回')) + 'で累計' + segRuns[segIdx] + '失点、ピッチャー交代…'; $('qg-play').textContent = play; }
+    else if (runnerLimitOut) { play += '／ここまで走者を多く出しているため、' + (inning+1) + '回に入る前にピッチャー交代…'; $('qg-play').textContent = play; }
     else if (knockedOut) { play += '／ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (!ok && wrongStrain >= 120) { play += '（肩に違和感が…）'; $('qg-play').textContent = play; }
     var inningNote = (inningDone && !knockedOut) ? inningEndNote() : null;
