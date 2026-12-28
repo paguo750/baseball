@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-yakult-ikeyama-masuda-shu-three-goals-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・池山隆寛監督、増田珠に打率・本塁打・打点の「三つ目標」を要求　リーグ2位打率.293でブレークも9本塁打・40打点に奮起促す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hyogo-baseball-clinic-imasamaru-hayase-hori-sakakibara-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・今朝丸裕喜と早瀬朔、兵庫県人会の野球教室でWプロ初勝利を宣言　オリックス・堀柊那は阪神ドラ1・榊原七斗との報徳学園バッテリー対決を熱望</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hanshin-murakami-shoki-200-innings-sugano-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:00:00+09:00</news:publication_date>
+      <news:title>阪神・村上頌樹、来季は菅野智之以来のシーズン200投球回へ　今季リーグ最多180回1/3・防御率1.85、巨人復帰の菅野との投げ合いも熱望</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-former-dena-awaihara-ryunosuke-carpenter-20261229.html</loc>
     <news:news>
       <news:publication>
