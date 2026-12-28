@@ -469,8 +469,27 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
   function winPctText(st){ var d=st.wins+st.losses; return d ? (st.wins/d).toFixed(3).replace(/^0/,'') : '-'; }
   function fill(st){ st=st||{}; ['games','wins','losses','draws','outs','runs','hits','homers','strikeouts','correct','batters','walks'].forEach(function(k){ st[k]=num(st[k]); }); return st; }
   function statsTable(label, st){
-    return '<h3>'+label+'</h3><div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>登板</th><th>勝</th><th>敗</th><th>勝敗なし</th><th>勝率</th><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>被安打</th><th>被本塁打</th><th>与四球</th><th>奪三振</th><th>対戦打者</th></tr>'
-      + '<tr><td>'+st.games+'</td><td>'+st.wins+'</td><td>'+st.losses+'</td><td>'+Math.max(0,st.games-st.wins-st.losses)+'</td><td>'+winPctText(st)+'</td><td>'+inningsText(st.outs)+'</td><td>'+st.runs+'</td><td>'+eraText(st)+'</td><td>'+whipText(st)+'</td><td>'+st.hits+'</td><td>'+st.homers+'</td><td>'+(st.walks||0)+'</td><td>'+st.strikeouts+'</td><td>'+st.batters+'</td></tr></table></div>';
+    // 横に長い表は読み取りにくいため、見出し行＋カード並びで出す（Ikeda 2026-12-28）
+    function cell(k, v){ return '<div class="qg-record-item"><span>'+k+'</span><b>'+v+'</b></div>'; }
+    return '<h3>'+label+'</h3>'
+      + '<p style="font-size:1.15rem;font-weight:800;margin:6px 0 2px;color:#12283f;">'
+      + st.wins + '勝' + st.losses + '敗・防御率 ' + eraText(st) + '・WHIP ' + whipText(st)
+      + '・' + inningsText(st.outs) + '・' + st.runs + '失点</p>'
+      + '<div class="qg-record-list">'
+      + cell('登板', st.games + '試合')
+      + cell('勝敗なし', Math.max(0, st.games - st.wins - st.losses))
+      + cell('勝率', winPctText(st))
+      + cell('投球回', inningsText(st.outs))
+      + cell('失点', st.runs)
+      + cell('防御率', eraText(st))
+      + cell('WHIP', whipText(st))
+      + cell('被安打', st.hits)
+      + cell('被本塁打', st.homers)
+      + cell('与四球', st.walks || 0)
+      + cell('奪三振', st.strikeouts)
+      + cell('対戦打者', st.batters + '人')
+      + (st.batters ? cell('正解', st.correct + '／' + st.batters + '問') : '')
+      + '</div>';
   }
   function item(label, value){ return '<div class="qg-record-item"><span>'+label+'</span><b>'+value+'</b></div>'; }
   var LVL={beginner:'初級',intermediate:'中級',advanced:'上級',super:'超級'};
