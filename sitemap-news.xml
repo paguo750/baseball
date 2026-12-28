@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-carp-hirakawa-ren-left-bat-900g-double-digit-homeruns.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T11:00:00+09:00</news:publication_date>
+      <news:title>広島・平川蓮、左打席バットを太く短く900グラムへ変更し2桁本塁打狙う　今季29試合・左打率.162、2年目はケガなくレギュラー争いへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-murakami-munetaka-ishikawa-masanori-talk-whitesox-35-homeruns.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T11:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆、石川雅規氏との対談でホワイトソックス躍進は「実力ですよ」　メジャー1年目127試合35本塁打、変化と挑戦を語る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-seibu-rookies-kawajiri-kakimoto-sawayama-nakatsu-nango-camp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T11:00:00+09:00</news:publication_date>
+      <news:title>西武、ドラ1川尻啓人ら即戦力ルーキー4人を南郷1軍キャンプへ　柿本晟弥・沢山優介は先発候補、中津大和も抜てき構想</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-hanshin-five-year-contracts-nakano-ohyama-chikamoto.html</loc>
     <news:news>
       <news:publication>
