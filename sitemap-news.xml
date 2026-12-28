@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-owner-yamaguchi-foreign-capital-npb-mlb-gap.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:00:00+09:00</news:publication_date>
+      <news:title>巨人・山口寿一オーナー、NPBへの海外ファンド投資受け入れは「十分ありうる」　日米収益格差とメジャー流出に悩み、野球協約49％の壁も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-npb-junior-giants-fighters-ito-homare-inaba-haruto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニア巨人Jr.、日本ハムJr.に14-9で3連勝し準決勝へ　伊藤誉が4回無失点、稲葉遥篤は涙の予選敗退も「中学でまた頑張りたい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-tigers-chikamoto-murakami-awaji-training-open-800fans.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:00:00+09:00</news:publication_date>
+      <news:title>阪神・近本光司と村上頌樹、淡路島で自主トレを800人に公開　近本は「一度組み立て直し」、村上は佐藤輝明不在に「反骨心を持って」3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-softbank-yanagimachi-tatsuru-clean-batted-ball-regular.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳町達、「きれいな打球」でレギュラー奪取へ　背番号7継承の来季は打球速度プラス5キロ、正木智也ら外野争いに挑む</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-rakuten-junior-asamizu-rikuto-three-hits-five-rbi.html</loc>
     <news:news>
       <news:publication>
