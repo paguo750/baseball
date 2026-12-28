@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-chunichi-farm-stadium-relocation-final-four-cities.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:00:00+09:00</news:publication_date>
+      <news:title>中日2軍本拠地の移転先、最終候補は安城・北名古屋・小牧・みよしの愛知4市　名古屋市は選外、2027年5月ごろ優先交渉権者を決定へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-norimoto-yokokawa-shiga-baseball-school.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・則本昂大と横川凱、地元滋賀で野球教室　則本は速球デモで歓声、横川は左肘手術とプエルトリコ武者修行を経て来季1軍フル同行へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-softbank-sugiyama-kazuki-40-saves-target.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・杉山一樹、来季は40セーブ以上が目標　今季35セーブで2年連続セーブ王、サファテ以来の3年連続と平井正史コーチへの質問攻めへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-npb-junior-tournament-semifinals-lotte-rakuten-yakult-giants.html</loc>
     <news:news>
       <news:publication>
