@@ -797,6 +797,7 @@ window.QGLegend = (function(){
             url: '/quiz/legend-apply.html', ua: navigator.userAgent })
         }).then(function(r){ return r.json(); }).then(function(res){
           if (res && res.errno === 0) {
+            try { if (typeof window.gtag === 'function') window.gtag('event', 'quiz_legend_apply', {site: location.hostname, page_path: location.pathname}); } catch(e) {}
             var st2 = load();
             st2.legendApplied = st2.legendApplied || {};
             st2.legendApplied[payload.id] = { name: name, at: new Date().toISOString() };
