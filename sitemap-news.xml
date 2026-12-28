@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-npb-100million-yen-players-98-contract-renewals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:00:00+09:00</news:publication_date>
+      <news:title>プロ野球の1億円プレーヤーは年末時点でセ・パ各49人の計98人　巨人14人・阪神11人が最多、ヤクルトは山田哲人ら2人、越年組の更改でさらに増える見通し</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-murata-eigo-junior-tournament-two-hits-father-birthday.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:00:00+09:00</news:publication_date>
+      <news:title>村田修一2軍監督の三男・村田瑛梧、NPBジュニアで大会初安打含む2安打　誕生日の父へ「誕生日に打てて良かった」DeNAはオイシックスに8-3</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-orix-suit-collection-yoshida-kosei-yamasaki-soichiro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:00:00+09:00</news:publication_date>
+      <news:title>オリックス、オフ恒例「Bsスーツコレクション」が反響　吉田輝星・山崎颯一郎・山岡泰輔のスーツ姿にファンから絶賛の声</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-fighters-m1-gokai-captain-talk-coach-plan.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、M-1王者「豪快キャプテン」を臨時コーチに招聘検討　新庄剛志監督提言の「コメントコーチ」でヒーローインタビューのトーク力アップへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-fukudome-kosuke-mlb-unwritten-rules-sato.html</loc>
     <news:news>
       <news:publication>
