@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hawks-matsumoto-haru-english-interpreter-us-training-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・松本晴、米国武者修行で「通訳レベル」の英語力　大津亮介が「ペラペラ、感動するレベル」と絶賛、前田純との3人旅を橋渡し</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hawks-draft-oshiro-kaito-sendai-university-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク、来秋ドラフト最上位候補に仙台大・大城海翔　170センチ左腕が最速152キロ・明治神宮大会3勝、「宮城2世」と競合予想</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-cubs-ito-hiromi-fighters-nago-camp-lockout-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:00:00+09:00</news:publication_date>
+      <news:title>カブス・伊藤大海、日本ハムが名護キャンプ施設利用を歓迎　ロックアウト長期化なら2月も「全然大丈夫」、エスコンは1月まで提供</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-ehime-baseball-clinic-iwamura-munemura-20261229.html</loc>
     <news:news>
       <news:publication>
