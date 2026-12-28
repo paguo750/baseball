@@ -69,6 +69,13 @@
     <p id="cl-remaining" style="font-weight:700"></p>
   </section>
 
+  <section class="card" id="cl-back-to-quiz" hidden style="background:#16283f;color:#ffffff;border:2px solid #c9a227;text-align:center">
+    <p style="font-size:1.25rem;font-weight:800;margin:.2em 0;color:#ffffff">⚾ 野球クイズに戻って、次の試合へ</p>
+    <p style="margin:.4em 0 14px;color:#ffffff">勝ち投手・QS・HQSで、またぱぐスタPがもらえます。</p>
+    <p style="margin:0"><a href="/quiz/play.html" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;font-size:16px;border:2px solid #8a6d14;border-radius:999px;padding:14px 26px;min-height:48px;box-sizing:border-box;max-width:100%;text-decoration:none">野球クイズで次の試合を投げる →</a></p>
+    <p style="margin:12px 0 0"><a href="/quiz/" style="color:#ffd968;font-weight:700">野球クイズのトップへ →</a></p>
+  </section>
+
   <section class="card">
     <h2>🛍️ ポイントを使う</h2>
     <p>貯めたポイントは、遊びを広げるために使えます。交換や消費で残高は減りますが、<b>称号は累計で判定されるため、使っても下がりません</b>。</p>
@@ -246,6 +253,11 @@
       ? '🎁 まだ受け取れるポイントが +' + rest.toLocaleString('ja-JP') +
         'P あります。<a href="/points/earn/">受け取りに行く →</a>'
       : '今日受け取れる分は、ひととおり受け取り済みです。';
+    // 野球クイズから来た時は、クイズへ戻る回遊リンクを出す（Ikeda補足2026-12-28）
+    if (q.get('from') === 'quiz-game') {
+      var back = document.getElementById('cl-back-to-quiz');
+      if (back) back.hidden = false;
+    }
     document.getElementById('cl-more-earn').innerHTML = moreEarnHtml();
   }
   if (document.readyState === 'loading') {
