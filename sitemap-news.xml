@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-rakuten-junior-asamizu-rikuto-three-hits-five-rbi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:00:00+09:00</news:publication_date>
+      <news:title>楽天Jr・浅水陸人、背番号99で3安打5打点と大爆発　広島Jrに8-2で3連勝、NPBジュニア準決勝でロッテJrと対戦へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-tigers-murakami-takahashi-era-one-two-57years.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:00:00+09:00</news:publication_date>
+      <news:title>阪神・村上頌樹と高橋遥人、生え抜き57年ぶりの防御率ワンツー　1.85と1.87で江夏豊・村山実以来、そろって1点台は64年ぶり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-sugano-tomoyuki-player-coach-expectation-norimoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰で「兼任コーチ」級の期待も　則本昂大は「1年目からずっとお世話になっていた」、織田翔希育成のキーマンにも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-fujii-kensho-okamoto-successor-107kg.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:00:00+09:00</news:publication_date>
+      <news:title>巨人・藤井健翔、岡本和真の後継者へファン期待　107キロの19歳が三塁守備で高橋由伸ヘッドから「いいね」、松井秀喜監督も惚れ込む体</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-npb-100million-yen-players-98-contract-renewals.html</loc>
     <news:news>
       <news:publication>
