@@ -323,7 +323,11 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
         }).join('');
         Array.prototype.forEach.call(list.querySelectorAll('[data-la-del]'), function(btn){
           btn.addEventListener('click', function(){
-            if (!confirm('この申告を削除しますか？')) return;
+            if (btn.getAttribute('data-armed') !== '1') {
+              btn.setAttribute('data-armed', '1');
+              btn.textContent = '本当に削除する（もう一度押す）';
+              return;
+            }
             fetch('https://pagusta-legend.pagusta.workers.dev/delete', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
