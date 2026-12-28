@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-fighters-100million-players-kitayama-mizuno-kiyomiya-mannami-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、年末時点で1億円プレーヤー6人　北山亘基2億円・水野達稀1億3000万円が大台突破、清宮幸太郎・万波中正は越年へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-tigers-itoi-yoshio-tokushima-rookies-baseball-class-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:00:00+09:00</news:publication_date>
+      <news:title>阪神・糸井嘉男SAと徳島出身ルーキー3人が地元で野球教室　石井康輝・山下健信・荒木誠也ら12ゲスト、中学生とガチ対決も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-ohtani-shohei-weight-loss-thinking-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平「食べなきゃいいだけ」減量思考に米識者が脱帽　リーグ優勝決定シリーズ敗退の夜から開始</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-ediel-ponce-cuba-rookie-signing-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:00:00+09:00</news:publication_date>
+      <news:title>巨人、元U-18キューバ代表右腕エディエル・ポンセと正式契約と現地報道　20歳でキューバリーグ新人王、契約金10万ドル</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-osera-daichi-tanita-health-award-players-association-20261229.html</loc>
     <news:news>
       <news:publication>
