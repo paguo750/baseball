@@ -995,7 +995,7 @@ window.QGLegend = (function(){
   var bases=[false,false,false]; // 1塁,2塁,3塁
   var answered=false, startAt=0, pausedMs=0, pauseStart=0, timer=null;
   var inningRuns=0, inningHits=0, inningBatters=0;
-  var segRuns=[0,0,0]; // 区間ごとの累計失点（1〜5回／6〜7回／8〜9回）
+  var segRuns=[0,0,0]; // 区間ごとの累計失点（1〜4回／5〜7回／8〜9回、Ikeda 2026-12-28）
   var consecutiveWrong=0, knockedOutFlag=false;
   var wrongStrain=(typeof st0.wrongStrain==='number'?st0.wrongStrain:0), injuredFlag=false, injuryGames=0, injurySeverity='';
   var wrongEma=(typeof st0.wrongEma==='number'?st0.wrongEma:0.2); // 直近の不正解率の目安（シーズンをまたいで保持）
@@ -1014,7 +1014,7 @@ window.QGLegend = (function(){
     if (ip.phase==='feedback' && ip.feedback) lastFb=ip.feedback;
     inningRuns=ip.inningRuns||0; inningHits=ip.inningHits||0; inningBatters=ip.inningBatters||0;
     if (Array.isArray(ip.segRuns) && ip.segRuns.length===3) segRuns=ip.segRuns.map(function(n){ return Number(n)||0; });
-    else segRuns=[inning<=5?runs:0, (inning>=6&&inning<=7)?inningRuns:0, inning>=8?inningRuns:0]; // 旧保存データ互換
+    else segRuns=[inning<=4?runs:0, (inning>=5&&inning<=7)?inningRuns:0, inning>=8?inningRuns:0]; // 旧保存データ互換
     consecutiveWrong=ip.consecutiveWrong||0; knockedOutFlag=!!ip.knockedOut;
     if (typeof ip.wrongStrain==='number') wrongStrain=ip.wrongStrain;
     if (typeof ip.wrongEma==='number') wrongEma=ip.wrongEma;
@@ -1302,7 +1302,7 @@ window.QGLegend = (function(){
     // 連続間違いによる交代（終盤ほど早い）。
     // 加えて、区間ごとの累計失点でも即ピッチャー交代（Ikeda 2026-12-27）。連続間違い交代と両方判定する。
     if (ok) consecutiveWrong = 0; else consecutiveWrong++;
-    var wrongLimit = (inning<=5 ? 3 : (inning<=7 ? 2 : 1)) + tune.consecAdd;
+    var wrongLimit = (inning<=4 ? 3 : (inning<=7 ? 2 : 1)) + tune.consecAdd;
     if (!ok && consecutiveWrong>=wrongLimit) knockedOutFlag = true;
     // 怪我（Ikeda 2026-12-27）：過去シーズンからの不正解の累積で発生確率が変わる。
     // シーズンをまたいで蓄積し、正解で少しだけ回復する。平均的な遊び方で数シーズンに一度程度。
@@ -1325,7 +1325,7 @@ window.QGLegend = (function(){
       }
     }
     inningBatters++; inningRuns += scored;
-    var segIdx = inning<=5 ? 0 : (inning<=7 ? 1 : 2);
+    var segIdx = inning<=4 ? 0 : (inning<=7 ? 1 : 2);
     segRuns[segIdx] += scored;
     if (hits>hitsBefore) inningHits++;
     var blowupLimit = tune.blow[segIdx];
@@ -1354,7 +1354,7 @@ window.QGLegend = (function(){
       }
     }
     if (injuredFlag && knockedOut) { play += '／🏥 怪我をしてしまった…ピッチャー交代'; $('qg-play').textContent = play; }
-    else if (blowup) { play += '／' + (inning<=5?'1〜5回':(inning<=7?'6・7回':'8・9回')) + 'で累計' + segRuns[segIdx] + '失点、ピッチャー交代…'; $('qg-play').textContent = play; }
+    else if (blowup) { play += '／' + (inning<=4?'1〜4回':(inning<=7?'5〜7回':'8・9回')) + 'で累計' + segRuns[segIdx] + '失点、ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (knockedOut) { play += '／ピッチャー交代…'; $('qg-play').textContent = play; }
     else if (!ok && wrongStrain >= 120) { play += '（肩に違和感が…）'; $('qg-play').textContent = play; }
     var inningNote = (inningDone && !knockedOut) ? inningEndNote() : null;
