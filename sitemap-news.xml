@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-osera-daichi-tanita-health-award-players-association-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T03:00:00+09:00</news:publication_date>
+      <news:title>広島・大瀬良大地理事長の日本プロ野球選手会、タニタ健康大賞を受賞　社会貢献活動を評価され「愛され、憧れられる野球選手に」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-miura-daisuke-tanishige-golf-arima-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T03:00:00+09:00</news:publication_date>
+      <news:title>前DeNA監督・三浦大輔氏、谷繁元信氏らとゴルフ「打ち納め」　前日は有馬記念で赤星憲広氏らと3ショット、馬主資格も話題に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-kai-takuya-wakiya-ando-teppei-oita-baseball-class-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T03:00:00+09:00</news:publication_date>
+      <news:title>楽天・甲斐拓也ら大分・稙田南中OB4人が母校で野球教室　安藤優也・脇谷亮太・鉄平と107人を指導し「5人目のプロ」誕生へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-orix-miyagi-hiroya-osechi-osaka-newyear-rehab-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T03:00:00+09:00</news:publication_date>
+      <news:title>オリックス・宮城大弥、人生初のおせちで大阪年越し　左肘手術のリハビリ優先で沖縄帰省返上、契約更改は越年で1月中完了へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-rotation-postseason-era-yamamoto-ohtani-sasaki-20261229.html</loc>
     <news:news>
       <news:publication>
