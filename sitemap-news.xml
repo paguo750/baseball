@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-ehime-baseball-clinic-iwamura-munemura-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:00:00+09:00</news:publication_date>
+      <news:title>岩村明憲会長のプロ野球愛媛県人会、松山と新居浜で野球教室　小中学生約300人が参加、ヤクルト・村上喬一朗捕手も低めの捕球を指導</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-chunichi-kataoka-40-comeback-losses-opening-series-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:00:00+09:00</news:publication_date>
+      <news:title>中日、逆転負け40試合で最下位の背景を片岡篤史氏が考察　広島との開幕3連敗が「これが全て」、工藤公康新監督の再構築へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-rakuten-morii-president-year-end-young-players-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:00:00+09:00</news:publication_date>
+      <news:title>楽天・森井誠之社長、仕事納めで「若手の確かな台頭は大きな財産」　最下位の悔しさと約170万人来場への感謝、来季は日本一へ再挑戦</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-fighters-100million-players-kitayama-mizuno-kiyomiya-mannami-20261229.html</loc>
     <news:news>
       <news:publication>
