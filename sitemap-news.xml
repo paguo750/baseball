@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-hanshin-five-year-contracts-nakano-ohyama-chikamoto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:00:00+09:00</news:publication_date>
+      <news:title>阪神、近本光司・中野拓夢・大山悠輔の5年契約3人で来季年俸合計12億4000万円　中野の5年20億円で球団最長タイ5人目、佐藤輝明の譲渡金も追い風か</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-hanshin-ishiguro-yuya-marriage-14-games.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:00:00+09:00</news:publication_date>
+      <news:title>阪神・石黒佑弥が一般女性と結婚を発表　3年目の今季は自己最多14登板・22奪三振、2軍では防御率1.32で来季の飛躍へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-sugano-tomoyuki-return-fork-revival-ace.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、他球団が「エース級の補強」と警戒　フォークの原理を学び直した2024年の完全復活と戸郷翔征への言葉</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-npb-released-players-new-teams-2026-offseason.html</loc>
     <news:news>
       <news:publication>
