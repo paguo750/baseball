@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-ohtani-lockout-npb-play-risk-dodgers.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、ロックアウト中のNPBプレーは制度上可能も米メディアが「ドジャースにとって最悪の悪夢」と危惧　総額7億ドル契約と負傷リスクが背景</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-yakult-contract-renewals-salary-list-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、全日本人選手の契約更改が終了し年俸一覧　山田哲人5億円がトップ、山野太一は5700万円増の8000万円、奥川恭伸は3800万円増</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-hanshin-foreign-signings-done-65-roster-camp.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00+09:00</news:publication_date>
+      <news:title>阪神、外国人補強を終えて支配下65人でキャンプへ　ウォルナー・ウィズダム・ブレイロックの新外国人3人、浜中治氏は「成否はキャンプ次第」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-carp-hirakawa-ren-left-bat-900g-double-digit-homeruns.html</loc>
     <news:news>
       <news:publication>
