@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-rotation-postseason-era-yamamoto-ohtani-sasaki-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:00:00+09:00</news:publication_date>
+      <news:title>ドジャース先発陣、山本由伸ら豪華ローテでもポストシーズン防御率3.89は突破球団で最悪　スクバル流出後は大谷翔平・佐々木朗希の成長が鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-nakagawa-kota-mitsuzuka-g-stadium-training-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:00:00+09:00</news:publication_date>
+      <news:title>巨人・中川皓太と三塚琉生、G球場年内最終日に「トレ納め」自主練習　三塚は早朝マシン打撃、中川は室内ダッシュ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-swallows-okukawa-giants-yamase-kahoku-molkky-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・奥川恭伸と巨人・山瀬慎之助、故郷かほくでモルック交流会とシーズン報告　星稜OBバッテリーが住民と親睦</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-rangers-imanaga-shota-sheriff-press-conference-ann-gold-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:00:00+09:00</news:publication_date>
+      <news:title>レンジャーズ・今永昇太、入団会見「新しい保安官」裏話はブーツショップから　当初は真面目案、オールナイトニッポンGOLDで明かす</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-oix-kuwata-cbo-steals-pitching-20261229.html</loc>
     <news:news>
       <news:publication>
