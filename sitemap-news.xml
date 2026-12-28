@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-uehara-koji-sasaki-kazuhiro-iwase-hitoki-closers-greeting.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:00:00+09:00</news:publication_date>
+      <news:title>上原浩治氏、塁上でのあいさつは「すげームカつく」　佐々木主浩氏・岩瀬仁紀氏・益田直也らクローザー4人が名球会ラジオで真剣勝負を訴える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-bc-tochigi-yoshikawa-mitsuo-departure-five-years.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:00:00+09:00</news:publication_date>
+      <news:title>BC栃木、吉川光夫投手兼コーチの退団を発表　日本ハムでMVPに輝いた左腕が5年間指導した選手を最後まで見られない心残りも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-bluejays-taira-kaima-toronto-okinawa-kenjinkai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ・平良海馬、トロントの沖縄県人会も「大いに沸いている」　石垣市出身で沖縄生まれ育ち初のメジャーリーガー誕生に地元球団で応援へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-next-sato-teruaki-morishita-shota-ishizuka-yusei-meikyukai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:00:00+09:00</news:publication_date>
+      <news:title>“ネクスト・佐藤輝明”は誰か　藤田平氏は阪神・森下翔太を第一候補に、山本浩二氏は巨人・石塚裕惺の伸びに期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-bluejays-okamoto-kazuma-sixth-taira-kaima-rotation-2027.html</loc>
     <news:news>
       <news:publication>
