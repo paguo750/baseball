@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-npb-released-players-new-teams-2026-offseason.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:00:00+09:00</news:publication_date>
+      <news:title>戦力外・自由契約から年内に新天地を決めた22人まとめ　藤浪晋太郎はオリックス、小園海斗はロッテ、大江竜聖は楽天、直近は12月12日の入江大樹</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-giants-morita-shunya-fighting-face-tanaka.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:00:00+09:00</news:publication_date>
+      <news:title>巨人・森田駿哉、田中将大の「戦う顔」を見習い勝ちパターン定着へ　救援転向で自己最多33登板・12ホールド、来季は50登板が目標</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-fighters-shibata-leo-two-way-switch-every-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柴田獅子、「1年ごとに刀を持ち替える」逆転の二刀流構想　理想の1週間と本塁打より打率を意識する自己分析を語る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-rakuten-fujihira-shoma-samurai-japan-continue.html</loc>
     <news:news>
       <news:publication>
