@@ -424,6 +424,13 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     </div>
   </div>
 
+  <section class="card" id="qg-record-back" hidden style="background:#16283f;color:#ffffff;border:2px solid #c9a227;text-align:center">
+    <p style="font-size:1.2rem;font-weight:800;margin:.2em 0;color:#ffffff">⚾ 試合の途中です</p>
+    <p style="margin:.4em 0 14px;color:#ffffff">成績を見終わったら、元の試合に戻って続きを投げられます。</p>
+    <p style="margin:0"><a href="play.html?resume=1" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;font-size:16px;border:2px solid #8a6d14;border-radius:999px;padding:14px 26px;min-height:48px;box-sizing:border-box;max-width:100%;text-decoration:none">試合に戻って続きを投げる →</a></p>
+    <p style="margin:12px 0 0"><a href="index.html" style="color:#ffd968;font-weight:700">野球クイズのトップへ →</a></p>
+  </section>
+
   <section class="card" id="qg-record-empty" hidden>
     <h2>まだ記録がありません</h2>
     <p>この端末には、まだ投手成績や中断中の試合のデータが保存されていません。「ゲームを始める（はじめから）」で1試合投げると、ここに直近の試合・シーズン・通算の成績が表示されます。途中で中断した試合も、ここで途中状態を確認できます。</p>
@@ -516,6 +523,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
       + item('対戦打者・正解', num(ip.batters) + '人・' + num(ip.correct) + '問正解')
       + '</div>';
     $('qg-record-ip').hidden = false;
+    // 成績ページから試合へ戻る回遊（Ikeda補足2026-12-28）
+    $('qg-record-back').hidden = false;
   }
   if (hasStats || season || career) {
     var html = '';
