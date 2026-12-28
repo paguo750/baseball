@@ -530,9 +530,27 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     } else if (hasStats) {
       html += '<p>直近の試合の成績は、次の試合を投げ終えるとここに表示されます。</p>';
     }
-    if (season) html += '<p><strong>今シーズン（' + lvl(season.level) + '・' + num(season.number || 1) + 'シーズン目）</strong>：' + seasonStats.games + '試合登板</p>';
-    html += statsTable('今シーズンの投手成績（' + lvl(season ? season.level : null) + '）', seasonStats);
-    html += statsTable('通算の投手成績', careerStats);
+    if (ip) {
+      // 試合の途中から別タブで開いた時（Ikeda補足2026-12-28）：この試合／今シーズン／通算をこの試合分込みで出す
+      var liveGame = fill({games:1, wins:0, losses:0, outs:num(ip.totalOuts), runs:num(ip.runs),
+        hits:num(ip.hits), homers:num(ip.homers), walks:num(ip.walks), strikeouts:num(ip.strikeouts),
+        correct:num(ip.correct), batters:num(ip.batters)});
+      function mergedLive(base){
+        var m = fill(JSON.parse(JSON.stringify(base)));
+        m.games += 1; m.outs += liveGame.outs; m.runs += liveGame.runs; m.hits += liveGame.hits;
+        m.homers += liveGame.homers; m.walks += liveGame.walks; m.strikeouts += liveGame.strikeouts;
+        m.correct += liveGame.correct; m.batters += liveGame.batters;
+        return m;
+      }
+      html += statsTable('この試合の投手成績（進行中・' + lvl(ip.level) + '）', liveGame);
+      if (season) html += '<p><strong>今シーズン（' + lvl(season.level) + '・' + num(season.number || 1) + 'シーズン目）</strong>：この試合を含めて' + (seasonStats.games + 1) + '試合登板</p>';
+      html += statsTable('今シーズンの投手成績（この試合含む・' + lvl(season ? season.level : null) + '）', mergedLive(seasonStats));
+      html += statsTable('通算の投手成績（この試合含む）', mergedLive(careerStats));
+    } else {
+      if (season) html += '<p><strong>今シーズン（' + lvl(season.level) + '・' + num(season.number || 1) + 'シーズン目）</strong>：' + seasonStats.games + '試合登板</p>';
+      html += statsTable('今シーズンの投手成績（' + lvl(season ? season.level : null) + '）', seasonStats);
+      html += statsTable('通算の投手成績', careerStats);
+    }
     if (st.bestRuns && typeof st.bestRuns.challenge === 'number') html += '<p>最少失点：' + st.bestRuns.challenge + '失点</p>';
     var titleCounts = {}, titleByLevel = {};
     function countTitles(list){ (list || []).forEach(function(sn){ (sn.awards || []).forEach(function(a){
