@@ -480,8 +480,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
         <p id="qg-verdict"></p>
         <p id="qg-explain"></p>
         <p class="qg-motto-wrap"><a id="qg-link" href="#" target="_blank" rel="noopener">もっと見る →</a></p>
-        <p style="text-align:center;margin:0 0 12px;"><button type="button" id="qg-live-stats-btn" style="background:#16283f;color:#ffffff;border:2px solid #c9a227;border-radius:999px;padding:11px 24px;font-size:15px;font-weight:800;cursor:pointer;min-height:46px;">📊 ここまでの成績を見る</button></p>
-        <div id="qg-live-stats" hidden style="text-align:left;margin:0 0 12px;"></div>
+        <p style="text-align:center;margin:0 0 12px;"><a id="qg-live-stats-btn" href="record.html" target="_blank" rel="noopener" style="display:inline-block;background:#16283f;color:#ffffff;border:2px solid #c9a227;border-radius:999px;padding:11px 24px;font-size:15px;font-weight:800;text-decoration:none;min-height:46px;box-sizing:border-box;">📊 ここまでの成績を見る（別タブ）</a></p>
         <div class="qg-feedback-actions">
           <button type="button" class="qg-quit" id="qg-quit2">中断して保存</button>
           <button type="button" class="quiz-next" id="qg-next">次の打者へ →</button>
@@ -1363,9 +1362,6 @@ window.QGLegend = (function(){
     var gameDone = knockedOut || (inningDone && inning>=INNINGS);
     $('qg-next').textContent = gameDone ? '試合終了・結果を見る →'
       : (inningDone ? (inning+1)+'回の守りへ →' : '次の打者へ →');
-    // 打者ごとに成績表示は閉じた状態から始める
-    $('qg-live-stats').hidden=true;
-    $('qg-live-stats-btn').textContent='📊 ここまでの成績を見る';
     $('qg-feedback').hidden=false;
     renderBoard();
     lastFb = {play:play, playClass:playClass, verdict:v.textContent, verdictClass:v.className, explain:q.explain,
@@ -1773,30 +1769,6 @@ window.QGLegend = (function(){
     gaEv('quiz_game_pause', {mode: modeId, inning: inning});
     window.scrollTo({top:0, behavior:'smooth'});
   }
-  // 打者結果ポップアップの「ここまでの成績」（Ikeda 2026-12-28）：
-  // その試合・そのシーズン・通算（シーズン／通算はこの試合分を合算して表示）
-  $('qg-live-stats-btn').addEventListener('click', function(){
-    var box = $('qg-live-stats');
-    if (!box.hidden) {
-      box.hidden = true;
-      this.textContent = '📊 ここまでの成績を見る';
-      return;
-    }
-    var game = {games:1, wins:0, losses:0, outs:totalOuts, runs:runs, hits:hits, walks:walks, strikeouts:strikeouts};
-    function merged(base){
-      return {games:base.games+1, wins:base.wins, losses:base.losses,
-        outs:base.outs+totalOuts, runs:base.runs+runs, hits:base.hits+hits,
-        walks:(base.walks||0)+walks, strikeouts:base.strikeouts+strikeouts};
-    }
-    box.innerHTML =
-      '<h3>この試合（ここまで・' + levelLabel(gameLevel) + '）</h3>'
-      + '<div class="qg-season-table-wrap"><table class="qg-season-table"><tr><th>投球回</th><th>失点</th><th>防御率</th><th>WHIP</th><th>被安打</th><th>被本塁打</th><th>与四球</th><th>奪三振</th><th>正解</th></tr>'
-      + '<tr><td>' + inningsText(totalOuts) + '</td><td>' + runs + '</td><td>' + eraText(game) + '</td><td>' + whipText(game) + '</td><td>' + hits + '</td><td>' + homers + '</td><td>' + walks + '</td><td>' + strikeouts + '</td><td>' + correct + '／' + batters + '問</td></tr></table></div>'
-      + statsTable('今シーズンの成績（この試合含む・' + levelLabel(st0.season.level || gameLevel) + '・' + seasonPos.number + 'シーズン目）', merged(st0.season.stats))
-      + statsTable('通算成績（この試合含む）', merged(st0.career.stats));
-    box.hidden = false;
-    this.textContent = '📊 成績を閉じる';
-  });
   $('qg-quit').addEventListener('click', doPause);
   $('qg-quit2').addEventListener('click', doPause);
   function saveOnLeave(){
