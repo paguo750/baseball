@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-oix-kuwata-cbo-steals-pitching-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:00:00+09:00</news:publication_date>
+      <news:title>オイシックス・桑田真澄CBO、盗塁40個から135個で初の勝率4割　来季は防御率4.93の投手陣へ「徹底して指導」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-lotte-takabe-center-regain-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・高部瑛斗、今季を「一番ダメなシーズン」と自己評価　背番号0で54試合・打率.229、打撃を全部捨ててセンター奪回へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-orix-sugimoto-anan-baseball-ambassador-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:00:00+09:00</news:publication_date>
+      <news:title>オリックス・杉本裕太郎、初代「野球のまち阿南大使」に就任　故郷・徳島で公開練習と野球教室、両膝痛から通算100本塁打と復活へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-chunichi-vosler-us-scout-bridge-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:00:00+09:00</news:publication_date>
+      <news:title>中日・ボスラー、駐米スカウト転身は「夢」だった　新外国人ウォードらのメディカルチェックにも帯同し、日米の架け橋へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-bs-fuji-samurai-major-leaguers-murakami-ohtani-20261229.html</loc>
     <news:news>
       <news:publication>
