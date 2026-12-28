@@ -1218,7 +1218,14 @@ window.QGLegend = (function(){
         outs+=2; totalOuts+=2; bases[0]=false; isOut=true; play='ゲッツー！ダブルプレー！';
       }
       else if (ms<=T_STRIKEOUT){ outs++; totalOuts++; strikeouts++; isOut=true; play=STRIKEOUT_PLAYS[Math.floor(Math.random()*STRIKEOUT_PLAYS.length)]; }
-      else if (ms<T_SURE_OUT){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+      else if (ms<T_SURE_OUT){
+        // 三振の次に速い帯の判定（Ikeda 2026-12-28。全レベル共通の割合で、
+        // レベル別の上乗せはしない。確率は公開面に出さない）
+        var roll0 = Math.random();
+        if (roll0<0.75){ outs++; totalOuts++; isOut=true; play=OUT_PLAYS[Math.floor(Math.random()*OUT_PLAYS.length)]; }
+        else if (roll0<0.90){ walks++; isWalk=true; scored=advanceWalk(); play='フォアボール…'; }
+        else { hits++; scored=advanceHit(1); play='ヒットを打たれた…'; }
+      }
       else if (ms<T_MID){
         // 少し時間がかかった正解の判定（Ikeda 2026-12-27。全レベル共通の割合で、
         // レベル別の上乗せはしない。確率は公開面に出さない）
