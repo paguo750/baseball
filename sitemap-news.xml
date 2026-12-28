@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-dena-nakagawa-hayate-retirement-batter-conversion-declined.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T13:00:00+09:00</news:publication_date>
+      <news:title>DeNA・中川颯、打者転向の打診を真剣に考えて断念し引退　高校通算26本塁打の打撃センスも「中途半端では野手の方々に失礼」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-ohtani-shohei-mejasp-power-speed-s-rank-first.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T13:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、メジャスピで史上初のパワーS・走力S同時最高ランク　パワーSはマグワイアと2人だけ、走力Sは大谷だけ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-hanshin-kesamaru-yuki-maeda-yugo-stimulus-rookie-of-year.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・今朝丸裕喜、前田悠伍の12勝に刺激を受け3年目ブレーク誓う　「次は自分が10勝ぐらい」「再来年には同級生が入ってくる」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-ohtani-lockout-npb-play-risk-dodgers.html</loc>
     <news:news>
       <news:publication>
