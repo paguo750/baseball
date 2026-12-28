@@ -507,6 +507,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     <p class="qg-title" id="qg-title"></p>
     <p class="quiz-score" id="qg-result-score"></p>
     <p id="qg-result-note" style="text-align:center;"></p>
+    <p id="qg-points-claim" style="text-align:center;margin:14px 0;" hidden><a id="qg-points-claim-link" href="/points/claimed/" style="display:inline-block;background:#c9a227;color:#12283f;font-weight:800;font-size:16px;border:2px solid #8a6d14;border-radius:999px;padding:14px 26px;min-height:48px;box-sizing:border-box;max-width:100%;text-decoration:none;">🎁 ぱぐスタPを受け取る →</a></p>
     <div id="qg-result-season"></div>
     <div class="quiz-actions">
       <a class="quiz-share" href="#" id="qg-share" target="_blank" rel="noopener">結果をXでシェアする</a>
@@ -1578,11 +1579,16 @@ window.QGLegend = (function(){
       // ぱぐスタP：勝ち投手1P・QS1P・HQS1P（試合IDで重複付与防止）
       var qs = totalOuts>=18 && runs<=3;
       var hqs = totalOuts>=21 && runs<=2;
-      var ptsParts = [];
+      var ptsParts = [], ptsAdded = 0, ptsTotal = null;
       if (window.PagustaP && window.PagustaP.awardOnce) {
-        if (result==='win' && window.PagustaP.awardOnce('quiz-win-'+gameId, 1).added) ptsParts.push('勝ち投手1P');
-        if (qs && window.PagustaP.awardOnce('quiz-qs-'+gameId, 1).added) ptsParts.push('QS達成1P');
-        if (hqs && window.PagustaP.awardOnce('quiz-hqs-'+gameId, 1).added) ptsParts.push('HQS達成1P');
+        // ポイントが付いた時は、受け取りページへのリンクを出す（Ikeda 2026-12-28）
+        var award = function(id, label){
+          var res = window.PagustaP.awardOnce(id, 1);
+          if (res.added) { ptsParts.push(label); ptsAdded += res.added; ptsTotal = res.total; }
+        };
+        if (result==='win') award('quiz-win-'+gameId, '勝ち投手1P');
+        if (qs) award('quiz-qs-'+gameId, 'QS達成1P');
+        if (hqs) award('quiz-hqs-'+gameId, 'HQS達成1P');
       }
       st.lastGame = {games:gameStats.games, wins:gameStats.wins, losses:gameStats.losses, draws:gameStats.draws,
         outs:gameStats.outs, runs:gameStats.runs, hits:gameStats.hits, homers:gameStats.homers,
@@ -1628,6 +1634,19 @@ window.QGLegend = (function(){
       }
     }
     $('qg-result-note').textContent = note;
+    // ポイント付与時は受け取りリンクを表示し、受け取りページへ飛ばす
+    var claimBox = $('qg-points-claim');
+    if (claimBox) {
+      if (typeof ptsAdded !== 'undefined' && ptsAdded > 0) {
+        var claimLink = $('qg-points-claim-link');
+        claimLink.textContent = '🎁 ぱぐスタP ' + ptsAdded + 'Pを受け取る →';
+        claimLink.href = '/points/claimed/?added=' + ptsAdded
+          + (ptsTotal !== null ? '&total=' + ptsTotal : '') + '&from=quiz-game';
+        claimBox.hidden = false;
+      } else {
+        claimBox.hidden = true;
+      }
+    }
     // 試合／シーズン／通算の3階層で成績を出す（Ikeda 2026-12-27）。
     // シーズン終了時は終了したシーズンの成績、引退時は引退投手の通算を出す。
     var seasonTable = seasonEnded
