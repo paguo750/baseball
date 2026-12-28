@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-npb-junior-tournament-semifinals-lotte-rakuten-yakult-giants.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:00:00+09:00</news:publication_date>
+      <news:title>NPBジュニアトーナメント、準決勝はロッテJr.対楽天Jr.とヤクルトJr.対巨人Jr.　29日に神宮で準決勝・決勝、ヤクルトは西武に5-0で4強入り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-fukudome-kosuke-mlb-unwritten-rules-homerun-celebration-cap.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:00:00+09:00</news:publication_date>
+      <news:title>福留孝介氏、佐藤輝明・伊藤大海・平良海馬・高橋光成へ「メジャー裏の掟」続編　本塁打で大喜びは報復死球、死球後の帽子取りは「わざとだよ」の合図にも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-28-mlb-puig-bankruptcy-debt-10million-dollars.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:00:00+09:00</news:publication_date>
+      <news:title>元ドジャース・プイグ、自己破産申請で約16億円の負債を告白　メジャーで約84億円稼ぐも「悪いアドバイスをする人間がいて盗みも働かれた」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-28-uehara-koji-sasaki-kazuhiro-iwase-hitoki-closers-greeting.html</loc>
     <news:news>
       <news:publication>
