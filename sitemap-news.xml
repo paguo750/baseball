@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-npb-junior-batteriizu-yasunaga-kotora-127km-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:00:00+09:00</news:publication_date>
+      <news:title>バッテリィズ・エース、126キロでも小6に敗戦　NPBジュニアトーナメントでソフトバンク安永煌虎が127キロ計測し「今のレベルはすごい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hanshin-shimamura-fujikawa-fa-triple-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:00:00+09:00</news:publication_date>
+      <news:title>阪神・嶌村球団本部長、藤川球児監督の手腕は「想像を超えています」　FA3人同時補強は佐藤輝明不在でも「来年も大丈夫」という意思表示</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-orix-active-draft-nakachi-reia-hiroshi-history-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:00:00+09:00</news:publication_date>
+      <news:title>オリックス現役ドラフト5年の明暗、仲地礼亜は中日と実質トレードで獲得　成功例・博志に続けるか、過去の放出組は全員移籍先を退団</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-yoshimura-yusefu-retirement-torunedo-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:00:00+09:00</news:publication_date>
+      <news:title>巨人・吉村優聖歩が22歳で引退決断、トルネード左腕は「今後の財産」　明徳義塾の先輩・代木大和への感謝と1軍届かなかった4年間</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-hanshin-sano-taiyo-aiba-kanta-number45-shizuoka-20261229.html</loc>
     <news:news>
       <news:publication>
