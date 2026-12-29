@@ -653,17 +653,20 @@ window.QGLegend = (function(){
     return '打たれても投げ切る中継ぎ';
   }
   // 味方打線のイニング得点（内部設定。公開面には出さない）
-  function allyInningRuns(){
-    // 味方打線の得点（Ikeda 2026-12-29：平均を保ちつつ無得点の試合を減らす形。数字は公開面に出さない）
-    var r = Math.random();
-    if (r < 0.7200) return 0;
-    if (r < 0.9130) return 1;
-    if (r < 0.9615) return 2;
-    if (r < 0.9805) return 3;
-    if (r < 0.9900) return 4;
-    if (r < 0.9950) return 5;
-    if (r < 0.9980) return 6;
-    return 8;
+  function allyInningRuns(capTotal){
+    // 味方打線の得点（Ikeda 2026-12-29：平均を保ちつつ無得点の試合と
+    // 大量得点の試合を減らす形。味方の合計には上限がある。数字は公開面に出さない）
+    var r = Math.random(), scored;
+    if (r < 0.6800) scored = 0;
+    else if (r < 0.9181) scored = 1;
+    else if (r < 0.9730) scored = 2;
+    else if (r < 0.9900) scored = 3;
+    else if (r < 0.9965) scored = 4;
+    else if (r < 0.9988) scored = 5;
+    else if (r < 0.9996) scored = 6;
+    else scored = 8;
+    if (typeof capTotal === 'number') scored = Math.min(scored, Math.max(0, 12 - capTotal));
+    return scored;
   }
   function emptyStats(){ return {games:0,wins:0,losses:0,draws:0,outs:0,runs:0,hits:0,homers:0,strikeouts:0,correct:0,batters:0,walks:0}; }
   function fillStats(stats){ var e=emptyStats(); for (var k in e) if (typeof stats[k] !== 'number') stats[k]=e[k]; return stats; }
@@ -1372,7 +1375,7 @@ window.QGLegend = (function(){
       if (inning>=INNINGS && allyRuns>runs){
         play += '／9回裏はリードのためなし';
       } else {
-        var ar = allyInningRuns();
+        var ar = allyInningRuns(allyRuns);
         allyRuns += ar;
         play += '／その裏、味方打線が' + ar + '点';
         $('qg-play').textContent = play;
@@ -1423,7 +1426,7 @@ window.QGLegend = (function(){
       finalRuns += rest;
       if ((exitAlly>exitRuns || goAheadInExitBottom) && finalAlly - finalRuns <= 0) leadLost = true;
       if (finalAlly - finalRuns >= 0) comeback = true;
-      var ar0 = allyInningRuns(); finalAlly += ar0;
+      var ar0 = allyInningRuns(finalAlly); finalAlly += ar0;
       if (exitAlly === exitRuns && finalAlly > finalRuns) goAheadInExitBottom = true;
       if ((exitAlly>exitRuns || goAheadInExitBottom) && finalAlly - finalRuns <= 0) leadLost = true;
       if (finalAlly - finalRuns >= 0) comeback = true;
@@ -1432,7 +1435,7 @@ window.QGLegend = (function(){
         if ((exitAlly>exitRuns || goAheadInExitBottom) && finalAlly - finalRuns <= 0) leadLost = true;
         if (finalAlly - finalRuns >= 0) comeback = true;
         if (j>=INNINGS && finalAlly > finalRuns) break; // 9回裏なし
-        finalAlly += allyInningRuns();
+        finalAlly += allyInningRuns(finalAlly);
         if ((exitAlly>exitRuns || goAheadInExitBottom) && finalAlly - finalRuns <= 0) leadLost = true;
         if (finalAlly - finalRuns >= 0) comeback = true;
       }
