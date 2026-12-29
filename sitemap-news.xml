@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-baystars-so-yuma-multiple-positions-aikawa-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宗佑磨、相川監督が複数ポジション起用を示唆　三塁GG4度の名手が本職ベースに二塁・一塁・外野も視野</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-hawks-fujii-koya-tommy-john-156km-comeback-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・藤井皓哉、TJ手術から自己最速156キロ超えへ　ブルペン140キロ超も感覚は6割、小久保監督も復活を宣言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-lions-lamar-hasegawa-shinya-kyoto-training-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:00:00+09:00</news:publication_date>
+      <news:title>西武・ラマル、長谷川信哉と京都で1月自主トレ　左膝手術から復活へ、育成出身の先輩が刻んだ13本塁打のラインを追う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-takahashi-satoshi-chunichi-hoshino-taiwan-20261230.html</loc>
     <news:news>
       <news:publication>
