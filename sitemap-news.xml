@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hanshin-fushimi-sugano-giants-return-alert-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・伏見寅威、巨人復帰の菅野智之を「手ごわい敵」と警戒　東海大時代の先輩、対戦は3打席無安打で伝統の一戦へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hawks-uwasawa-darvish-strikeout-record-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・上沢直之、ダルビッシュ有のNPB通算1250奪三振超え宣言　あと93、最多奪三振と180イニングも目標に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-ohtani-handsome-ranking-yamamoto-clutch-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平、「最もハンサムな選手」6位　山本由伸は「勝負強い選手」4位、米アンケートで日本人2人がランクイン</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-yamamoto-yoshinobu-takeda-cy-young-curve-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・山本由伸、サイ・ヤング賞へ武田一浩氏が「魔球」提言　14勝・防御率2.53でも投票4位、カーブを決め球に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-orix-tobashira-fujinami-catcher-kingdom-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス、戸柱恭孝獲得で“捕手王国”へ　藤浪晋太郎・仲地礼亜ら新戦力で投手陣も激戦、チーム防御率3.96からの巻き返し</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-yakult-geneki-draft-sekine-taiki-expectation-20261229.html</loc>
     <news:news>
       <news:publication>
