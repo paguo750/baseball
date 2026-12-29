@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-norimoto-sugano-rival-40-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:00:00+09:00</news:publication_date>
+      <news:title>巨人・則本昂大、菅野智之の巨人復帰に「ライバル」宣言　2012年ドラフト同期と切磋琢磨し40歳まで現役を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-seibu-pitching-rebuild-nishiguchi-kaino-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:00:00+09:00</news:publication_date>
+      <news:title>西武・西口文也監督、投手陣再編プランを明かす　平良海馬・髙橋光成の穴は新外国人と新人3人、守護神は甲斐野央で勝利の方程式再構築へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-rakuten-yg-yasuda-third-base-regular-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:00:00+09:00</news:publication_date>
+      <news:title>楽天・YG安田、来季は三塁レギュラー挑戦へ　吉井理人監督が内野専任構想、今季72試合・得点圏打率.438の長打力を生かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-baystars-ishida-yutaro-number18-10wins-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:00:00+09:00</news:publication_date>
+      <news:title>DeNA・石田裕太郎、背番号54から18へ変更し2桁勝利へ　相川亮二監督は東克樹に近い存在を期待、今季5勝8敗・防御率2.91</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-pacific-league-roster-slots-olix-rakuten-lotte-fighters-20261229.html</loc>
     <news:news>
       <news:publication>
