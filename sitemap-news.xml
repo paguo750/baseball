@@ -1,6 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-yakult-geneki-draft-sekine-taiki-expectation-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト現役ドラフト組の苦戦、拓也は防御率1.93から13.50、大道温貴は移籍後1登板　関根大気に託す期待と巻き返しの来季</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-lotte-suzuki-shota-best-reliever-still-more-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・鈴木昭汰「まだまだできる」　勝ち試合の8回で自己最多55試合・39HP、最優秀中継ぎ初タイトルから2年連続へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-ohtani-shohei-utley-jordan-jackson-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平は「ジョーダンとマイケル・ジャクソンを合わせて1人」　アトリー氏が日本での人気に驚きを語る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-ishigaki-masami-hitachi-industrial-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00+09:00</news:publication_date>
+      <news:title>元ロッテ・石垣雅海、日立製作所で現役続行を報告　侍ジャパンサポート選出から8か月で戦力外、プロ10年の区切りから都市対抗優勝へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hawks-maeda-yugo-masaki-salary-reward-plan-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍は自己投資、正木智也は道具とトレーニング器具へ　昇給の使い道を庄子雄大・伊藤優輔・川村友斗ら5選手が語る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-cubs-sato-teruaki-2027-projection-murakami-okamoto-20261229.html</loc>
     <news:news>
       <news:publication>
