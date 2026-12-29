@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-lotte-joe-dillon-hitting-coach-most-hated-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:00:00+09:00</news:publication_date>
+      <news:title>ロッテ新任のジョー・ディロン打撃コーチ、山口航輝38本塁打・西川史礁155安打を評価し「リーグで最も嫌な打者にしたい」　個々に合わせた指導を約束</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-chunichi-yamazaki-takeshi-kudo-camp-foundation-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:00:00+09:00</news:publication_date>
+      <news:title>中日・山崎武司打撃コーチ、工藤公康監督の春季キャンプは実戦より下地づくり優先　6年連続Bクラス脱却へ「昭和の野球もいいところ取りで」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-orix-maishima-farm-facility-renovation-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:00:00+09:00</news:publication_date>
+      <news:title>オリックス、舞洲の2軍施設を大幅改修へ　海風で打球が押し戻され打撃フォームが崩れる問題に、外野フェンス前出しと動作解析マシン導入で対応</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-marlins-sasaki-rintaro-iguchi-shoji-advice-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:00:00+09:00</news:publication_date>
+      <news:title>マーリンズ傘下・佐々木麟太郎、初対面の侍ジャパン井口資仁監督を質問攻め　「スイングスピードを上げろ」などMLBで活躍する秘訣を伝授される</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-naruse-yoshihisa-darvish-lotte-despair-20261229.html</loc>
     <news:news>
       <news:publication>
