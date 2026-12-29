@@ -58,6 +58,8 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://baseball.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "野球クイズ", "item": "https://baseball.pug-o.jp/quiz/"}]}</script>
 <style>
+.qg-fold summary { cursor:pointer; font-size:19px; font-weight:700; color:var(--navy); line-height:1.45; padding:4px 0; list-style-position:outside; }
+.qg-fold summary::marker { color:#c9a227; }
 .quiz-progress { background:#f3e9dc; border-radius:999px; height:12px; overflow:hidden; margin:6px 0 4px; }
 .quiz-bar { background:#c0392b; height:12px; }
 .quiz-progress-label { color:#8a7a6a; font-size:.9rem; margin:0 0 10px; }
@@ -481,6 +483,17 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     <p>最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増え、成績にはレベルが残ります。シーズンの途中で解放されても今のシーズンはそのまま続けられ、解放されたレベルは次のシーズンから選べます。</p>
     <h3>ぱぐスタPはもらえますか？</h3>
     <p>勝ち投手になると1P、QS達成で1P、HQS達成で1PのぱぐスタPが付きます。そのほか<a href="/points/missions/">ぱぐスタPミッション</a>の各項目でも受け取れます。</p>
+  </section>
+
+  <section class="card qg-fold">
+    <details>
+    <summary>更新履歴</summary>
+    <ul>
+      <li><b>2026年12月29日</b>：終盤にヒントに頼る投球が続くと、次の回に入る前にピッチャー交代になる形にしました。入口ページに更新履歴を追加しました。</li>
+      <li><b>2026年12月28日</b>：問題の出し方とヒントページの参照箇所をばらして、答えの場所が予測しにくい形にしました。ポイントを獲得したときの受け取り導線と、試合の途中でも成績を見られる導線を追加し、終盤の交代判断を見直しました。</li>
+      <li><b>2026年12月27日</b>：「目指せ！野球知識最強投手」としてリニューアルしました。レベル制（初級・中級・上級）とレジェンドピッチャーのページ、考えて解く問題を追加し、「はじめから」は新しい選手で始まる形にしました。</li>
+    </ul>
+    </details>
   </section>
 
 <script>
