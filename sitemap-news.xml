@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hanshin-tateishi-masahiro-first-homer-41years-shimada-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:00:00+09:00</news:publication_date>
+      <news:title>阪神・立石正広のプロ初本塁打は41年ぶりの再現　新人打者が巨人の新人・竹丸和幸から、1985年嶋田宗彦以来</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hanshin-takahashi-haruto-shizuoka-baseball-class-sawamura-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、静岡の野球教室で沢村賞凱旋　16勝・勝率8割4分2厘の今季から「ふさわしい成績を」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-yamamoto-yoshinobu-contract-3years-praise-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・山本由伸、462億円契約から3年で「見合う価値」と称賛　2025年PS防御率1.45・WS第7戦8アウトが再び脚光</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-sugano-tomoyuki-win-rate-history-20261229.html</loc>
     <news:news>
       <news:publication>
