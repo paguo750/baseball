@@ -1,6 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-samurai-japan-iguchi-shoji-yudai-evaluation-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン・井口資仁監督、ソフトバンク・庄子雄大を「周東に近いくらい速い」と評価　複数ポジションと足で代表の戦力に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-baystars-watarai-ryuki-suzuki-norihiro-batting-title-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00+09:00</news:publication_date>
+      <news:title>DeNA・度会隆輝、鈴木尚典コーチから「首位打者を獲れ」のノルマ　初GG賞で守備も激変し、打率.380目標の4年目へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-urata-shunsuke-tada-shuhei-sprint-training-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・浦田俊輔、陸上100m日本王者・多田修平に弟子入りし50盗塁へ　今季36盗塁のスタート改善に「走りに一目ぼれ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-betts-vesia-phillips-farewell-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・ベッツ、FA移籍のベシアとフィリップスに惜別エール　フィリップスの第一印象は「たいしたことない投手」から厄介な救援へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-white-sox-murakami-munetaka-espn-2027-projection-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00+09:00</news:publication_date>
+      <news:title>ホワイトソックス・村上宗隆、ESPN記者は来季35本塁打からの上積みに慎重　26歳以下169本塁打の若手打線が2027年の明暗を分ける</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-junior-npb-junior-tournament-champion-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T15:00:00+09:00</news:publication_date>
+      <news:title>巨人ジュニア、NPBジュニアトーナメントで12年ぶり4度目の日本一　決勝16-6でロッテジュニアを破り、MVP大野凌駕は大会4本塁打</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-koryo-ob-baseball-clinic-muneyama-kobayashi-ota-20261229.html</loc>
     <news:news>
       <news:publication>
