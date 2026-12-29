@@ -1001,7 +1001,7 @@ window.QGLegend = (function(){
   var wrongEma=(typeof st0.wrongEma==='number'?st0.wrongEma:0.2); // 直近の不正解率の目安（シーズンをまたいで保持）
   var sluggerNow=false, lastSluggerBatter=-99;
   var hintUsed=false; // この打者でヒントページを開いたか（判定に少しだけ反映する）
-  var hintStreak6=0, hintLimit6=false, hintCount7=0; // ヒント使用の記録（Ikeda 2026-12-29、条件の数字は公開面に出さない）
+  var hintStreak6=0, hintLimit6=false, hintCount7=0, hintCount8=0; // ヒント使用の記録（Ikeda 2026-12-29、条件の数字は公開面に出さない）
   var finished=false, lastFb=null, startedDate=todayKey();
   var seasonPos={number:st0.season.number, game:st0.season.stats.games+1};
   if (wantResume) {
@@ -1023,7 +1023,7 @@ window.QGLegend = (function(){
     injuredFlag=!!ip.injured; injuryGames=ip.injuryGames||0; injurySeverity=ip.injurySeverity||'';
     sluggerNow=!!ip.slugger; lastSluggerBatter=(typeof ip.lastSluggerBatter==='number'?ip.lastSluggerBatter:-99);
     hintUsed=!!ip.hintUsed;
-    hintStreak6=ip.hintStreak6||0; hintLimit6=!!ip.hintLimit6; hintCount7=ip.hintCount7||0;
+    hintStreak6=ip.hintStreak6||0; hintLimit6=!!ip.hintLimit6; hintCount7=ip.hintCount7||0; hintCount8=ip.hintCount8||0;
     $('qg-lead').textContent = '続きから再開します（' + levelLabel(gameLevel) + '・' + seasonPos.number + 'シーズン目' + seasonPos.game + '試合目・' + inning + '回表）。';
   }
   function saveProgress(phase, fb){
@@ -1034,7 +1034,7 @@ window.QGLegend = (function(){
       idx:idx, inning:inning, outs:outs, runs:runs, allyRuns:allyRuns, hits:hits, homers:homers,
       correct:correct, batters:batters, strikeouts:strikeouts, totalOuts:totalOuts, walks:walks, bases:bases.slice(),
       inningRuns:inningRuns, inningHits:inningHits, inningBatters:inningBatters, inningRunners:inningRunners, lead9:lead9, segRuns:segRuns.slice(),
-      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, wrongStrain:wrongStrain, wrongEma:wrongEma, injured:injuredFlag, injuryGames:injuryGames, injurySeverity:injurySeverity, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter, hintUsed:hintUsed, hintStreak6:hintStreak6, hintLimit6:hintLimit6, hintCount7:hintCount7,
+      consecutiveWrong:consecutiveWrong, knockedOut:knockedOutFlag, wrongStrain:wrongStrain, wrongEma:wrongEma, injured:injuredFlag, injuryGames:injuryGames, injurySeverity:injurySeverity, slugger:sluggerNow, lastSluggerBatter:lastSluggerBatter, hintUsed:hintUsed, hintStreak6:hintStreak6, hintLimit6:hintLimit6, hintCount7:hintCount7, hintCount8:hintCount8,
       questionKeys:questions.slice(0,160).map(function(q){ return q.id || q.q; }),
       phase:phase || 'question', feedback:fb || null, savedAt:Date.now()};
     save(st);
@@ -1334,6 +1334,7 @@ window.QGLegend = (function(){
       if (hintStreak6>=3) hintLimit6 = true;
     }
     if (inning===7 && hintUsed) hintCount7++;
+    if (inning===8 && hintUsed) hintCount8++;
     inningBatters++; inningRuns += scored;
     var segIdx = inning<=4 ? 0 : (inning<=7 ? 1 : 2);
     segRuns[segIdx] += scored;
@@ -1351,7 +1352,7 @@ window.QGLegend = (function(){
     var leadLimitOut = inning>=INNINGS && lead9!==null && lead9>0 && inningRunners>=lead9;
     if (leadLimitOut) knockedOutFlag = true;
     // ヒント連続使用による交代（Ikeda 2026-12-29）：回が終わった時点で判定し、次の回には入らない。
-    var hintLimitOut = outs>=3 && ((inning===6 && hintLimit6) || (inning===7 && hintCount7>=3));
+    var hintLimitOut = outs>=3 && ((inning===6 && hintLimit6) || (inning===7 && hintCount7>=3) || (inning===8 && hintCount8>=2));
     if (hintLimitOut) knockedOutFlag = true;
     if (scored>0) play += ' ' + scored + '失点';
     var playClass = isHomer ? 'qg-play qg-play-hr' : ((ok && isOut) ? 'qg-play qg-play-out' : 'qg-play qg-play-hit');
