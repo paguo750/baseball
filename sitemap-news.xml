@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-oda-shoki-posting-timing-plan-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T20:00:00+09:00</news:publication_date>
+      <news:title>巨人・織田翔希のメジャー挑戦はいつ、ポスティング容認時期は未約束　90ページ育成プランと大谷翔平・佐々木朗希の5年目移籍が先例</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-cubs-sato-teruaki-mlb-experts-yamamoto-koji-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T20:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明はメジャーで通用するか、山本浩二氏「心配することはない」　藤田平氏は変化球対応を課題に挙げる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-dodgers-ohtani-shohei-charros-mexico-joke-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T20:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平、メキシコ球団チャロスの「入団」画像はジョーク　ジャッジらも登場し米紙USAトゥデイが真相紹介</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-orix-junior-maeda-yugo-draft1-density-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T20:00:00+09:00</news:publication_date>
+      <news:title>オリックスJr.は支配下11/12の異常密度、森友哉・前田悠伍らドラ1が4人　前田悠伍は2017年組からソフトバンク1位でプロ入り</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-npb-junior-batteriizu-yasunaga-kotora-127km-20261229.html</loc>
     <news:news>
       <news:publication>
