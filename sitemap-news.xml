@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-central-league-roster-slots-giants-sugano-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:00:00+09:00</news:publication_date>
+      <news:title>セ・リーグ支配下枠まとめ、巨人は菅野智之復帰でも残り11枠で最多　中日9枠、阪神・DeNA・広島は5枠、ヤクルトは3枠で最少</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-lotte-mouri-kaito-tagawa-training-120innings-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・毛利海大、地元・田川で自主トレ公開し来季120イニング超えを宣言　開幕投手のルーキー年は17試合80回・防御率5.27で体力不足を痛感</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-blue-jays-okamoto-kazuma-nakamura-takeya-okawari-juku-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ・岡本和真、西武・中村剛也の「おかわり塾」は10回目でも卒業せず　「僕にとって原点」と生涯塾生を宣言し岸田行倫・有薗直輝も初参加</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-swallows-kawahira-shinya-draft5-155km-mother-20261230.html</loc>
     <news:news>
       <news:publication>
