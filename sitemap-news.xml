@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-marines-sakakura-shogo-chiba-comment-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・坂倉将吾、地元千葉で「子どもたちの憧れの存在に」　FA移籍コメントで先輩たちへの憧れと打点への決意を語る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-tigers-fujikawa-kyuji-kuraku-kanji-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川球児監督、今年の漢字は「苦楽」　球団史上初の連覇も交流戦6勝12敗と9月7連敗を乗り越えた一年</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-fighters-pitch-clock-vibration-device-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、ピッチクロック対策に18秒ごとの振動機器を検討　バッテリー全員が普段の生活から体内時計を刻む新発想</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-dragons-kudo-kimiyasu-captain-blank-20261230.html</loc>
     <news:news>
       <news:publication>
