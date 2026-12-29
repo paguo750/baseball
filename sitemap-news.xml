@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hanshin-sano-taiyo-aiba-kanta-number45-shizuoka-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:00:00+09:00</news:publication_date>
+      <news:title>阪神・佐野大陽とドラ4相羽寛太、どちらも背番号45で静岡県人会に同席　来季育成の佐野は「旧45番です」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hawks-shuto-ukyo-nomi-atsushi-fastest-runner-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・周東佑京、能見篤史氏が選ぶ俊足ナンバー1　赤星憲広氏と迷って「異次元でしたね」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hiroshima-suekane-shota-nakagawa-keita-hanshin-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:00:00+09:00</news:publication_date>
+      <news:title>広島・末包昇大、同学年・中川圭太の阪神移籍が刺激　東洋大96年世代の仲間と「負けないような成績を」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-seibu-kuriyama-takumi-nakamura-takeya-25years-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:00:00+09:00</news:publication_date>
+      <news:title>西武・栗山巧、25年の現役生活を振り返り盟友・中村剛也への思い　2001年ドラフト同期と「お互いに頑張ってやっていきながら」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-hanshin-tateishi-masahiro-first-homer-41years-shimada-20261229.html</loc>
     <news:news>
       <news:publication>
