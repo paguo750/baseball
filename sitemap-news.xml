@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-pacific-league-roster-slots-olix-rakuten-lotte-fighters-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:00:00+09:00</news:publication_date>
+      <news:title>パ・リーグ支配下枠まとめ、オリックスは残り8枠で最多　楽天・ロッテは残り6枠、日本ハムは残り5枠、戸柱恭孝・甲斐拓也・坂倉将吾らの加入反映</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-lotte-sakakura-kozono-ex-carp-duo-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、坂倉将吾＆小園海斗の「前広島コンビ」が来季の命運握る　チーム打率.236からの打線再建と、純国産打線への期待と不安</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-yoshida-masataka-giants-last-piece-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚、巨人移籍の「ラストピース」説　菅野智之復帰の次は松井秀喜監督が4番の魅力で口説けるか、水面下で動向注視と報道</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-yakult-ikeyama-masuda-shu-three-goals-20261229.html</loc>
     <news:news>
       <news:publication>
