@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-ochiai-hiromitsu-wbc-venezuela-review-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:00:00+09:00</news:publication_date>
+      <news:title>落合博満氏、WBC準々決勝敗退を振り返り「ベネズエラに負けるとは誰も思っていなかった」　世界の進歩と連覇の甘くなさを指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-carp-akiyama-shogo-yokosuka-training-2000hits-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:00:00+09:00</news:publication_date>
+      <news:title>広島・秋山翔吾、地元・横須賀で自主トレ一般公開　日米通算2000安打まであと117本、板山祐太郎と約2時間半</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-yoshida-masataka-redsox-trade-korean-media-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:00:00+09:00</news:publication_date>
+      <news:title>吉田正尚、レッドソックスで年俸1800万ドルの控え転落も　韓国メディアがトレードか放出の厳しい見通しを指摘</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-central-league-roster-slots-giants-sugano-20261230.html</loc>
     <news:news>
       <news:publication>
