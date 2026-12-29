@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-dragons-kudo-kimiyasu-captain-blank-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督、キャプテン制は「白紙」と明言　高橋宏斗・岡林勇希が務めた昨季から一転、村松開人の選手会長就任と春季キャンプで判断へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-fighters-otsuka-ruan-shortstop-breakout-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・大塚瑠晏、遊撃レギュラー筆頭候補に浮上　61試合6本塁打も打率.181が課題、水野達稀の二塁転向で空く座を奈良間・山県と争う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-hawks-fujiwara-haruto-maeda-yugo-breakout-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・藤原大翔、前田悠伍に続くブレイク候補に浮上　最速156キロの育成出身右腕がフォーム改良で高卒4年目の覚醒へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-dragons-rookies-nakanishi-seiki-hanada-asahi-20261230.html</loc>
     <news:news>
       <news:publication>
