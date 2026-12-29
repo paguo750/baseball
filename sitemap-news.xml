@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-takahashi-satoshi-chunichi-hoshino-taiwan-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:00:00+09:00</news:publication_date>
+      <news:title>高橋智氏、日本一翌日の戦力外に「ムカついた」　幻の中日入りと星野仙一氏の謝罪、月70万円の台湾で3か月で引退決断</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-dragons-ukai-kosuke-ward-rival-dh-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:00:00+09:00</news:publication_date>
+      <news:title>中日・鵜飼航丞にマイナー168発ウォードのライバル出現　DH制導入でも板山祐太郎・阿部寿樹と右翼・一塁の出番争い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-baystars-awabara-ryunosuke-weight-loss-retire-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:00:00+09:00</news:publication_date>
+      <news:title>元DeNA・粟飯原龍之介さん、育成落ちで体重90キロから75キロへ　食欲が消えた日々と牧秀悟の自主トレ、21歳で引退を決めた理由</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-fighters-visitor-uniform-nipponham-34years-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:00:00+09:00</news:publication_date>
+      <news:title>日本ハム新ビジターユニホーム、胸の「NIPPONHAM」9文字が34年で消える　青から黒へ、北海道移転24年目に「HOKKAIDO」だけの漆黒へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-marines-sakakura-shogo-chiba-comment-20261230.html</loc>
     <news:news>
       <news:publication>
