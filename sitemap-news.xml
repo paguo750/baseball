@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-naruse-yoshihisa-darvish-lotte-despair-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T22:00:00+09:00</news:publication_date>
+      <news:title>成瀬善久、ロッテ時代にダルビッシュ有との投げ合いで聞いた野手の「今日無理やな」　1-2敗戦の絶望を今江敏晃氏との共演で明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-hawks-yanagita-yuki-matsuda-practice-2000hits-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T22:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐、今もまねするのは松田宣浩の全力練習　新井宏昌氏は通算2000安打まで残り245本の到達に期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-osaka-toin-neo-fujiwara-classmates-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T22:00:00+09:00</news:publication_date>
+      <news:title>中日・根尾昂とロッテ・藤原恭大、大阪桐蔭「同級生会」を報告　2018年春夏連覇世代が集結し横川凱・柿木蓮の姿も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-angels-kikuchi-yusei-iwate-star-trade-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T22:00:00+09:00</news:publication_date>
+      <news:title>エンゼルス・菊池雄星、岩手スター2位で大谷翔平に次ぐ評価　契約最終年のトレード提言も、年俸2100万ドルと復帰後防御率4.17が焦点</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-npb-2027-toshiooko-year-of-sheep-players-20261229.html</loc>
     <news:news>
       <news:publication>
