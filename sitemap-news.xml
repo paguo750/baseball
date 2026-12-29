@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-29-giants-sugano-tomoyuki-win-rate-history-20261229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:00:00+09:00</news:publication_date>
+      <news:title>巨人復帰の菅野智之、NPB通算勝率で歴代3位も視野　136勝74敗・勝率6割4分8厘、規定投球回で2000回到達へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-29-samurai-japan-iguchi-shoji-yudai-evaluation-20261229.html</loc>
     <news:news>
       <news:publication>
