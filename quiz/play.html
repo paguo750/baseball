@@ -57,6 +57,8 @@ body.players-page .pl-entry-sub{margin:8px 0 0;font-size:.92em}
 body.players-page details.pl-sources summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:#12283f}
 </style>
 <style>
+.qg-fold summary { cursor:pointer; font-size:19px; font-weight:700; color:var(--navy); line-height:1.45; padding:4px 0; list-style-position:outside; }
+.qg-fold summary::marker { color:#c9a227; }
 .quiz-progress { background:#f3e9dc; border-radius:999px; height:12px; overflow:hidden; margin:6px 0 4px; }
 .quiz-bar { background:#c0392b; height:12px; }
 .quiz-progress-label { color:#8a7a6a; font-size:.9rem; margin:0 0 10px; }
@@ -652,15 +654,15 @@ window.QGLegend = (function(){
   }
   // 味方打線のイニング得点（内部設定。公開面には出さない）
   function allyInningRuns(){
-    // 味方打線の得点（Ikeda 2026-12-28：平均を引き上げ、分散は大きめのまま）
+    // 味方打線の得点（Ikeda 2026-12-29：平均を引き上げ、分散は大きめのまま。数字は公開面に出さない）
     var r = Math.random();
-    if (r < 0.837) return 0;
-    if (r < 0.901) return 1;
-    if (r < 0.9418) return 2;
-    if (r < 0.9674) return 3;
-    if (r < 0.9825) return 4;
-    if (r < 0.9907) return 5;
-    if (r < 0.9953) return 6;
+    if (r < 0.8138) return 0;
+    if (r < 0.8869) return 1;
+    if (r < 0.9335) return 2;
+    if (r < 0.9628) return 3;
+    if (r < 0.9800) return 4;
+    if (r < 0.9894) return 5;
+    if (r < 0.9946) return 6;
     return 8;
   }
   function emptyStats(){ return {games:0,wins:0,losses:0,draws:0,outs:0,runs:0,hits:0,homers:0,strikeouts:0,correct:0,batters:0,walks:0}; }
