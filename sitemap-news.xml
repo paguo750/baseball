@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-dodgers-quiet-offseason-skubal-holmes-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、スクーバル流出で異例の静かなオフ　唯一のメジャー契約クレイ・ホームズが大谷翔平・山本由伸ら投手陣の「最強の保険」に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-nishida-riku-sasaki-rintaro-nhk-mlb-dream-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:00:00+09:00</news:publication_date>
+      <news:title>ロッキーズ・西田陸浮は村上宗隆との共闘で「夢がかなった」、マーリンズ・佐々木麟太郎は「難しい道をあえて選んだ」　若手日本人メジャーリーガーが決意</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-dodgers-ohtani-two-way-2027-uncertain-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平、来季二刀流の形は「分からない」　消化不良の2026年から10月のポストシーズン中心の設計へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-fighters-shinjo-mannami-opening-squeeze-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、開幕4番・万波中正にスクイズ予告　「相手を騙すには味方から」でリーダーの自己犠牲を求める</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-ireton-samurai-japan-analyst-los-angeles-olympics-20261230.html</loc>
     <news:news>
       <news:publication>
