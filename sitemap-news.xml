@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-samurai-japan-ibata-venezuela-wbc-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン井端弘和監督、WBCベネズエラ戦5-8敗退の敗因は直球　大谷翔平・山本由伸らで5点も「ストレートをはじき返された」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-okada-akinobu-new-year-analysis-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:00:00+09:00</news:publication_date>
+      <news:title>阪神・岡田彰布顧問、大みそかと元日に“岡田節”連発へ　ポスト佐藤輝明・DH制・3連覇のポイントと松井秀喜巨人を語る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-takahashi-haruto-sawamura-revival-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、16勝3敗・防御率1.87で沢村賞の無双シーズン舞台裏　村上頌樹・才木浩人が支えた変則起用と「当たり前のことをできて良かった」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-ishii-takuro-kawai-masahiro-coach-20261231.html</loc>
     <news:news>
       <news:publication>
