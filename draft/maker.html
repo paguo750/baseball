@@ -184,6 +184,15 @@ a.bdm-btn{text-decoration:none;display:inline-flex;align-items:center}
 <p class="bdm-note">5年版は5年分ドラフトして、指名した選手の中からベストナイン（指名打者含む9人）・ローテーション6人・中継ぎ2人・守護神1人の計18人チームを作る本編モードです。</p>
 <h2 id="bdm-year-label">1. 年度を選ぶ</h2>
 <select class="bdm-select" id="bdm-years" aria-label="年度を選ぶ"></select>
+<div id="bdm-split-wrap" hidden>
+<h2>ドラフトの種類を選ぶ</h2>
+<select class="bdm-select" id="bdm-split" aria-label="ドラフトの種類を選ぶ">
+<option value="all">通しでやる（高校生ドラフト→大学・社会人ドラフト→育成ドラフト）</option>
+<option value="high">高校生ドラフトだけ</option>
+<option value="uni">大学・社会人ドラフトだけ</option>
+</select>
+<p class="bdm-note">この年度は高校生ドラフトと大学・社会人ドラフトが分かれて行われていました。どちらかだけを遊ぶことも、通しで遊ぶこともできます。</p>
+</div>
 <h2>2. 球団を選ぶ</h2>
 <select class="bdm-select" id="bdm-teams" aria-label="球団を選ぶ"></select>
 <button class="bdm-btn bdm-start" id="bdm-start" disabled>ドラフト開始</button>
@@ -204,7 +213,7 @@ a.bdm-btn{text-decoration:none;display:inline-flex;align-items:center}
 </div>
 <div id="bdm-records"></div>
 <p class="bdm-note">過去のドラフトを見返したい方は<a href="index.html">ドラフト指名選手データベース</a>へ（<a href="2026.html">2026年</a>／<a href="2025.html">2025年</a>／<a href="2024.html">2024年</a>の指名一覧もあります）。</p>
-<p class="bdm-note">指名の順番は現実の指名順と同じです。支配下指名は「支配下指名終了」、育成指名は「育成指名終了」ボタンを押すまで続けられます（現実の巡数を超えても指名できます。他球団は現実の指名が終わったら選択終了です）。候補は、その年に指名された支配下・育成の全選手です。<span id="bdm-free-note"></span>2011年以前は<a href="../points/shop/">ぱぐスタPショップ</a>で1年分30Pで購入すると年度選択に追加されます（2012年以降は無料。既に遊んだ記録がある年度は購入済みとして表示されます。5年版は範囲内の全年度の購入が必要です）。2004年以前の近鉄・ダイエー・横浜は、それぞれ楽天・ソフトバンク・DeNAの枠で表示します。2005〜2007年は高校生ドラフトと大学生・社会人ドラフトが分かれていたため、高校生1位入札→高校生指名→希望入団枠（2007年は大学・社会人1位入札）→大学・社会人指名→育成指名の順に進みます。選手データはNPB公式のドラフト会議結果等で確認しています。</p>
+<p class="bdm-note">指名の順番は現実の指名順と同じです。支配下指名は「支配下指名終了」、育成指名は「育成指名終了」ボタンを押すまで続けられます（現実の巡数を超えても指名できます。他球団は現実の指名が終わったら選択終了です）。候補は、その年に指名された支配下・育成の全選手です。<span id="bdm-free-note"></span>2011年以前は<a href="../points/shop/">ぱぐスタPショップ</a>で1年分30Pで購入すると年度選択に追加されます（2012年以降は無料。既に遊んだ記録がある年度は購入済みとして表示されます。5年版は範囲内の全年度の購入が必要です）。2004年以前の近鉄・ダイエー・横浜は、それぞれ楽天・ソフトバンク・DeNAの枠で表示します。2005〜2007年は高校生ドラフトと大学・社会人ドラフトが分かれていたため、年度を選ぶと「ドラフトの種類」で高校生ドラフトだけ／大学・社会人ドラフトだけ／通し（高校生1位入札→高校生指名→希望入団枠（2007年は大学・社会人1位入札）→大学・社会人指名→育成指名）を選べます。候補はそのドラフトの区分の選手だけです。選手データはNPB公式のドラフト会議結果等で確認しています。</p>
 </section>
 
 <section class="bdm-card" id="bdm-play" hidden>
@@ -338,7 +347,11 @@ function validSingleResume(r){
   if (!r || typeof r !== "object" || Array.isArray(r)) return false;
   if (!DATA[r.year] || TEAMS.indexOf(r.team) < 0) return false;
   var split = !!(BIDS[r.year] && BIDS[r.year].high);
-  var types = split ? ["bid","main","bid","main","main"] : ["bid","main","main"];
+  if (!(r.splitChoice === undefined || r.splitChoice === "all" ||
+        r.splitChoice === "high" || r.splitChoice === "uni")) return false;
+  var types = !split ? ["bid","main","main"] :
+    (r.splitChoice === "high" || r.splitChoice === "uni")
+      ? ["bid","main"] : ["bid","main","bid","main","main"];
   if (typeof r.phaseIdx !== "number" || r.phaseIdx % 1 !== 0 ||
       r.phaseIdx < 0 || r.phaseIdx >= types.length) return false;
   if (r.phase !== (types[r.phaseIdx] === "bid" ? "first" : "main")) return false;
@@ -401,6 +414,7 @@ if (saveLoadFailed) showSaveWarn("⚠ 以前の記録を読み込めませんで
   "新しい記録として開始します。");
 var year = null, team = null;
 var mode10 = false, decadeYears = [], decadeIdx = 0, decadePicks = [];
+var splitChoice = "all";  // 分離ドラフト年（2005〜2007）の種類：all/high/uni
 var decadeDecided = false;
 var lastResult = null;       // 直近の年結果 {avg, rank}（共有文用）
 var decadeFinalAvg = null;   // 5年版ベストメンバーの平均点（共有文用）
@@ -790,6 +804,11 @@ return '<option value="' + y + '"' + (year===y? ' selected': '') + '>' + label +
       return '<option value="' + t + '"' + (team===t ? ' selected' : '') + '>' + t +
         (done ? ' ★クリア済み' : '') + '</option>';
     }).join("");
+  var splitWrap = $("bdm-split-wrap");
+  if (splitWrap) {
+    splitWrap.hidden = !(!mode10 && year && BIDS[year] && BIDS[year].high);
+    $("bdm-split").value = splitChoice;
+  }
   $("bdm-start").disabled = !(year && team);
   var sr = save.singleResume;
   $("bdm-resume-single").hidden = !sr;
@@ -817,6 +836,9 @@ mode10 = e.target.value === "10"; renderSetup();
 });
 $("bdm-years").addEventListener("change", function(e){
   year = e.target.value || null; renderSetup();
+});
+$("bdm-split").addEventListener("change", function(e){
+  splitChoice = e.target.value || "all"; renderSetup();
 });
 $("bdm-teams").addEventListener("change", function(e){
   team = e.target.value || null; renderSetup();
@@ -936,6 +958,7 @@ function snapshotSingle(){
     logLines: logLines.slice(-30),
     boardOrder: boardOrder.slice(), boardState: copy(boardState),
     mainKind: mainKind, mainRound: mainRound, revealIdx: revealIdx,
+    splitChoice: splitChoice,
     at: new Date().toISOString()
   };
   persist();
@@ -1204,6 +1227,18 @@ function makeRound(kind, num){
 }
 function buildPhaseSeq(){
   if (isSplit()) {
+    // 1年版で種類を選んだ場合はそのドラフトだけ（育成は通しのときだけ）。
+    // 5年版は従来どおり通し。
+    var choice = mode10 ? "all" : splitChoice;
+    if (choice === "high") return [
+      {type: "bid", key: "high", labelBase: "高校1位"},
+      {type: "main", kind: "high", from: 2}
+    ];
+    if (choice === "uni") return [
+      {type: "bid", key: "uni",
+       labelBase: (+year <= 2006 ? "希望入団枠" : "大学・社会人1位")},
+      {type: "main", kind: "uni", from: 2}
+    ];
     return [
       {type: "bid", key: "high", labelBase: "高校1位"},
       {type: "main", kind: "high", from: 2},
@@ -2014,6 +2049,7 @@ logLines = r.logLines.slice();
 boardOrder = r.boardOrder.slice();
 boardState = r.boardState;
 mainKind = r.mainKind; mainRound = r.mainRound; revealIdx = r.revealIdx;
+splitChoice = r.splitChoice || "all";
 phaseSeq = buildPhaseSeq();
 currentRound = phase === "main" ? makeRound(mainKind, mainRound) : null;
 playerPickedThisRound = false; endRequested = false;
