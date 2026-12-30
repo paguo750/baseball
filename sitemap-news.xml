@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-mure-sho-ichiro-suzuki-seiya-draft2-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・ドラフト2位牟禮翔、イチロー氏のキャッチボール指導が原点　鈴木誠也に憧れる天才肌スラッガーがプロのその先を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-carp-ota-hikaru-143-games-video-check-sano-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:00:00+09:00</news:publication_date>
+      <news:title>広島・太田光、143試合フルイニング映像チェック完了　FA加入の正捕手候補がDeNA・佐野恵太へ宣戦布告、対DeNA防御率3.95改善へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-marines-terachi-ryusei-sakakura-shogo-training-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・寺地隆成、FA加入の坂倉将吾へ弟子入り志願　サブロー監督の助言で合同自主トレへ、今季79安打から120安打目標</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-npb-offseason-training-80-groups-maeda-yoshida-20261231.html</loc>
     <news:news>
       <news:publication>
