@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-giants-oda-shoki-age25-wall-yamamoto-sasaki-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:00:00+09:00</news:publication_date>
+      <news:title>巨人・織田翔希、早く活躍するほど「25歳の壁」が悩ましい　山本由伸72億円と佐々木朗希2.5億円、ポスティング譲渡金の差</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-carp-sasaki-tai-weight-training-third-year-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:00:00+09:00</news:publication_date>
+      <news:title>広島・佐々木泰、3年目の来季へ年明けもウェート強化　6月以降出塁率.344・長打率.369、レギュラー確立と長打増を狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-lions-ob-game-kuriyama-nakajima-wada-taipei-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:00:00+09:00</news:publication_date>
+      <news:title>西武OB戦、栗山巧・中島裕之・和田一浩ら8人が新たに参戦　2027年2月28日台北ドームで台湾代表OBと対戦、引退から4か月</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-redsox-yoshida-masataka-no-sense-achievement-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:00:00+09:00</news:publication_date>
+      <news:title>レッドソックス・吉田正尚、メジャー4年目は「達成感はない」　87試合・打率.274・5本塁打、5年契約最終年の来季へアピール誓う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-dodgers-quiet-offseason-skubal-holmes-20261230.html</loc>
     <news:news>
       <news:publication>
