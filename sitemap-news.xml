@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-npb-offseason-training-80-groups-maeda-yoshida-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T05:00:00+09:00</news:publication_date>
+      <news:title>プロ野球合同自主トレ、12月30日時点で約80組　坂本勇人・柳田悠岐組から今永昇太と前田悠伍、吉田正尚と藤原恭大の組まで1月各地で始動</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-ushiro-keisuke-decathlon-temp-coach-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T05:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、陸上十種競技・右代啓祐氏を春キャンプ1軍臨時コーチに招聘検討　8000点突破のレジェンドが名護で主力の走りとパワーを指導か</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-npb-salary-cap-mikitani-softbank-payroll-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T05:00:00+09:00</news:publication_date>
+      <news:title>NPBサラリーキャップ導入案が浮上、楽天・三木谷浩史オーナー中心に議論か　ソフトバンク総年俸81億2000万円、上限45億円試算では36億円削減</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-carp-marines-otani-hikaru-compensation-20261231.html</loc>
     <news:news>
       <news:publication>
