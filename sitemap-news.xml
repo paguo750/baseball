@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-neo-fujiwara-draft-2018-eight-years-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:00:00+09:00</news:publication_date>
+      <news:title>根尾昂・藤原恭大ドラフトから8年、外した5球団の明暗　阪神は近本光司、楽天は辰己涼介を獲得し、巨人・ヤクルト・日本ハムの現在地も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-buffaloes-nakachi-reia-slider-pitch-value-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:00:00+09:00</news:publication_date>
+      <news:title>オリックス・仲地礼亜、現役ドラフト移籍で覚醒なるか　ファームでスライダーの指標が唯一の2桁、奪三振率も5.92から9.19へ上昇</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-redsox-yoshida-masataka-masslive-trade-prediction-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:00:00+09:00</news:publication_date>
+      <news:title>レッドソックス・吉田正尚、移籍候補に再び浮上　地元番記者は毎年のロースター外れ予想を今年も外し、契約最終年の去就に言及</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-giants-oda-shoki-age25-wall-yamamoto-sasaki-20261230.html</loc>
     <news:news>
       <news:publication>
