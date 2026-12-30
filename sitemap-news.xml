@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-baystars-ogata-takato-usa-training-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00+09:00</news:publication_date>
+      <news:title>DeNA・尾形崇斗、単身渡米でつかんだ学び　つても語学もなく英文で問い合わせ、メジャーリーガーの短期キャンプへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-dodgers-ohtani-mexican-league-fake-innocentes-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平のメキシカンリーグ契約発表はフェイク　公式Xの投稿は12月28日「イノセンテスの日」のお遊びだった</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-rangers-imanaga-shota-road-era-espn-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00+09:00</news:publication_date>
+      <news:title>レンジャーズ・今永昇太、ESPNが敵地での苦戦を懸念　過去3季の被本塁打はメジャー最多、球団の敵地防御率は4.99</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-marines-contract-100million-10players-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00+09:00</news:publication_date>
+      <news:title>ロッテ契約更改、1億円プレーヤーが昨オフ5人から倍増の10人に　横山陸人・西川史礁・山口航輝ら6人が新たに大台突破</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-buffaloes-fujinami-shintaro-president-madono-20261230.html</loc>
     <news:news>
       <news:publication>
