@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-tyler-austin-yankees-minor-league-contract-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:00:00+09:00</news:publication_date>
+      <news:title>元DeNA・オースティン、古巣ヤンキースとマイナー契約合意と米報道　昇格なら年俸225万ドル、首位打者の大砲が再出発へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-hawks-active-draft-outgoing-players-fullcount-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク現役ドラフト放出組、大竹耕太郎・水谷瞬ら過去4年全員が新天地で飛躍　加入組は上茶谷大河が年俸倍増</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-eagles-catcher-competition-watabe-kai-horiuchi-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:00:00+09:00</news:publication_date>
+      <news:title>楽天、正捕手争いはドラ1渡部海を軸に吉井監督が示唆　太田光FA移籍後、甲斐拓也・堀内謙伍・萩原義輝と競争</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-swallows-yamada-tetsuto-ikayama-third-base-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・山田哲人、池山監督が4番候補に熱望　今季30試合2本塁打から100試合近く出場と三塁起用も視野</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-baystars-so-yuma-multiple-positions-aikawa-20261230.html</loc>
     <news:news>
       <news:publication>
