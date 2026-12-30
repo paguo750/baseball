@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-ireton-samurai-japan-analyst-los-angeles-olympics-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:00:00+09:00</news:publication_date>
+      <news:title>ウィル・アイアトン氏、侍ジャパン再参戦の可能性　2028年ロス五輪へNPB側が希望、大谷翔平の通訳兼アナリストは前向き</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-eagles-reinforcement-competition-terez-soto-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:00:00+09:00</news:publication_date>
+      <news:title>楽天、残留決定から9日後にソト獲得で一塁・DH争いが激化　テレーズ・ボイト・浅村栄斗ら大砲がひしめく競争に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-sugano-tomoyuki-giants-return-tigers-matchup-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、阪神打線は2024年に本塁打ゼロ　森下翔太14打数5安打・中野拓夢16打数6安打の好相性が攻略の鍵に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-ochiai-hiromitsu-mlb-lockout-salary-cap-20261230.html</loc>
     <news:news>
       <news:publication>
