@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-dodgers-ohtani-shohei-750-rbi-matsui-ichiro-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平、メジャー9年で310本塁打750打点　松井秀喜氏に打点3点届かず、10年目に31打点でイチロー氏の日本選手最多780打点超えへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-hawks-reinforcements-yamamoto-yudai-xu-ruoxi-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク補強の明暗、山本祐大は日本一の救世主で背番号2・5年契約　徐若熙は15億円契約も2勝、中村稔弥・ラトリッジは1年で退団へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-tigers-murakami-saiki-morishita-contract-over-year-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:00:00+09:00</news:publication_date>
+      <news:title>阪神・村上頌樹・才木浩人・森下翔太、契約更改は越年へ　村上・才木は大筋合意、森下も順調と嶌村本部長「年明け強調しなくていい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-hawks-maeda-yugo-2027-keyman-kato-shinichi-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、2027年のキーマンに加藤伸一氏が指名　12勝1敗・防御率2.10の新人王に111回2/3からの長いイニングと変化球精度を期待</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-tyler-austin-yankees-minor-league-contract-20261230.html</loc>
     <news:news>
       <news:publication>
