@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-baystars-miyashita-asahi-kuromatsunai-cheese-gourmet-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:00:00+09:00</news:publication_date>
+      <news:title>DeNA・宮下朝陽、故郷・黒松内町のチーズで球場グルメを熱望　新人71試合8本塁打から来季20本塁打目標、右肩手術のリハビリ経て知名度アップへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-morishita-shota-dh-fujikawa-wallner-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川球児監督、森下翔太のDH起用に含み「用意したぞ」　新助っ人ウォルナーと上林誠知の加入で守備負担を減らし、リーグ3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-buffaloes-kishida-draft-pitchers-starters-espinoza-kuri-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:00:00+09:00</news:publication_date>
+      <news:title>オリックス・岸田護監督、ドラフト投手4人は「全員先発」　故障者続出の先発陣でエスピノーザ13勝・九里亜蓮9勝に続く新顔を求め、開幕投手は白紙</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-mure-sho-ichiro-suzuki-seiya-draft2-20261231.html</loc>
     <news:news>
       <news:publication>
