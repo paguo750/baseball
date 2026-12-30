@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-buffaloes-fujinami-shintaro-president-madono-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:00:00+09:00</news:publication_date>
+      <news:title>オリックス・藤浪晋太郎、馬殿社長が「ポテンシャルは普通じゃない」　宮城・山下・曽谷の肘手術で先発陣の復活役に期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-murakami-munetaka-ishikawa-masanori-future-talk-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:00:00+09:00</news:publication_date>
+      <news:title>村上宗隆「元気に野球ができるのはあと10年ぐらい」　石川雅規氏と将来を語る対談最終回、データより感覚を大切にメジャー2年目へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-cubs-sato-teruaki-right-field-sakamoto-seishiro-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明は右翼で「イキイキ」　阪神・坂本誠志郎が30本塁打30盗塁を期待、リグレーフィールドの風と太陽が守備の壁に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-giants-sugano-tomoyuki-150-innings-kuroda-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:00:00+09:00</news:publication_date>
+      <news:title>巨人・菅野智之、復帰で問われる150投球回　日米3年連続達成も1登板平均は約6.53回から約5.32回へ、黒田博樹の復帰初年度169回2/3が目安</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-dodgers-ohtani-shohei-750-rbi-matsui-ichiro-20261230.html</loc>
     <news:news>
       <news:publication>
