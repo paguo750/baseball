@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-dodgers-ohtani-shohei-psa-card-grading-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T21:00:00+09:00</news:publication_date>
+      <news:title>大谷翔平、カード鑑定48万3030枚で全競技1位　ジョーダン超え、ジャッジの約4.87倍で野球カードの約16％を占有</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-swallows-keyman-yamada-tetsuto-uchiyama-soma-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T21:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト再浮上のキーマンは山田哲人・内山壮真・塩見泰隆ら故障組の復活　吉村貢司郎は被本塁打21本、高橋奎二は防御率4.33</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-baystars-opening-lineup-2027-mune-shugo-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T21:00:00+09:00</news:publication_date>
+      <news:title>DeNA開幕スタメン最速予想、宗佑磨は「恐怖の7番」三塁　エンカーナシオン4番、宮崎敏郎は代打待機の可能性も</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-inaba-haruto-inaba-jump-junior-tournament-20261230.html</loc>
     <news:news>
       <news:publication>
