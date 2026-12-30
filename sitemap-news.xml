@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-tigers-shimamura-sato-teruaki-posting-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:00:00+09:00</news:publication_date>
+      <news:title>阪神・嶌村球団本部長、佐藤輝明ポスティング容認は「周囲の理解しか考えていなかった」　6年で3度優勝と三冠王、藤川監督3年契約の意味</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-buffaloes-prospects-top5-sato-ryugoku-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス逸材トップ5、1位はファーム防御率0.00の佐藤龍月　東松快征・シャピロ・マシュー一郎・杉澤龍・堀柊那が覚醒候補</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-mets-senga-kodai-angels-trade-rumor-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:00:00+09:00</news:publication_date>
+      <news:title>メッツ・千賀滉大にエンゼルス移籍浮上　0勝9敗・防御率7.34から環境一変を米メディア提言、菊池雄星と先発共演なるか</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-baystars-ogata-takato-usa-training-20261230.html</loc>
     <news:news>
       <news:publication>
