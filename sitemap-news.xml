@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-inaba-haruto-inaba-jump-junior-tournament-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T20:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・稲葉篤紀コーチの息子・遥篤が背番号41でNPBジュニア出場　スタンドでは父自ら「稲葉ジャンプ」で応援しファン感動</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-takahashi-hisanori-pitch-clock-abs-warning-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T20:00:00+09:00</news:publication_date>
+      <news:title>高橋尚成氏、日本球界のピッチクロック・ABS導入遅れに危機感　「なんでやんないの」「世界にどんどん取り残される」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-yano-akihiro-central-league-prediction-2027-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T20:00:00+09:00</news:publication_date>
+      <news:title>矢野燿大氏の2027年セ・リーグ順位予想は阪神1位・DeNA2位・巨人3位　中日4位は「悲観的じゃない」、工藤公康監督で4強入りも</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-neo-fujiwara-draft-2018-eight-years-20261230.html</loc>
     <news:news>
       <news:publication>
