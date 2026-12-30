@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-left-field-competition-mizutani-shinjo-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督の左翼争いは約10人の大渋滞　水谷瞬が最有力も清宮幸太郎・郡司裕也・エドポロら候補、固定か日替わり起用か</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-hawks-masaki-tomoya-fourth-batter-kato-shinichi-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・正木智也に4番抜てき提言、加藤伸一氏が「看板選手に育てるなら」　1番で28本塁打59打点から100打点期待、栗原陵矢ら左打線に右の軸</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-baystars-miyashita-asahi-kuromatsunai-cheese-gourmet-20261231.html</loc>
     <news:news>
       <news:publication>
