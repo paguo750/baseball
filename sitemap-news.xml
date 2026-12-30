@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-neo-akira-fujiwara-kyota-osaka-toin-classmates-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:00:00+09:00</news:publication_date>
+      <news:title>根尾昂・藤原恭大ら大阪桐蔭の同級生16人が集結　春夏連覇から8年、横川凱・柿木蓮もそろい「甲子園メンバーがたくさんいる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-giants-sugano-tomoyuki-return-uehara-koji-oda-shoki-number18-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:00:00+09:00</news:publication_date>
+      <news:title>菅野智之の巨人復帰、上原浩治氏は「予想は皆さんできていたのでは」　織田翔希の背番号55と空けた18、ロックアウトが後押し</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-redsox-yoshida-masataka-yamamoto-yoshinobu-first-duel-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:00:00+09:00</news:publication_date>
+      <news:title>レッドソックス・吉田正尚、山本由伸との初対決は3打数無安打で「本当にリーグを代表する投手」　オリックス時代の同僚に脱帽し、契約最終年へ意地</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-dodgers-ohtani-shohei-psa-card-grading-20261230.html</loc>
     <news:news>
       <news:publication>
