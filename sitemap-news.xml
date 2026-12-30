@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-hawks-tagami-sota-retirement-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・田上奏大、24歳で現役引退　難治性疾患と3度の戦力外を乗り越えた6年間、トライアウト経て「やりきった」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-hawks-otsu-ryosuke-heavy-ball-us-training-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・大津亮介、12勝右腕が「軽い球」脱却へ渡米修行　被本塁打19本の課題に体重3キロ増、右肘手術明けで開幕目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-30-fighters-shibata-leo-two-way-third-year-20261230.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T23:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柴田獅子、二刀流3年目の覚醒がリーグ優勝の鍵　投手防御率2.03・打者打率.355、CS一塁先発から飛躍へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-30-neo-akira-fujiwara-kyota-osaka-toin-classmates-20261230.html</loc>
     <news:news>
       <news:publication>
