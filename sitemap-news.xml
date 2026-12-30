@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-ishii-takuro-kawai-masahiro-coach-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T01:00:00+09:00</news:publication_date>
+      <news:title>巨人・石井琢朗コーチ、松井秀喜監督の首脳陣で鍵は川相昌弘氏「ベンチは締まる」　負ければ批判は選手へ向かうと指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-marines-taneichi-ishikawa-revival-five-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T01:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・種市篤暉と石川柊太ら復活期待の5人　アキレス腱断裂で2登板、FA戦士は7年ぶり未勝利から巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-tateishi-masahiro-prospects-five-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T01:00:00+09:00</news:publication_date>
+      <news:title>阪神・立石正広が注目プロスペクト1位、佐藤輝明の穴埋めへ覚醒期待　馬場拓海・榊原七斗・今朝丸裕喜・下村海翔の新世代5人</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-hawks-watanabe-riku-oyama-ryo-practice-20261231.html</loc>
     <news:news>
       <news:publication>
