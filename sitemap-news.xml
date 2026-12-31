@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-npb-2026-last-scenes-central-dh-koshien-lights-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:00:00+09:00</news:publication_date>
+      <news:title>プロ野球、2026年で見納めの風景はセ・リーグ9人野球と甲子園の照明塔　栗山巧・石川雅規の一筋25年引退、2027年からDH制へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-dodgers-ohtani-yamamoto-five-year-postseason-outlook-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平と山本由伸、今後5年のポストシーズン進出展望で2位　米誌はブルワーズ1位、千賀滉大メッツ3位・吉田正尚レッドソックス4位</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-2026-top-news-4-cs-four-losses-fa-triple-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T20:00:00+09:00</news:publication_date>
+      <news:title>阪神2026年10大ニュース4位はCS4連敗からの血の入れ替え　コーチ4人退団、FAトリプル獲得と大砲助っ人でリーグ3連覇へ出直し</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-dodgers-ohtani-shohei-two-way-rest-usage-20261231.html</loc>
     <news:news>
       <news:publication>
