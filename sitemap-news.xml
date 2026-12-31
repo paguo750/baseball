@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-tomita-ryu-akira-softball-team-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:00:00+09:00</news:publication_date>
+      <news:title>巨人戦力外の育成左腕・富田龍、AKIRA軟式野球部で来季プレー　最速151キロ、5年在籍とトライアウトを経て千葉・柏の社会人チームで再出発</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-swallows-sekine-taiki-mexican-league-364-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・関根大気、メキシカンリーグで打率.364のリーグ2位　現役ドラフトでDeNAから移籍、47試合71安打の好調をプレーオフと来季へつなげる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-saiki-hiroto-marriage-pitching-triple-crown-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:00:00+09:00</news:publication_date>
+      <news:title>阪神・才木浩人が結婚、相手は兵庫県出身の年上一般女性　及川雅貴・湯浅京己らに続く虎投手陣のおめでたラッシュ、来季は投手3冠とリーグ3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-2003-generation-next-break-tawa-kyomoto-20270101.html</loc>
     <news:news>
       <news:publication>
