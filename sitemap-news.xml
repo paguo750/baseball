@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-yuasa-marriage-rush-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:00:00+09:00</news:publication_date>
+      <news:title>阪神・湯浅京己が結婚発表で4日間に3人、球界は年の瀬の結婚ラッシュ　石黒佑弥・木下里都・及川雅貴に西武・長谷川信哉と渡部聖弥、ロッテ・田中晴也も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-sugano-oda-opening-pitcher-candidates-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:00:00+09:00</news:publication_date>
+      <news:title>巨人・菅野智之の復帰と織田翔希入団で開幕投手候補は6人以上に　竹丸和幸・井上温大が筆頭、戸郷翔征・山崎伊織・田中将大も競う松井巨人の先発争い</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-2026-top10-7-chikamoto-6-ishii-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:00:00+09:00</news:publication_date>
+      <news:title>阪神2026年10大ニュース7位は近本光司の骨折復活、6位は石井大智のアキレス腱断裂からの310日ぶり復帰　打率.306と連続無失点52で連覇支えた2人</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-mlb-lockout-approval-bonus-285000-20261231.html</loc>
     <news:news>
       <news:publication>
