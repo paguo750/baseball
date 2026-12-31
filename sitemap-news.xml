@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-hagio-masaya-takahashi-yoshinobu-developmental-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:00:00+09:00</news:publication_date>
+      <news:title>巨人・萩尾匡也、自由契約でも残留を選んだ裏に高橋由伸ヘッドコーチの言葉　育成再出発へ「一から頑張ろう」、慶大の大先輩の激励を胸に支配下復帰を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-lions-chano-atsumasa-retirement-opening-lineup-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:00:00+09:00</news:publication_date>
+      <news:title>西武・茶野篤政が現役引退を発表、育成新人の開幕スタメン史上初の快挙から4年　オリックス3年と西武1年を経て「野球界を離れて第二の人生へ」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-shibata-leo-yearly-two-way-most-wins-batting-title-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・柴田獅子、最多勝の翌年は首位打者を狙う「年替わり二刀流」構想　投手専念の年と打者専念の年を分け、来季はプロ初勝利と2桁本塁打へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-padres-suzuki-seiya-contract-breakdown-qo-20261231.html</loc>
     <news:news>
       <news:publication>
