@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-2003-generation-next-break-tawa-kyomoto-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:00:00+09:00</news:publication_date>
+      <news:title>巨人「03年世代」のネクストブレイク候補、田和は新人記録16試合連続無失点　最速154キロの京本・花田や現役ドラフト加入の小森ら若手がずらり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-marines-kozono-kaito-free-agent-contract-takeda-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・小園海斗、自由契約からの移籍で年俸1億円増報道に武田一浩氏が「FAみたい」　首位打者の打撃がパ・リーグで通用するか、守備位置争いも激化</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-morishita-shota-sns-egosearch-quit-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T01:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太、SNSのエゴサは「絶対しない」　守備位置や初球への戦術コメントに「お前何？コーチ？」、143試合でジャブのようにメンタルに来ると告白</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-ohtani-shohei-mexico-charros-april-fools-joke-20270101.html</loc>
     <news:news>
       <news:publication>
