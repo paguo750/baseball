@@ -235,8 +235,10 @@ section.card.next-read h2{font-size:15px;margin-bottom:8px}
 .share-x:hover{background:var(--navy);color:#fff}
 
 /* count guards (2026-11-25): hide small counts until they grow */
-.count-guard{display:none}
-.count-guard.show{display:inline}
+/* Ikeda 2026-12-31: 非表示を延長。日付判定で .show が付いても表示しない。
+   戻す時はこの2行と .rank-pv の display:none を外す。 */
+.count-guard,.count-guard.show{display:none!important}
+.rank-pv{display:none!important}
 .tag-more{margin-top:6px}
 .tag-more summary{display:inline-block;cursor:pointer;border:1px solid var(--line,#d8dee6);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--navy);background:#fff}
 .tag-more[open ] summary{margin-bottom:4px}
