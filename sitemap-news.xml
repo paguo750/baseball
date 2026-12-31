@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-mlb-lockout-approval-bonus-285000-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T17:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウト、機構が全選手に約4560万円の「承認ボーナス」提示　2月1日までの新労使協定締結が条件、総額480億円超も溝は大きく日本人選手の調整にも影響</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-hanshin-2026-top10-tateishi-nishi-iwazada-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T17:00:00+09:00</news:publication_date>
+      <news:title>阪神2026年10大ニュース9位は立石正広の鮮烈デビュー、8位は西勇輝・岩貞祐太の引退　5戦連続安打の新人記録と梅野隆太郎が女房役を務めた引退試合</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-shinjo-errors-nishioka-coach-reyes-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T17:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、来季の課題は「してほしくない時のエラー」　西岡剛コーチ加入で守備改善へ、打線はレイエス3番と4番像も語る</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-hanshin-sato-teruaki-2026-top10-records-20261231.html</loc>
     <news:news>
       <news:publication>
