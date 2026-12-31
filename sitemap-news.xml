@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-orix-espinoza-machado-stay-fujinami-tobashira-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00+09:00</news:publication_date>
+      <news:title>オリックス、宗佑磨・中川圭太流出もエスピノーザ13勝・マチャド35セーブ残留　藤浪晋太郎・戸柱恭孝加入で4年ぶりV奪回へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-carp-sakakura-fa-compensation-tatematsu-yu-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00+09:00</news:publication_date>
+      <news:title>広島・坂倉将吾のFA人的補償候補にロッテ・立松由宇が浮上　捕手・一塁・外野を守れる万能型、二軍91試合で打率.272</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-maru-yoshihiro-sugano-tomoyuki-return-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00+09:00</news:publication_date>
+      <news:title>巨人・丸佳浩、菅野智之の巨人復帰を歓迎「同い年としてうれしい」　軸と柔軟性がすごみ、通算2000安打まであと44</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-released-yano-nakamura-aoyagi-new-year-20261231.html</loc>
     <news:news>
       <news:publication>
