@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-released-yano-nakamura-aoyagi-new-year-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:00:00+09:00</news:publication_date>
+      <news:title>戦力外・矢野雅哉と中村奨吾、青柳晃洋は大みそかも新天地決まらず越年へ　GG賞の名手と通算1058安打、最多勝投手の去就に注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-fan-survey-tateishi-murakami-morishita-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:00:00+09:00</news:publication_date>
+      <news:title>阪神・立石正広、ファンアンケートでブレーク候補264票の断トツ1位　開幕投手予想は村上頌樹305票、4番予想は森下翔太が大山悠輔を16票差で上回る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-hawks-ozeki-yamakawa-comeback-six-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・大関友久と山川穂高ら復活待たれる6人　35％減俸の29歳と打率.178の本塁打王、藤井皓哉・今宮健太・野村勇・柳町達が巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-hagio-masaya-takahashi-yoshinobu-developmental-20261231.html</loc>
     <news:news>
       <news:publication>
