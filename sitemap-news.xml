@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-okamoto-kazuma-murakami-munetaka-new-year-talk-mlb-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T05:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ岡本和真×ホワイトソックス村上宗隆、新春対談でメジャー1年目を振り返る　ともに30本塁打超え、4三振や食生活、2019年侍ジャパンからの仲も明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-hawks-kokubo-jojima-league-4renpa-v10-masaki-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T05:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・小久保裕紀監督「目指すは世界一」、打順は白紙で正木智也の中軸起用も　城島健司CBOはリーグ4連覇から巨人V9超えのV10へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-matsui-hideki-break-the-wall-slogan-4ban-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T05:00:00+09:00</news:publication_date>
+      <news:title>巨人・松井秀喜監督、2027年スローガンは「BREAK THE WALL」　4番は「特別なポジション」、菅野智之復帰と織田翔希入団で3年ぶりV奪回・15年ぶり日本一へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-tsuji-hatsuhiko-defense-positioning-knock-20270101.html</loc>
     <news:news>
       <news:publication>
