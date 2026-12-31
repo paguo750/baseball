@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-padres-suzuki-seiya-contract-breakdown-qo-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:00:00+09:00</news:publication_date>
+      <news:title>パドレス・鈴木誠也、5年総額175億円契約の内訳が判明　カブスのQO約37億円を断り来季年俸は約16億円、2年目から約40億円へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-left-field-competition-mizutani-shinjo-20261231.html</loc>
     <news:news>
       <news:publication>
