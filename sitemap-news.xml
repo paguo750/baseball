@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-takahashi-yoshinobu-head-coach-return-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・高橋由伸ヘッドコーチ「新たな一年の始まりです」　9年ぶりの現場復帰を前に大みそかに感謝をつづる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-takeda-kazuhiro-transfer-market-sugano-oda-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:00:00+09:00</news:publication_date>
+      <news:title>巨人・菅野智之復帰と織田翔希入団でも「盟主ではない」　武田一浩氏が阪神・ソフトバンクとの移籍戦線の明暗を語る</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-2026-top-news-2-league-repeat-championship-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:00:00+09:00</news:publication_date>
+      <news:title>阪神2026年10大ニュース2位は球団史上初のセ・リーグ連覇　巨人との一騎打ちを初めて制し、藤川球児監督は甲子園で7度宙舞う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-dragons-tsuji-hatsuhiko-kudo-kimiyasu-coaching-20261231.html</loc>
     <news:news>
       <news:publication>
