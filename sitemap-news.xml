@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-oda-shoki-roki-plan-first-team-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:00:00+09:00</news:publication_date>
+      <news:title>巨人・織田翔希、1年目は1軍同行の「朗希プラン」浮上　最速157キロ右腕を菅野智之・田中将大の近くで育て、1月スタッフ会議で最終決定へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-dragons-oshima-yohei-takahashi-hiroto-kanemaru-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:00:00+09:00</news:publication_date>
+      <news:title>中日・大島洋平、高橋宏斗と金丸夢斗に「貯金を最低でも10ぐらい」　工藤公康新監督の投手重視へ、大野雄大・柳裕也のベテラン勢にも期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-mizuno-tatsuki-batting-average-tanishige-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・水野達稀、打率.289リーグ6位と58打点で解説陣が絶賛　谷繁元信氏は「スイングが鋭く強くなった」、三塁打と逆方向の打球が武器に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-npb-tryout-45-players-31-decided-20261231.html</loc>
     <news:news>
       <news:publication>
