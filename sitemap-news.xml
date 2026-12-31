@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-marines-2027-championship-fujiwara-nishikawa-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、2027年はリーグ5位から優勝へ　藤原恭大が主将、西川史礁・山口航輝ら若手台頭と坂倉将吾・小園海斗加入で戦力は厚く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-astros-imai-tatsuya-worst-signing-walks-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:00:00+09:00</news:publication_date>
+      <news:title>アストロズ今井達也、米メディアの「ワースト補強3選」入り　76回2/3で51四球、与四球率5.99の制球難がメジャー1年目の課題に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-carp-arai-takahiro-new-year-interview-fans-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:00:00+09:00</news:publication_date>
+      <news:title>広島・新井貴浩監督、新春インタビューで「生まれ変わる」宣言　就任5年目、3年連続Bクラスから球団初FA補強・太田光加入と床田寛樹残留でV奪回へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-okamoto-kazuma-murakami-munetaka-new-year-talk-mlb-20270101.html</loc>
     <news:news>
       <news:publication>
