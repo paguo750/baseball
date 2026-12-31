@@ -773,3 +773,18 @@ details:not([class])[open]>summary::after{content:"閉じる";font-size:.9rem}
   body:not(.top-page) .news-item h3{font-size:16.5px;line-height:1.6}
   body:not(.top-page) .news-item{padding:14px 0 8px}
 }
+
+/* affiliate standard format 2026-12-31 (Ikeda): image+product intro + その他の関連する商品はこちら */
+.affiliate-box .aff-head,.aff-box .aff-head{margin:0 0 6px;color:#333}
+.affiliate-box .aff-pick,.aff-box .aff-pick{display:flex;align-items:center;gap:12px;color:#333}
+.affiliate-box .aff-pick table,.aff-box .aff-pick table{margin:0;background:#fff;color:#333}
+.affiliate-box .aff-reason,.aff-box .aff-reason{margin:4px 0 0;color:#444}
+.affiliate-box .aff-more,.aff-box .aff-more{margin:8px 0 0;font-weight:700;color:#333}
+@media (max-width:640px){
+.affiliate-box,.aff-box{padding:10px 12px;margin:16px 0}
+.affiliate-box .aff-head,.aff-box .aff-head{font-size:13px}
+.affiliate-box .aff-pick,.aff-box .aff-pick{font-size:13px;line-height:1.5;gap:10px}
+.affiliate-box .aff-reason,.aff-box .aff-reason{font-size:12px;line-height:1.5}
+.affiliate-box .aff-more,.aff-box .aff-more{font-size:13px;line-height:1.55}
+.affiliate-box p,.affiliate-box li,.aff-box p{font-size:13px;line-height:1.55}
+}
