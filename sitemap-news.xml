@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-dodgers-ohtani-shohei-two-way-rest-usage-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平、二刀流継続なら登板前後の休養増も　米記者が起用法見直しを示唆、今季は139試合30本塁打・14先発8勝も7月3日が最後の登板に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-dragons-fukunaga-yuki-leadoff-442-plate-appearances-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:00:00+09:00</news:publication_date>
+      <news:title>中日・福永裕基、442打席で規定打席に1打席届かず　高木豊氏・佐伯貴弘氏が「1番で打線が落ち着く」と評価、114試合で打率.280・10本塁打</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-morishita-shota-highest-obp-title-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太、2026年10大ニュース5位は初の最高出塁率タイトル　佐藤輝明との争いを制して出塁率.394、全143試合35本塁打で来季は主軸の中心へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-tigers-yuasa-marriage-rush-20261231.html</loc>
     <news:news>
       <news:publication>
