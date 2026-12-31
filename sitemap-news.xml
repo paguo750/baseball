@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-npb-tryout-45-players-31-decided-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:00:00+09:00</news:publication_date>
+      <news:title>プロ野球トライアウト参加45人の去就、44日で31人が判明　茶野篤政ら12人引退、NPB復活は牧原巧汰・堀岡隼人ら育成5人のみ、矢野雅哉・愛斗は越年へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-padres-darvish-yu-catchball-comeback-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:00:00+09:00</news:publication_date>
+      <news:title>パドレス・ダルビッシュ有、右肘手術からキャッチボール披露「投げるのもぼちぼち」　2026年全休と制限リストを経て、2028年まで契約残る40歳の復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-orix-espinoza-machado-stay-fujinami-tobashira-20261231.html</loc>
     <news:news>
       <news:publication>
