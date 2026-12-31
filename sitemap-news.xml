@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-dragons-tsuji-hatsuhiko-kudo-kimiyasu-coaching-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:00:00+09:00</news:publication_date>
+      <news:title>辻発彦氏、中日・工藤公康監督の厳しい指導に「気にしてくれていると思えるかどうか」　秋季キャンプの走り込み批判へ盟友が持論、落合博満監督の6勤1休も例に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-fighters-newcomers-shimamoto-arihara-nishikawa-kikuchi-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:00:00+09:00</news:publication_date>
+      <news:title>日本ハム新戦力4人の明暗、島本浩也は46登板22ホールドで救援支える　有原航平は7勝9敗・防御率4.44、西川遥輝打率.194・菊地大稀6登板</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-hawks-imamiya-kenta-torigoe-coaching-origin-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・今宮健太、プロ入り当初は鳥越裕介氏の厳しい指導に「うっざ」　キャッチボールから鍛え直されベストナイン4回・ゴールデングラブ5回の遊撃手へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-mlb-taira-ito-takahashi-kona-takeda-outlook-20261231.html</loc>
     <news:news>
       <news:publication>
