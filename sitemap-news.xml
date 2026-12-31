@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-mlb-taira-ito-takahashi-kona-takeda-outlook-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T21:00:00+09:00</news:publication_date>
+      <news:title>平良海馬・伊藤大海・髙橋光成、渡米3投手の明暗を武田一浩氏が展望　平良は5年8000万ドルで「2ケタ勝てる」、髙橋は救援起用に懸念</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-sakamoto-hayato-documentary-pinch-hitter-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T21:00:00+09:00</news:publication_date>
+      <news:title>巨人・坂本勇人、「代打でいいやと思ったら野球をやめる時」　密着特番で明かした67試合出場の悔しさと、38歳でスタメンを目指す準備</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-hanshin-takahashi-haruto-2026-top10-no3-sawamura-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T21:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、2026年10大ニュース3位は沢村賞と最多勝の完全復活　5度の手術から16勝3敗・防御率1.87、伏見寅威との「はるとら」も話題</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-npb-2026-last-scenes-central-dh-koshien-lights-20261231.html</loc>
     <news:news>
       <news:publication>
