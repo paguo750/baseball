@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-swallows-masuda-shu-batting-average-293-ikeda-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T03:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・増田珠、ソフトバンク戦力外から3年で打率.293・リーグ2位　池田親興氏が初の規定打席到達を「他の選手も頑張ろうという気持ちになる」と評価</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-fighters-shinjo-komura-talk-squeeze-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T03:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、2ランスクイズ7回成功の野球観「意表を突かれることは成功する」　小村勝社長との対談で戦力はソフトバンクに劣らないと宣言</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-carp-foreign-players-fabian-montero-tatsumi-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T03:00:00+09:00</news:publication_date>
+      <news:title>広島、助っ人2人の打点は106から79へ減少しリーグ最下位431得点　辰見鴻之介28盗塁の記録と太田光・フェルナンデス加入でAクラス復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-tomita-ryu-akira-softball-team-20270101.html</loc>
     <news:news>
       <news:publication>
