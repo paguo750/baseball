@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-rookie-training-oda-shoki-gtown-january-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00+09:00</news:publication_date>
+      <news:title>巨人・織田翔希の新人合同自主トレは1月12日からGタウンで見学可能　練習開始は午後1時、休養日は15日と20日、育成練習は21日から</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-eagles-opening-lineup-mccusker-soto-kai-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00+09:00</news:publication_date>
+      <news:title>楽天2027年開幕スタメン予想、マッカスカー・テレーズ・ソトの大砲3人並び　甲斐拓也は古巣ソフトバンク戦、浅村栄斗も定位置確約なし</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-buffaloes-opening-lineup-nishikawa-kurebayashi-mori-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00+09:00</news:publication_date>
+      <news:title>オリックス2027年開幕スタメン予想、1番西川龍馬・4番紅林弘太郎・5番森友哉　来田涼斗と新人・春山陽登を抜てき、宗佑磨・中川圭太移籍後の新布陣</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-fighters-rotation-ito-hiromi-cubs-kitayama-tatsu-20270101.html</loc>
     <news:news>
       <news:publication>
