@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tsuji-hatsuhiko-defense-positioning-knock-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T04:00:00+09:00</news:publication_date>
+      <news:title>辻発彦氏、現代野球の守備力低下に「あんな後ろに守ってて、どうなの？」　ゴールデングラブ8度の名二塁手が深いポジショニングとノック不足を指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-diamondbacks-nootbaar-grandfather-yamamoto-sasaki-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T04:00:00+09:00</news:publication_date>
+      <news:title>ダイヤモンドバックス・ヌートバー、亡き祖父への感謝と山本由伸・佐々木朗希の花に感激　今季90試合で打率.239、来季終了後のFAと日本でのプレーにも言及</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-okada-akinobu-sun-tv-new-year-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T04:00:00+09:00</news:publication_date>
+      <news:title>阪神・岡田彰布顧問、サンテレビ特番で初めてのテレビ年越し　佐藤輝明のカブス移籍を語る最中に2027年へ、抱負は体調回復と早大の箱根駅伝</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-swallows-masuda-shu-batting-average-293-ikeda-20270101.html</loc>
     <news:news>
       <news:publication>
