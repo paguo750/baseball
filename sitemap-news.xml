@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-fighters-rotation-ito-hiromi-cubs-kitayama-tatsu-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:00:00+09:00</news:publication_date>
+      <news:title>日本ハム、伊藤大海のカブス移籍で先発陣を再構築　北山亘基13勝・開幕投手達孝太・有原航平に二刀流・柴田獅子ら、新庄剛志監督6年目のV奪回へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-sakamoto-maru-records-2027-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:00:00+09:00</news:publication_date>
+      <news:title>巨人・坂本勇人は2500安打まであと26本、丸佳浩は2000安打まであと44本　大城卓三100本塁打・吉川尚輝1000試合など2027年は松井巨人の記録ラッシュへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-swallows-ikeyama-yamano-okugawa-rotation-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・池山隆寛監督、山野太一・奥川恭伸に続く先発の柱を待望　吉村貢司郎はリーグワースト12敗からの奮起、中村優・西舘ら若手の競争で4年連続Bクラス脱却へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-marines-2027-championship-fujiwara-nishikawa-20270101.html</loc>
     <news:news>
       <news:publication>
