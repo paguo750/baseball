@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2026-12-31-hanshin-sato-teruaki-2026-top10-records-20261231.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:00:00+09:00</news:publication_date>
+      <news:title>阪神・佐藤輝明、2026年10大ニュース10位は夏の記録ラッシュ　本塁打「投手百人斬り」と通算150号、6年目500打点はNPB最速タイ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2026-12-31-giants-oda-shoki-roki-plan-first-team-20261231.html</loc>
     <news:news>
       <news:publication>
