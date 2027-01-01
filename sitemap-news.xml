@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-dodgers-ohtani-shohei-ten-years-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平、メジャー10年目で殿堂入り要件と年金満額へ　50勝＆300本塁打まであと3勝、二刀流運用が焦点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-hawks-maeda-yugo-morishita-rotation-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク先発陣、FA森下暢仁と即戦力ルーキーで超強化　前田悠伍・大津亮介・松本晴の12勝トリオにリーグ4連覇への競争</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-buffaloes-kurebayashi-kotaro-six-pledges-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:00:00+09:00</news:publication_date>
+      <news:title>オリックス・紅林弘太郎、新選手会長で背番号6の「6つの公約」　打率3割・36本塁打・100打点、宮城大弥には「今年は働けよ」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-dragons-yamazaki-takeshi-ukai-ishikawa-20270101.html</loc>
     <news:news>
       <news:publication>
