@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-central-league-ema-murakami-takahashi-saiki-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:00:00+09:00</news:publication_date>
+      <news:title>阪神・村上頌樹は「継続」、高橋遥人は自分超え、才木浩人は沢村賞へ　巨人・石塚裕惺らセ・リーグ選手の2027年新春絵馬まとめ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-carp-shimauchi-sotaro-generation-leader-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:00:00+09:00</news:publication_date>
+      <news:title>広島・島内颯太郎、選手会長2年目は投球でも引っ張る覚悟　12試合登板の昨季からフォーム見直し、太田光・泉圭輔ら同学年世代で巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-2027-lineup-sugano-oda-shoki-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:00:00+09:00</news:publication_date>
+      <news:title>巨人2027年初夢布陣、菅野智之復帰と織田翔希の背番号55が先発陣の目玉　松井秀喜監督の新打線は石塚裕惺・平山功太ら若手が競う</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-year-of-sheep-eight-20270101.html</loc>
     <news:news>
       <news:publication>
