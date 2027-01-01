@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-dragons-ishikawa-takaya-20-homeruns-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:00:00+09:00</news:publication_date>
+      <news:title>中日・石川昂弥、2027年目標は20本塁打・70打点　ドミニカ自主トレでタティスJr.と練習、工藤公康監督の1年目を支えるドラ1へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-giants-sugano-opening-pitcher-candidates-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:00:00+09:00</news:publication_date>
+      <news:title>巨人・菅野智之の復帰で開幕投手候補は8人に　竹丸和幸・井上温大・戸郷翔征らと松井秀喜監督の初陣マウンドを争う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-dodgers-ohtani-10th-year-hall-of-fame-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平、2027年はメジャー10年目で米殿堂入り要件と年金満額へ　50勝・300本塁打まであと3勝、二刀流運用は10月重視へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-dragons-kudo-kimiyasu-henkaku-futsu-20270102.html</loc>
     <news:news>
       <news:publication>
