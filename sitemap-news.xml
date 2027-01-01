@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-hanshin-fujikawa-new-year-daikyo-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川球児監督、正月は比叡山延暦寺でおみくじ「大凶」待ち　相模湾で200キロ級本マグロ釣り計画、自然体でリーグ3連覇へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-chunichi-2027-lineup-kudo-ward-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:00:00+09:00</news:publication_date>
+      <news:title>中日2027年初夢布陣、工藤公康新監督で最下位から逆襲へ　細川成也・サノー・ウォードの中軸と右翼争い、救援陣の立て直しが鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-lotte-sakura-kozono-infield-survival-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:00:00+09:00</news:publication_date>
+      <news:title>ロッテ、坂倉将吾・小園海斗の広島勢ダブル獲得で内野サバイバル　安田尚憲・上田希由翔のドラ1コンビと友杉篤輝ら遊撃争いが正念場へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-bluejays-taira-kaima-data-driven-pitching-20270101.html</loc>
     <news:news>
       <news:publication>
