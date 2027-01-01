@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-marines-farm-kimitsu-ballpark-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:00:00+09:00</news:publication_date>
+      <news:title>ロッテ2軍の君津移転、2027年度に造成工事と施設設計へ着手　約3000席のメイン球場など整備し2030年1月開業、年間経済効果は約19億7000万円の試算</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-bluejays-okamoto-decision-rank-second-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:00:00+09:00</news:publication_date>
+      <news:title>岡本和真の獲得はブルージェイズの2026年の決断で2位評価　156試合33本塁打・92打点、チーム本塁打の約22％を占めたパワーと耐久性を米誌が称賛</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-dodgers-ohtani-best-fa-contract-si-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:00:00+09:00</news:publication_date>
+      <news:title>米誌が大谷翔平の10年7億ドル契約を「最高のFA契約」1位に選出　後払い6億8000万ドルの異例構造も、ドジャース加入3年でbWAR23.2と2度のMVPで正当化</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-ito-ishii-kinami-obata-comeback-20270102.html</loc>
     <news:news>
       <news:publication>
