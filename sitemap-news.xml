@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-yakult-fujisawa-ryosuke-draft1-number23-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・ドラフト1位の藤沢涼介、背番号23で「ヤクルトの顔になれる選手に」　横浜国立大から東京ガスを経て、開幕1軍と新人王を目標に新人合同自主トレへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-hanshin-morishita-shota-okinawa-training-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太、沖縄自主トレで進化した肉体と強烈な打球が話題　昨季35本塁打・出塁率.394、佐藤輝明のカブス移籍で打線の核へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-samurai-japan-iguchi-maki-morishita-premier12-ohtani-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン・井口資仁監督、プレミア12は牧秀悟が打線のキーマンで4番は森下翔太　大谷翔平・山本由伸らメジャー組はロサンゼルス五輪へ「極力出てもらう方向」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-central-league-2027-prediction-hanshin-giants-sugano-20270102.html</loc>
     <news:news>
       <news:publication>
