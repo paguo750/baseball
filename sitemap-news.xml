@@ -1,17 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://baseball.pug-o.jp/news/2027-01-01-austin-yankees-minor-contract-20270101.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ぱぐスタ</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T23:00:00+09:00</news:publication_date>
-      <news:title>元DeNA・オースティン、古巣ヤンキースとマイナー契約　KBO移籍報道は噂に終わり、メジャー昇格なら年俸225万ドルで8年ぶり復帰へ</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-pacific-league-ema-kondo-kojima-nishikawa-20270101.html</loc>
     <news:news>
       <news:publication>
