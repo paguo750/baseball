@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-ishii-reliever-takahashi-gushikawa-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T11:00:00+09:00</news:publication_date>
+      <news:title>阪神・石井大智は2027年もリリーフ起用へ　先発転向方針から切り替え、高橋遥人とともに春季キャンプは具志川スタート</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-samurai-japan-iguchi-premier12-mlb-offer-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T11:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン・井口資仁監督、プレミア12へメジャー組招集も視野　大谷翔平・佐藤輝明らへオファー予定、森下翔太は4番候補</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-matsui-sugano-oda-new-year-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T11:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰に松井秀喜監督「数字以上の好影響」　織田翔希には責任を持って沢村賞投手へ育てる環境づくりを約束</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-baystars-2026-reinforcement-review-20270101.html</loc>
     <news:news>
       <news:publication>
