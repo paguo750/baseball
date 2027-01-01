@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-mlb-2026-top10-japanese-players-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00+09:00</news:publication_date>
+      <news:title>2026年MLB10大ニュース、日本人選手が上位にずらり　村上宗隆35本塁打・岡本和真33本塁打、佐藤輝明はカブスと6年約192億円</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-swallows-ikuyama-takahiro-scoring-position-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・池山隆寛監督、2027年は得点圏打率アップが課題　83本塁打・449得点の打線立て直しへ川端慎吾コーチに期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-okada-akinobu-keyman-chikamoto-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:00:00+09:00</news:publication_date>
+      <news:title>阪神・岡田彰布顧問、3連覇のキーマンは近本光司　新クリーンアップに「3番近本、4番森下翔太、5番大山悠輔」を提唱</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-carp-arai-takahiro-2027-blueprint-20270101.html</loc>
     <news:news>
       <news:publication>
