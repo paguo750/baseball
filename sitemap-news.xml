@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-ito-ishii-kinami-obata-comeback-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:00:00+09:00</news:publication_date>
+      <news:title>阪神・伊藤将司と石井大智、木浪聖也・小幡竜平は復活へ　リーグ連覇の陰で悔しさ残した実力者が3連覇の底上げを担う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-eagles-yoshii-rhito-move-tanaka-kajiya-starter-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:00:00+09:00</news:publication_date>
+      <news:title>楽天・吉井理人監督、2027年は「もう少し動く」　最下位からの逆襲へ田中千晴・加治屋蓮の先発挑戦も、考動するチームづくり</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-hawks-masaki-tomoya-40-homeruns-matsuda-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・正木智也、本塁打王へ「まずは35本、からの40本」　松田宣浩氏の球団右打者記録超えと打球速度190キロ、盗塁1も公約</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-fujikawa-kyuji-dh-cleanup-farm-20270102.html</loc>
     <news:news>
       <news:publication>
