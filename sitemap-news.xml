@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-new-year-maeda-tanaka-fighters-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:00:00+09:00</news:publication_date>
+      <news:title>元日のプロ野球、前田健太は手描き「ひつじ」年賀状で「今年は絶対優勝」　田中将大は里田まいと新年挨拶、日本ハムはエスコンで振る舞い酒</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-cubs-sato-teruaki-shikkari-1706-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明、メジャー1年目の2027年が始動　阪神6年で口癖「しっかり」1706回、アピールから準備・休養へ変わった成長</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-foreign-players-10-record-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:00:00+09:00</news:publication_date>
+      <news:title>阪神、過去最多の助っ人10人体制でリーグ3連覇へ　ウォルナー＆ウィズダムの大砲2人とブレイロックら新外国人6人を獲得</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-dodgers-trade-candidates-lockout-20270101.html</loc>
     <news:news>
       <news:publication>
