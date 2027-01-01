@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-dragons-kudo-kimiyasu-henkaku-futsu-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:00:00+09:00</news:publication_date>
+      <news:title>中日・工藤公康監督、新年の誓いは「変革」と「普通」の浸透　キャンプ初日に走力テスト、3月26日巨人戦の開幕へ意識改革から始める</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-cubs-sato-teruaki-2027-chicago-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明、2027年はシカゴで主役へ　三冠王から6年約191億円、甲子園の浜風で鍛えたフルスイングで世界一を目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-central-league-dh-sano-shigeki-analysis-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:00:00+09:00</news:publication_date>
+      <news:title>セ・リーグDH制導入で有利なのは中日・巨人・DeNA・阪神　佐野慈紀氏が6球団の起用を分析、阪神はウォルナー＆ウィズダム次第</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-carp-arai-takahiro-new-year-interview-higashihama-ota-20270102.html</loc>
     <news:news>
       <news:publication>
