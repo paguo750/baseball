@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-austin-yankees-minor-contract-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T23:00:00+09:00</news:publication_date>
+      <news:title>元DeNA・オースティン、古巣ヤンキースとマイナー契約　KBO移籍報道は噂に終わり、メジャー昇格なら年俸225万ドルで8年ぶり復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-pacific-league-ema-kondo-kojima-nishikawa-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T23:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・近藤健介はOPS1.000超え、西武・小島大河は「優勝」　パ・リーグ選手の2027年新春絵馬まとめ、ロッテ・西川史礁は首位打者へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-mlb-japanese-players-18-record-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T23:00:00+09:00</news:publication_date>
+      <news:title>2027年は史上最多タイ18人の日本人メジャーリーガー　佐藤輝明・平良海馬ら4人が新たにMLB入り、田口麗斗の昇格で最多更新も</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-central-league-ema-murakami-takahashi-saiki-20270101.html</loc>
     <news:news>
       <news:publication>
