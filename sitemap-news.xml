@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-fujikawa-kyuji-dh-cleanup-farm-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川球児監督、新4番構想はDH制で「一番重要な打順が変わる」　佐藤輝明の穴埋めよりファーム改革、次の2年が勝負と新春インタビュー</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-mlb-sato-teruaki-rightfield-hiragi-kaima-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明は右翼でピート・クローアームストロングと日米MVPコンビへ　ブルージェイズ・平良海馬は起爆剤、伊藤大海・高橋光成は単年契約で勝負</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-fighters-mannami-chusei-cleanup-diet-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・万波中正、不動の4番へ10キロ減量　昨季4番で打率.314・5本塁打、105キロから95キロへ絞って11年ぶりリーグ優勝を狙う背番号66</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-dragons-ishikawa-takaya-20-homeruns-20270102.html</loc>
     <news:news>
       <news:publication>
