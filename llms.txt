@@ -12,7 +12,7 @@
 - [球団別記事一覧](https://baseball.pug-o.jp/teams.html): 12球団の記事一覧
 - [参加コーナー](https://baseball.pug-o.jp/join/): 投票・掲示板・マイスタジアム・順位予想の入口
 - [アマチュア野球](https://baseball.pug-o.jp/amateur/): 社会人・大学・高校の最新ニュース・注目選手（ドラフト候補）・試合結果
-- [甲子園の記憶](https://baseball.pug-o.jp/amateur/koukou/koshien/): 春センバツ・夏選手権を年ごとに振り返る（1980〜2026年全年度、優勝校・決勝結果・活躍選手と進路・話題の試合・出典付き）
+- [甲子園の記憶](https://baseball.pug-o.jp/amateur/koukou/koshien/): 春センバツ・夏選手権を年ごとに振り返る（1950〜2026年全年度、優勝校・決勝結果・活躍選手と進路・話題の試合・出典付き）
 - [甲子園 活躍選手の進路と将来のドラフト候補](https://baseball.pug-o.jp/amateur/koukou/koshien/draft-kouho/): まだプロ入りしていない甲子園活躍選手の大学・社会人・高校在学中の進路とドラフト解禁年の目安（出典付き）
 - [選手名鑑](https://baseball.pug-o.jp/players/): 全1,401名収録。各選手ページがその選手のページで、プロフィール・成績（年度別）・年俸推移・経歴・関連ニュース・甲子園出場歴・ドラフト情報を出典付きで集約（ホークス・若手・甲子園活躍選手から順次ページ化）
 - [MLBの日本人選手一覧](https://baseball.pug-o.jp/players/teams/mlb.html): MLB所属の日本人選手（大谷翔平・ダルビッシュ有・菊池雄星・松井裕樹）の所属球団・ポジション一覧
@@ -25,4 +25,5 @@
 - [各シーズンの記録](https://baseball.pug-o.jp/records/seasons/): 1950〜2026年のシーズンごとの順位・タイトル・記録
 - [年度別タイトル受賞者一覧](https://baseball.pug-o.jp/history/titles/years/): 1950〜2026年のMVP・新人王・沢村賞・三冠王・日本一球団と月間MVP（1975年から）
 - [歴代月間MVP一覧](https://baseball.pug-o.jp/history/titles/monthly-mvp.html): 1975〜2026年の月別受賞者（セ1975年・パ1979年開始、1989年から投手・打者部門別）
-- [球団別ドラフト指名履歴](https://baseball.pug-o.jp/draft/teams/): 12球団ごとの歴代1位指名と年度別全指名（収録2005〜2026年、ドラフト制度は1965年開始）
+- [ドラフト指名選手データベース](https://baseball.pug-o.jp/draft/): 年度別指名選手一覧（収録1965〜2026年、ドラフト制度は1965年開始で1950〜1964年は制度なし。逆指名・自由獲得枠など制度変遷の注記と出典付き）
+- [球団別ドラフト指名履歴](https://baseball.pug-o.jp/draft/teams/): 12球団ごとの歴代1位指名と年度別全指名（収録1965〜2026年、旧球団名時代と近鉄も含む）
