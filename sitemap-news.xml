@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-dodgers-sasaki-roki-salary-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T20:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・佐々木朗希、2026年年俸は80万ドルで最低年俸水準　26登板5勝5敗・防御率4.49からメジャー3年目の覚醒へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-samurai-japan-iguchi-hawks-maeda-yugo-premier12-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T20:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン・井口資仁監督、プレミア12へソフトバンク勢の大量招集を示唆　前田悠伍・近藤健介・正木智也ら「全員連れていきたいぐらい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-okoye-rui-retirement-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T20:00:00+09:00</news:publication_date>
+      <news:title>オコエ瑠偉が29歳で現役引退を発表　楽天ドラフト1位から巨人・メキシカンリーグへ、甲子園を沸かせた俊足外野手がユニホームを脱ぐ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-hanshin-fujikawa-new-year-daikyo-20270101.html</loc>
     <news:news>
       <news:publication>
