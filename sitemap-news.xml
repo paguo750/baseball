@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-carp-arai-takahiro-2027-blueprint-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:00:00+09:00</news:publication_date>
+      <news:title>広島・新井貴浩監督、森下暢仁の穴は東浜巨と若手で埋める　フェルナンデス4番・佐々木泰サード固定が理想の布陣</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-cubs-sato-teruaki-suzuki-seiya-junbi-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明、鈴木誠也から受け取った「準備」のバトン　阪神6年の発言記録で2026年は7.4％まで急増</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-swallows-yamano-taichi-slider-wsl-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・山野太一、戦力外から4年で12勝左腕へ　スライダーの失点抑止指標wSL14.7は12球団トップ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-new-year-maeda-tanaka-fighters-20270101.html</loc>
     <news:news>
       <news:publication>
