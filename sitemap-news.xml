@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-bluejays-taira-kaima-data-driven-pitching-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ・平良海馬、「肌感覚は当てにしない」データ主義　最速160キロと低いリリースポイントで高めの直球を貫くメジャー挑戦</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-marines-saburo-pure-domestic-lineup-keymen-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・サブロー監督、2027年は「優勝する」と言い続ける　純国産打線に坂倉将吾・小園海斗が加わり、キーマンは種市篤暉と藤原恭大</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-lions-sumida-chihiro-opening-pitcher-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:00:00+09:00</news:publication_date>
+      <news:title>西武・隅田知一郎、2027年開幕投手に2年越しの指名　西口文也監督「隅田しかいない」、平良海馬・髙橋光成のメジャー移籍で投手陣の柱へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-mlb-2026-top10-japanese-players-20270101.html</loc>
     <news:news>
       <news:publication>
