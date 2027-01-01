@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-central-league-2027-prediction-hanshin-giants-sugano-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T01:00:00+09:00</news:publication_date>
+      <news:title>2027年セ・リーグ順位予想、AERAは阪神3連覇・巨人2位・DeNA3位　菅野智之の巨人復帰と佐藤輝明の穴、立石正広の定着が優勝争いの鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-carp-2027-lineup-sasaki-tai-fernandez-kikuchi-akiyama-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T01:00:00+09:00</news:publication_date>
+      <news:title>広島2027年初夢布陣、佐々木泰3番・フェルナンデス4番で得点力不足解消へ　菊池涼介2000安打まで102本、秋山翔吾は日米通算2000安打まで117本</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-hanshin-2027-lineup-morishita-wallner-wisdom-sato-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T01:00:00+09:00</news:publication_date>
+      <news:title>阪神2027年初夢布陣、佐藤輝明の穴はウォルナー＆ウィズダムと森下翔太で埋める　4番森下・3番DHウォルナーの予想打線、投手陣は高橋遥人・村上頌樹・才木浩人の3本柱</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-npb-batter-records-2027-kikuchi-yanagita-yamakawa-nakamura-20270102.html</loc>
     <news:news>
       <news:publication>
