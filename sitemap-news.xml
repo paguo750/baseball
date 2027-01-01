@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-carp-arai-takahiro-new-year-interview-higashihama-ota-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T03:00:00+09:00</news:publication_date>
+      <news:title>広島・新井貴浩監督、新春インタビューで「生まれ変わってV奪回」　東浜巨と太田光の加入に期待、就任5年目は若さ前面と我慢の先に日本一へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-giants-matsui-hideki-opening-pitcher-sugano-oda-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T03:00:00+09:00</news:publication_date>
+      <news:title>巨人・松井秀喜監督、開幕投手には「相手エースに絶対負けないもの」を要求　菅野智之の巨人復帰と織田翔希入団で先発争いはハイレベルに</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-yakult-2027-dream-lineup-yamada-fujisawa-yamano-okugawa-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T03:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト2027年初夢布陣、村上宗隆の穴は山田哲人4番で埋める　藤沢涼介・佐藤悠太ら外野は大激戦、先発は山野太一12勝と奥川恭伸が軸</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-yakult-fujisawa-ryosuke-draft1-number23-20270102.html</loc>
     <news:news>
       <news:publication>
