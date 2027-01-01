@@ -27,3 +27,6 @@
 - [歴代月間MVP一覧](https://baseball.pug-o.jp/history/titles/monthly-mvp.html): 1975〜2026年の月別受賞者（セ1975年・パ1979年開始、1989年から投手・打者部門別）
 - [ドラフト指名選手データベース](https://baseball.pug-o.jp/draft/): 年度別指名選手一覧（収録1965〜2026年、ドラフト制度は1965年開始で1950〜1964年は制度なし。逆指名・自由獲得枠など制度変遷の注記と出典付き）
 - [球団別ドラフト指名履歴](https://baseball.pug-o.jp/draft/teams/): 12球団ごとの歴代1位指名と年度別全指名（収録1965〜2026年、旧球団名時代と近鉄も含む）
+- [日本シリーズ年度別詳細](https://baseball.pug-o.jp/history/japan-series/): 1950〜2026年全77回、対戦カード・勝敗数・各試合スコア・開催球場・MVP・敢闘選手を年度別に（NPB公式記録）
+- [オールスターゲーム年度別](https://baseball.pug-o.jp/history/all-star/): 1951〜2026年（2020年中止）、開催日・球場・全試合スコア・MVPを年度別に（NPB公式記録）
+- [FA・移籍まとめ](https://baseball.pug-o.jp/transfers/): 1993〜2026年、FA制度開始年から年度別の宣言選手・移籍先・残留（NPB公式公示）
