@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-baystars-2026-reinforcement-review-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:00:00+09:00</news:publication_date>
+      <news:title>DeNA、2026年補強は明暗くっきり　4.7億円デュプランティエら5人が1年で退団、レイノルズ62登板とエンカーナシオン11発は契約延長</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-fushimi-takahashi-dh-new-year-talk-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:00:00+09:00</news:publication_date>
+      <news:title>阪神・伏見寅威×高橋遥人、新春対談でセ・リーグDH制を語る　「淘汰される投手も」、沢村賞左腕は打席への未練も明かす</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-oda-shoki-sugano-ace-image-hiyaku-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:00:00+09:00</news:publication_date>
+      <news:title>巨人・織田翔希、エース像は菅野智之「静かにかっこよく精密に抑える」　1年目のテーマは「飛躍」、理想は完投できる投手</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-takahashi-haruto-samurai-japan-20270101.html</loc>
     <news:news>
       <news:publication>
