@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-year-of-sheep-eight-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:00:00+09:00</news:publication_date>
+      <news:title>阪神の年男は梅野隆太郎・岩崎優・立石正広ら8人　未年生まれのベテランと2003年組がリーグ3連覇へ、佐藤輝明の穴を埋める飛躍に期待</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-swallows-shiomi-nakamura-competition-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト・塩見泰隆と中村悠平、日本一戦士が正念場へ　外野と捕手の競争激化、故障明けのベテランに生き残りを懸けた2027年</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-yamasaki-yasuaki-sugano-pitcher-records-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:00:00+09:00</news:publication_date>
+      <news:title>DeNA・山崎康晃は250セーブと100ホールドまであと4ずつ　菅野智之ら巨人3投手は2000投球回、涌井秀章は3000投球回へ迫る2027年の投手記録</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-dodgers-sasaki-roki-salary-20270101.html</loc>
     <news:news>
       <news:publication>
