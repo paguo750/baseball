@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-takahashi-haruto-samurai-japan-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:00:00+09:00</news:publication_date>
+      <news:title>阪神・高橋遥人、侍ジャパン入りへ「もっとすごい球を」　沢村賞の16勝3敗から10年目は計算できる選手へ、DH制と3連覇に挑む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-sugano-tomoyuki-return-2027-outlook-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:00:00+09:00</news:publication_date>
+      <news:title>菅野智之、巨人復帰で先発陣は盤石へ　日米通算158勝・背番号18の37歳が松井秀喜監督のV奪回と織田翔希へのエース継承を担う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-baystars-azuma-katsuki-opening-pitcher-aikawa-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:00:00+09:00</news:publication_date>
+      <news:title>DeNA・東克樹、2027年開幕投手の最有力候補に　相川亮二監督「信頼は変わらない」、4年連続2桁勝利の12勝から石田裕太郎との競争へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-giants-rookie-training-oda-shoki-gtown-january-20270101.html</loc>
     <news:news>
       <news:publication>
