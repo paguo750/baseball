@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-dragons-yamazaki-takeshi-ukai-ishikawa-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:00:00+09:00</news:publication_date>
+      <news:title>中日・山崎武司コーチ、鵜飼航丞は「飛ばすことでは山川も勝てない」　細川成也は本塁打・打点タイトル、石川昂弥は143試合出場へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-hawks-yanagita-yuki-seven-year-contract-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・柳田悠岐、7年契約は「出口の見えないトンネル」　大減俸と引退の不安を乗り越え38歳で年俸4億8000万円の2年契約へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-baystars-2027-lineup-mune-ise-starter-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:00:00+09:00</news:publication_date>
+      <news:title>DeNA2027年初夢布陣、宗佑磨加入で牧秀悟・エンカーナシオンの中軸に厚み　伊勢大夢は中継ぎエースから先発転向を直訴</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-ishii-reliever-takahashi-gushikawa-20270101.html</loc>
     <news:news>
       <news:publication>
