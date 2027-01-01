@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-dodgers-trade-candidates-lockout-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、ロックアウト明けの放出候補にテオスカー・ヘルナンデスら3人　グラスノーの高額契約と故障歴も米メディアが指摘</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-buffaloes-ota-ryo-third-base-plan-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:00:00+09:00</news:publication_date>
+      <news:title>オリックス・太田椋、三塁転向プランが浮上　宗佑磨のDeNA移籍で空いた三塁を岸田護監督が「可能性もあります」、二塁の若手競争も誘発へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-01-tigers-fujikawa-morishita-shota-keyman-20270101.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川球児監督、2027年のキーマンは森下翔太「暴走するじゃないですか」　工藤泰成・木下里都には走り込み指令、球団初のリーグ3連覇と日本一奪還へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-01-dodgers-ohtani-shohei-ten-years-20270101.html</loc>
     <news:news>
       <news:publication>
