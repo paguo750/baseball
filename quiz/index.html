@@ -127,6 +127,17 @@ body.players-page details.pl-sources summary{min-height:44px;display:flex;align-
 .qg-level-status { margin:9px 2px 0; font-weight:700; color:#2b2126; font-size:.94rem; line-height:1.55; }
 body .hero .qg-level p.qg-level-title { color:#12283f; }
 body .hero .qg-level p.qg-level-status { color:#2b2126; }
+/* 成績表（npbstats参考の表形式。Ikeda 2027-01-02） */
+.qg-stats-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:8px 0 16px; border:1px solid #d8cfc4; border-radius:10px; }
+table.qg-stats-table { border-collapse:collapse; white-space:nowrap; width:100%; font-variant-numeric:tabular-nums; background:#fffdf8; color:#2b2126; }
+table.qg-stats-table th, table.qg-stats-table td { border-bottom:1px solid #e8ddd8; padding:7px 10px; text-align:right; font-size:.93rem; }
+table.qg-stats-table thead th { background:#12283f; color:#fff; font-weight:800; text-align:center; position:sticky; top:0; }
+table.qg-stats-table th:first-child, table.qg-stats-table td:first-child { text-align:left; font-weight:800; position:sticky; left:0; background:#f3e9dc; color:#12283f; }
+table.qg-stats-table thead th:first-child { background:#12283f; color:#fff; }
+table.qg-stats-table tbody tr:nth-child(even) td { background:#faf5ec; }
+table.qg-stats-table tbody tr:nth-child(even) td:first-child { background:#efe3d0; }
+table.qg-stats-table tr.qg-total td { font-weight:900; border-top:2px solid #c9a227; }
+@media (prefers-color-scheme:dark){ table.qg-stats-table{background:#22262d;color:#f2ede3} table.qg-stats-table th:first-child,table.qg-stats-table td:first-child{background:#33302a;color:#f2ede3} table.qg-stats-table tbody tr:nth-child(even) td{background:#282d35} table.qg-stats-table tbody tr:nth-child(even) td:first-child{background:#3a362e} .qg-stats-wrap{border-color:#3a4048} }
 .qg-record-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:10px 0; }
 .qg-record-item { background:#fffdf8; color:#2b2126; border:2px solid #e8ddd8; border-radius:12px; padding:10px 12px; }
 .qg-record-item b { display:block; font-size:1.25rem; color:#12283f; }
@@ -474,7 +485,8 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
   </section>
 
   <section class="card"><h2>野手版も遊べます</h2><p>打者になって打席に立つ<a href="/quiz-batter/">野球クイズ野手版「目指せ！野球知識最強野手」（試作）</a>もあります。問題は共通で、記録は別々に保存されるだし。</p><p><a href="/games/">ゲーム一覧へ →</a></p></section>
-<section class="card">
+
+  <section class="card">
     <h2>よくある質問</h2>
     <h3>「目指せ！野球知識最強投手」はどんなゲームですか？</h3>
     <p>あなたがピッチャーになって、クイズの打者を抑えるゲームです。速く正解するほどアウトにしやすく、時間がかかるほど打たれ方が大きくなりやすくて、不正解は長打（二塁打・三塁打・ホームランのいずれか）。シーズンを通して投げて、シーズン成績と通算成績を積み上げます。問題は全カテゴリからランダムな打順で出ます。</p>
@@ -492,6 +504,7 @@ body .hero .qg-level p.qg-level-status { color:#2b2126; }
     <details>
     <summary>更新履歴</summary>
     <ul>
+      <li><b>2027年1月2日</b>：成績ページを見やすくしました。</li>
       <li><b>2027年1月2日</b>：問題を追加しました。</li>
       <li><b>2027年1月1日</b>：問題を追加しました。</li>
       <li><b>2026年12月31日</b>：公式画像を追加しました。</li>
