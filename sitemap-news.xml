@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-samurai-japan-wbsc-world-ranking-1-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T20:00:00+09:00</news:publication_date>
+      <news:title>侍ジャパン、WBSC世界ランキング1位をキープし2018年から首位維持　6149ポイントも2位チャイニーズ・タイペイとの差は897に縮小、WBC準々決勝敗退が響く</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-hawks-johjima-kenji-v10-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T20:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・城島健司CBO、巨人のV9超え「10連覇」を宣言　球団初のリーグ4連覇は通過点、15歳メキシコ左腕獲得で6・7年先の戦力まで見据える</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-marines-kozono-kaito-welcome-chiba-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T20:00:00+09:00</news:publication_date>
+      <news:title>ロッテ・小園海斗、新年メッセージで「今年から千葉ロッテさんでがんばります」　広島で首位打者の実績を胸に、藤原恭大主将との共闘で再出発へ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-baystars-ise-hiromu-ishidan-3333-20270102.html</loc>
     <news:news>
       <news:publication>
