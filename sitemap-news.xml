@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-baystars-ise-hiromu-ishidan-3333-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T19:00:00+09:00</news:publication_date>
+      <news:title>DeNA・伊勢大夢、地元熊本で「日本一の石段」3333段を3年連続で登り切る　吉野光樹も参加し、先発転向へ下半身強化</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-fighters-reyes-training-dominica-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T19:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・レイエス「誰も俺を止められない」母国ドミニカでムキムキボディーのトレーニング動画公開　大型契約で残留し11年ぶり優勝へ主砲の自覚</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-carp-sato-keisuke-regular-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T19:00:00+09:00</news:publication_date>
+      <news:title>広島・佐藤啓介、レギュラー取りへ「今の自分からは見えない景色を」　昨季70試合・5本塁打から体重98キロへ増量、6日から菊池涼介と合同トレ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-giants-geneki-draft-tanaka-eito-komori-20270102.html</loc>
     <news:news>
       <news:publication>
