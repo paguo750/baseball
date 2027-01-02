@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-eagles-2027-hatsuyume-muneyama-yg-yasuda-tellez-soto-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T17:00:00+09:00</news:publication_date>
+      <news:title>楽天2027年初夢布陣、先発全員2ケタ本塁打の超強力打線も　宗山塁2番・YG安田6番、テレーズとソト加入で破壊力急上昇</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-mlb-japanese-salary-ranking-2027-yamamoto-ohtani-yoshida-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T17:00:00+09:00</news:publication_date>
+      <news:title>日本人メジャーリーガー2027年年俸ランキング、山本由伸41億6000万円が1位で大谷翔平は後払いで16位　吉田正尚28億8000万円、16人総額317億6000万円</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-buffaloes-2027-hatsuyume-ota-kurebayashi-tsunoda-nakai-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T17:00:00+09:00</news:publication_date>
+      <news:title>オリックス2027年初夢布陣、太田椋4番三塁・紅林弘太郎3番遊撃のU-26野手陣　ドラフト1位角田楓斗と2位仲井慎の新人Wローテも</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-marines-2027-hatsuyume-kozono-sakakura-taneichi-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T17:00:00+09:00</news:publication_date>
+      <news:title>ロッテ2027年初夢布陣、小園海斗・坂倉将吾加入で1〜6番が強力に　種市篤暉は開幕投手指名、山口航輝38本塁打と西川史礁最多安打が軸</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-dodgers-ethier-mansion-auction-20270102.html</loc>
     <news:news>
       <news:publication>
