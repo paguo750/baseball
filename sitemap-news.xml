@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-furuta-atsuya-1992-japan-series-kaku-taigen-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T22:00:00+09:00</news:publication_date>
+      <news:title>古田敦也氏、1992年日本シリーズで郭泰源に「あれは打てない」と感動　達川光男のささやき戦術には「うるさいわ！ボケ！」と反撃、野村克也監督の大激怒も回想</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-pacific-pitchers-2027-milestone-records-uwasawa-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T22:00:00+09:00</news:publication_date>
+      <news:title>2027年パ・リーグ投手記録、上沢直之は通算100勝まであと8勝・九里亜蓮は9勝　杉山一樹100セーブまで33、マチャドは14</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-pacific-league-2027-standings-prediction-aera-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T22:00:00+09:00</news:publication_date>
+      <news:title>2027年パ・リーグ順位予想、AERAはソフトバンク優勝・ロッテ2位・西武3位　日本ハムは伊藤大海移籍で4位、楽天5位・オリックス最下位</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-bando-yugo-wedding-first-child-20270102.html</loc>
     <news:news>
       <news:publication>
