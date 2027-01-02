@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-giants-sakamoto-hayato-88-generation-trip-batting-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T15:00:00+09:00</news:publication_date>
+      <news:title>巨人・坂本勇人、打撃改造の助言を受けた「年下の米国プレー選手」を明かす　88年世代旅第4弾が1月3日放送、秋山翔吾・大野雄大・前田健太ら同学年6人</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-ramon-cabrera-retirement-alex-cabrera-son-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T15:00:00+09:00</news:publication_date>
+      <news:title>ラモン・カブレラ現役引退、アレックス・カブレラの長男が17年のプロ生活に幕　荻窪から西武ドームへ通った少年時代、指導者として球界復帰へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-2027-opening-lineup-oyama-wisdom-nakagawa-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T15:00:00+09:00</news:publication_date>
+      <news:title>阪神2027年開幕スタメン予想、4番大山悠輔・5番DHウィズダム・6番中川圭太　佐藤輝明の穴を大型補強組と立石正広・高寺望夢で埋める</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-dragons-ono-yudai-daimonji-2027-sugano-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T15:00:00+09:00</news:publication_date>
+      <news:title>中日・大野雄大、38歳で「アピール大事」大文字山登山で始動　昨季10勝・防御率2.45、巨人復帰の菅野智之との投げ合いへ闘志</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-central-league-batting-title-2027-sato-teruaki-masuda-morishita-20270102.html</loc>
     <news:news>
       <news:publication>
