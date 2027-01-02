@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-eagles-2027-opening-lineup-mccusker-soto-kai-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:00:00+09:00</news:publication_date>
+      <news:title>楽天2027年開幕スタメン予想、マッカスカー4番・テレーズ5番・ソト6番の強力助っ人中軸　甲斐拓也は3月26日ソフトバンク戦でいきなり古巣対決へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-swallows-coming-soon-new-uniform-2001-design-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:00:00+09:00</news:publication_date>
+      <news:title>ヤクルト、元日から2日連続「COMING SOON…」投稿　2001年日本一ユニホームに近いデザイン映り、11年ぶりの新ユニホーム発表か</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-hawks-yamakawa-number81-sugimoto-morihara-comeback-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・山川穂高、背番号81で5度目の本塁打王へ年男の逆襲　オリックス・杉本裕太郎は昨季ノーアーチから、DeNA・森原康平は右肘手術明けの復活目指す</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-lions-2027-opening-lineup-kojima-watanabe-hasegawa-nevin-20270102.html</loc>
     <news:news>
       <news:publication>
