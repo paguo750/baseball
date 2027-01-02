@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-dodgers-ethier-mansion-auction-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T16:00:00+09:00</news:publication_date>
+      <news:title>元ドジャース・イーシアの旧豪邸、約32億6000万円の売値から約12億7000万円で落札　17人入札のオークション、打撃練習場やゴーカート場付き</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-dodgers-happy-new-year-ohtani-yamamoto-sasaki-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T16:00:00+09:00</news:publication_date>
+      <news:title>ドジャース、元日に「Happy New Year!」投稿も大谷翔平・山本由伸・佐々木朗希の写真なし　ロックアウトで球場とロゴ中心、数時間で10万表示超</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-bluejays-taira-kaima-hydra-nickname-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T16:00:00+09:00</news:publication_date>
+      <news:title>ブルージェイズ・平良海馬、新愛称「ハイドラ」でメジャー1年目へ　ボラス代理人が命名、背番号61でサイ・ヤング賞争い目指す</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-sakakibara-nanato-jishutore-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T16:00:00+09:00</news:publication_date>
+      <news:title>阪神ドラフト1位・榊原七斗、自主トレ公開で右足首「順調に回復」　開幕スタメンと新人王へ、7日から新人合同自主練習</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-giants-sakamoto-hayato-88-generation-trip-batting-20270102.html</loc>
     <news:news>
       <news:publication>
