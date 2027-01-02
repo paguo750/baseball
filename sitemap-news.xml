@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-mlb-lockout-scherzer-stanton-veterans-retirement-risk-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:00:00+09:00</news:publication_date>
+      <news:title>MLBロックアウトでシャーザー・スタントンらベテラン15人に引退危機　2027年シーズン消滅なら「最後の打席なし」も米メディア危惧</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-okoye-rui-retirement-2015-draft-first-round-yoshida-imanaga-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:00:00+09:00</news:publication_date>
+      <news:title>オコエ瑠偉の引退で残る2015年ドラフト1位は5人　吉田正尚・今永昇太がメジャーで出世頭、平沢大河は現役ドラフトで復活</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-maekawa-ukyo-left-field-competition-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:00:00+09:00</news:publication_date>
+      <news:title>阪神・前川右京、超積極補強の余波で左翼争いが激化　上林誠知・中川圭太・ウォルナー加入と榊原七斗で大砲候補の出番はどうなる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-padres-suzuki-seiya-686oku-dodgers-sato-teruaki-mlb-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:00:00+09:00</news:publication_date>
+      <news:title>鈴木誠也のパドレス、総額686億円超の大型補強でドジャース1強に待った　佐藤輝明は日米通算200号まで37本、MLB日本人18人の勢力図</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-eagles-2027-opening-lineup-mccusker-soto-kai-20270102.html</loc>
     <news:news>
       <news:publication>
