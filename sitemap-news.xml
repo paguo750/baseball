@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-lions-2027-opening-lineup-kojima-watanabe-hasegawa-nevin-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:00:00+09:00</news:publication_date>
+      <news:title>西武2027年開幕スタメン予想、小島大河・渡部聖弥・長谷川信哉の侍ジャパン組が中軸へ　カナリオ1番、ネビン4番で8年ぶり優勝狙う</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-carp-2027-opening-lineup-fernandez-sasaki-tai-tokoda-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:00:00+09:00</news:publication_date>
+      <news:title>広島2027年開幕スタメン予想、坂倉将吾・小園海斗・ファビアンの295安打32本塁打の穴はフェルナンデス4番DHと佐々木泰3番で埋める</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-fujikawa-kyuji-sakakibara-nanato-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:00:00+09:00</news:publication_date>
+      <news:title>阪神・藤川球児監督、3連覇へ「他球団を見るのは危険」　2・3月は足元固め、ドラフト1位・榊原七斗は右足首リハビリで「じっくり」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-marines-farm-kimitsu-ballpark-20270102.html</loc>
     <news:news>
       <news:publication>
