@@ -68,9 +68,16 @@ main{max-width:860px;margin:0 auto;padding:14px 12px 40px}
 .qg-ceremony{text-align:center;padding:22px 10px;border-radius:16px;background:linear-gradient(135deg,#12283f,#1d4e6b);color:#fff;margin-bottom:14px}
 .qg-ceremony.season{background:linear-gradient(135deg,#7a4a21,#c9a227);color:var(--navy)}
 .qg-ceremony-big{font-size:2rem;font-weight:900;letter-spacing:.1em}
-table.qb-table{border-collapse:collapse;margin:8px 0;white-space:nowrap} .qb-wrap{overflow-x:auto}
-table.qb-table th,table.qb-table td{border:1px solid var(--line);padding:6px 10px;text-align:center}
-table.qb-table th{background:#f3e9dc}
+/* 成績表（npbstats参考の表形式。Ikeda 2027-01-02） */
+.qb-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 16px;border:1px solid #d8cfc4;border-radius:10px}
+table.qb-table{border-collapse:collapse;white-space:nowrap;width:100%;font-variant-numeric:tabular-nums;background:#fffdf8;color:#2b2126}
+table.qb-table th,table.qb-table td{border-bottom:1px solid #e8ddd8;padding:7px 10px;text-align:right;font-size:.93rem}
+table.qb-table thead th{background:#12283f;color:#fff;font-weight:800;text-align:center;position:sticky;top:0}
+table.qb-table th:first-child,table.qb-table td:first-child{text-align:left;font-weight:800;position:sticky;left:0;background:#f3e9dc;color:#12283f}
+table.qb-table thead th:first-child{background:#12283f;color:#fff}
+table.qb-table tbody tr:nth-child(even) td{background:#faf5ec}
+table.qb-table tbody tr:nth-child(even) td:first-child{background:#efe3d0}
+table.qb-table tr.qb-total td{font-weight:900;border-top:2px solid #c9a227}
 #qb-ace{position:fixed;inset:0;z-index:55;display:flex;align-items:center;justify-content:center;pointer-events:none}
 #qb-ace[hidden]{display:none}
 .qb-ace-band{width:120%;padding:18px 10px;text-align:center;background:linear-gradient(90deg,#7f1d1d,#dc2626 30%,#f59e0b 50%,#dc2626 70%,#7f1d1d);color:#fff;font-size:clamp(1.7rem,7vw,2.8rem);font-weight:900;letter-spacing:.14em;transform:rotate(-4deg)}
@@ -86,8 +93,9 @@ table.qb-table th{background:#f3e9dc}
 @media(prefers-color-scheme:dark){body{background:#171a1f;color:#f2ede3}.card{background:#22262d;border-color:#3a4048;color:#f2ede3}
  .quiz-choice{background:#22262d;color:#f2ede3;border-color:#3a4048}.qg-level{background:#22262d;color:#f2ede3}
  .qb-panel{background:#22262d;color:#f2ede3}.qb-actions{background:#22262d}#qb-explain{background:#22262d;color:#f2ede3}
- .qg-stats{background:#2c2a1e;color:#f2ede3} table.qb-table th{background:#33302a;color:#f2ede3}}
+ .qg-stats{background:#2c2a1e;color:#f2ede3} table.qb-table{background:#22262d;color:#f2ede3}table.qb-table th:first-child,table.qb-table td:first-child{background:#33302a;color:#f2ede3}table.qb-table tbody tr:nth-child(even) td{background:#282d35}table.qb-table tbody tr:nth-child(even) td:first-child{background:#3a362e}.qb-wrap{border-color:#3a4048}}
 </style>
+<link rel="prefetch" href="play.html"><link rel="preload" as="script" href="pool-main.js?v=71f018ed18">
 </head>
 <body>
 <header style="background:#12283f;color:#fff;padding:10px 14px"><a href="/" style="color:#fff;font-weight:900;text-decoration:none">ぱぐスタ</a><nav style="display:inline-block;margin-left:14px;font-size:.92rem"><a href="/games/" style="color:#ffd968;margin-right:12px">ゲーム一覧</a><a href="/quiz/" style="color:#ffd968;margin-right:12px">野球クイズ投手版</a><a href="/quiz-batter/" style="color:#ffd968">野球クイズ野手版</a></nav></header>
@@ -134,7 +142,7 @@ table.qb-table th{background:#f3e9dc}
     <p><strong>ぱぐスタPがもらえます。</strong>ホームランや打点でポイントが付きます。</p>
     </details>
     <details><summary style="cursor:pointer;font-weight:800">更新履歴</summary>
-    <ul><li>2027年1月2日：結果の出方を調整しました。</li><li>2027年1月2日：野手版を公開しました。</li></ul></details>
+    <ul><li>2027年1月2日：ゲームの開始を速くしました。</li><li>2027年1月2日：結果の出方を調整しました。</li><li>2027年1月2日：野手版を公開しました。</li></ul></details>
   </section>
 
   <section class="card" id="qb-game" hidden>
@@ -207,7 +215,12 @@ table.qb-table th{background:#f3e9dc}
 <script>
 (function(){
 'use strict';
-var POOL = [];
+var POOL = (function(){
+ var cats=window.__QB_CATS__||[];
+ function dec(rows){return (rows||[]).map(function(r){return{diff:r[0],catTitle:cats[r[1]]||'',q:r[2],choices:r[3],answer:r[4],explain:r[5],link:r[6]}})}
+ var pool=dec(window.__QB_MAIN__);
+ window.__QB_ADD__=function(rows){var add=dec(rows);for(var i=0;i<add.length;i++)pool.push(add[i])};
+ return pool})();
 var KEY = 'pagusta-quiz-batter-v1';
 var SEASON_GAMES = 143, CAREER_SEASONS = 20;
 // 内部の時間区分・判定帯（公開面には出さない。sim_batter.pyで分布確認済み）
@@ -373,6 +386,9 @@ function doKeien(){
  $('qb-keien').hidden=false;
  lastFb={play:'申告敬遠'};saveProgress('feedback',lastFb);save(st)}
 function renderPA(){
+ if(game.level!=='beginner'&&window.__QB_REST_URL__&&!window.__QB_REST_LOADED__){
+  show('qb-game');$('qb-q').textContent='読み込み中…';$('qb-choices').innerHTML='';
+  setTimeout(renderPA,200);return}
  answered=false;hintUsed=false;lastFb=null;
  var ace=game.aceNext;game.aceNext=false;
  current=pickQuestion(game.level,ace);game.used[current.q]=true;
@@ -585,27 +601,31 @@ $('qb-rest').addEventListener('click',function(){
 $('qb-next-game').addEventListener('click',function(){
  if(st.injury&&st.injury.games>0){renderStart();show('qb-start');return}
  startGame(false)});
-function statsTable(label,s){
- var r=rates(s);
- return '<h3>'+esc(label)+'</h3><div class="qb-wrap"><table class="qb-table"><tr><th>試合</th><th>打席</th><th>打数</th><th>安打</th><th>打率</th><th>本塁打</th><th>打点</th><th>盗塁</th><th>出塁率</th><th>OPS</th></tr>'+
- '<tr><td>'+s.g+'</td><td>'+s.pa+'</td><td>'+s.ab+'</td><td>'+s.h+'</td><td>'+fmt3(r.avg)+'</td><td>'+s.hr+'</td><td>'+s.rbi+'</td><td>'+s.sb+'</td><td>'+fmt3(r.obp)+'</td><td>'+fmt3(r.ops)+'</td></tr></table></div>'}
+var BAT_COLS=['区分','試合','打席','打数','安打','打率','本塁打','打点','盗塁','四球','犠飛','三振','塁打','出塁率','長打率','OPS','正解','正解率'];
+function batRow(label,s,cls){var r=rates(s);
+ var cells=[esc(label),s.g,s.pa,s.ab,s.h,fmt3(r.avg),s.hr,s.rbi,s.sb,s.bb,s.sf,s.k,s.tb,fmt3(r.obp),fmt3(r.slg),fmt3(r.ops),s.answered?(s.correct+'／'+s.answered):'-',s.answered?Math.round(s.correct/s.answered*100)+'%':'-'];
+ return '<tr'+(cls?' class="'+cls+'"':'')+'>'+cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}
+function batTable(rows){return '<div class="qb-wrap"><table class="qb-table"><thead><tr>'+BAT_COLS.map(function(c){return '<th>'+c+'</th>'}).join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table></div>'}
+function statsTable(label,s){return '<h3>'+esc(label)+'</h3>'+batTable([batRow(label,s,/通算/.test(label)?'qb-total':'')])}
 function renderRecord(){
- var html=statsTable('今シーズン（'+LEVELS[st.season.level].label+'・'+st.season.number+'シーズン目）',st.season.stats);
- html+=statsTable('通算（今の選手）',st.career.stats);
+ var html='<h3>今シーズン・通算</h3>'+batTable([
+  batRow('今シーズン',st.season.stats,''),
+  batRow('通算',st.career.stats,'qb-total')]);
  if(st.career.seasons.length){
-  html+='<h3>シーズン別</h3><div class="qb-wrap"><table class="qb-table"><tr><th>年</th><th>レベル</th><th>打率</th><th>本塁打</th><th>打点</th><th>盗塁</th><th>OPS</th><th>タイトル</th></tr>';
-  st.career.seasons.forEach(function(sn){var r=rates(sn.stats);
-   html+='<tr><td>'+sn.number+'</td><td>'+LEVELS[sn.level].label+'</td><td>'+fmt3(r.avg)+'</td><td>'+sn.stats.hr+'</td><td>'+sn.stats.rbi+'</td><td>'+sn.stats.sb+'</td><td>'+fmt3(r.ops)+'</td><td>'+esc((sn.titles||[]).join('・')||'—')+'</td></tr>'});
-  html+='</table></div>'}
+  var rows=st.career.seasons.slice().reverse().map(function(sn){
+   return batRow(sn.number+'シーズン目'+((sn.titles||[]).length?'（'+sn.titles.join('・')+'）':''),sn.stats,'')});
+  html+='<h3>シーズン別</h3>'+batTable(rows.slice(0,3));
+  if(rows.length>3)html+='<details class="list-more"><summary>もっと見る（残り'+(rows.length-3)+'シーズン）</summary>'+batTable(rows.slice(3))+'</details>'}
  if(st.retiredCareers.length){
-  html+='<h3>引退した選手</h3>'+st.retiredCareers.map(function(rc){
-   return '<p>'+rc.seasons+'シーズン・通算 '+statsLine(rc.stats)+'</p>'}).join('')}
+  html+='<h3>引退した選手</h3>'+batTable(st.retiredCareers.map(function(rc){
+   return batRow(rc.seasons+'シーズン投げ切った選手'+(rc.retiredAt?'（'+rc.retiredAt+'引退）':''),rc.stats,'qb-total')}))}
  $('qb-record-body').innerHTML=html;show('qb-record')}
 $('qb-record-link').addEventListener('click',function(e){e.preventDefault();renderRecord()});
 $('qb-result-record').addEventListener('click',function(e){e.preventDefault();renderRecord()});
 $('qb-record-back').addEventListener('click',function(e){e.preventDefault();renderStart();show('qb-start')});
 window.addEventListener('pagehide',function(){if(game&&!game.finished&&!$('qb-game').hidden)saveProgress(answered?'feedback':'question',lastFb)});
 renderStart();show('qb-start');
+if(window.__QB_REST_URL__){var rs=document.createElement('script');rs.src=window.__QB_REST_URL__;rs.async=true;document.head.appendChild(rs)}
 })();
 </script>
 <footer style="max-width:860px;margin:0 auto;padding:0 12px 36px;line-height:1.9"><p><a href="/quiz-batter/">野球クイズ野手版の入口</a>／<a href="/quiz/">野球クイズ投手版「目指せ！野球知識最強投手」</a>／<a href="/games/">ゲーム一覧</a>／<a href="/points/">ぱぐスタP</a>／<a href="/records/rankings/">歴代記録ランキング</a>／<a href="/">ぱぐスタ トップ</a></p><p>© 2026 ぱぐお（ぱぐのしっぽ）／無断転載・複製禁止</p></footer><script src="/mission-log.js" defer></script>
@@ -618,6 +638,7 @@ renderStart();show('qb-start');
   if(mode==='index'&&(t.id==='qb-new'||t.id==='qb-continue')){
    e.preventDefault();e.stopPropagation();
    if(t.id==='qb-new'&&!confirm('新しい選手ではじめから遊びますか？\n今の選手の記録は残りますが、進行中の試合・シーズンは終わり、新しい選手で1シーズン目から始まります。'))return;
+   t.innerHTML='⚾ 読み込み中…<small>問題を用意しています</small>';t.disabled=true;
    location.href='play.html?'+(t.id==='qb-new'?'new=1':'continue=1');}
   else if(t.id==='qb-record-link'||t.id==='qb-result-record'){
    if(mode!=='record'){e.preventDefault();e.stopPropagation();location.href='record.html';}}
