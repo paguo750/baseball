@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-03-giants-2027-sheep-year-7-championship-63-1967-20270103.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-03T02:00:00+09:00</news:publication_date>
+      <news:title>巨人の2027年はひつじ年で下1ケタ「7」、過去8度で5度優勝の約63％　1967年V9・日本一から60年、松井秀喜監督で3年ぶりリーグVへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-03-giants-togo-shosei-matsui-douage-maru-nakayama-20270103.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-03T02:00:00+09:00</news:publication_date>
+      <news:title>巨人・戸郷翔征、松井秀喜監督を「胴上げするために」復活誓う　直近2年13勝から開幕投手狙い、丸佳浩・中山礼都も外野争いへ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-03-giants-matsui-hideki-godzilla-effect-camp-68153-curry-20270103.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-03T02:00:00+09:00</news:publication_date>
+      <news:title>巨人・松井秀喜監督の「ゴジラ効果」、秋季キャンプ延べ6万8153人で前年比約3倍　織田翔希入団に松井家秘伝カレー受注10倍まで波及</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-03-sasaki-kazuhiro-velocity-injury-ligament-meikyukai-20270103.html</loc>
     <news:news>
       <news:publication>
