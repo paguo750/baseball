@@ -21,6 +21,7 @@
 - [サイト情報](https://baseball.pug-o.jp/about.html): サイト概要
 - [プロ野球の歴史](https://baseball.pug-o.jp/history/): 歴代タイトル・表彰（MVP・新人王・沢村賞・三冠王・月間MVP、タイトル別と年度別 https://baseball.pug-o.jp/history/titles/years/ ）、日本シリーズの歴史、12球団の歴史、背番号の歴史（永久欠番）、球場の歴史をテーマ別にまとめた資料コーナー
 - [プロ野球 個人成績まとめ](https://baseball.pug-o.jp/records/stats/): 年度別（1950〜2026年）と部門別19部門（打率・本塁打・打点・安打・盗塁・出塁率・長打率・OPS・得点・二塁打・防御率・勝利・奪三振・セーブ・ホールド・WHIP・奪三振率・完投・完封）の両方向から個人成績の上位選手をリーグ別にまとめた資料ページ（NPB公式記録）
+- [プロ野球 歴代記録ランキング](https://baseball.pug-o.jp/records/rankings/): 打撃・投手43項目を歴代通算記録（通算トップ20・現役トップ10、例 https://baseball.pug-o.jp/records/rankings/batting-hr.html ）とシーズン記録（単年トップ20、例 https://baseball.pug-o.jp/records/rankings/batting-hr-season.html ）に分けた資料ページ（NPB公式記録）
 - [過去の順位表](https://baseball.pug-o.jp/standings/past/): 1950〜2025年のセ・パ最終順位表（NPB公式年度別成績、球団名は当時表記）
 - [各シーズンの記録](https://baseball.pug-o.jp/records/seasons/): 1950〜2026年のシーズンごとの順位・タイトル・記録
 - [年度別タイトル受賞者一覧](https://baseball.pug-o.jp/history/titles/years/): 1950〜2026年のMVP・新人王・沢村賞・三冠王・日本一球団と月間MVP（1975年から）・ベストナイン・ゴールデングラブ賞（1972年から）
