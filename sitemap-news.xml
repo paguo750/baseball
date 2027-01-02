@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-giants-geneki-draft-tanaka-eito-komori-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T18:00:00+09:00</news:publication_date>
+      <news:title>巨人の現役ドラフト5回の明暗、田中瑛斗は最優秀中継ぎ賞と年俸1億円超え　松浦慶斗は1年で自由契約、オコエ瑠偉と馬場皐輔も退団し新加入・小森航大郎に注目</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-fighters-2025-draft-rookies-edopolo-ohkawa-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T18:00:00+09:00</news:publication_date>
+      <news:title>日本ハム2025年ドラフト新人7人の現在地、1軍定着ゼロもドラフト2位エドポロ・ケインは2軍17本塁打で本塁打王　育成1位常谷拓輝は支配下昇格、ドラフト1位大川慈英は2年目の定着へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-giants-takagi-yutaka-opening-order-urada-yoshikawa-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T18:00:00+09:00</news:publication_date>
+      <news:title>高木豊氏が巨人2027年開幕オーダーを予想、浦田俊輔の中堅コンバートで吉川尚輝との両立を提案　坂本勇人は8番で使わず勝負どころ起用、石塚裕惺を8番三塁で抜てき</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-fighters-shinjo-retirement-crisis-96wins-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T18:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、昨季途中に退任覚悟の時期があったと告白　「96勝」宣言を反省し今季は大きな数字を言わない方針、スタメン50試合はコーチが決めた舞台裏も</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-eagles-2027-hatsuyume-muneyama-yg-yasuda-tellez-soto-20270102.html</loc>
     <news:news>
       <news:publication>
