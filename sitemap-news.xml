@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-morishita-shota-fujikawa-keyman-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:00:00+09:00</news:publication_date>
+      <news:title>阪神・森下翔太、佐藤輝明の穴を埋めるキーマンへ　藤川球児監督「森下で攻めて大山で待つ」、自主トレ追い込みで3連覇の主軸に</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-dodgers-2027-hatsuyume-ohtani-yamamoto-sasaki-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:00:00+09:00</news:publication_date>
+      <news:title>ドジャース2027年初夢布陣、大谷翔平1番DH・山本由伸ら先発3本柱に佐々木朗希　高齢化と2番打者が2年ぶり世界一への鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-fighters-2027-hatsuyume-shibata-leo-two-way-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:00:00+09:00</news:publication_date>
+      <news:title>日本ハム2027年初夢布陣、二刀流・柴田獅子の起用法が最大の注目　伊藤大海移籍も先発は強力、救援の形づくりが11年ぶり優勝の鍵</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-hawks-2027-hatsuyume-maeda-yugo-masaki-morishita-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク2027年初夢布陣、前田悠伍は先発ローテ入り予想　正木智也5番起用も、森下暢仁・ウィットリー加入でリーグ4連覇へ盤石</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-mlb-lockout-scherzer-stanton-veterans-retirement-risk-20270102.html</loc>
     <news:news>
       <news:publication>
