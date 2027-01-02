@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-central-league-batting-title-2027-sato-teruaki-masuda-morishita-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T14:00:00+09:00</news:publication_date>
+      <news:title>セ・リーグ2027年首位打者は予想不能、昨季3割打者はカブス移籍の佐藤輝明だけ　2位増田珠.293・3位森下翔太.292、3割打者ゼロの可能性も</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-fighters-shinjo-tsuyoshi-red-wristband-number1-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T14:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、現役時の赤いリストバンドは「燃えるように」　背番号1は日本一への願い、水色の帽子には「戦いしてるのにどうすんねん！」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-baystars-comeback-morihara-irie-ohnuki-mori-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T14:00:00+09:00</news:publication_date>
+      <news:title>DeNA、29年ぶりリーグ優勝へ復活が待たれる森原康平・入江大生・大貫晋一・森敬斗　大貫は70％減俸で育成契約、森は2026年わずか3試合出場から再起へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-lions-2027-hatsuyume-watanabe-hasegawa-shinohara-kawajiri-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T14:00:00+09:00</news:publication_date>
+      <news:title>西武2027年初夢布陣、渡部聖弥・長谷川信哉の2002年世代が打線の軸　平良海馬・高橋光成の穴は篠原響の先発再転向とドラフト1位・川尻結大で埋める</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-kai-takuya-ohnuki-shinichi-fanclub-20270102.html</loc>
     <news:news>
       <news:publication>
