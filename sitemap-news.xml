@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-ishikawa-masanori-hakone-aoyama-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T23:00:00+09:00</news:publication_date>
+      <news:title>元ヤクルト・石川雅規氏、箱根駅伝の沿道で母校・青山学院大学を応援　引退翌年の正月に「4連覇に向けてファイトAGU」、青学大は往路5位で復路へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-buffaloes-yamashita-shunpeita-yamamoto-masa-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T23:00:00+09:00</news:publication_date>
+      <news:title>オリックス・山下舜平大、山本昌氏が「日本を代表する投手に推したい」　2023年新人王の9勝・防御率1.61から右肘手術、大きなカーブとフォークで復活へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-cubs-sato-teruaki-hanshin-6years-voices-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T23:00:00+09:00</news:publication_date>
+      <news:title>カブス・佐藤輝明、阪神6年間の周囲の証言2066本で見えた成長　本人は「4番」を言わなくなり周囲は「すごい」120回、矢野燿大・岡田彰布・藤川球児の3監督が託したもの</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-npb-commissioner-iijima-2027-dh-pitchclock-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T23:00:00+09:00</news:publication_date>
+      <news:title>NPB飯島彰己コミッショナー、2027年はセ・リーグDH制・ピッチコム・ピッチクロック試行で転換期　入場者2717万人超で3年連続最多、11月プレミア12は16チームへ拡大</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-furuta-atsuya-1992-japan-series-kaku-taigen-20270102.html</loc>
     <news:news>
       <news:publication>
