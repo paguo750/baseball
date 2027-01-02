@@ -103,7 +103,7 @@ table.qb-table tr.qb-total td{font-weight:900;border-top:2px solid #c9a227}
     <span class="badge">野球クイズ・野手版（試作）</span>
     <h1>目指せ！野球知識最強野手（試作）</h1>
     <p>あなたは打者だし。クイズに速く正解するほど長打や本塁打が出やすくなって、時間がかかるほど凡打や三振になりやすくて、不正解はもっと厳しい結果になるだし。シーズンを通して打ちまくろうだし。</p>
-  <figure style="margin:12px auto 4px;max-width:760px"><img src="/images/ogp-quiz-batter-official.png" alt="目指せ！野球知識最強野手 公式画像" width="1200" height="630" style="display:block;width:100%;height:auto;border-radius:14px" loading="eager"></figure></div>
+  </div>
 
   <section class="card" id="qb-start">
     <h2>目指せ！野球知識最強野手（試作）</h2>
@@ -132,7 +132,7 @@ table.qb-table tr.qb-total td{font-weight:900;border-top:2px solid #c9a227}
     <p><strong>ぱぐスタPがもらえます。</strong>ホームランや打点でポイントが付きます。</p>
     </details>
     <details><summary style="cursor:pointer;font-weight:800">更新履歴</summary>
-    <ul><li>2027年1月2日：結果の出方を調整しました。</li><li>2027年1月2日：野手版を公開しました。</li></ul></details>
+    <ul><li>2027年1月2日：ゲームの開始を速くしました。</li><li>2027年1月2日：結果の出方を調整しました。</li><li>2027年1月2日：野手版を公開しました。</li></ul></details>
   </section>
 
   <section class="card" id="qb-game" hidden>
@@ -195,7 +195,12 @@ table.qb-table tr.qb-total td{font-weight:900;border-top:2px solid #c9a227}
 <script>
 (function(){
 'use strict';
-var POOL = [];
+var POOL = (function(){
+ var cats=window.__QB_CATS__||[];
+ function dec(rows){return (rows||[]).map(function(r){return{diff:r[0],catTitle:cats[r[1]]||'',q:r[2],choices:r[3],answer:r[4],explain:r[5],link:r[6]}})}
+ var pool=dec(window.__QB_MAIN__);
+ window.__QB_ADD__=function(rows){var add=dec(rows);for(var i=0;i<add.length;i++)pool.push(add[i])};
+ return pool})();
 var KEY = 'pagusta-quiz-batter-v1';
 var SEASON_GAMES = 143, CAREER_SEASONS = 20;
 // 内部の時間区分・判定帯（公開面には出さない。sim_batter.pyで分布確認済み）
@@ -361,6 +366,9 @@ function doKeien(){
  $('qb-keien').hidden=false;
  lastFb={play:'申告敬遠'};saveProgress('feedback',lastFb);save(st)}
 function renderPA(){
+ if(game.level!=='beginner'&&window.__QB_REST_URL__&&!window.__QB_REST_LOADED__){
+  show('qb-game');$('qb-q').textContent='読み込み中…';$('qb-choices').innerHTML='';
+  setTimeout(renderPA,200);return}
  answered=false;hintUsed=false;lastFb=null;
  var ace=game.aceNext;game.aceNext=false;
  current=pickQuestion(game.level,ace);game.used[current.q]=true;
@@ -597,6 +605,7 @@ $('qb-result-record').addEventListener('click',function(e){e.preventDefault();re
 $('qb-record-back').addEventListener('click',function(e){e.preventDefault();renderStart();show('qb-start')});
 window.addEventListener('pagehide',function(){if(game&&!game.finished&&!$('qb-game').hidden)saveProgress(answered?'feedback':'question',lastFb)});
 renderStart();show('qb-start');
+if(window.__QB_REST_URL__){var rs=document.createElement('script');rs.src=window.__QB_REST_URL__;rs.async=true;document.head.appendChild(rs)}
 })();
 </script>
 <footer style="max-width:860px;margin:0 auto;padding:0 12px 36px;line-height:1.9"><p><a href="/quiz-batter/">野球クイズ野手版の入口</a>／<a href="/quiz/">野球クイズ投手版「目指せ！野球知識最強投手」</a>／<a href="/games/">ゲーム一覧</a>／<a href="/points/">ぱぐスタP</a>／<a href="/records/rankings/">歴代記録ランキング</a>／<a href="/">ぱぐスタ トップ</a></p><p>© 2026 ぱぐお（ぱぐのしっぽ）／無断転載・複製禁止</p></footer><script src="/mission-log.js" defer></script>
@@ -609,6 +618,7 @@ renderStart();show('qb-start');
   if(mode==='index'&&(t.id==='qb-new'||t.id==='qb-continue')){
    e.preventDefault();e.stopPropagation();
    if(t.id==='qb-new'&&!confirm('新しい選手ではじめから遊びますか？\n今の選手の記録は残りますが、進行中の試合・シーズンは終わり、新しい選手で1シーズン目から始まります。'))return;
+   t.innerHTML='⚾ 読み込み中…<small>問題を用意しています</small>';t.disabled=true;
    location.href='play.html?'+(t.id==='qb-new'?'new=1':'continue=1');}
   else if(t.id==='qb-record-link'||t.id==='qb-result-record'){
    if(mode!=='record'){e.preventDefault();e.stopPropagation();location.href='record.html';}}
