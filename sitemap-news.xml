@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-03-sasaki-kazuhiro-velocity-injury-ligament-meikyukai-20270103.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-03T01:00:00+09:00</news:publication_date>
+      <news:title>佐々木主浩氏、球速時代の故障変化を指摘「今は靱帯を痛めたとか」　高校生150キロ時代に甲子園143キロだった大魔神、日米通算381セーブの視点</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-03-tigers-murakami-shoki-wedding-photo-false-info-warning-20270103.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-03T01:00:00+09:00</news:publication_date>
+      <news:title>阪神・村上頌樹、結婚式写真を公開し妻に関する誤情報拡散に警告　関係のない方への迷惑を訴え「法的措置も検討」、2025年入籍で昨年挙式</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-03-dodgers-ohtani-shohei-card-1100man-dollar-athletic-draft-20270103.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-03T01:00:00+09:00</news:publication_date>
+      <news:title>ドジャース・大谷翔平の17億8508万円カード、米誌仮想ドラフトで全体1位指名　1100万ドルはスポーツカード史上3番目、ロックアウトでも1000万ドル割れなしとの見方</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-03-giants-2027-cleanup-ishizuka-yusei-matsui-okamoto-20270103.html</loc>
     <news:news>
       <news:publication>
