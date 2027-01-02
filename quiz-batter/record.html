@@ -68,9 +68,16 @@ main{max-width:860px;margin:0 auto;padding:14px 12px 40px}
 .qg-ceremony{text-align:center;padding:22px 10px;border-radius:16px;background:linear-gradient(135deg,#12283f,#1d4e6b);color:#fff;margin-bottom:14px}
 .qg-ceremony.season{background:linear-gradient(135deg,#7a4a21,#c9a227);color:var(--navy)}
 .qg-ceremony-big{font-size:2rem;font-weight:900;letter-spacing:.1em}
-table.qb-table{border-collapse:collapse;margin:8px 0;white-space:nowrap} .qb-wrap{overflow-x:auto}
-table.qb-table th,table.qb-table td{border:1px solid var(--line);padding:6px 10px;text-align:center}
-table.qb-table th{background:#f3e9dc}
+/* 成績表（npbstats参考の表形式。Ikeda 2027-01-02） */
+.qb-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 16px;border:1px solid #d8cfc4;border-radius:10px}
+table.qb-table{border-collapse:collapse;white-space:nowrap;width:100%;font-variant-numeric:tabular-nums;background:#fffdf8;color:#2b2126}
+table.qb-table th,table.qb-table td{border-bottom:1px solid #e8ddd8;padding:7px 10px;text-align:right;font-size:.93rem}
+table.qb-table thead th{background:#12283f;color:#fff;font-weight:800;text-align:center;position:sticky;top:0}
+table.qb-table th:first-child,table.qb-table td:first-child{text-align:left;font-weight:800;position:sticky;left:0;background:#f3e9dc;color:#12283f}
+table.qb-table thead th:first-child{background:#12283f;color:#fff}
+table.qb-table tbody tr:nth-child(even) td{background:#faf5ec}
+table.qb-table tbody tr:nth-child(even) td:first-child{background:#efe3d0}
+table.qb-table tr.qb-total td{font-weight:900;border-top:2px solid #c9a227}
 #qb-ace{position:fixed;inset:0;z-index:55;display:flex;align-items:center;justify-content:center;pointer-events:none}
 #qb-ace[hidden]{display:none}
 .qb-ace-band{width:120%;padding:18px 10px;text-align:center;background:linear-gradient(90deg,#7f1d1d,#dc2626 30%,#f59e0b 50%,#dc2626 70%,#7f1d1d);color:#fff;font-size:clamp(1.7rem,7vw,2.8rem);font-weight:900;letter-spacing:.14em;transform:rotate(-4deg)}
@@ -86,7 +93,7 @@ table.qb-table th{background:#f3e9dc}
 @media(prefers-color-scheme:dark){body{background:#171a1f;color:#f2ede3}.card{background:#22262d;border-color:#3a4048;color:#f2ede3}
  .quiz-choice{background:#22262d;color:#f2ede3;border-color:#3a4048}.qg-level{background:#22262d;color:#f2ede3}
  .qb-panel{background:#22262d;color:#f2ede3}.qb-actions{background:#22262d}#qb-explain{background:#22262d;color:#f2ede3}
- .qg-stats{background:#2c2a1e;color:#f2ede3} table.qb-table th{background:#33302a;color:#f2ede3}}
+ .qg-stats{background:#2c2a1e;color:#f2ede3} table.qb-table{background:#22262d;color:#f2ede3}table.qb-table th:first-child,table.qb-table td:first-child{background:#33302a;color:#f2ede3}table.qb-table tbody tr:nth-child(even) td{background:#282d35}table.qb-table tbody tr:nth-child(even) td:first-child{background:#3a362e}.qb-wrap{border-color:#3a4048}}
 </style>
 </head>
 <body>
@@ -566,21 +573,24 @@ $('qb-rest').addEventListener('click',function(){
 $('qb-next-game').addEventListener('click',function(){
  if(st.injury&&st.injury.games>0){renderStart();show('qb-start');return}
  startGame(false)});
-function statsTable(label,s){
- var r=rates(s);
- return '<h3>'+esc(label)+'</h3><div class="qb-wrap"><table class="qb-table"><tr><th>試合</th><th>打席</th><th>打数</th><th>安打</th><th>打率</th><th>本塁打</th><th>打点</th><th>盗塁</th><th>出塁率</th><th>OPS</th></tr>'+
- '<tr><td>'+s.g+'</td><td>'+s.pa+'</td><td>'+s.ab+'</td><td>'+s.h+'</td><td>'+fmt3(r.avg)+'</td><td>'+s.hr+'</td><td>'+s.rbi+'</td><td>'+s.sb+'</td><td>'+fmt3(r.obp)+'</td><td>'+fmt3(r.ops)+'</td></tr></table></div>'}
+var BAT_COLS=['区分','試合','打席','打数','安打','打率','本塁打','打点','盗塁','四球','犠飛','三振','塁打','出塁率','長打率','OPS','正解','正解率'];
+function batRow(label,s,cls){var r=rates(s);
+ var cells=[esc(label),s.g,s.pa,s.ab,s.h,fmt3(r.avg),s.hr,s.rbi,s.sb,s.bb,s.sf,s.k,s.tb,fmt3(r.obp),fmt3(r.slg),fmt3(r.ops),s.answered?(s.correct+'／'+s.answered):'-',s.answered?Math.round(s.correct/s.answered*100)+'%':'-'];
+ return '<tr'+(cls?' class="'+cls+'"':'')+'>'+cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}
+function batTable(rows){return '<div class="qb-wrap"><table class="qb-table"><thead><tr>'+BAT_COLS.map(function(c){return '<th>'+c+'</th>'}).join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table></div>'}
+function statsTable(label,s){return '<h3>'+esc(label)+'</h3>'+batTable([batRow(label,s,/通算/.test(label)?'qb-total':'')])}
 function renderRecord(){
- var html=statsTable('今シーズン（'+LEVELS[st.season.level].label+'・'+st.season.number+'シーズン目）',st.season.stats);
- html+=statsTable('通算（今の選手）',st.career.stats);
+ var html='<h3>今シーズン・通算</h3>'+batTable([
+  batRow('今シーズン',st.season.stats,''),
+  batRow('通算',st.career.stats,'qb-total')]);
  if(st.career.seasons.length){
-  html+='<h3>シーズン別</h3><div class="qb-wrap"><table class="qb-table"><tr><th>年</th><th>レベル</th><th>打率</th><th>本塁打</th><th>打点</th><th>盗塁</th><th>OPS</th><th>タイトル</th></tr>';
-  st.career.seasons.forEach(function(sn){var r=rates(sn.stats);
-   html+='<tr><td>'+sn.number+'</td><td>'+LEVELS[sn.level].label+'</td><td>'+fmt3(r.avg)+'</td><td>'+sn.stats.hr+'</td><td>'+sn.stats.rbi+'</td><td>'+sn.stats.sb+'</td><td>'+fmt3(r.ops)+'</td><td>'+esc((sn.titles||[]).join('・')||'—')+'</td></tr>'});
-  html+='</table></div>'}
+  var rows=st.career.seasons.slice().reverse().map(function(sn){
+   return batRow(sn.number+'シーズン目'+((sn.titles||[]).length?'（'+sn.titles.join('・')+'）':''),sn.stats,'')});
+  html+='<h3>シーズン別</h3>'+batTable(rows.slice(0,3));
+  if(rows.length>3)html+='<details class="list-more"><summary>もっと見る（残り'+(rows.length-3)+'シーズン）</summary>'+batTable(rows.slice(3))+'</details>'}
  if(st.retiredCareers.length){
-  html+='<h3>引退した選手</h3>'+st.retiredCareers.map(function(rc){
-   return '<p>'+rc.seasons+'シーズン・通算 '+statsLine(rc.stats)+'</p>'}).join('')}
+  html+='<h3>引退した選手</h3>'+batTable(st.retiredCareers.map(function(rc){
+   return batRow(rc.seasons+'シーズン投げ切った選手'+(rc.retiredAt?'（'+rc.retiredAt+'引退）':''),rc.stats,'qb-total')}))}
  $('qb-record-body').innerHTML=html;show('qb-record')}
 $('qb-record-link').addEventListener('click',function(e){e.preventDefault();renderRecord()});
 $('qb-result-record').addEventListener('click',function(e){e.preventDefault();renderRecord()});
