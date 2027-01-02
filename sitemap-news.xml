@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-bando-yugo-wedding-first-child-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T21:00:00+09:00</news:publication_date>
+      <news:title>元ソフトバンク・板東湧梧、31歳の誕生日に結婚式と第1子長男誕生を報告　引退を決めた2026年から「2027年は新たな人生のスタート」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-fighters-shinjo-defense-errors-88-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T21:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、チーム失策88は12球団最多も守備位置変更の意図を説明　郡司裕也の三塁起用を例に「させてみてダメだったらやめたらいい」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-hawks-rotation-competition-hsu-morishita-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T21:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク先発争い、森下暢仁・ウィットリー加入で徐若熙も「挑戦者」に　3年15億円右腕は昨季2勝、大関友久は年俸6000万円減から巻き返しへ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-samurai-japan-wbsc-world-ranking-1-20270102.html</loc>
     <news:news>
       <news:publication>
