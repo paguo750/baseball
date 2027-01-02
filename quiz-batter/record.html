@@ -52,6 +52,10 @@ main{max-width:860px;margin:0 auto;padding:14px 12px 40px}
 #qb-hint{display:inline-block;background:#fff8e1;color:#7a4a21;border:2px dashed var(--gold);border-radius:999px;padding:7px 16px;text-decoration:none;font-weight:700}
 #qb-feedback{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:12px;background:rgba(18,40,63,.48)}
 #qb-feedback[hidden]{display:none}
+#qb-keien{position:fixed;inset:0;z-index:61;display:flex;align-items:center;justify-content:center;padding:12px;background:rgba(18,40,63,.55)}
+#qb-keien[hidden]{display:none}
+.qb-keien-big{font-size:clamp(1.5rem,6vw,2.2rem);font-weight:900;text-align:center;color:#12283f;margin:0 0 8px}
+.qb-keien-sub{text-align:center;font-weight:700;color:#3d4a57;margin:0 0 14px}
 .qb-panel{width:min(680px,100%);max-height:calc(100dvh - 24px);overflow-y:auto;background:var(--paper);border:3px solid var(--navy);border-radius:18px;padding:14px 18px 0}
 .qg-play{font-size:clamp(1.45rem,5.4vw,2.1rem);font-weight:900;text-align:center;border-radius:12px;padding:12px 10px;margin:0 -6px 10px;transform:rotate(-1.2deg)}
 .qg-play-hr{background:#fdecea;color:#b71c1c;border:2px solid var(--red)}
@@ -114,7 +118,7 @@ table.qb-table th{background:#f3e9dc}
     <details><summary style="cursor:pointer;font-weight:800">遊び方・要点</summary>
     <p>あなたが打者になって、クイズに答えながら打席に立つゲームです。1打席ごとにクイズが1問出ます。問題は1000問以上の中から出ます。</p>
     <p>速く正解するほど良い結果になりやすく、時間がかかるほど厳しくなります。不正解と時間切れはもっと厳しい結果になります。残り時間はバーで分かります。</p>
-    <p>走者のいる場面では打点のチャンスです。塁に出たあとは盗塁が決まることもあります。たまに強敵投手が登場し、その打席だけ手強い問題が出ます。不正解が積み重なると怪我をしやすくなり、怪我をするとしばらく離脱します。</p>
+    <p>走者のいる場面では打点のチャンスです。良い成績を残していると、相手に敬遠されて勝負を避けられることもあります。塁に出たあとは盗塁が決まることもあります。たまに強敵投手が登場し、その打席だけ手強い問題が出ます。不正解が積み重なると怪我をしやすくなり、怪我をするとしばらく離脱します。</p>
     <p>シーズンを通して打ち続け、シーズン成績と通算成績が積み上がります。シーズンが終わるとタイトル発表があって、次のシーズンへ進みます。成績が良いほどタイトルを取りやすくなります。長く打ち続けると引退し、その後は新しい選手として始められます。途中で中断しても、次に開いたときに続きから再開できます。</p>
     <p>レベルは初級・中級・上級があり、最初は初級だけ選べます。やり込むと中級、上級が順に開きます。レベルが上がるほど手強い問題が増えます。</p>
     <p>問題の下の「ヒントページを見る」から、ヒントページを別タブで見られます。調べている間も時間は進みます。</p>
@@ -152,6 +156,16 @@ table.qb-table th{background:#f3e9dc}
         <div class="qb-actions">
           <button type="button" class="qg-quit" id="qb-quit2">中断して保存</button>
           <button type="button" class="quiz-next" id="qb-next">次の打席へ →</button>
+        </div>
+      </div>
+    </div>
+    <div id="qb-keien" hidden role="dialog" aria-modal="true" aria-label="申告敬遠">
+      <div class="qb-panel">
+        <p class="qb-keien-big">⏱ 相手監督がタイム！</p>
+        <p class="qb-keien-sub" id="qb-keien-text">申告敬遠です。勝負を避けられて、一塁へ進みます。</p>
+        <div class="qb-actions">
+          <button type="button" class="qg-quit" id="qb-keien-quit">中断して保存</button>
+          <button type="button" class="quiz-next" id="qb-keien-next">一塁へ進む →</button>
         </div>
       </div>
     </div>
@@ -313,6 +327,32 @@ function startGame(resume){
  show('qb-game');renderPA()}
 function saveProgress(phase,fb){if(!game||game.finished)return;
  game.phase=phase;game.feedback=fb||null;st.inProgress=game;save(st)}
+function keienProb(s,sit){
+ // 良い成績ほど敬遠されやすい（内部判定。数字は公開面に出さない）
+ if(s.pa<30)return 0;
+ if(sit.runners[0]&&sit.runners[1]&&sit.runners[2])return 0;
+ var r=rates(s);
+ var p=Math.max(0,r.ops-.65)*.12+Math.max(0,r.avg-.28)*.15;
+ if(s.g>0)p+=Math.max(0,s.hr/Math.max(1,s.g)-.12)*.10;
+ if(!sit.runners[0]&&(sit.runners[1]||sit.runners[2]))p*=1.8;
+ else if(sit.runners[0])p*=.3;
+ else p*=.7;
+ return Math.min(.08,p)}
+function doKeien(){
+ answered=true;clearInterval(timer);
+ var s=st.season.stats,t=game.today;
+ if(game.keienPa!==game.paIndex){
+  game.keienPa=game.paIndex;
+  s.pa++;t.pa++;s.bb++;t.bb++;
+  var sbNote='';
+  if(Math.random()<.14){if(Math.random()<.76){s.sb++;t.sb++;sbNote='そして盗塁成功！'}else sbNote='盗塁は失敗…'}
+  game.keienNote=sbNote;
+  $('qb-today').textContent='今日：'+t.ab+'打数'+t.h+'安打・'+t.hr+'本塁打・'+t.rbi+'打点';
+  $('qb-stats-line').textContent='今季（この試合含む）：'+statsLine(s)}
+ $('qb-keien-text').textContent='申告敬遠です。勝負を避けられて、一塁へ進みます。'+(game.keienNote?' '+game.keienNote:'');
+ $('qb-keien-next').textContent=game.paIndex+1>=game.paTotal?'一塁へ進んで試合終了へ →':'一塁へ進む →';
+ $('qb-keien').hidden=false;
+ lastFb={play:'申告敬遠'};saveProgress('feedback',lastFb);save(st)}
 function renderPA(){
  answered=false;hintUsed=false;lastFb=null;
  var ace=game.aceNext;game.aceNext=false;
@@ -329,6 +369,7 @@ function renderPA(){
  var t=game.today;
  $('qb-today').textContent='今日：'+t.ab+'打数'+t.h+'安打・'+t.hr+'本塁打・'+t.rbi+'打点';
  $('qb-stats-line').textContent='今季（この試合含む）：'+statsLine(st.season.stats);
+ if(game.keienPa===game.paIndex||Math.random()<keienProb(st.season.stats,sit)){if(ace)game.aceNext=true;doKeien();return}
  $('qb-cat').textContent=current.catTitle||current.cat||'';
  $('qb-q').textContent=current.q;
  var order=shuffle(current.choices.map(function(c,i){return{c:c,i:i}}));
@@ -484,6 +525,13 @@ function finishGame(){
  if(newly.length)$('qb-result-body').innerHTML+=unlockNotice(newly,false);
  save(st);
  show('qb-result')}
+$('qb-keien-next').addEventListener('click',function(){
+ $('qb-keien').hidden=true;
+ if(game.paIndex+1>=game.paTotal){finishGame();return}
+ game.paIndex++;game.situation=newSituation();
+ if(Math.random()<0.06)game.aceNext=true;
+ renderPA()});
+$('qb-keien-quit').addEventListener('click',function(){$('qb-keien').hidden=true;doPause()});
 $('qb-next').addEventListener('click',function(){
  $('qb-feedback').hidden=true;
  if(game.paIndex+1>=game.paTotal){finishGame();return}
