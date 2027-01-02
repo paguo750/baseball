@@ -33,3 +33,4 @@
 - [クライマックスシリーズ年度別](https://baseball.pug-o.jp/history/climax-series/): 2007〜2026年、セ・パ両リーグの全試合スコア・球場・勝敗投手・MVPと日本シリーズ進出球団を年度別に（NPB公式記録）
 - [セ・パ交流戦年度別](https://baseball.pug-o.jp/history/interleague/): 2005〜2026年（2020年中止）、優勝球団・全12球団順位表・MVPを年度別に（NPB公式記録）
 - [FA・移籍まとめ](https://baseball.pug-o.jp/transfers/): 1993〜2026年、FA制度開始年から年度別の宣言選手・移籍先・残留（NPB公式公示）
+- [野球クイズ野手版「目指せ！野球知識最強野手」（試作）](https://baseball.pug-o.jp/quiz-batter/): 打者になって打席に立つ4択クイズ1000問以上のゲーム。速く正解するほど長打や本塁打が出やすく、不正解は厳しい結果になる。投手版 https://baseball.pug-o.jp/quiz/ と問題共通・記録別保存
