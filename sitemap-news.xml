@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-kai-takuya-ohnuki-shinichi-fanclub-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T13:00:00+09:00</news:publication_date>
+      <news:title>楽天・甲斐拓也とDeNA・大貫晋一、公式ファンクラブを相次ぎ開設　新天地の甲斐は限定配信、大貫は子ども時代の写真も披露</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-opening-rotation-murakami-takahashi-saiki-kojima-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T13:00:00+09:00</news:publication_date>
+      <news:title>阪神2027年開幕先発ローテ予想、村上頌樹・高橋遥人・伊原陵人から才木浩人・小島和哉・ブレイロックへ　リーグ3連覇へ新加入2人と挽回左腕</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-fighters-shinjo-tsuyoshi-second-place-responsibility-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T13:00:00+09:00</news:publication_date>
+      <news:title>日本ハム・新庄剛志監督、6年目は「2位になったら責任取らないといけない」　優勝したら連覇へ続投意欲、ファンの好き嫌い7対3論も披露</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://baseball.pug-o.jp/news/2027-01-02-hawks-maeda-yugo-qualified-innings-nengajo-20270102.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>ぱぐスタ</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T13:00:00+09:00</news:publication_date>
+      <news:title>ソフトバンク・前田悠伍、2027年の目標は「規定投球回」　直筆年賀状で7イニング投球を誓い、谷川原健太は「力士くらい」へパンプアップ、山本祐大は怪我なし</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://baseball.pug-o.jp/news/2027-01-02-tigers-morishita-shota-fujikawa-keyman-20270102.html</loc>
     <news:news>
       <news:publication>
